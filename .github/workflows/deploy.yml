@@ -10,7 +10,7 @@ permissions:
   packages: write
 
 env:
-  IMAGE_NAME: ghcr.io/${{ github.repository_owner }}/exercisedb-api
+  IMAGE_NAME: ghcr.io/yanpedro00/exercisedb-api
 
 jobs:
   build-test:
