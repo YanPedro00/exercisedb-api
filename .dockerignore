@@ -1,0 +1,11 @@
+node_modules
+.next
+.git
+.github
+data/repdb-source
+*.md
+THIRD_PARTY_LICENSES
+scripts
+.env
+.env*.local
+npm-debug.log*
