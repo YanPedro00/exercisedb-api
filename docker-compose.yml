@@ -7,6 +7,6 @@ services:
     image: ghcr.io/yanpedro00/exercisedb-api:latest
     restart: unless-stopped
     ports:
-      - "8090:3000"
+      - "443:3000"
     networks:
       - exercisedb-net

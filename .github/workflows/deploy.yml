@@ -80,4 +80,4 @@ jobs:
           VM_HOST: ${{ secrets.ORACLE_VM_HOST }}
         run: |
           sleep 5
-          curl -sf -o /dev/null -w "health check status: %{http_code}\n" "http://$VM_HOST:8090/api/v1/exercises?limit=1"
+          curl -sf -o /dev/null -w "health check status: %{http_code}\n" "http://$VM_HOST:443/api/v1/exercises?limit=1"
