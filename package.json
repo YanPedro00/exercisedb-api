@@ -5,7 +5,7 @@
   "license": "MIT",
   "description": "Self-hosted exercise API: 708 exercises with illustrated start/peak poses, instructions and form cues. Exercise data by RepDB (repdb.co).",
   "engines": {
-    "node": ">=20"
+    "node": ">=24"
   },
   "scripts": {
     "dev": "next dev",
