@@ -1,0 +1,41 @@
+{
+  "id": "bench-calf-stretch",
+  "name": "Bench Calf Stretch",
+  "bodyPart": "lower legs",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "soleus"
+  ],
+  "equipment": "flat bench",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing stretch with the ball of the foot on a bench edge, dropping the heel to lengthen the calf.",
+  "steps": [
+    "Place the ball of one foot on the edge of a bench.",
+    "Keep that knee straight.",
+    "Let your heel drop down below the toes.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Hold the bench or a wall for balance.",
+    "Keep the movement slow and controlled."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/bench-calf-stretch-main.webp"
+  }
+}

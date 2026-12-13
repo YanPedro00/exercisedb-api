@@ -1,0 +1,46 @@
+{
+  "id": "thruster",
+  "name": "Thruster",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A full-body barbell movement combining a front squat with an overhead press in one fluid drive.",
+  "steps": [
+    "Hold a barbell in a front rack position with elbows high.",
+    "Stand with feet shoulder-width apart.",
+    "Squat down to parallel while keeping your torso upright.",
+    "Drive up out of the squat and press the bar overhead in one motion.",
+    "Lock out your arms at the top with the bar overhead.",
+    "Lower the bar back to the front rack and repeat."
+  ],
+  "formCues": [
+    "Use the momentum from the squat drive to launch the press.",
+    "Keep your elbows high so the bar rests on your shoulders, not your wrists.",
+    "Finish each rep with the bar locked out over your ears."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/thruster-start.webp",
+    "peak": "/images/exercises/thruster-peak.webp"
+  }
+}

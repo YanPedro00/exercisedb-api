@@ -1,0 +1,44 @@
+{
+  "id": "hollow-body-hold",
+  "name": "Hollow Body Hold",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "hip flexors",
+    "obliques",
+    "transverse abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "An isometric core hold borrowed from gymnastics, training total-body tension with the spine in a slight C-shape.",
+  "steps": [
+    "Lie on your back with arms extended overhead and legs straight.",
+    "Press the lower back firmly into the floor.",
+    "Lift the shoulders, head, and legs slightly off the floor.",
+    "Hold the position with arms and legs extended, body in a shallow banana shape.",
+    "Hold for the prescribed time."
+  ],
+  "formCues": [
+    "Keep the lower back glued to the floor — if it lifts, raise the legs higher.",
+    "Tuck the chin slightly to engage the upper abs.",
+    "Bend the knees to scale if the position breaks."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength"
+  ],
+  "tags": [
+    "core_focus",
+    "calisthenics"
+  ],
+  "images": {
+    "main": "/images/exercises/hollow-body-hold-main.webp"
+  }
+}

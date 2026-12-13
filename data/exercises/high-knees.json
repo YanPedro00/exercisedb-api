@@ -1,0 +1,43 @@
+{
+  "id": "high-knees",
+  "name": "High Knees",
+  "bodyPart": "full body",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "gastrocnemius",
+    "rectus abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "cardio",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 8,
+  "shortDescription": "A bodyweight cardio drill where the knees are driven up to hip height in rapid alternation.",
+  "steps": [
+    "Stand tall with feet hip-width apart.",
+    "Drive one knee up toward the chest while pumping the opposite arm.",
+    "Quickly switch legs, mirroring the arm action.",
+    "Continue alternating at a fast pace.",
+    "Continue for the prescribed work interval."
+  ],
+  "formCues": [
+    "Drive the knees up to at least hip height.",
+    "Stay light on the balls of the feet.",
+    "Keep the torso upright — do not lean back."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance"
+  ],
+  "tags": [
+    "full_body",
+    "warm_up"
+  ],
+  "images": {
+    "main": "/images/exercises/high-knees-main.webp"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "trx-pistol-squat",
+  "name": "TRX Pistol Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "suspension trainer",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A challenging unilateral leg exercise using a suspension trainer to assist balance and depth, primarily targeting the quadriceps and glutes.",
+  "steps": [
+    "Anchor the suspension trainer and hold the handles with both hands, arms extended.",
+    "Stand tall, lift one leg straight out in front of you, keeping it off the ground.",
+    "Initiate the squat by pushing your hips back and bending the standing knee, lowering your body as deep as possible.",
+    "Keep your chest up, back straight, and use the TRX for balance and support as needed.",
+    "Drive through your heel to return to the starting position, extending the standing leg fully.",
+    "Complete all reps on one side before switching to the other."
+  ],
+  "formCues": [
+    "Maintain tension on the TRX straps throughout the movement for stability.",
+    "Focus on controlled descent and powerful ascent.",
+    "Keep the non-working leg extended and elevated to engage the hip flexors.",
+    "Adjust your grip on the TRX to modify the level of assistance."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/trx-pistol-squat-start.webp",
+    "peak": "/images/exercises/trx-pistol-squat-peak.webp"
+  }
+}

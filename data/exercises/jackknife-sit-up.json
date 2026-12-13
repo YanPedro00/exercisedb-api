@@ -1,0 +1,44 @@
+{
+  "id": "jackknife-sit-up",
+  "name": "Jackknife Sit-Up",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "hip flexors",
+    "obliques"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A full-body crunch performed lying on the floor, lifting both legs and torso simultaneously to touch hands to feet.",
+  "steps": [
+    "Lie face-up on the floor with arms extended overhead and legs extended straight.",
+    "Simultaneously lift the torso and the straight legs off the floor.",
+    "Reach the hands up toward the feet as the feet rise — meet above the hips.",
+    "Lower the torso and legs back to the floor under control.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "Arms and legs move at the same speed — avoid a kick-first cheat.",
+    "If the lower back arches on the return, slow down and don't fully touch the floor."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "endurance"
+  ],
+  "tags": [
+    "core",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/jackknife-sit-up-start.webp",
+    "peak": "/images/exercises/jackknife-sit-up-peak.webp"
+  }
+}

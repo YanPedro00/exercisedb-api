@@ -1,0 +1,47 @@
+{
+  "id": "hack-squat",
+  "name": "Hack Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gastrocnemius",
+    "hamstrings"
+  ],
+  "equipment": "hack squat",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A compound lower-body machine exercise on the hack squat sled, targeting the quadriceps through a guided squat pattern.",
+  "steps": [
+    "Load the hack squat machine and step on, positioning your back and shoulders against the pads.",
+    "Place your feet shoulder-width on the platform with toes turned out slightly.",
+    "Unlock the safety handles and lower the sled by bending at the knees and hips.",
+    "Descend until your thighs are at least parallel to the platform.",
+    "Drive through your heels to extend the legs and push the sled back to the start.",
+    "Re-engage the safety handles after your final rep."
+  ],
+  "formCues": [
+    "Keep your lower back pressed against the pad throughout the movement.",
+    "Placing the feet higher on the platform shifts emphasis to the glutes and hamstrings.",
+    "Control the descent; do not bounce out of the bottom position."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/hack-squat-start.webp",
+    "peak": "/images/exercises/hack-squat-peak.webp"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "pseudo-planche-push-ups",
+  "name": "Pseudo Planche Push Ups",
+  "bodyPart": "chest",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "serratus anterior",
+    "triceps brachii"
+  ],
+  "equipment": "",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A push-up with hands turned back and shoulders leaned far past the wrists, mimicking planche loading.",
+  "steps": [
+    "Start in a push-up position with your hands turned so fingers point back.",
+    "Lean your shoulders forward past your wrists.",
+    "Lower your chest toward the floor by bending your elbows.",
+    "Keep your body in a straight line.",
+    "Press back up while maintaining the forward lean.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "The further you lean forward, the harder each rep becomes.",
+    "Keep your elbows close to your body as you lower.",
+    "Keep your shoulder blades protracted and your body rigid."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/pseudo-planche-push-ups-start.webp",
+    "peak": "/images/exercises/pseudo-planche-push-ups-peak.webp"
+  }
+}

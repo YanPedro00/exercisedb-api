@@ -1,0 +1,44 @@
+{
+  "id": "split-jerk",
+  "name": "Split Jerk",
+  "bodyPart": "full body",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "olympic",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "An overhead lift driving the barbell up with a leg dip and receiving it in a split stance with locked arms.",
+  "steps": [
+    "Hold the barbell across your front rack with elbows high.",
+    "Dip straight down by bending your knees slightly.",
+    "Explosively drive the bar overhead with your legs and arms.",
+    "Split your feet forward and back as the bar locks out.",
+    "Stand up by bringing your feet back together under the bar.",
+    "Lower the bar and repeat."
+  ],
+  "formCues": [
+    "Dip straight down rather than letting your torso tip forward.",
+    "Split your feet front and back as the bar locks out.",
+    "Bring your front foot back first when recovering."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "strength"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/split-jerk-start.webp",
+    "peak": "/images/exercises/split-jerk-peak.webp"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "triceps-dip-hold-bars",
+  "name": "Triceps Dip Hold on Dip Bars",
+  "bodyPart": "upper arms",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid"
+  ],
+  "equipment": "dip station",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An isometric hold at the bottom of the parallel-bar dip: you lower yourself between the bars and stop with the elbows bent, leaning slightly forward. The triceps, the chest and the front of the shoulders stay under tension at the point where the dip is hardest.",
+  "steps": [
+    "Grip the parallel bars of a dip station, press up and straighten your arms with your shoulders pushed down away from your ears.",
+    "Lean slightly forward, keep your legs together and cross your feet behind you if you want.",
+    "Lower yourself slowly by bending your elbows until your upper arms are about parallel to the floor.",
+    "Stop there and hold, with your elbows pointing back and your chest open.",
+    "Keep your shoulders down and your body steady while you hold for the planned time.",
+    "Press back up to straight arms and step down."
+  ],
+  "formCues": [
+    "Do not sink so far that your shoulders roll forward; if they do, hold a little higher.",
+    "Keep the elbows close to your body to load the triceps; flaring them sends the work to the chest and the shoulders.",
+    "Use a bench or a pair of stable boxes under your feet if the hold is too hard at first."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [
+    "push_day",
+    "arm_day",
+    "calisthenics",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/triceps-dip-hold-bars-main.webp"
+  }
+}

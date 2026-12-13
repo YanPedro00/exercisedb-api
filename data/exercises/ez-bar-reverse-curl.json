@@ -1,0 +1,44 @@
+{
+  "id": "ez-bar-reverse-curl",
+  "name": "EZ-Bar Reverse Curl",
+  "bodyPart": "upper arms",
+  "target": "brachialis",
+  "secondaryMuscles": [
+    "biceps brachii"
+  ],
+  "equipment": "ez bar",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A reverse curl with an EZ-bar targeting the brachialis and forearm extensors with a comfortable grip.",
+  "steps": [
+    "Hold an EZ-bar with an overhand grip.",
+    "Curl the bar up toward your shoulders.",
+    "Lower under control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep elbows close to your torso.",
+    "The EZ-bar reduces wrist strain."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/ez-bar-reverse-curl-start.webp",
+    "peak": "/images/exercises/ez-bar-reverse-curl-peak.webp"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "reverse-plank",
+  "name": "Reverse Plank",
+  "bodyPart": "core",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "hamstrings",
+    "posterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "An isometric hold with the body facing upward, training the glutes, spinal erectors, and shoulder stability.",
+  "steps": [
+    "Sit on the floor with your legs extended in front of you.",
+    "Place your hands behind you with fingers pointing toward your feet.",
+    "Lift your hips off the floor to form a straight line from head to heels.",
+    "Squeeze your glutes and brace your core.",
+    "Hold the position for the desired duration.",
+    "Lower your hips with control to exit."
+  ],
+  "formCues": [
+    "Don't let your hips sag as the hold progresses.",
+    "Keep your gaze up to maintain a neutral neck.",
+    "Press evenly through your palms to reduce wrist strain."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/reverse-plank-main.webp"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "band-pull-apart",
+  "name": "Band Pull Apart",
+  "bodyPart": "shoulders",
+  "target": "posterior deltoid",
+  "secondaryMuscles": [
+    "rhomboids",
+    "trapezius"
+  ],
+  "equipment": "resistance band",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A high-volume rear delt and scapular retractor exercise performed by pulling a resistance band apart at shoulder height.",
+  "steps": [
+    "Stand holding a light resistance band with both hands, arms extended straight in front at shoulder height.",
+    "Hands start shoulder-width apart, palms facing down.",
+    "Keeping arms straight, pull the band apart by driving the hands out to the sides.",
+    "Finish with the band touching your chest and the shoulder blades squeezed together.",
+    "Return slowly to the starting position and repeat."
+  ],
+  "formCues": [
+    "Lead the movement with the little fingers — this externally rotates the shoulders.",
+    "Use a band light enough to do 15–30 clean reps; this is a high-rep prehab exercise."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "rehabilitation"
+  ],
+  "tags": [
+    "pull_day",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/band-pull-apart-start.webp",
+    "peak": "/images/exercises/band-pull-apart-peak.webp"
+  }
+}

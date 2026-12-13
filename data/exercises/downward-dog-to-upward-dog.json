@@ -1,0 +1,45 @@
+{
+  "id": "downward-dog-to-upward-dog",
+  "name": "Downward Dog to Upward Dog",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "pectoralis major",
+    "serratus anterior",
+    "triceps brachii"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "The vinyasa transition: the body travels from downward dog forward into upward dog and back, alternating between a shoulder-loaded inverted V and an open-chested backbend.",
+  "steps": [
+    "Start in downward dog with the hips high and the hands shoulder-width apart.",
+    "Shift forward through plank and lower slightly, then press the chest through into upward dog with the thighs off the floor.",
+    "Draw the shoulders back and down and keep the neck long.",
+    "Tuck the toes, press the floor away and lift the hips back into downward dog.",
+    "Continue moving between the two positions for the desired number of repetitions."
+  ],
+  "formCues": [
+    "Move the hips, not the hands; the palms stay planted the whole set.",
+    "Press the tops of the feet down in upward dog so the thighs actually lift.",
+    "Slow down through the middle of the transition rather than swinging between the ends."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/downward-dog-to-upward-dog-start.webp",
+    "peak": "/images/exercises/downward-dog-to-upward-dog-peak.webp"
+  }
+}

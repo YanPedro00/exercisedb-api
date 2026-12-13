@@ -1,0 +1,43 @@
+{
+  "id": "dolphin-pose",
+  "name": "Dolphin Pose",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "hamstrings",
+    "serratus anterior"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "An inverted V held on the forearms: the hips lift towards the ceiling while the shoulders take the load, which makes it the standard preparation for forearm inversions.",
+  "steps": [
+    "Kneel and place the forearms on the floor shoulder-width apart with the elbows under the shoulders.",
+    "Tuck the toes and lift the hips up and back until the body forms an inverted V.",
+    "Press the forearms down and draw the shoulders away from the ears; let the heels stay high.",
+    "Hold the position for the prescribed time, keeping the neck relaxed between the arms.",
+    "Lower the knees to the floor to come out."
+  ],
+  "formCues": [
+    "Keep the elbows from sliding apart; a strap around the upper arms holds the width.",
+    "Bend the knees generously so the spine stays long instead of chasing straight legs.",
+    "Walk the feet slightly closer to the elbows to take more weight into the shoulders."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "calisthenics"
+  ],
+  "images": {
+    "main": "/images/exercises/dolphin-pose-main.webp"
+  }
+}

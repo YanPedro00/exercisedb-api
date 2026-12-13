@@ -1,0 +1,43 @@
+{
+  "id": "happy-baby",
+  "name": "Happy Baby Pose",
+  "bodyPart": "upper legs",
+  "target": "adductors",
+  "secondaryMuscles": [
+    "erector spinae",
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A supine hip opener in which the knees are drawn towards the armpits and the feet are held from the outside, releasing the inner thighs and lower back.",
+  "steps": [
+    "Lie on your back and draw both knees towards the chest.",
+    "Take hold of the outside edges of the feet, or the shins if the feet are out of reach.",
+    "Open the knees wider than the ribs and stack the ankles above the knees, soles facing up.",
+    "Press the feet gently into the hands and hold for the prescribed time with the lower back on the floor.",
+    "Release the feet and lower the legs."
+  ],
+  "formCues": [
+    "Keep the tailbone heavy on the floor rather than rolling onto the upper back.",
+    "Hold the shins or use a strap around the feet if the grip forces the shoulders off the mat.",
+    "Rock gently side to side to massage the lower back if it feels tight."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/happy-baby-main.webp"
+  }
+}

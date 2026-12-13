@@ -1,0 +1,43 @@
+{
+  "id": "single-leg-calf-raise",
+  "name": "Single Leg Calf Raise",
+  "bodyPart": "lower legs",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "soleus"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A unilateral calf raise that loads one calf at a time, exposing strength imbalances side to side.",
+  "steps": [
+    "Stand on one foot on the floor and lift the other foot off the ground, knee bent.",
+    "Keep the arms relaxed at your sides and brace your core to hold your balance.",
+    "Drive up onto the ball of the foot as high as possible.",
+    "Lower the heel back to the floor under control.",
+    "Complete all reps on one side, then switch."
+  ],
+  "formCues": [
+    "Pause at the top to maximize the contraction.",
+    "Lower slowly instead of dropping onto the heel.",
+    "Hold a dumbbell on the working side once bodyweight is too easy."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "calf_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/single-leg-calf-raise-start.webp",
+    "peak": "/images/exercises/single-leg-calf-raise-peak.webp"
+  }
+}

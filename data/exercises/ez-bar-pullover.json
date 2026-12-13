@@ -1,0 +1,46 @@
+{
+  "id": "ez-bar-pullover",
+  "name": "EZ Bar Pullover",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "serratus anterior",
+    "triceps brachii"
+  ],
+  "equipment": "ez bar",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "This compound exercise targets the lats and pectorals by extending the arms overhead with an EZ bar, promoting upper body strength and hypertrophy.",
+  "steps": [
+    "Lie supine on a flat bench with your head slightly off the end, holding an EZ bar with a pronated grip.",
+    "Extend the bar straight above your chest, keeping a slight bend in your elbows.",
+    "Slowly lower the bar in an arc behind your head, feeling a stretch in your lats and chest.",
+    "Pull the bar back to the starting position using your lats and pectorals.",
+    "Maintain control throughout the movement, avoiding momentum."
+  ],
+  "formCues": [
+    "Keep your core braced to prevent arching your lower back excessively.",
+    "Focus on a deep stretch at the bottom of the movement.",
+    "Use a spotter for heavier loads to ensure safety.",
+    "Control the eccentric (lowering) phase for maximum muscle engagement."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "pull_day",
+    "push_day",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/ez-bar-pullover-start.webp",
+    "peak": "/images/exercises/ez-bar-pullover-peak.webp"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "incline-db-curl",
+  "name": "Incline Dumbbell Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A bicep curl on an incline bench for a deeper stretch of the long head.",
+  "steps": [
+    "Sit on an incline bench set to 45 degrees, holding dumbbells at your sides.",
+    "Let your arms hang straight down with palms forward.",
+    "Curl the dumbbells up toward your shoulders.",
+    "Lower with control to full extension.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your head and shoulders against the bench throughout.",
+    "Don't let your elbows drift forward as you curl.",
+    "Avoid shrugging your shoulders forward as you lift the weight."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/incline-db-curl-start.webp",
+    "peak": "/images/exercises/incline-db-curl-peak.webp"
+  }
+}

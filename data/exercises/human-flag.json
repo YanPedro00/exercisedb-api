@@ -1,0 +1,52 @@
+{
+  "id": "human-flag",
+  "name": "Human Flag",
+  "bodyPart": "core",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "gluteus maximus",
+    "pectoralis major",
+    "rectus abdominis",
+    "triceps brachii"
+  ],
+  "equipment": "pull up bar",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An advanced calisthenics isometric hold with the body horizontal on a vertical pole, parallel to the ground.",
+  "steps": [
+    "Stand close to a sturdy vertical pole.",
+    "Grip the pole high with the top hand (overhand) and lower with the bottom hand (underhand).",
+    "Kick the legs up and out while pressing the bottom arm hard against the pole.",
+    "Extend the body horizontally so it forms a straight line parallel to the ground.",
+    "Hold the position with the body rigid for the target time.",
+    "Lower under control."
+  ],
+  "formCues": [
+    "Build up to the full flag with tucked and straddle progressions first.",
+    "The bottom arm pushes; the top arm pulls — they balance the lever.",
+    "Engage the lats, obliques, and glutes hard to stay rigid."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "hypertrophy"
+  ],
+  "tags": [
+    "calisthenics",
+    "core",
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "main": "/images/exercises/human-flag-main.webp"
+  }
+}

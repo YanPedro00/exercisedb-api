@@ -1,0 +1,44 @@
+{
+  "id": "pilates-kneeling-side-kick",
+  "name": "Pilates Kneeling Side Kick",
+  "bodyPart": "upper legs",
+  "target": "gluteus medius",
+  "secondaryMuscles": [
+    "abductors",
+    "gluteus maximus"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A Pilates mat exercise: kneeling on one knee with one hand on the floor for support and the other on the hip, the top leg lifts out to the side up to hip height and lowers again while the trunk holds still.",
+  "steps": [
+    "Kneel on one knee and place the same-side hand on the floor under the shoulder, the other hand on the hip.",
+    "Extend the top leg out to the side, the foot a little below hip height.",
+    "Keeping the trunk perfectly still, lift the leg up to hip height.",
+    "Lower it back down under control without letting the pelvis tip or the lower back arch.",
+    "Repeat for the desired number of repetitions and change sides."
+  ],
+  "formCues": [
+    "The trunk is the exercise: if it rocks with the leg, make the lift smaller.",
+    "Keep the supporting shoulder pushed away from the ear.",
+    "Move at a controlled tempo instead of throwing the leg."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/pilates-kneeling-side-kick-start.webp",
+    "peak": "/images/exercises/pilates-kneeling-side-kick-peak.webp"
+  }
+}

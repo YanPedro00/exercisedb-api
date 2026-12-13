@@ -1,0 +1,48 @@
+{
+  "id": "banded-overhead-press",
+  "name": "Banded Overhead Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "lateral deltoid",
+    "serratus anterior",
+    "trapezius"
+  ],
+  "equipment": "resistance band",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A standing overhead press with a resistance band under your feet. You hold the band at shoulder height and press your hands overhead until your arms are straight, against the growing tension of the band. It trains the shoulders and the triceps without weights.",
+  "steps": [
+    "Stand on the middle of a resistance band with your feet about hip-width apart.",
+    "Hold the ends of the band at shoulder height with your palms facing forward and your elbows bent.",
+    "Brace your trunk and squeeze your glutes to keep your ribs down.",
+    "Press your hands straight up overhead until your arms are fully extended.",
+    "Pause briefly at the top, then lower your hands back to your shoulders under control.",
+    "Complete the planned repetitions."
+  ],
+  "formCues": [
+    "Choose a band that lets you finish the set with a steady press and without arching your back.",
+    "Press in a straight line close to your face and finish with your arms next to your ears.",
+    "Wrap the ends of the band around your hands for more tension, or use a lighter band to make it easier."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/banded-overhead-press-start.webp",
+    "peak": "/images/exercises/banded-overhead-press-peak.webp"
+  }
+}

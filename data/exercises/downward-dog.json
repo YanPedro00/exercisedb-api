@@ -1,0 +1,42 @@
+{
+  "id": "downward-dog",
+  "name": "Downward-Facing Dog",
+  "bodyPart": "full body",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "erector spinae",
+    "gluteus maximus",
+    "latissimus dorsi"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "An inverted-V stretch that lengthens the hamstrings, calves, shoulders and back at once.",
+  "steps": [
+    "Start on all fours with hands slightly ahead of your shoulders.",
+    "Tuck your toes and lift your hips up and back.",
+    "Straighten your legs and press your heels toward the floor.",
+    "Hold for 20 to 30 seconds, breathing steadily."
+  ],
+  "formCues": [
+    "Bend your knees if your lower back rounds.",
+    "Press the floor away to lengthen your spine."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/downward-dog-main.webp"
+  }
+}

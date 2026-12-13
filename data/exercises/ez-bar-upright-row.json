@@ -1,0 +1,45 @@
+{
+  "id": "ez-bar-upright-row",
+  "name": "EZ-Bar Upright Row",
+  "bodyPart": "shoulders",
+  "target": "lateral deltoid",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "biceps brachii"
+  ],
+  "equipment": "ez bar",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An upright row variation using an EZ-bar for more comfortable wrist positioning.",
+  "steps": [
+    "Stand holding an EZ-bar with a shoulder-width grip on the angled portions.",
+    "Pull the bar straight up along your body toward your chin.",
+    "Lead with your elbows, keeping them above your hands.",
+    "Lower with control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Pull only as high as your shoulders allow without pinching.",
+    "Keep the bar close to your body throughout the movement.",
+    "Avoid swinging or using your legs to lift the weight."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/ez-bar-upright-row-start.webp",
+    "peak": "/images/exercises/ez-bar-upright-row-peak.webp"
+  }
+}

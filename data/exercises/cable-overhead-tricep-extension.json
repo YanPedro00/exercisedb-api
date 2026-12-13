@@ -1,0 +1,46 @@
+{
+  "id": "cable-overhead-tricep-extension",
+  "name": "Cable Overhead Tricep Extension",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [
+    "anterior deltoid"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A cable triceps exercise: facing away from the weight stack, you hold a rope behind your head and straighten your elbows to push it up and overhead. The overhead position stretches the long head of the triceps, and the cable keeps tension on the muscle through the whole movement.",
+  "steps": [
+    "Attach a rope to the low pulley and select a light weight.",
+    "Take the rope in both hands, turn away from the stack and step forward into a staggered stance so the cable pulls you back.",
+    "Raise the rope overhead with your elbows bent and your upper arms close to your ears, so your hands are behind your head.",
+    "Brace your trunk and keep your upper arms still, then straighten your elbows to push the rope up until your arms are fully extended overhead.",
+    "Pause briefly at the top, then bend your elbows to lower the rope back behind your head under control.",
+    "Repeat for the planned repetitions."
+  ],
+  "formCues": [
+    "Keep the elbows pointing forward and the upper arms still; letting them flare out or drift turns the extension into a press.",
+    "Step far enough forward that the cable holds you steady, and avoid arching your lower back as the arms go overhead.",
+    "Use a weight you can control through the full stretch; heavy loads pull the elbows apart."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/cable-overhead-tricep-extension-start.webp",
+    "peak": "/images/exercises/cable-overhead-tricep-extension-peak.webp"
+  }
+}

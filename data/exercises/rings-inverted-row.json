@@ -1,0 +1,47 @@
+{
+  "id": "rings-inverted-row",
+  "name": "Rings Inverted Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "forearm flexors",
+    "posterior deltoid",
+    "rectus abdominis"
+  ],
+  "equipment": "rings",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A bodyweight row on gymnastic rings hung low, pulling the chest up to the rings from a straight, inclined body line; more challenging than a standing ring row.",
+  "steps": [
+    "Set the rings just above hip height.",
+    "Lie under the rings and grip them with palms facing each other.",
+    "Walk the feet forward so the body forms a straight line.",
+    "Pull the chest toward the rings, squeezing the shoulder blades.",
+    "Lower under control to a full-arm extension."
+  ],
+  "formCues": [
+    "Keep the body in a straight line — heels through head.",
+    "Squeeze the glutes and core to prevent sagging.",
+    "Elevate the feet on a box for a harder version."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "pull_day",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/rings-inverted-row-start.webp",
+    "peak": "/images/exercises/rings-inverted-row-peak.webp"
+  }
+}

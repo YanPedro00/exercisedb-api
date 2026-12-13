@@ -1,0 +1,45 @@
+{
+  "id": "ez-bar-curl",
+  "name": "EZ-Bar Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis",
+    "brachioradialis"
+  ],
+  "equipment": "ez bar",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An isolation exercise targeting the biceps using an EZ-bar, which reduces wrist strain compared to a straight barbell.",
+  "steps": [
+    "Stand holding an EZ-bar with an underhand grip on the angled portions.",
+    "Curl the bar up toward your shoulders, keeping your elbows pinned.",
+    "Squeeze at the top, then lower under control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Use the inner or outer grip to vary emphasis.",
+    "Keep your wrists neutral on the angled grips."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/ez-bar-curl-start.webp",
+    "peak": "/images/exercises/ez-bar-curl-peak.webp"
+  }
+}

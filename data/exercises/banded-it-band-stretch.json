@@ -1,0 +1,42 @@
+{
+  "id": "banded-it-band-stretch",
+  "name": "Banded IT-Band Stretch",
+  "bodyPart": "upper legs",
+  "target": "abductors",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "gluteus medius"
+  ],
+  "equipment": "resistance band",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A lying stretch that uses a band to draw one leg across the body and target the outer thigh and hip.",
+  "steps": [
+    "Lie on your back with a band around one raised foot.",
+    "Hold the band with the opposite hand.",
+    "Draw the straight leg across your body toward the floor.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Keep both shoulders down on the floor.",
+    "Stop when you feel a stretch along the outer thigh."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/banded-it-band-stretch-main.webp"
+  }
+}

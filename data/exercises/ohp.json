@@ -1,0 +1,47 @@
+{
+  "id": "ohp",
+  "name": "Barbell Overhead Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A compound overhead pressing movement targeting the shoulders and triceps.",
+  "steps": [
+    "Stand with feet shoulder-width apart, bar at collarbone level.",
+    "Brace your core and press the bar overhead.",
+    "Lock out at the top with the bar over your mid-foot.",
+    "Lower the bar back to collarbone height.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Do not lean back excessively.",
+    "Squeeze your glutes for stability."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/ohp-start.webp",
+    "peak": "/images/exercises/ohp-peak.webp"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "one-arm-dumbbell-push-press",
+  "name": "One-Arm Dumbbell Push Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "lateral deltoid",
+    "obliques",
+    "quadriceps",
+    "triceps brachii"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A unilateral push press using a single dumbbell. Leg drive lets you punch heavier loads overhead than a strict one-arm press, and the asymmetric load forces strong anti-lateral-flexion bracing.",
+  "steps": [
+    "Stand holding a dumbbell at one shoulder, palm facing inward (neutral).",
+    "Feet shoulder-width, core braced, free arm out to the side for balance.",
+    "Dip by bending the knees slightly, keeping the torso vertical.",
+    "Explosively extend the legs and press the dumbbell overhead in one motion.",
+    "Lock out overhead, then lower back to the shoulder under control.",
+    "Complete all reps on one side, then switch."
+  ],
+  "formCues": [
+    "Drive from the legs — the arm finishes, it does not start.",
+    "The torso must stay upright and square; do not side-bend away from the load.",
+    "Lighter weight and cleaner leg drive beat heavy with a leaning torso."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "strength",
+    "hypertrophy"
+  ],
+  "tags": [
+    "push_day"
+  ],
+  "images": {
+    "start": "/images/exercises/one-arm-dumbbell-push-press-start.webp",
+    "peak": "/images/exercises/one-arm-dumbbell-push-press-peak.webp"
+  }
+}

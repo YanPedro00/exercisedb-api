@@ -1,0 +1,47 @@
+{
+  "id": "decline-push-up",
+  "name": "Decline Push-Up",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A bodyweight push-up with feet elevated to increase upper chest and shoulder activation.",
+  "steps": [
+    "Place your feet on an elevated surface and hands on the ground.",
+    "Lower your chest to the floor in a controlled manner.",
+    "Push back up to the start.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your body in a straight line.",
+    "The higher the elevation, the more upper chest is targeted."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "endurance"
+  ],
+  "tags": [
+    "calisthenics",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/decline-push-up-start.webp",
+    "peak": "/images/exercises/decline-push-up-peak.webp"
+  }
+}

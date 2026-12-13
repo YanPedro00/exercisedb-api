@@ -1,0 +1,49 @@
+{
+  "id": "banded-push-up",
+  "name": "Banded Push-Up",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "serratus anterior"
+  ],
+  "equipment": "resistance band",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A push-up with a resistance band stretched across your upper back and held under your hands. The band adds resistance that grows as you press up, so the top of the movement becomes the hardest part. It trains the chest, the front of the shoulders and the triceps.",
+  "steps": [
+    "Place a resistance band across your upper back, just below your neck, and hold each end under the palm of the same hand on the floor.",
+    "Start in a high plank with your hands slightly wider than your shoulders and your body in a straight line from head to heels.",
+    "Lower your chest toward the floor by bending your elbows, keeping them at about 45 degrees to your body.",
+    "Press the floor away and straighten your arms against the pull of the band until you are back in the plank.",
+    "Keep your core tight and your hips level during the whole repetition.",
+    "Complete the planned repetitions, or drop to your knees if you cannot keep your body in one line."
+  ],
+  "formCues": [
+    "Start with a lighter band; its tension grows toward the top of the press, where a push-up is already hardest.",
+    "Keep the band across your shoulder blades and off your neck.",
+    "Do not let your hips sag or lift; your body should move as one plank."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "push_day",
+    "calisthenics",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/banded-push-up-start.webp",
+    "peak": "/images/exercises/banded-push-up-peak.webp"
+  }
+}

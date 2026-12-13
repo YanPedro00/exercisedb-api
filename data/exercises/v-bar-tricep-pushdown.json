@@ -1,0 +1,40 @@
+{
+  "id": "v-bar-tricep-pushdown",
+  "name": "V-Bar Tricep Pushdown",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [],
+  "equipment": "cable",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A cable tricep pushdown using a V-handle, which locks the wrists in a pronated, slightly-angled position and loads the lateral head.",
+  "steps": [
+    "Attach a V-bar handle to a high cable pulley.",
+    "Stand facing the stack and grip the V-bar with both hands, palms down.",
+    "Start with the elbows tucked to the sides, forearms parallel to the floor.",
+    "Press the handle down until the arms are fully extended.",
+    "Squeeze the triceps, then return under control to the starting position.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "Keep the elbows pinned to the sides the entire set.",
+    "Don't lean into the bar; a small forward lean is fine, but let the triceps do the work."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day"
+  ],
+  "images": {
+    "start": "/images/exercises/v-bar-tricep-pushdown-start.webp",
+    "peak": "/images/exercises/v-bar-tricep-pushdown-peak.webp"
+  }
+}

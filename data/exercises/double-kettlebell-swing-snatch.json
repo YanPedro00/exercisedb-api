@@ -1,0 +1,44 @@
+{
+  "id": "double-kettlebell-swing-snatch",
+  "name": "Double Kettlebell Swing Snatch",
+  "bodyPart": "full body",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "erector spinae",
+    "forearm flexors",
+    "trapezius"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "olympic",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "A ballistic kettlebell exercise swinging two bells from between the legs to an overhead lockout in one motion.",
+  "steps": [
+    "Stand with feet shoulder-width apart holding two kettlebells.",
+    "Hinge at the hips to swing the bells between your legs.",
+    "Explosively drive your hips forward to swing the bells up.",
+    "Punch through to catch both kettlebells overhead with locked arms.",
+    "Lower under control and repeat."
+  ],
+  "formCues": [
+    "Keep your arms relaxed and let your hips generate the power.",
+    "Let the bells roll smoothly around your wrists rather than flipping over.",
+    "Maintain a flat back during every backswing."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "strength"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/double-kettlebell-swing-snatch-start.webp",
+    "peak": "/images/exercises/double-kettlebell-swing-snatch-peak.webp"
+  }
+}

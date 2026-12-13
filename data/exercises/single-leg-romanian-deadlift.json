@@ -1,0 +1,46 @@
+{
+  "id": "single-leg-romanian-deadlift",
+  "name": "Single Leg Romanian Deadlift",
+  "bodyPart": "back",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "gluteus medius"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A single-leg hip hinge with dumbbells, training the hamstrings and glutes while challenging balance and hip stability.",
+  "steps": [
+    "Stand on one leg holding a dumbbell in each hand in front of your thighs.",
+    "Keep a slight bend in the standing knee.",
+    "Hinge at the hip while extending the free leg behind you.",
+    "Lower the dumbbells along your standing leg until you feel a hamstring stretch.",
+    "Drive through the heel to return to upright.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Keep your hips square to the floor as you hinge.",
+    "Fix your eyes on a spot ahead to help balance.",
+    "Reach the rear heel straight back rather than letting the leg swing wide."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/single-leg-romanian-deadlift-start.webp",
+    "peak": "/images/exercises/single-leg-romanian-deadlift-peak.webp"
+  }
+}

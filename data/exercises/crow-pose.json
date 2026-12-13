@@ -1,0 +1,43 @@
+{
+  "id": "crow-pose",
+  "name": "Crow Pose",
+  "bodyPart": "upper arms",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "rectus abdominis",
+    "serratus anterior"
+  ],
+  "equipment": "",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "An arm balance with the knees resting on the backs of the upper arms and the feet lifted, held by the shoulders, arms and trunk.",
+  "steps": [
+    "Squat with the feet close together and place the palms shoulder-width apart on the floor in front of you.",
+    "Bend the elbows straight back and set the knees high onto the backs of the upper arms.",
+    "Shift the weight forward onto the hands until the feet float off the floor.",
+    "Hold the balance for the prescribed time, rounding the upper back and looking slightly forward.",
+    "Lower the feet under control."
+  ],
+  "formCues": [
+    "Look at the floor ahead of the hands, not back at the feet; the gaze drives the balance.",
+    "Place a cushion in front of you while you are learning to fall forward safely.",
+    "Grip the floor with the fingertips to stop the weight rolling into the wrists."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "calisthenics"
+  ],
+  "images": {
+    "main": "/images/exercises/crow-pose-main.webp"
+  }
+}

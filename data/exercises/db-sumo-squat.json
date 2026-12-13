@@ -1,0 +1,51 @@
+{
+  "id": "db-sumo-squat",
+  "name": "Dumbbell Sumo Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "adductors",
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A wide-stance squat holding one dumbbell vertically between the legs, biasing the inner thighs and glutes.",
+  "steps": [
+    "Stand with feet wider than shoulder-width, toes turned out about 30 degrees.",
+    "Hold one dumbbell vertically by its top end with both hands, letting it hang between your legs.",
+    "Brace the core and keep the chest up.",
+    "Bend at the hips and knees to sit straight down into a deep squat.",
+    "Drive through the heels to return to standing.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Track the knees over the toes — do not let them cave in.",
+    "Keep the torso as upright as the hip mobility allows.",
+    "Let the dumbbell hang straight down; it should not touch the floor at the bottom."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "glute_focus",
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/db-sumo-squat-start.webp",
+    "peak": "/images/exercises/db-sumo-squat-peak.webp"
+  }
+}

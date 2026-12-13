@@ -1,0 +1,47 @@
+{
+  "id": "lying-tricep-extension",
+  "name": "Lying Tricep Extension",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [
+    "anterior deltoid"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A lying triceps isolation exercise: one dumbbell held in both hands is lowered behind the head by bending the elbows, then pressed back up.",
+  "steps": [
+    "Lie flat on a bench and hold one dumbbell in both hands straight above your chest.",
+    "Keep your upper arms close to vertical, elbows pointing up toward the ceiling.",
+    "Lower the dumbbell behind your head by bending your elbows.",
+    "Extend your arms back to the starting position.",
+    "Squeeze your triceps at the top.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your elbows pointing up and tucked in rather than flaring out to the sides.",
+    "Move only at the elbows, not the shoulders.",
+    "Lower the weight under control rather than dropping it."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/lying-tricep-extension-start.webp",
+    "peak": "/images/exercises/lying-tricep-extension-peak.webp"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "hang-power-clean",
+  "name": "Hang Power Clean",
+  "bodyPart": "full body",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "hamstrings"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "olympic",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "A clean from the hang caught in a partial squat, building explosive power without dropping into a full squat.",
+  "steps": [
+    "Stand with feet hip-width apart holding a barbell at your thighs.",
+    "Hinge at the hips to lower the bar to just above the knees.",
+    "Drive through your hips and legs explosively.",
+    "Pull the bar up and catch it on your front shoulders in a partial squat.",
+    "Stand tall with the bar racked on your shoulders.",
+    "Lower the bar back to the hang position."
+  ],
+  "formCues": [
+    "Drive through your hips and legs before the arms pull.",
+    "Receive the bar with your thighs above parallel.",
+    "Keep your back flat as you hinge to the start position."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "strength"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/hang-power-clean-start.webp",
+    "peak": "/images/exercises/hang-power-clean-peak.webp"
+  }
+}

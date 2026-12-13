@@ -1,0 +1,46 @@
+{
+  "id": "pause-squat",
+  "name": "Pause Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A barbell squat variation with a deliberate pause at the bottom, eliminating the stretch reflex to build strength from a dead stop.",
+  "steps": [
+    "Unrack a barbell and rest it across your upper back.",
+    "Stand with feet shoulder-width apart.",
+    "Squat down until your thighs are parallel to the floor.",
+    "Hold the bottom position for 2-3 seconds.",
+    "Drive through your heels to stand back up.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Stay braced and tight during the pause rather than relaxing.",
+    "Avoid collapsing forward or rocking as you hold the bottom.",
+    "Use lighter loads than your regular squat to maintain crisp form."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/pause-squat-start.webp",
+    "peak": "/images/exercises/pause-squat-peak.webp"
+  }
+}

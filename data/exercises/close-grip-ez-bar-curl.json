@@ -1,0 +1,43 @@
+{
+  "id": "close-grip-ez-bar-curl",
+  "name": "Close-Grip EZ-Bar Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis"
+  ],
+  "equipment": "ez bar",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An EZ-bar biceps curl with hands close together, biasing the long head of the biceps.",
+  "steps": [
+    "Stand holding an EZ-bar with hands on the inner bends, palms up.",
+    "Keep the elbows tucked at the sides.",
+    "Curl the bar up to shoulder level, squeezing the biceps.",
+    "Lower under control to a full stretch.",
+    "Repeat for the prescribed reps."
+  ],
+  "formCues": [
+    "Keep the elbows pinned — do not let them flare forward.",
+    "Squeeze hard at the top.",
+    "Avoid swinging the torso for momentum."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "pull_day"
+  ],
+  "images": {
+    "start": "/images/exercises/close-grip-ez-bar-curl-start.webp",
+    "peak": "/images/exercises/close-grip-ez-bar-curl-peak.webp"
+  }
+}

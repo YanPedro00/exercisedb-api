@@ -1,0 +1,47 @@
+{
+  "id": "sumo-deadlift",
+  "name": "Sumo Deadlift",
+  "bodyPart": "back",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "hamstrings"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A deadlift variation with a wide stance that shifts emphasis to the glutes, quads, and inner thighs.",
+  "steps": [
+    "Stand with feet wider than shoulder-width, toes pointed outward.",
+    "Grip the bar between your legs.",
+    "Brace your core and drive through your heels to stand.",
+    "Lower under control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep the bar close to your body.",
+    "Push your knees out in line with your toes."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength",
+    "power"
+  ],
+  "tags": [
+    "powerlifting",
+    "leg_day",
+    "shoulder_safe",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/sumo-deadlift-start.webp",
+    "peak": "/images/exercises/sumo-deadlift-peak.webp"
+  }
+}

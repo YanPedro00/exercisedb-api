@@ -1,0 +1,51 @@
+{
+  "id": "kettlebell-overhead-carry",
+  "name": "Kettlebell Overhead Carry",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "forearm extensors",
+    "obliques",
+    "quadratus lumborum",
+    "serratus anterior",
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5.5,
+  "shortDescription": "A loaded walk with a single kettlebell locked out overhead, where the bell hangs behind the wrist and pulls the arm backwards, making it harder to hold still than a dumbbell.",
+  "steps": [
+    "Clean and press a kettlebell to lockout, letting the bell settle on the back of your forearm.",
+    "Straighten the elbow fully and turn the arm so the bell sits behind and above your wrist rather than off to the side.",
+    "Keep the shoulder active: push the weight up toward the ceiling and let the shoulder blade rotate up with it rather than forcing it down.",
+    "Brace your trunk and walk forward with even strides, keeping the bell stacked over your shoulder and hip.",
+    "Keep your wrist straight; letting it bend back is what makes an overhead bell feel unstable.",
+    "Carry for the desired distance, lower under control, then repeat on the other side."
+  ],
+  "formCues": [
+    "Go lighter than you would with a dumbbell. The offset mass makes the same weight noticeably harder to keep still.",
+    "A bent wrist is the usual failure point. If it keeps collapsing, drop the weight rather than fighting it for the whole distance.",
+    "Do both sides for the same distance — the unilateral load is the point of the exercise."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [
+    "shoulder_focus",
+    "shoulder_stability",
+    "core",
+    "full_body"
+  ],
+  "images": {
+    "main": "/images/exercises/kettlebell-overhead-carry-main.webp"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "kettlebell-turkish-get-ups",
+  "name": "Kettlebell Turkish Get Ups",
+  "bodyPart": "full body",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "obliques",
+    "quadriceps",
+    "triceps brachii"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A full-body kettlebell exercise that moves from lying to standing while holding the weight locked out overhead, training total-body strength, stability, and mobility.",
+  "steps": [
+    "Lie on your back holding a kettlebell pressed overhead in one hand.",
+    "Bend the knee on the same side and plant the foot flat.",
+    "Roll up onto your opposite elbow, then to your hand.",
+    "Drive your hips up and sweep your straight leg back into a lunge.",
+    "Stand up fully while keeping the kettlebell locked out overhead.",
+    "Reverse the sequence to return to the start."
+  ],
+  "formCues": [
+    "Keep your eyes on the kettlebell until you are standing, then look forward.",
+    "Move slowly through each step — the get-up is a sequence, not one motion."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-turkish-get-ups-start.webp",
+    "peak": "/images/exercises/kettlebell-turkish-get-ups-peak.webp"
+  }
+}

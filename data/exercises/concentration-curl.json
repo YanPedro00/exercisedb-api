@@ -1,0 +1,47 @@
+{
+  "id": "concentration-curl",
+  "name": "Concentration Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An isolation curl performed seated for peak bicep contraction.",
+  "steps": [
+    "Sit on a bench with legs spread, holding a dumbbell in one hand.",
+    "Brace your elbow against the inside of your thigh.",
+    "Curl the dumbbell up toward your shoulder.",
+    "Lower with control.",
+    "Repeat on both sides."
+  ],
+  "formCues": [
+    "Keep your upper arm vertical and let only the forearm move.",
+    "Avoid swinging your torso to help the weight up.",
+    "Match the reps on each arm to avoid muscle imbalances."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/concentration-curl-start.webp",
+    "peak": "/images/exercises/concentration-curl-peak.webp"
+  }
+}

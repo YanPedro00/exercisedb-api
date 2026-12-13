@@ -1,0 +1,46 @@
+{
+  "id": "downward-dog-knee-tuck",
+  "name": "Downward Dog Knee Tuck",
+  "bodyPart": "core",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "serratus anterior",
+    "transverse abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A moving core drill held in downward dog: the hips stay high while one knee is drawn in under the chest and sent back to the start, alternating sides. The shoulders support the whole set, so the trunk works without the low-hip position of a plank.",
+  "steps": [
+    "Set up in downward dog with the hands shoulder-width apart and the hips high.",
+    "Press the floor away and brace the trunk so the lower back stays long.",
+    "Draw one knee in towards the chest, rounding the upper back slightly as it comes in.",
+    "Extend the leg back to the starting position under control.",
+    "Repeat with the other leg and keep alternating for the desired number of repetitions."
+  ],
+  "formCues": [
+    "Keep the hips high; letting them drop turns this into a mountain climber.",
+    "Draw the knee in with the abdominals rather than by hopping off the standing foot.",
+    "Push the shoulders away from the ears so the upper body does not sink between the arms."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/downward-dog-knee-tuck-start.webp",
+    "peak": "/images/exercises/downward-dog-knee-tuck-peak.webp"
+  }
+}

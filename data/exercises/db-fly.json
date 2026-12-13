@@ -1,0 +1,45 @@
+{
+  "id": "db-fly",
+  "name": "Dumbbell Fly",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An isolation exercise that stretches and contracts the pectorals through a wide arc of motion.",
+  "steps": [
+    "Lie flat on a bench with dumbbells held above your chest, palms facing each other.",
+    "With a slight bend in the elbows, lower the dumbbells out to the sides.",
+    "Return to the start by squeezing your chest.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep a consistent bend in the elbows throughout.",
+    "Do not let the dumbbells go too low."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/db-fly-start.webp",
+    "peak": "/images/exercises/db-fly-peak.webp"
+  }
+}

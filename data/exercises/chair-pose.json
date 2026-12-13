@@ -1,0 +1,43 @@
+{
+  "id": "chair-pose",
+  "name": "Chair Pose",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "erector spinae"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A standing hold with the hips sunk back and the arms overhead, so the quadriceps and the upper back work isometrically against bodyweight.",
+  "steps": [
+    "Stand with the feet together or hip-width apart and the weight in the heels.",
+    "Bend the knees and send the hips back as if sitting down onto a chair.",
+    "Raise the arms overhead beside the ears, keeping the ribs from flaring.",
+    "Hold the position for the prescribed time with the chest lifted and the knees tracking over the toes.",
+    "Press through the heels to stand back up."
+  ],
+  "formCues": [
+    "Keep enough weight in the heels that you could lift the toes.",
+    "Take the arms slightly forward if raising them fully makes the lower back arch.",
+    "Sink lower for more quadriceps work, but only while the heels stay down."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "calisthenics"
+  ],
+  "images": {
+    "main": "/images/exercises/chair-pose-main.webp"
+  }
+}

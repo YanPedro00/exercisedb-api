@@ -1,0 +1,45 @@
+{
+  "id": "cable-tricep-kickback",
+  "name": "Cable Tricep Kickback",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [
+    "posterior deltoid"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An isolation movement performed hinged forward, extending the elbow against cable resistance to work the triceps.",
+  "steps": [
+    "Attach a handle to a low cable and hinge forward at the hips.",
+    "Tuck your upper arm against your side with elbow bent 90 degrees.",
+    "Extend your elbow to push the handle back behind you.",
+    "Squeeze your triceps at the end of the movement.",
+    "Return under control. Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Move only your forearm; keep the upper arm completely still.",
+    "Avoid rounding your back while holding the hinged position.",
+    "Use a light weight to reach full lockout without swinging."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/cable-tricep-kickback-start.webp",
+    "peak": "/images/exercises/cable-tricep-kickback-peak.webp"
+  }
+}

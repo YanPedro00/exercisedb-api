@@ -1,0 +1,46 @@
+{
+  "id": "plate-loaded-donkey-calf-raise",
+  "name": "Plate-Loaded Donkey Calf Raise",
+  "bodyPart": "lower legs",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "soleus"
+  ],
+  "equipment": "donkey calf raise machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A donkey calf raise on a plate-loaded machine, with a pad across the hips and the torso hinged forward so the calves are stretched at the bottom of every repetition.",
+  "steps": [
+    "Load the plate horns and step onto the platform with the balls of your feet on the edge and your heels hanging free.",
+    "Bend forward at the hips and settle the pad across your hips, then rest your forearms on the support in front of you.",
+    "Keep your knees straight and your back flat, with your torso close to parallel to the floor.",
+    "Push through the balls of your feet and raise your heels as high as you can, pausing briefly at the top.",
+    "Lower your heels below the platform until you feel a strong calf stretch, and repeat for the desired number of repetitions."
+  ],
+  "formCues": [
+    "The forward hinge is the exercise. Standing up straight turns this into an ordinary standing calf raise and gives away the extra stretch you came for.",
+    "Keep the knees straight throughout. Bending them shifts the work from the gastrocnemius to the soleus, which is the seated calf raise, not this one.",
+    "Let the heels drop all the way below the platform edge. The bottom of the range is where this machine earns its place, and cutting it short wastes the setup."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "calf_focus",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/plate-loaded-donkey-calf-raise-start.webp",
+    "peak": "/images/exercises/plate-loaded-donkey-calf-raise-peak.webp"
+  }
+}

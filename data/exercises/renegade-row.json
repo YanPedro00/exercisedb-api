@@ -1,0 +1,49 @@
+{
+  "id": "renegade-row",
+  "name": "Renegade Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "obliques",
+    "rectus abdominis"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A plank-based rowing exercise in which a dumbbell in each hand is rowed alternately toward the hip while the other hand stays planted. It trains the back and arms while the trunk resists rotation.",
+  "steps": [
+    "Start in a high plank with a hand on each of two dumbbells, shoulder-width apart, and the feet set wide for stability.",
+    "Brace the trunk so the body forms a straight line from head to heels.",
+    "Row one dumbbell up toward the hip, driving the elbow back along the ribs.",
+    "Keep the hips square to the floor and do not let the body twist.",
+    "Lower the dumbbell to the floor under control.",
+    "Repeat on the other side and keep alternating."
+  ],
+  "formCues": [
+    "Use hexagonal dumbbells so they do not roll, and start light.",
+    "Set the feet wider to make it easier to keep the hips level.",
+    "Do not shrug or twist; pause briefly at the top of each row to prove control."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/renegade-row-start.webp",
+    "peak": "/images/exercises/renegade-row-peak.webp"
+  }
+}

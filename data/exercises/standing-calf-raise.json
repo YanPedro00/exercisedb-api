@@ -1,0 +1,45 @@
+{
+  "id": "standing-calf-raise",
+  "name": "Standing Calf Raise",
+  "bodyPart": "lower legs",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "soleus"
+  ],
+  "equipment": "standing calf raise machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A calf raise performed standing to develop the gastrocnemius through a full range of motion.",
+  "steps": [
+    "Stand on the edge of a platform or calf raise machine.",
+    "Lower heels below the platform.",
+    "Push up onto your toes.",
+    "Lower slowly.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Pause at the top to maximize contraction.",
+    "Full heel drop increases range of motion."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/standing-calf-raise-start.webp",
+    "peak": "/images/exercises/standing-calf-raise-peak.webp"
+  }
+}

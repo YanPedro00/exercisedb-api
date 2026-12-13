@@ -1,0 +1,48 @@
+{
+  "id": "tandem-stance",
+  "name": "Tandem Stance",
+  "bodyPart": "lower legs",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "tibialis anterior"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A balance hold in which one foot is placed directly in front of the other, heel touching toes, so your base of support is as narrow as a line. Holding the position with your arms out trains the ankles and hips to keep the body steady.",
+  "steps": [
+    "Stand tall with your feet together and your arms out to the sides at shoulder height.",
+    "Step one foot forward and place it directly in front of the other, heel against toes.",
+    "Spread your weight evenly over both feet and keep your knees soft.",
+    "Look at a fixed point ahead of you and keep your hips and shoulders level.",
+    "Hold the position for the planned time, using your arms to correct small sways.",
+    "Swap the front foot and repeat."
+  ],
+  "formCues": [
+    "Do this beside a counter or wall at first so you can reach out if you lose your balance.",
+    "Keep your gaze on a fixed point; looking down makes it harder.",
+    "Make it harder by closing your eyes or standing on a folded towel once you can hold it for 30 seconds."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "rehabilitation",
+    "strength"
+  ],
+  "tags": [
+    "rehab",
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "main": "/images/exercises/tandem-stance-main.webp"
+  }
+}

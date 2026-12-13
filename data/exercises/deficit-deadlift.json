@@ -1,0 +1,46 @@
+{
+  "id": "deficit-deadlift",
+  "name": "Deficit Deadlift",
+  "bodyPart": "back",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "latissimus dorsi",
+    "quadriceps",
+    "trapezius"
+  ],
+  "equipment": "barbell",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A deadlift performed standing on a low platform, extending the range of motion to build strength off the floor.",
+  "steps": [
+    "Stand on a small platform with a loaded barbell over your midfoot.",
+    "Hinge down and grip the bar just outside your knees.",
+    "Drive through your legs to stand up while keeping the bar close.",
+    "Lock out your hips and knees at the top.",
+    "Lower under control and repeat."
+  ],
+  "formCues": [
+    "Keep your back flat; the extra depth makes rounding more likely.",
+    "Use less weight than your conventional deadlift to maintain positioning.",
+    "Take the slack out of the bar before initiating the pull."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "shoulder_safe",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/deficit-deadlift-start.webp",
+    "peak": "/images/exercises/deficit-deadlift-peak.webp"
+  }
+}

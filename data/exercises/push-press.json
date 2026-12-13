@@ -1,0 +1,45 @@
+{
+  "id": "push-press",
+  "name": "Push Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "quadriceps",
+    "triceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A barbell overhead press using leg drive to press heavier loads overhead.",
+  "steps": [
+    "Stand with a barbell racked on your front deltoids.",
+    "Dip slightly at the knees.",
+    "Drive up with your legs and press the bar overhead.",
+    "Lock out fully.",
+    "Lower to the start.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Use leg drive only to initiate — finish with the shoulders.",
+    "Keep the core braced throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "power"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/push-press-start.webp",
+    "peak": "/images/exercises/push-press-peak.webp"
+  }
+}

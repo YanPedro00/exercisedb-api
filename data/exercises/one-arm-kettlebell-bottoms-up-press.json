@@ -1,0 +1,48 @@
+{
+  "id": "one-arm-kettlebell-bottoms-up-press",
+  "name": "One-Arm Kettlebell Bottoms-Up Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "forearm flexors",
+    "lateral deltoid",
+    "serratus anterior",
+    "triceps brachii"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A strict overhead press with the kettlebell held upside-down — bell on top, handle at the palm. The inverted load demands heavy grip, perfect shoulder stability, and ruthless bar-path discipline.",
+  "steps": [
+    "Clean a light kettlebell to the rack position, then tilt it so the bell points up and the handle is at the palm.",
+    "Grip the handle hard; wrist absolutely straight and vertical.",
+    "Brace the core and press the bell straight up without letting it tip.",
+    "Lock out overhead with the bell still perfectly upright.",
+    "Lower slowly back to the rack position keeping the bell vertical the entire descent.",
+    "Complete all reps on one side, then switch."
+  ],
+  "formCues": [
+    "If the bell tips, the set is over — do not fight it down.",
+    "Start with a very light weight; this is a skill and stability lift, not a heavy press.",
+    "Grip hard throughout — any loosening and the bell falls."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "rehabilitation"
+  ],
+  "tags": [
+    "push_day",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/one-arm-kettlebell-bottoms-up-press-start.webp",
+    "peak": "/images/exercises/one-arm-kettlebell-bottoms-up-press-peak.webp"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "torso-twists",
+  "name": "Torso Twists",
+  "bodyPart": "core",
+  "target": "obliques",
+  "secondaryMuscles": [
+    "erector spinae"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A standing rotational warm-up that turns the rib cage from side to side while the pelvis stays comparatively stable, mobilising the thoracic spine and trunk.",
+  "steps": [
+    "Stand with the feet about shoulder-width apart and the knees softly bent.",
+    "Brace lightly and hold the hands together in front of the chest.",
+    "Rotate the rib cage to one side without shifting the feet.",
+    "Return through centre and rotate to the other side.",
+    "Continue alternating smoothly through a comfortable range."
+  ],
+  "formCues": [
+    "Turn from the upper back rather than wrenching the lower spine.",
+    "Keep the hips mostly forward and distribute the weight evenly between the feet.",
+    "Use a controlled rhythm; this is mobility work, not a ballistic swing."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "warm_up",
+    "core",
+    "bodyweight"
+  ],
+  "images": {
+    "main": "/images/exercises/torso-twists-main.webp"
+  }
+}

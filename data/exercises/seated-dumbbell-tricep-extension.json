@@ -1,0 +1,47 @@
+{
+  "id": "seated-dumbbell-tricep-extension",
+  "name": "Seated Dumbbell Tricep Extension",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [
+    "anterior deltoid"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A seated overhead extension lowering a dumbbell behind the head, stretching and working the triceps.",
+  "steps": [
+    "Sit on a bench with a dumbbell held overhead in both hands.",
+    "Keep your upper arms vertical next to your ears.",
+    "Lower the dumbbell behind your head by bending your elbows.",
+    "Extend your arms to press the dumbbell back overhead.",
+    "Squeeze your triceps at the top.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your upper arms vertical next to your ears.",
+    "Move only your forearms, keeping the elbows still.",
+    "Brace your core to avoid arching your lower back."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/seated-dumbbell-tricep-extension-start.webp",
+    "peak": "/images/exercises/seated-dumbbell-tricep-extension-peak.webp"
+  }
+}

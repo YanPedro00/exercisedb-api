@@ -1,0 +1,43 @@
+{
+  "id": "standing-adductor-stretch",
+  "name": "Standing Adductor Stretch",
+  "bodyPart": "upper legs",
+  "target": "adductors",
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A standing stretch for the inner thigh: with your feet wide apart, you bend one knee and shift your weight to that side while the other leg stays straight. The straight leg's adductors lengthen as your hips sink toward the bent side.",
+  "steps": [
+    "Stand with your feet about twice shoulder-width apart and your toes pointing forward.",
+    "Put your hands on the bent knee or in front of you for support.",
+    "Bend one knee and shift your hips sideways over that leg, keeping the other leg straight.",
+    "Keep your chest up and both feet flat on the floor.",
+    "Sink down until you feel a stretch along the inner thigh of the straight leg and hold it.",
+    "Shift to the other side and repeat."
+  ],
+  "formCues": [
+    "Keep the straight leg's foot flat or lift only the toes slightly; letting the foot roll out takes the stretch away.",
+    "Use your hands on the bent thigh to support your weight and keep your torso tall.",
+    "Do not bounce; sink slowly and stay within a stretch that feels strong but comfortable."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/standing-adductor-stretch-main.webp"
+  }
+}

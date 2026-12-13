@@ -1,0 +1,46 @@
+{
+  "id": "bodyweight-reverse-lunge",
+  "name": "Bodyweight Reverse Lunge",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A lunge variation using only body weight, stepping backward for better knee stability than a forward lunge.",
+  "steps": [
+    "Stand tall with your feet hip-width apart.",
+    "Step one leg back and lower your knee toward the floor.",
+    "Lower until your front thigh is parallel to the floor.",
+    "Push through your front heel to return to standing.",
+    "Repeat on both sides."
+  ],
+  "formCues": [
+    "No weight needed -- focus on balance and a controlled descent.",
+    "Keep your torso upright instead of leaning forward.",
+    "Step back far enough that your front knee stays behind your toes."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/bodyweight-reverse-lunge-start.webp",
+    "peak": "/images/exercises/bodyweight-reverse-lunge-peak.webp"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ball-leg-curl",
+  "name": "Stability Ball Leg Curl",
+  "bodyPart": "upper legs",
+  "target": "hamstrings",
+  "secondaryMuscles": [
+    "gastrocnemius",
+    "gluteus maximus"
+  ],
+  "equipment": "stability ball",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A bodyweight hamstring curl using a stability ball, rolling the heels toward the glutes while bridging the hips.",
+  "steps": [
+    "Lie face-up on the floor with your heels and lower calves on top of a stability ball, arms out for balance.",
+    "Press through the heels to raise your hips into a straight line from shoulders to ankles.",
+    "Keeping the hips up, bend the knees to roll the ball toward your glutes.",
+    "Extend the legs back out under control without dropping the hips.",
+    "Complete all reps, then lower the hips and step off the ball."
+  ],
+  "formCues": [
+    "Hips stay up for the whole set — this is a combo bridge plus curl.",
+    "Start with both feet; progress to single-leg when it becomes easy."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day"
+  ],
+  "images": {
+    "start": "/images/exercises/ball-leg-curl-start.webp",
+    "peak": "/images/exercises/ball-leg-curl-peak.webp"
+  }
+}

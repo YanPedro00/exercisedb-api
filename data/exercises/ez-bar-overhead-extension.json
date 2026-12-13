@@ -1,0 +1,42 @@
+{
+  "id": "ez-bar-overhead-extension",
+  "name": "EZ-Bar Overhead Tricep Extension",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [],
+  "equipment": "ez bar",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "Overhead tricep extension with an EZ-bar — the angled grip is easier on the wrists than a straight bar while keeping the long head under a deep stretch.",
+  "steps": [
+    "Stand or sit holding an EZ-bar overhead with an overhand grip on the inner bends.",
+    "Arms fully extended, bar above the head.",
+    "Bend only the elbows to lower the bar behind the head in an arc.",
+    "Keep the upper arms vertical and close to the head; only the forearms move.",
+    "Extend the elbows to return the bar overhead.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "If the elbows flare out, drop the load — flared elbows mean shoulders are assisting.",
+    "The deeper the stretch at the bottom, the better the long-head hypertrophy stimulus.",
+    "A seated version is easier on the lower back."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "push_day"
+  ],
+  "images": {
+    "start": "/images/exercises/ez-bar-overhead-extension-start.webp",
+    "peak": "/images/exercises/ez-bar-overhead-extension-peak.webp"
+  }
+}

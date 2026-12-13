@@ -1,0 +1,46 @@
+{
+  "id": "dumbbell-farmers-walk",
+  "name": "Dumbbell Farmer's Walk",
+  "bodyPart": "full body",
+  "target": "forearm flexors",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "obliques",
+    "quadriceps",
+    "rectus abdominis"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5.5,
+  "shortDescription": "This full-body exercise involves walking while holding heavy dumbbells, effectively building grip strength, core stability, and overall muscular endurance.",
+  "steps": [
+    "Stand tall with a dumbbell in each hand, arms extended at your sides.",
+    "Retract your shoulder blades and brace your core, maintaining a neutral spine.",
+    "Walk slowly and deliberately for a set distance or duration, taking short, controlled steps.",
+    "Keep your chest up and avoid leaning to one side as you walk.",
+    "Focus on maintaining a strong, stable posture throughout the movement."
+  ],
+  "formCues": [
+    "Use the heaviest dumbbells you can control without compromising form.",
+    "Breathe deeply and rhythmically to maintain core tension.",
+    "Imagine you are balancing a glass of water on your head."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [
+    "full_body",
+    "grip_focus"
+  ],
+  "images": {
+    "main": "/images/exercises/dumbbell-farmers-walk-main.webp"
+  }
+}

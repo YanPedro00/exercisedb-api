@@ -1,0 +1,3865 @@
+[
+  {
+    "id": "arnold-press",
+    "name": "Arnold Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "serratus anterior",
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An overhead press variation rotating the palms from facing the body to facing forward, working the front and side deltoids.",
+    "steps": [
+      "Hold a pair of dumbbells at shoulder height with palms facing you.",
+      "Press the dumbbells overhead while rotating your palms to face forward.",
+      "Fully extend your arms at the top without locking the elbows.",
+      "Reverse the motion and rotate back to the start.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Time the palm rotation evenly throughout the press, not all at once.",
+      "Avoid arching your lower back as the weight goes overhead.",
+      "Use a lighter load than a standard press to control the rotation."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/arnold-press-start.webp",
+      "peak": "/images/exercises/arnold-press-peak.webp"
+    }
+  },
+  {
+    "id": "band-pull-apart",
+    "name": "Band Pull Apart",
+    "bodyPart": "shoulders",
+    "target": "posterior deltoid",
+    "secondaryMuscles": [
+      "rhomboids",
+      "trapezius"
+    ],
+    "equipment": "resistance band",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A high-volume rear delt and scapular retractor exercise performed by pulling a resistance band apart at shoulder height.",
+    "steps": [
+      "Stand holding a light resistance band with both hands, arms extended straight in front at shoulder height.",
+      "Hands start shoulder-width apart, palms facing down.",
+      "Keeping arms straight, pull the band apart by driving the hands out to the sides.",
+      "Finish with the band touching your chest and the shoulder blades squeezed together.",
+      "Return slowly to the starting position and repeat."
+    ],
+    "formCues": [
+      "Lead the movement with the little fingers — this externally rotates the shoulders.",
+      "Use a band light enough to do 15–30 clean reps; this is a high-rep prehab exercise."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "rehabilitation"
+    ],
+    "tags": [
+      "pull_day",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/band-pull-apart-start.webp",
+      "peak": "/images/exercises/band-pull-apart-peak.webp"
+    }
+  },
+  {
+    "id": "band-shoulder-external-rotation",
+    "name": "Band Shoulder External Rotation",
+    "bodyPart": "shoulders",
+    "target": "infraspinatus teres minor",
+    "secondaryMuscles": [
+      "posterior deltoid"
+    ],
+    "equipment": "resistance band",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A rotator cuff exercise with a resistance band. With your elbow tucked against your side and bent to a right angle, you rotate your forearm outward against the pull of the band and then return slowly. It strengthens the small muscles at the back of the shoulder that turn the arm outward and keep the joint steady.",
+    "steps": [
+      "Anchor a resistance band at about elbow height and stand sideways to it, so that the arm you are training is on the side away from the anchor.",
+      "Hold the band in that hand, bend your elbow to 90 degrees and tuck it against your side; a small folded towel between elbow and ribs helps keep it there.",
+      "Start with your forearm pointing across your stomach and the band under light tension.",
+      "Rotate your forearm outward, away from your body and the anchor, keeping your elbow fixed at your side and your wrist straight.",
+      "Pause when your forearm points slightly outward, without leaning or twisting your trunk.",
+      "Return slowly to the start against the band, repeat for the planned repetitions, and then switch arms."
+    ],
+    "formCues": [
+      "Use a light band and slow repetitions; these small muscles tire quickly.",
+      "Keep your elbow pinned to your side; if it drifts away, the larger shoulder muscles take over from the rotator cuff.",
+      "Stop if you feel a pinch at the front of the shoulder and keep the movement pain-free."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "rehabilitation",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/band-shoulder-external-rotation-start.webp",
+      "peak": "/images/exercises/band-shoulder-external-rotation-peak.webp"
+    }
+  },
+  {
+    "id": "banded-overhead-press",
+    "name": "Banded Overhead Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "lateral deltoid",
+      "serratus anterior",
+      "trapezius"
+    ],
+    "equipment": "resistance band",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A standing overhead press with a resistance band under your feet. You hold the band at shoulder height and press your hands overhead until your arms are straight, against the growing tension of the band. It trains the shoulders and the triceps without weights.",
+    "steps": [
+      "Stand on the middle of a resistance band with your feet about hip-width apart.",
+      "Hold the ends of the band at shoulder height with your palms facing forward and your elbows bent.",
+      "Brace your trunk and squeeze your glutes to keep your ribs down.",
+      "Press your hands straight up overhead until your arms are fully extended.",
+      "Pause briefly at the top, then lower your hands back to your shoulders under control.",
+      "Complete the planned repetitions."
+    ],
+    "formCues": [
+      "Choose a band that lets you finish the set with a steady press and without arching your back.",
+      "Press in a straight line close to your face and finish with your arms next to your ears.",
+      "Wrap the ends of the band around your hands for more tension, or use a lighter band to make it easier."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/banded-overhead-press-start.webp",
+      "peak": "/images/exercises/banded-overhead-press-peak.webp"
+    }
+  },
+  {
+    "id": "banded-rear-delt-stretch",
+    "name": "Banded Rear Delt Stretch",
+    "bodyPart": "shoulders",
+    "target": "posterior deltoid",
+    "secondaryMuscles": [
+      "rhomboids",
+      "trapezius"
+    ],
+    "equipment": "resistance band",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A standing stretch that targets the rear shoulder by pulling one arm across the body against band tension.",
+    "steps": [
+      "Loop a band around one arm and hold the other end.",
+      "Draw that arm horizontally across your chest.",
+      "Use the band to deepen the pull gently.",
+      "Hold for 20 to 30 seconds, breathing steadily.",
+      "Switch sides and repeat."
+    ],
+    "formCues": [
+      "Keep the working shoulder relaxed and down.",
+      "Relax and keep breathing throughout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/banded-rear-delt-stretch-main.webp"
+    }
+  },
+  {
+    "id": "banded-shoulder-stretch",
+    "name": "Banded Shoulder Stretch",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "pectoralis major"
+    ],
+    "equipment": "resistance band",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A standing stretch that opens the shoulders and chest by holding a band behind the back, one hand high and one low.",
+    "steps": [
+      "Hold a band behind your back, one hand high and one low.",
+      "Keep light tension in the band.",
+      "Open your chest and draw your shoulders gently back.",
+      "Hold for 20 to 30 seconds, breathing steadily."
+    ],
+    "formCues": [
+      "Keep your ribs down and avoid arching your back.",
+      "Move your hands farther apart to ease the stretch."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/banded-shoulder-stretch-main.webp"
+    }
+  },
+  {
+    "id": "barbell-front-raise",
+    "name": "Barbell Front Raise",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "lateral deltoid",
+      "pectoralis major",
+      "serratus anterior"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An isolation exercise raising a barbell from the thighs to shoulder height, targeting the front deltoids.",
+    "steps": [
+      "Stand holding a barbell with an overhand grip at thigh level.",
+      "Keep your arms straight and core braced.",
+      "Raise the barbell in front of you to shoulder height.",
+      "Pause briefly at the top.",
+      "Lower under control and repeat."
+    ],
+    "formCues": [
+      "Use a light weight to avoid swinging the bar up.",
+      "Avoid leaning back as the bar rises.",
+      "Keep your wrists neutral rather than letting them bend backward."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/barbell-front-raise-start.webp",
+      "peak": "/images/exercises/barbell-front-raise-peak.webp"
+    }
+  },
+  {
+    "id": "ohp",
+    "name": "Barbell Overhead Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A compound overhead pressing movement targeting the shoulders and triceps.",
+    "steps": [
+      "Stand with feet shoulder-width apart, bar at collarbone level.",
+      "Brace your core and press the bar overhead.",
+      "Lock out at the top with the bar over your mid-foot.",
+      "Lower the bar back to collarbone height.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Do not lean back excessively.",
+      "Squeeze your glutes for stability."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/ohp-start.webp",
+      "peak": "/images/exercises/ohp-peak.webp"
+    }
+  },
+  {
+    "id": "barbell-rear-delt-row",
+    "name": "Barbell Rear Delt Row",
+    "bodyPart": "shoulders",
+    "target": "posterior deltoid",
+    "secondaryMuscles": [
+      "latissimus dorsi",
+      "rhomboids",
+      "trapezius"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A bent-over barbell row with flared elbows that shifts emphasis from the lats to the posterior deltoids and upper back.",
+    "steps": [
+      "Hinge at the hips with a flat back until your torso is nearly parallel to the floor.",
+      "Hold a barbell with an overhand, wider-than-shoulder-width grip, arms hanging.",
+      "Row the bar up toward your upper chest with the elbows flaring out to the sides.",
+      "Pause and squeeze the rear delts and upper back at the top.",
+      "Lower the bar under control and repeat."
+    ],
+    "formCues": [
+      "Pull with the elbows, not the hands — think of driving them up and out.",
+      "Use a lighter load than a standard row; the wide grip reduces leverage."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "pull_day"
+    ],
+    "images": {
+      "start": "/images/exercises/barbell-rear-delt-row-start.webp",
+      "peak": "/images/exercises/barbell-rear-delt-row-peak.webp"
+    }
+  },
+  {
+    "id": "shrug",
+    "name": "Barbell Shrug",
+    "bodyPart": "shoulders",
+    "target": "trapezius",
+    "secondaryMuscles": [
+      "rhomboids"
+    ],
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An isolation movement for the upper trapezius.",
+    "steps": [
+      "Stand holding a barbell at arm's length with an overhand grip.",
+      "Shrug your shoulders straight up toward your ears.",
+      "Hold briefly at the top.",
+      "Lower your shoulders back down with control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Avoid rolling the shoulders forward or backward at the top.",
+      "Keep your arms relaxed and let the traps do the work.",
+      "Keep your neck neutral instead of jutting the chin forward."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/shrug-start.webp",
+      "peak": "/images/exercises/shrug-peak.webp"
+    }
+  },
+  {
+    "id": "upright-row",
+    "name": "Barbell Upright Row",
+    "bodyPart": "shoulders",
+    "target": "lateral deltoid",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "biceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A compound pulling movement for the lateral deltoids and upper traps.",
+    "steps": [
+      "Stand holding a barbell with a shoulder-width overhand grip.",
+      "Pull the bar straight up along your body toward your chin.",
+      "Lead with your elbows, keeping them above your hands.",
+      "Lower the bar with control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Use a lighter weight if you feel pinching in your shoulders.",
+      "Avoid bending your wrists excessively as the bar rises.",
+      "Avoid swinging or using your legs to heave the weight up."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/upright-row-start.webp",
+      "peak": "/images/exercises/upright-row-peak.webp"
+    }
+  },
+  {
+    "id": "behind-the-neck-press",
+    "name": "Behind the Neck Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An overhead press performed with the barbell starting behind the neck, emphasizing the front and side deltoids.",
+    "steps": [
+      "Sit or stand with a barbell resting on your upper traps behind your neck.",
+      "Grip the bar wider than shoulder width.",
+      "Press the bar straight up overhead until your arms are extended.",
+      "Lower the bar back to the starting position under control.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Lower the bar only as far as your shoulders allow comfortably.",
+      "Keep your forearms vertical under the bar throughout the press.",
+      "Brace your core to avoid arching the lower back overhead."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/behind-the-neck-press-start.webp",
+      "peak": "/images/exercises/behind-the-neck-press-peak.webp"
+    }
+  },
+  {
+    "id": "bodyweight-lateral-raise",
+    "name": "Bodyweight Lateral Raise",
+    "bodyPart": "shoulders",
+    "target": "lateral deltoid",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "trapezius"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 3.5,
+    "shortDescription": "A shoulder isolation movement performed without equipment to develop lateral deltoid width.",
+    "steps": [
+      "Stand upright with arms hanging at your sides.",
+      "Raise both arms out to the sides with a slight elbow bend until parallel with the floor.",
+      "Pause briefly at the top.",
+      "Lower slowly back to the starting position.",
+      "Repeat for the desired reps."
+    ],
+    "formCues": [
+      "Lead with your elbows, not your hands.",
+      "Avoid shrugging your shoulders at the top.",
+      "Control the descent to maximize time under tension."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "shoulder_focus",
+      "push_day"
+    ],
+    "images": {
+      "start": "/images/exercises/bodyweight-lateral-raise-start.webp",
+      "peak": "/images/exercises/bodyweight-lateral-raise-peak.webp"
+    }
+  },
+  {
+    "id": "bodyweight-overhead-press",
+    "name": "Bodyweight Overhead Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "serratus anterior",
+      "trapezius"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "An unloaded standing overhead press: the arms press up from the shoulders until they are straight overhead, rehearsing the pressing pattern for the shoulders and triceps without any equipment.",
+    "steps": [
+      "Stand tall with your feet hip-width apart and your hands in loose fists at shoulder height, palms facing forward and elbows under the wrists.",
+      "Brace your core and squeeze your glutes so your ribs stay down.",
+      "Press both arms straight up until the elbows are fully extended and the upper arms are beside your ears.",
+      "Lower your hands back to shoulder height under control.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Finish with your hands directly over your shoulders, not in front of your face.",
+      "Do not lean back or arch your lower back to get the arms higher.",
+      "Once the pattern feels smooth, hold light dumbbells or a band to add load."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/bodyweight-overhead-press-start.webp",
+      "peak": "/images/exercises/bodyweight-overhead-press-peak.webp"
+    }
+  },
+  {
+    "id": "cable-external-rotation",
+    "name": "Cable External Rotation",
+    "bodyPart": "shoulders",
+    "target": "infraspinatus teres minor",
+    "secondaryMuscles": [
+      "posterior deltoid"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A cable exercise rotating the forearm outward with the elbow pinned at the side, strengthening the rotator cuff's external rotators with the rear delts assisting.",
+    "steps": [
+      "Set a cable pulley to elbow height and grip the handle.",
+      "Stand side-on to the machine with your working elbow bent at 90 degrees.",
+      "Keep your elbow glued to your side and rotate your forearm outward.",
+      "Pause at the end of the movement.",
+      "Return under control. Complete reps on one side, then switch."
+    ],
+    "formCues": [
+      "Use a light weight to keep the rotation strict and controlled.",
+      "Keep your wrist straight and in line with your forearm.",
+      "Avoid shrugging your shoulder or twisting your torso during the movement."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/cable-external-rotation-start.webp",
+      "peak": "/images/exercises/cable-external-rotation-peak.webp"
+    }
+  },
+  {
+    "id": "face-pull",
+    "name": "Cable Face Pull",
+    "bodyPart": "shoulders",
+    "target": "posterior deltoid",
+    "secondaryMuscles": [
+      "trapezius"
+    ],
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A cable exercise targeting the rear deltoids and external rotators.",
+    "steps": [
+      "Attach a rope to a high cable pulley.",
+      "Pull the rope toward your face, separating the ends.",
+      "Squeeze your rear deltoids and external rotators.",
+      "Return to the starting position with control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep your elbows high, roughly in line with your shoulders.",
+      "Choose a light weight and prioritize control over load.",
+      "Avoid leaning back or shrugging your shoulders as you pull."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "rehabilitation"
+    ],
+    "tags": [
+      "pull_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/face-pull-start.webp",
+      "peak": "/images/exercises/face-pull-peak.webp"
+    }
+  },
+  {
+    "id": "cable-front-raise",
+    "name": "Cable Front Raise",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "lateral deltoid",
+      "pectoralis major"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An isolation exercise raising a cable handle to shoulder height, keeping constant tension on the front delt.",
+    "steps": [
+      "Stand facing away from a low cable pulley with a handle attachment.",
+      "Hold the handle with arm extended at your thigh.",
+      "Raise your arm forward to shoulder height keeping it straight.",
+      "Pause at the top.",
+      "Lower under control and repeat."
+    ],
+    "formCues": [
+      "Avoid swinging or using momentum to lift the handle.",
+      "Keep your torso upright; do not lean back as the arm rises.",
+      "Brace your core and keep your wrist neutral throughout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/cable-front-raise-start.webp",
+      "peak": "/images/exercises/cable-front-raise-peak.webp"
+    }
+  },
+  {
+    "id": "cable-lateral-raise",
+    "name": "Cable Lateral Raise",
+    "bodyPart": "shoulders",
+    "target": "lateral deltoid",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "trapezius"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A unilateral lateral raise on the cable, providing constant tension on the side delt.",
+    "steps": [
+      "Stand sideways to a low pulley and grip the handle with the hand farther from the machine.",
+      "Keep a soft bend in the elbow and let the cable run across the front of your body.",
+      "Raise the arm out to the side until parallel to the floor.",
+      "Lower under control. Complete reps per side, then switch.",
+      "Maintain tension — do not let the weight rest at the bottom."
+    ],
+    "formCues": [
+      "Lead with the elbow, not the hand.",
+      "Pause briefly at the top, do not swing.",
+      "Use a lighter load than for dumbbell — cable tension is constant."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "shoulder_focus",
+      "push_day"
+    ],
+    "images": {
+      "start": "/images/exercises/cable-lateral-raise-start.webp",
+      "peak": "/images/exercises/cable-lateral-raise-peak.webp"
+    }
+  },
+  {
+    "id": "cable-reverse-fly",
+    "name": "Cable Reverse Fly",
+    "bodyPart": "shoulders",
+    "target": "posterior deltoid",
+    "secondaryMuscles": [
+      "rhomboids",
+      "trapezius"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A standing cable exercise for the rear deltoids: facing the space between two cable towers, you hold the opposite handles with the cables crossed in front of you and sweep your arms out and back until they are level with your shoulders. The cables keep tension on the back of the shoulders through the whole arc.",
+    "steps": [
+      "Set both pulleys at about shoulder height and stand centred between the two cable towers.",
+      "Take the left handle in your right hand and the right handle in your left hand, so the cables cross in front of you.",
+      "Stand tall with your arms reaching forward at shoulder height and a slight bend in the elbows.",
+      "Sweep your arms out and back in a wide arc, leading with the elbows, until they are in line with your shoulders.",
+      "Squeeze your shoulder blades together briefly without arching your lower back.",
+      "Bring the handles back to the crossed start position slowly and repeat for the planned repetitions."
+    ],
+    "formCues": [
+      "Keep the elbows soft and fixed; bending and straightening them turns the fly into a row.",
+      "Keep your shoulders down and your neck relaxed so the rear deltoids do the work, not the upper trapezius.",
+      "Use a light weight and a slow return; the cables pull hardest at the end of the arc, so control that position."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/cable-reverse-fly-start.webp",
+      "peak": "/images/exercises/cable-reverse-fly-peak.webp"
+    }
+  },
+  {
+    "id": "cable-upright-row",
+    "name": "Cable Upright Row",
+    "bodyPart": "shoulders",
+    "target": "lateral deltoid",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "biceps brachii"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An upright row performed with a cable for constant tension on the lateral deltoids and traps.",
+    "steps": [
+      "Stand in front of a cable machine and grip a straight bar or rope at thigh height.",
+      "Pull the bar up toward your chin, leading with your elbows.",
+      "Lower under control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep elbows higher than your wrists.",
+      "Avoid shrugging excessively."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/cable-upright-row-start.webp",
+      "peak": "/images/exercises/cable-upright-row-peak.webp"
+    }
+  },
+  {
+    "id": "cow-face-pose",
+    "name": "Cow Face Pose",
+    "bodyPart": "shoulders",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "posterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A seated pose with the knees stacked and the arms clasped behind the back, stretching the outer hips on one side and the shoulders in opposite directions.",
+    "steps": [
+      "Sit on the floor and cross one knee directly over the other so the knees stack in the midline.",
+      "Walk the feet out towards the hips and settle both sit bones evenly on the floor.",
+      "Reach the arm on the top-knee side up and bend it behind the head, then reach the other arm up the back to clasp.",
+      "Hold the position for the prescribed time, keeping the chest open and the spine tall.",
+      "Release and repeat with the other leg and arm on top."
+    ],
+    "formCues": [
+      "Sit on a folded blanket if one sit bone lifts off the floor.",
+      "Hold a strap between the hands when the fingers do not meet; forcing the clasp rounds the back.",
+      "Keep the top elbow pointing up rather than letting it drift out to the side."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/cow-face-pose-main.webp"
+    }
+  },
+  {
+    "id": "cross-body-shoulder-stretch",
+    "name": "Cross-Body Shoulder Stretch",
+    "bodyPart": "shoulders",
+    "target": "posterior deltoid",
+    "secondaryMuscles": [
+      "rhomboids"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A standing stretch that targets the rear shoulder by drawing one arm horizontally across the chest.",
+    "steps": [
+      "Stand tall and bring one straight arm across your chest.",
+      "Hook your other forearm under it.",
+      "Gently pull the arm closer to your chest.",
+      "Hold for 20 to 30 seconds, breathing steadily.",
+      "Switch sides and repeat."
+    ],
+    "formCues": [
+      "Keep the stretching shoulder down, not shrugged.",
+      "Do not pull on the elbow joint itself."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/cross-body-shoulder-stretch-main.webp"
+    }
+  },
+  {
+    "id": "dolphin-pose",
+    "name": "Dolphin Pose",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "hamstrings",
+      "serratus anterior"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "An inverted V held on the forearms: the hips lift towards the ceiling while the shoulders take the load, which makes it the standard preparation for forearm inversions.",
+    "steps": [
+      "Kneel and place the forearms on the floor shoulder-width apart with the elbows under the shoulders.",
+      "Tuck the toes and lift the hips up and back until the body forms an inverted V.",
+      "Press the forearms down and draw the shoulders away from the ears; let the heels stay high.",
+      "Hold the position for the prescribed time, keeping the neck relaxed between the arms.",
+      "Lower the knees to the floor to come out."
+    ],
+    "formCues": [
+      "Keep the elbows from sliding apart; a strap around the upper arms holds the width.",
+      "Bend the knees generously so the spine stays long instead of chasing straight legs.",
+      "Walk the feet slightly closer to the elbows to take more weight into the shoulders."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "calisthenics"
+    ],
+    "images": {
+      "main": "/images/exercises/dolphin-pose-main.webp"
+    }
+  },
+  {
+    "id": "double-db-overhead-carry",
+    "name": "Double Dumbbell Overhead Carry",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "erector spinae",
+      "serratus anterior",
+      "transverse abdominis",
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5.5,
+    "shortDescription": "A loaded walk with a dumbbell locked out above each shoulder, doubling the overhead load and removing the free arm that would otherwise help you balance.",
+    "steps": [
+      "Clean or press a dumbbell to lockout above each shoulder.",
+      "Straighten both elbows fully and keep reaching up into the weights so the shoulders stay active, without letting the dumbbells sink down onto them.",
+      "Brace hard and keep your ribs down — with both arms overhead the temptation to arch is much stronger.",
+      "Walk forward with short, deliberate strides, keeping both dumbbells stacked over your shoulders.",
+      "Keep breathing shallowly and steadily instead of holding your breath for the whole carry.",
+      "Carry for the desired distance, then lower both weights under control."
+    ],
+    "formCues": [
+      "Start lighter than your single-arm carry weight per hand. Two arms overhead is not twice as easy, it is twice as much to stabilise.",
+      "Have a plan for bailing out before you start, and carry where you can drop the weights safely.",
+      "Short distances done well beat long ones done bent. Stop the set when your ribs start to flare, not when your shoulders give out."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "shoulder_focus",
+      "shoulder_stability",
+      "core",
+      "full_body"
+    ],
+    "images": {
+      "main": "/images/exercises/double-db-overhead-carry-main.webp"
+    }
+  },
+  {
+    "id": "double-kettlebell-clean",
+    "name": "Double Kettlebell Clean",
+    "bodyPart": "shoulders",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "erector spinae",
+      "forearm flexors",
+      "trapezius"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "An explosive hip hinge that racks two kettlebells to the shoulders simultaneously, the foundation for double-KB pressing and jerking.",
+    "steps": [
+      "Stand with two kettlebells on the floor between your feet, handles angled slightly inward.",
+      "Hinge at the hips, grip the handles, and hike the kettlebells back between the legs.",
+      "Explosively extend the hips to drive the kettlebells up along the body.",
+      "As they reach chest height, spear your hands through the handles to catch them at the rack position on the shoulders.",
+      "Lower back to the hang by hinging at the hips and guiding the bells between the legs.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "Spear the hands through — don't let the kettlebells flip over and bang the wrists.",
+      "Drive with the hips; the arms only guide the path."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "strength"
+    ],
+    "tags": [],
+    "images": {
+      "start": "/images/exercises/double-kettlebell-clean-start.webp",
+      "peak": "/images/exercises/double-kettlebell-clean-peak.webp"
+    }
+  },
+  {
+    "id": "double-kettlebell-clean-and-press",
+    "name": "Double Kettlebell Clean and Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "quadriceps",
+      "rectus abdominis",
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "A full-body power exercise that cleans two kettlebells from the floor to the racked position at the shoulders and then presses both overhead to lockout in one continuous sequence.",
+    "steps": [
+      "Stand with two kettlebells on the floor between your feet, feet about hip-width apart, and hinge at the hips to grip one handle in each hand.",
+      "Drive through your legs and extend your hips explosively to pull both kettlebells up, then rotate your elbows under and catch the bells in the racked position at the front of your shoulders.",
+      "Brace your core and press both kettlebells overhead until your arms are fully locked out.",
+      "Lower the kettlebells back to the racked position, then down to the floor under control.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep the kettlebells close to your body during the clean and punch your hands around and through the handles as you catch them, so the bells settle on your forearms instead of banging into them.",
+      "Use a slight dip-drive from the legs and hips to start the press, then finish with the shoulders — keep your core tight so you do not lean back under the load.",
+      "At lockout keep your wrists straight and the kettlebells stacked over your elbows and shoulders, with your head returning to a neutral position between the bells."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "strength",
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day"
+    ],
+    "images": {
+      "start": "/images/exercises/double-kettlebell-clean-and-press-start.webp",
+      "peak": "/images/exercises/double-kettlebell-clean-and-press-peak.webp"
+    }
+  },
+  {
+    "id": "double-kettlebell-jerk",
+    "name": "Double Kettlebell Jerk",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "An overhead lift using a double dip-drive to launch two kettlebells from the rack to lockout, the hallmark lift of kettlebell sport.",
+    "steps": [
+      "Start with two kettlebells racked on the shoulders, elbows resting on the hips.",
+      "Perform a short dip at the knees, then explosively extend the legs to drive the kettlebells up.",
+      "As the bells rise, perform a second dip under them by bending the knees again.",
+      "Catch the kettlebells overhead with arms locked out, then stand fully upright.",
+      "Lower them back to the rack under control and repeat."
+    ],
+    "formCues": [
+      "The jerk is two dips, not one — the second dip is what lets you lock out with light arms.",
+      "Breathe on every rep, exhaling on each dip and drive, instead of holding your breath through the set."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "strength"
+    ],
+    "tags": [],
+    "images": {
+      "start": "/images/exercises/double-kettlebell-jerk-start.webp",
+      "peak": "/images/exercises/double-kettlebell-jerk-peak.webp"
+    }
+  },
+  {
+    "id": "double-kettlebell-overhead-carry",
+    "name": "Double Kettlebell Overhead Carry",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "erector spinae",
+      "forearm extensors",
+      "serratus anterior",
+      "transverse abdominis",
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5.5,
+    "shortDescription": "A loaded walk with a kettlebell locked out above each shoulder — the hardest of the carries to keep still, combining the offset mass of the bells with double the overhead load.",
+    "steps": [
+      "Clean two kettlebells to the rack, then press or push press both to lockout overhead.",
+      "Straighten both elbows and settle each bell behind and above its wrist, with your wrists straight.",
+      "Pull your ribs down and brace hard before the first step; with both bells overhead there is nothing to counterbalance with.",
+      "Walk forward with short, controlled strides, keeping both bells stacked over your shoulders.",
+      "Keep looking straight ahead and breathe steadily through the carry.",
+      "Cover the desired distance, then lower both bells to the rack and down under control."
+    ],
+    "formCues": [
+      "Earn this one. Be comfortable with the single-bell overhead carry on both sides before loading two.",
+      "Only do it where you can safely drop both bells, and know which way you will step if you have to.",
+      "Distance should be short and posture perfect. The moment your back arches or a wrist folds, the set is finished."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "shoulder_focus",
+      "shoulder_stability",
+      "core",
+      "full_body"
+    ],
+    "images": {
+      "main": "/images/exercises/double-kettlebell-overhead-carry-main.webp"
+    }
+  },
+  {
+    "id": "double-kettlebell-overhead-press",
+    "name": "Double Kettlebell Overhead Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "rectus abdominis",
+      "serratus anterior",
+      "trapezius"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A strict overhead press with two kettlebells from the rack position, demanding shoulder strength and a braced core.",
+    "steps": [
+      "Clean two kettlebells to the rack position at your shoulders.",
+      "Stand tall with feet hip-width apart.",
+      "Press both kettlebells straight overhead.",
+      "Lock out your arms at the top.",
+      "Lower back to the rack position and repeat."
+    ],
+    "formCues": [
+      "Squeeze your glutes and brace your abs before each press.",
+      "Keep your forearms vertical as you drive the bells up.",
+      "Avoid flaring your ribs or arching your lower back at lockout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/double-kettlebell-overhead-press-start.webp",
+      "peak": "/images/exercises/double-kettlebell-overhead-press-peak.webp"
+    }
+  },
+  {
+    "id": "double-kettlebell-push-press",
+    "name": "Double Kettlebell Push Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "lateral deltoid",
+      "quadriceps",
+      "triceps brachii"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A push press with two kettlebells in the rack. The leg drive (single dip) lets you launch heavier loads overhead than a strict press — the middle tier between strict OHP and full jerk.",
+    "steps": [
+      "Stand with two kettlebells racked at the shoulders, elbows down and tucked.",
+      "Feet shoulder-width, core braced.",
+      "Dip the knees slightly while keeping the torso vertical.",
+      "Explosively extend the legs and press both bells overhead in one motion.",
+      "Lock out with the bells over the mid-foot.",
+      "Lower back to the rack under control.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "Only ONE dip — if you re-bend the knees under the bell, that is a jerk.",
+      "Drive from the legs, the arms finish.",
+      "The torso stays vertical throughout; no lean."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "strength",
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day"
+    ],
+    "images": {
+      "start": "/images/exercises/double-kettlebell-push-press-start.webp",
+      "peak": "/images/exercises/double-kettlebell-push-press-peak.webp"
+    }
+  },
+  {
+    "id": "double-kettlebell-rear-delt-row",
+    "name": "Double Kettlebell Rear Delt Row",
+    "bodyPart": "shoulders",
+    "target": "posterior deltoid",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "erector spinae",
+      "latissimus dorsi",
+      "trapezius"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A bent-over row with a kettlebell in each hand and the elbows driven out wide of the torso, which shifts the work off the lats and onto the posterior deltoids and upper back.",
+    "steps": [
+      "Stand a kettlebell just outside each foot with your feet about hip-width apart.",
+      "Hinge at the hips with a flat back until your torso is close to parallel with the floor, letting your knees bend slightly.",
+      "Take both handles with an overhand grip and let your arms hang straight down from your shoulders.",
+      "Row both bells up by driving your elbows out to the sides, away from your ribs rather than back along them.",
+      "Stop when your upper arms are roughly in line with your shoulders, and squeeze your shoulder blades together.",
+      "Lower the bells under control until your arms hang straight again, and repeat for the desired reps."
+    ],
+    "formCues": [
+      "The wide elbow is the whole exercise. Let it drift in against your ribs and you are doing an ordinary double kettlebell row, training your lats instead of your rear delts.",
+      "Use less weight than you would for a normal row. The flared elbow is a long lever and the rear delts are a far smaller engine than the lats.",
+      "Hold the hinge angle steady. Standing up as you pull hands the work to the traps and lower back and shortens the range where the rear delts actually work."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "pull_day",
+      "shoulder_focus",
+      "knee_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/double-kettlebell-rear-delt-row-start.webp",
+      "peak": "/images/exercises/double-kettlebell-rear-delt-row-peak.webp"
+    }
+  },
+  {
+    "id": "downward-dog-to-plank",
+    "name": "Downward Dog to Plank",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "hamstrings",
+      "serratus anterior",
+      "trapezius"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A moving transition between downward dog and a high plank: the hips travel from high to level and back, so the shoulders and trunk work through a full range instead of holding one position.",
+    "steps": [
+      "Set up in downward dog with the hips high and the hands shoulder-width apart.",
+      "Shift the weight forward and lower the hips until the body forms a straight line in a high plank.",
+      "Hold the plank for a moment with the ribs down and the glutes engaged.",
+      "Press the floor away and lift the hips back up into downward dog.",
+      "Continue alternating for the desired number of repetitions."
+    ],
+    "formCues": [
+      "Move the hips, not the hands; the palms stay in the same place the whole set.",
+      "Keep the shoulders pushing away from the ears in both positions.",
+      "Slow the transition down if the lower back sags on the way into the plank."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/downward-dog-to-plank-start.webp",
+      "peak": "/images/exercises/downward-dog-to-plank-peak.webp"
+    }
+  },
+  {
+    "id": "downward-dog-to-upward-dog",
+    "name": "Downward Dog to Upward Dog",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "pectoralis major",
+      "serratus anterior",
+      "triceps brachii"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "The vinyasa transition: the body travels from downward dog forward into upward dog and back, alternating between a shoulder-loaded inverted V and an open-chested backbend.",
+    "steps": [
+      "Start in downward dog with the hips high and the hands shoulder-width apart.",
+      "Shift forward through plank and lower slightly, then press the chest through into upward dog with the thighs off the floor.",
+      "Draw the shoulders back and down and keep the neck long.",
+      "Tuck the toes, press the floor away and lift the hips back into downward dog.",
+      "Continue moving between the two positions for the desired number of repetitions."
+    ],
+    "formCues": [
+      "Move the hips, not the hands; the palms stay planted the whole set.",
+      "Press the tops of the feet down in upward dog so the thighs actually lift.",
+      "Slow down through the middle of the transition rather than swinging between the ends."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/downward-dog-to-upward-dog-start.webp",
+      "peak": "/images/exercises/downward-dog-to-upward-dog-peak.webp"
+    }
+  },
+  {
+    "id": "dumbbell-curl-and-press",
+    "name": "Dumbbell Curl and Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "brachialis",
+      "lateral deltoid",
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A standing compound movement that links a dumbbell curl to an overhead press: the weights are curled to the shoulders and then pressed straight overhead before being lowered. It works the biceps and shoulders in one smooth repetition.",
+    "steps": [
+      "Stand tall with the feet hip-width apart, holding a dumbbell in each hand at your sides with the palms facing forward.",
+      "Curl both dumbbells up to the shoulders, keeping the elbows close to the body.",
+      "Press the dumbbells overhead until the arms are fully extended.",
+      "Lower the dumbbells back to the shoulders under control.",
+      "Lower them to your sides with a controlled reverse curl, then repeat."
+    ],
+    "formCues": [
+      "Brace the abdominals and keep the ribs down so the press does not turn into a back bend.",
+      "Do not swing the weights up with the legs; use a load you can curl strictly.",
+      "Press in a slight arc so the dumbbells finish directly over the shoulders."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "arm_day",
+      "shoulder_focus",
+      "knee_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/dumbbell-curl-and-press-start.webp",
+      "peak": "/images/exercises/dumbbell-curl-and-press-peak.webp"
+    }
+  },
+  {
+    "id": "dumbbell-front-raise",
+    "name": "Dumbbell Front Raise",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "lateral deltoid"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An isolation exercise targeting the anterior deltoid through a forward raise motion.",
+    "steps": [
+      "Stand with dumbbells at your sides, palms facing your thighs.",
+      "Raise one or both dumbbells forward to shoulder height.",
+      "Lower under control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Avoid using momentum.",
+      "Slight elbow bend reduces joint stress."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/dumbbell-front-raise-start.webp",
+      "peak": "/images/exercises/dumbbell-front-raise-peak.webp"
+    }
+  },
+  {
+    "id": "lateral-raise",
+    "name": "Dumbbell Lateral Raise",
+    "bodyPart": "shoulders",
+    "target": "lateral deltoid",
+    "secondaryMuscles": [
+      "anterior deltoid"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An isolation movement targeting the lateral deltoid for shoulder width.",
+    "steps": [
+      "Stand holding dumbbells at your sides.",
+      "Raise the dumbbells out to the sides until arms are parallel to the floor.",
+      "Lower under control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Slight bend in the elbows.",
+      "Lead with your elbows, not your hands."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/lateral-raise-start.webp",
+      "peak": "/images/exercises/lateral-raise-peak.webp"
+    }
+  },
+  {
+    "id": "db-overhead-carry",
+    "name": "Dumbbell Overhead Carry",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "obliques",
+      "quadratus lumborum",
+      "serratus anterior",
+      "transverse abdominis",
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5.5,
+    "shortDescription": "A loaded walk with a single dumbbell locked out overhead, demanding shoulder stability and an upright trunk over every step.",
+    "steps": [
+      "Clean or press a dumbbell to a locked-out position directly above your shoulder.",
+      "Push the arm all the way up so the elbow is straight and the biceps is close to your ear.",
+      "Brace your ribs down rather than letting your lower back arch to hold the weight up.",
+      "Walk forward with controlled strides, keeping the dumbbell stacked over your shoulder and hip.",
+      "Keep your eyes forward — tipping your head back to watch the weight drags your posture with it.",
+      "Carry for the desired distance, lower under control, then repeat with the other arm."
+    ],
+    "formCues": [
+      "Match the distance on both arms so the asymmetric load does not become an asymmetric adaptation.",
+      "A locked elbow is not optional. A soft elbow puts the whole load on the muscle instead of the skeleton and the set ends early.",
+      "If your ribs flare and your back arches, the weight is too heavy for your current overhead position — fix the position before adding load."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "shoulder_focus",
+      "shoulder_stability",
+      "core",
+      "full_body"
+    ],
+    "images": {
+      "main": "/images/exercises/db-overhead-carry-main.webp"
+    }
+  },
+  {
+    "id": "dumbbell-push-press",
+    "name": "Dumbbell Push Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "lateral deltoid",
+      "quadriceps",
+      "trapezius"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A compound overhead press that uses a leg drive to initiate momentum and develop shoulder and triceps power.",
+    "steps": [
+      "Stand holding dumbbells at shoulder height with palms facing forward.",
+      "Slightly bend your knees into a quarter squat.",
+      "Drive through your legs to generate momentum, then press the dumbbells overhead.",
+      "Lock out your arms at the top.",
+      "Lower the dumbbells back to shoulder height with control."
+    ],
+    "formCues": [
+      "Use a shallow dip — this is not a full squat.",
+      "Drive the heels into the floor to initiate the press.",
+      "Keep your core braced to protect the lower back."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength",
+      "power"
+    ],
+    "tags": [
+      "shoulder_focus",
+      "push_day"
+    ],
+    "images": {
+      "start": "/images/exercises/dumbbell-push-press-start.webp",
+      "peak": "/images/exercises/dumbbell-push-press-peak.webp"
+    }
+  },
+  {
+    "id": "dumbbell-reverse-fly",
+    "name": "Dumbbell Reverse Fly",
+    "bodyPart": "shoulders",
+    "target": "posterior deltoid",
+    "secondaryMuscles": [
+      "rhomboids",
+      "trapezius"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A hinged isolation exercise raising dumbbells out to the sides, targeting the rear deltoids and upper back.",
+    "steps": [
+      "Hinge forward at the hips holding dumbbells with arms hanging down.",
+      "Keep your back flat and knees slightly bent.",
+      "Raise the dumbbells out to the sides until level with your shoulders.",
+      "Squeeze your shoulder blades together at the top.",
+      "Lower the dumbbells back with control.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Use a light weight so the rear delts do the work, not momentum.",
+      "Squeeze your shoulder blades together at the top.",
+      "Keep a soft, fixed bend in your elbows throughout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/dumbbell-reverse-fly-start.webp",
+      "peak": "/images/exercises/dumbbell-reverse-fly-peak.webp"
+    }
+  },
+  {
+    "id": "dumbbell-shoulder-press",
+    "name": "Dumbbell Shoulder Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An overhead press with dumbbells performed seated or standing, building the front and side delts.",
+    "steps": [
+      "Sit or stand holding dumbbells at shoulder height, palms facing forward.",
+      "Press both dumbbells overhead until arms are fully extended.",
+      "Keep your core braced and avoid arching your lower back.",
+      "Lower the dumbbells under control back to shoulder height.",
+      "Do not let the dumbbells drift behind your head.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Stack your wrists directly over your elbows throughout the press.",
+      "Exhale as you press up and inhale as you lower.",
+      "Keep your elbows slightly in front of your shoulders rather than flared wide."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/dumbbell-shoulder-press-start.webp",
+      "peak": "/images/exercises/dumbbell-shoulder-press-peak.webp"
+    }
+  },
+  {
+    "id": "db-shrug",
+    "name": "Dumbbell Shrug",
+    "bodyPart": "shoulders",
+    "target": "trapezius",
+    "secondaryMuscles": [
+      "rhomboids"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A dumbbell shrug targeting the upper trapezius for neck and upper back thickness.",
+    "steps": [
+      "Stand holding dumbbells at your sides.",
+      "Shrug your shoulders straight up as high as possible.",
+      "Hold briefly, then lower.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Do not roll your shoulders.",
+      "Focus on squeezing the traps at the top."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/db-shrug-start.webp",
+      "peak": "/images/exercises/db-shrug-peak.webp"
+    }
+  },
+  {
+    "id": "dumbbell-upright-row",
+    "name": "Dumbbell Upright Row",
+    "bodyPart": "shoulders",
+    "target": "lateral deltoid",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "biceps brachii",
+      "rhomboids"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A compound pulling movement with dumbbells that targets the lateral deltoids and upper trapezius.",
+    "steps": [
+      "Stand holding two dumbbells in front of your thighs, palms facing your body.",
+      "Pull the dumbbells straight up along your body, leading with your elbows.",
+      "Raise until the dumbbells reach chin height and elbows are above the wrists.",
+      "Pause briefly, then lower with control.",
+      "Repeat for the desired reps."
+    ],
+    "formCues": [
+      "Keep the dumbbells close to your body throughout.",
+      "Lead with your elbows, not your hands.",
+      "Avoid pulling with a very narrow grip to reduce shoulder impingement risk."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "shoulder_focus",
+      "pull_day"
+    ],
+    "images": {
+      "start": "/images/exercises/dumbbell-upright-row-start.webp",
+      "peak": "/images/exercises/dumbbell-upright-row-peak.webp"
+    }
+  },
+  {
+    "id": "ez-bar-front-raise",
+    "name": "EZ-Bar Front Raise",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "serratus anterior"
+    ],
+    "equipment": "ez bar",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A two-handed front raise with an EZ-bar. The angled grip is easier on the wrists than a straight bar while still letting both hands drive the same load.",
+    "steps": [
+      "Stand holding an EZ-bar with an overhand grip on the inner bends, arms hanging in front of the thighs.",
+      "Keep the elbows slightly bent and fixed throughout.",
+      "Raise the bar in a smooth arc up to shoulder height.",
+      "Pause briefly at the top, then lower under control.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "Raise and lower the bar along the same smooth arc, without swinging it away from the body.",
+      "Do not swing the torso; keep the core braced and the knees slightly soft.",
+      "Stop at shoulder height — going higher shifts tension off the front delts."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day"
+    ],
+    "images": {
+      "start": "/images/exercises/ez-bar-front-raise-start.webp",
+      "peak": "/images/exercises/ez-bar-front-raise-peak.webp"
+    }
+  },
+  {
+    "id": "ez-bar-shrug",
+    "name": "EZ-Bar Shrug",
+    "bodyPart": "shoulders",
+    "target": "trapezius",
+    "secondaryMuscles": [
+      "rhomboids"
+    ],
+    "equipment": "ez bar",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A shrug using an EZ-bar for a comfortable grip while loading the trapezius.",
+    "steps": [
+      "Stand holding an EZ-bar in front of you.",
+      "Shrug your shoulders straight up.",
+      "Hold at the top, then lower.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Avoid rolling the shoulders in circles.",
+      "Use a full range of motion."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/ez-bar-shrug-start.webp",
+      "peak": "/images/exercises/ez-bar-shrug-peak.webp"
+    }
+  },
+  {
+    "id": "ez-bar-upright-row",
+    "name": "EZ-Bar Upright Row",
+    "bodyPart": "shoulders",
+    "target": "lateral deltoid",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "biceps brachii"
+    ],
+    "equipment": "ez bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An upright row variation using an EZ-bar for more comfortable wrist positioning.",
+    "steps": [
+      "Stand holding an EZ-bar with a shoulder-width grip on the angled portions.",
+      "Pull the bar straight up along your body toward your chin.",
+      "Lead with your elbows, keeping them above your hands.",
+      "Lower with control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Pull only as high as your shoulders allow without pinching.",
+      "Keep the bar close to your body throughout the movement.",
+      "Avoid swinging or using your legs to lift the weight."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/ez-bar-upright-row-start.webp",
+      "peak": "/images/exercises/ez-bar-upright-row-peak.webp"
+    }
+  },
+  {
+    "id": "handstand-hold",
+    "name": "Handstand Hold",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "forearm flexors",
+      "rectus abdominis",
+      "serratus anterior",
+      "trapezius"
+    ],
+    "equipment": "",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A freestanding static hold balanced upside down on the hands with the body stacked in a straight line. It builds shoulder strength, wrist and trunk stability and balance.",
+    "steps": [
+      "Place the hands about shoulder-width apart on the floor and kick up into an inverted position, one leg after the other.",
+      "Press tall through the shoulders and keep the arms locked.",
+      "Squeeze the glutes and abdominals so the body forms one straight line from the hands to the toes.",
+      "Keep the gaze between the hands and hold the position, making small corrections with the fingers.",
+      "Come down under control, one leg at a time, or step out of the hold."
+    ],
+    "formCues": [
+      "Practise against a wall until you can hold the line without leaning on it.",
+      "Push the floor away so the shoulders stay elevated, and pull the ribs in to avoid arching the back.",
+      "Warm up the wrists before holding."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "calisthenics",
+      "shoulder_focus",
+      "core",
+      "knee_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "main": "/images/exercises/handstand-hold-main.webp"
+    }
+  },
+  {
+    "id": "handstand-push-ups",
+    "name": "Handstand Push Ups",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "lateral deltoid",
+      "rectus abdominis",
+      "trapezius"
+    ],
+    "equipment": "",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "An inverted press in a freestanding handstand on parallettes, lowering the head between the handles and pressing back up to straight arms.",
+    "steps": [
+      "Set two parallettes shoulder-width apart and kick up into a freestanding handstand on them.",
+      "Brace your core and keep your body straight, legs together.",
+      "Bend your elbows to lower your head between the handles.",
+      "Go down until your head is about level with the handles.",
+      "Press through the handles back to straight arms, keeping your balance.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Lower under control instead of dropping into the bottom position.",
+      "Keep the ribs down and the body stacked over the hands so the back does not arch.",
+      "Learn it against a wall and through pike push-ups before going freestanding."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/handstand-push-ups-start.webp",
+      "peak": "/images/exercises/handstand-push-ups-peak.webp"
+    }
+  },
+  {
+    "id": "isometric-neck-side",
+    "name": "Isometric Neck Lateral Flexion",
+    "bodyPart": "shoulders",
+    "target": "trapezius",
+    "secondaryMuscles": [],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 3.5,
+    "shortDescription": "A static side-neck drill using the hand as resistance against the head, training the sternocleidomastoid and scalene without hardware.",
+    "steps": [
+      "Sit or stand tall. Place the palm of one hand against the side of the head, above the ear.",
+      "Press the head into the hand while resisting equally with the hand — the head does not move.",
+      "Hold the isometric contraction for 5 to 10 seconds.",
+      "Release slowly, then repeat on the same side for the set.",
+      "Switch sides and repeat."
+    ],
+    "formCues": [
+      "Match the pressure; this is 50% effort, not a wrestling match.",
+      "Keep the jaw relaxed and the shoulders down."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "rehabilitation",
+      "strength"
+    ],
+    "tags": [
+      "shoulder_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/isometric-neck-side-main.webp"
+    }
+  },
+  {
+    "id": "kettlebell-bottoms-up-hold",
+    "name": "Kettlebell Bottoms-Up Hold",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "lateral deltoid",
+      "obliques",
+      "serratus anterior"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A one-arm hold in which the kettlebell is held upside down by the handle at shoulder height, with the bell above your hand. Keeping the bell level demands a very firm grip and constant work from the forearm and the shoulder, which makes this a strong test of wrist and shoulder stability.",
+    "steps": [
+      "Clean a kettlebell to your shoulder and flip it so that the bell points up and the handle sits in your fist.",
+      "Stand with your feet about shoulder-width apart and your free arm relaxed at your side.",
+      "Keep your forearm vertical and your elbow close to your ribs, with the bell directly above your hand.",
+      "Grip the handle firmly and keep your wrist straight, as if you were balancing a cup.",
+      "Hold the bell steady for the planned time, breathing slowly and keeping your shoulder down.",
+      "Lower the kettlebell with control, turn it the right way up and switch arms."
+    ],
+    "formCues": [
+      "Start with a very light bell; a weight that feels easy when held the normal way can be hard to keep level.",
+      "Keep the shoulder down and the wrist stacked over the forearm; if the bell tips, reset the position before it falls.",
+      "Stand in a clear space, away from people and furniture, in case the bell tips."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "rehabilitation"
+    ],
+    "tags": [
+      "shoulder_safe",
+      "shoulder_stability",
+      "grip_focus"
+    ],
+    "images": {
+      "main": "/images/exercises/kettlebell-bottoms-up-hold-main.webp"
+    }
+  },
+  {
+    "id": "kettlebell-halo",
+    "name": "Kettlebell Halo",
+    "bodyPart": "shoulders",
+    "target": "lateral deltoid",
+    "secondaryMuscles": [
+      "posterior deltoid",
+      "trapezius"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "dynamic",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A shoulder-mobility drill where a kettlebell is circled around the head. Warms up the rotator cuff, thoracic spine, and shoulder girdle with minimal load.",
+    "steps": [
+      "Stand tall, core braced, holding a light kettlebell by the horns (upside down) at chest height.",
+      "Raise the bell to one side of your head and pass it around the back in a smooth circle.",
+      "Bring it back to the starting position in front of your face.",
+      "Reverse direction every few reps.",
+      "Repeat for the recommended number of repetitions or time."
+    ],
+    "formCues": [
+      "Light weight only — this is mobility, not strength.",
+      "Keep the head stationary; the bell goes around, not the head.",
+      "If the bell drifts wide, shrink the circle — tight orbit, close to the skull."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "rehabilitation",
+      "endurance"
+    ],
+    "tags": [
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/kettlebell-halo-start.webp",
+      "peak": "/images/exercises/kettlebell-halo-peak.webp"
+    }
+  },
+  {
+    "id": "kettlebell-overhead-carry",
+    "name": "Kettlebell Overhead Carry",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "forearm extensors",
+      "obliques",
+      "quadratus lumborum",
+      "serratus anterior",
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5.5,
+    "shortDescription": "A loaded walk with a single kettlebell locked out overhead, where the bell hangs behind the wrist and pulls the arm backwards, making it harder to hold still than a dumbbell.",
+    "steps": [
+      "Clean and press a kettlebell to lockout, letting the bell settle on the back of your forearm.",
+      "Straighten the elbow fully and turn the arm so the bell sits behind and above your wrist rather than off to the side.",
+      "Keep the shoulder active: push the weight up toward the ceiling and let the shoulder blade rotate up with it rather than forcing it down.",
+      "Brace your trunk and walk forward with even strides, keeping the bell stacked over your shoulder and hip.",
+      "Keep your wrist straight; letting it bend back is what makes an overhead bell feel unstable.",
+      "Carry for the desired distance, lower under control, then repeat on the other side."
+    ],
+    "formCues": [
+      "Go lighter than you would with a dumbbell. The offset mass makes the same weight noticeably harder to keep still.",
+      "A bent wrist is the usual failure point. If it keeps collapsing, drop the weight rather than fighting it for the whole distance.",
+      "Do both sides for the same distance — the unilateral load is the point of the exercise."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "shoulder_focus",
+      "shoulder_stability",
+      "core",
+      "full_body"
+    ],
+    "images": {
+      "main": "/images/exercises/kettlebell-overhead-carry-main.webp"
+    }
+  },
+  {
+    "id": "kettlebell-overhead-hold",
+    "name": "Kettlebell Overhead Hold",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "obliques",
+      "serratus anterior",
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A one-arm isometric hold with the kettlebell locked out overhead. The shoulder, the upper back and the trunk work together to keep the bell steady over your head, which trains shoulder stability and the finish position of the press.",
+    "steps": [
+      "Clean or press a kettlebell up so that your arm is straight overhead with the bell resting against the back of your forearm.",
+      "Stand with your feet about shoulder-width apart and your free arm relaxed at your side.",
+      "Lock out your elbow and push your hand up toward the ceiling so that your upper arm stays next to your ear.",
+      "Squeeze your glutes and brace your core so that your ribs do not flare and your lower back stays neutral.",
+      "Hold the bell steady over your shoulder for the planned time, breathing slowly.",
+      "Lower the kettlebell back to the rack position with control and switch arms."
+    ],
+    "formCues": [
+      "Keep the wrist straight and the bell over your shoulder joint; if it drifts forward, your shoulder will tire quickly.",
+      "Do not lean away from the bell; stay tall and let your trunk muscles hold you upright.",
+      "Start with a light kettlebell, since holding it overhead for time is a lot harder than pressing it once."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "shoulder_focus",
+      "shoulder_stability",
+      "knee_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "main": "/images/exercises/kettlebell-overhead-hold-main.webp"
+    }
+  },
+  {
+    "id": "kettlebell-rack-hold",
+    "name": "Kettlebell Rack Hold",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "forearm flexors",
+      "obliques",
+      "trapezius"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A one-arm hold with the kettlebell resting in the rack position, against your chest and the back of your forearm at the shoulder. The shoulder, the upper back and the trunk work to carry the bell comfortably, which is the starting position of the press, the squat and many other kettlebell lifts.",
+    "steps": [
+      "Clean a kettlebell to your shoulder so that the bell rests against the back of your forearm and your upper arm, with the handle in your palm.",
+      "Stand with your feet about shoulder-width apart and your free arm relaxed at your side.",
+      "Keep your elbow close to your ribs and your wrist straight, so that the bell sits on your chest and shoulder, not on your wrist.",
+      "Stand tall, squeeze your glutes and brace your core without leaning away from the bell.",
+      "Hold the position for the planned time, breathing slowly.",
+      "Lower the kettlebell to the floor with control and switch arms."
+    ],
+    "formCues": [
+      "Let the bell rest on your forearm and chest rather than gripping it hard, so that your forearm does not tire first.",
+      "Keep the elbow tucked and the wrist straight; a bent wrist is the most common cause of a sore forearm.",
+      "Do not lean back or shift your hips sideways to counter the weight; stay tall."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "shoulder_focus",
+      "knee_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "main": "/images/exercises/kettlebell-rack-hold-main.webp"
+    }
+  },
+  {
+    "id": "kettlebell-sumo-high-pull",
+    "name": "Kettlebell Sumo High Pull",
+    "bodyPart": "shoulders",
+    "target": "adductors",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "hamstrings",
+      "posterior deltoid"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A wide-stance kettlebell pull from the floor to chin height, combining a hinge with an upright row for explosive upper-trap development.",
+    "steps": [
+      "Stand with feet wider than shoulder-width, toes slightly turned out, a kettlebell on the floor between the feet.",
+      "Hinge down and grip the handle with both hands.",
+      "Drive through the feet and extend the hips explosively to pull the kettlebell up.",
+      "As it rises, pull the elbows up and out until the handle reaches chin height.",
+      "Lower the kettlebell back between the legs under control.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "Drive with the hips first; the arms finish the movement.",
+      "Keep the elbows higher than the hands at the top — think wide and high, not narrow."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "hypertrophy"
+    ],
+    "tags": [],
+    "images": {
+      "start": "/images/exercises/kettlebell-sumo-high-pull-start.webp",
+      "peak": "/images/exercises/kettlebell-sumo-high-pull-peak.webp"
+    }
+  },
+  {
+    "id": "landmine-press",
+    "name": "Landmine Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "serratus anterior",
+      "triceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A two-handed shoulder press using one end of a barbell anchored in a landmine attachment, allowing a natural arc that is easier on the shoulder joint.",
+    "steps": [
+      "Load one end of a barbell into a landmine attachment and load the other end with a plate.",
+      "Stand in a staggered or square stance and cup the sleeve end of the barbell in both hands at chest height.",
+      "Brace your core and press the bar forward and upward along its natural arc.",
+      "Fully extend your arms without locking the elbows, then lower the bar back under control.",
+      "Keep both hands on the bar throughout and repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your torso upright and avoid leaning excessively into the press.",
+      "The angled path makes it more shoulder-friendly than a strict overhead press.",
+      "Use a push-press leg drive for heavier loads."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "shoulder_focus",
+      "push_day"
+    ],
+    "images": {
+      "start": "/images/exercises/landmine-press-start.webp",
+      "peak": "/images/exercises/landmine-press-peak.webp"
+    }
+  },
+  {
+    "id": "landmine-single-arm-overhead-hold",
+    "name": "Landmine Single-Arm Overhead Hold",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "obliques",
+      "pectoralis major",
+      "serratus anterior",
+      "triceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A one-arm isometric hold at the top of the landmine press: you press the end of the barbell overhead and stay locked out. The shoulder, the chest and the serratus keep the bar steady while the trunk resists the sideways pull of the angled bar.",
+    "steps": [
+      "Set one end of a barbell in a landmine post or in a corner and stand facing the free end in a staggered stance, feet about shoulder-width apart.",
+      "Hold the end of the bar with one hand at the shoulder and keep your other hand on your hip.",
+      "Press the bar up and forward until your arm is straight and your hand is above and slightly in front of your shoulder.",
+      "Lock out your elbow and push your shoulder blade around your ribs without shrugging.",
+      "Hold the bar steady for the planned time, with your trunk braced so that you do not lean to the side.",
+      "Lower the bar to your shoulder under control and switch arms."
+    ],
+    "formCues": [
+      "Keep the ribs down and the glutes squeezed so that you do not arch your lower back as you hold.",
+      "Push the shoulder away from your ear at the top; do not let it shrug up toward your neck.",
+      "Use a lighter load than for the press; holding for time is harder than a single repetition."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "shoulder_focus",
+      "shoulder_stability",
+      "push_day"
+    ],
+    "images": {
+      "main": "/images/exercises/landmine-single-arm-overhead-hold-main.webp"
+    }
+  },
+  {
+    "id": "machine-reverse-fly",
+    "name": "Machine Reverse Fly",
+    "bodyPart": "shoulders",
+    "target": "posterior deltoid",
+    "secondaryMuscles": [
+      "rhomboids",
+      "trapezius"
+    ],
+    "equipment": "reverse fly machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A seated machine exercise for the rear deltoids, also known as the reverse pec deck: facing the pad, you sweep the two handles out and back in a wide arc against the weight stack. The pad keeps the torso still, so the work stays on the back of the shoulders and the muscles between the shoulder blades.",
+    "steps": [
+      "Adjust the seat so the handles are at shoulder height, then sit facing the machine with your chest against the pad.",
+      "Grip the handles with your arms reaching forward and a slight bend in the elbows.",
+      "Keep your shoulders down and away from your ears and brace your trunk.",
+      "Sweep the handles out and back in a wide arc, leading with the elbows, until your arms are roughly in line with your shoulders.",
+      "Squeeze your shoulder blades together briefly without leaning back off the pad.",
+      "Return the handles forward slowly and repeat for the planned repetitions."
+    ],
+    "formCues": [
+      "Lead with the elbows rather than pulling with the hands, so the rear deltoids do the work and not the biceps.",
+      "Keep the chest on the pad and the neck relaxed; leaning back or shrugging moves the load to the upper trapezius.",
+      "Choose a weight you can lower under control; a lighter load with a slow return works the rear deltoids better than a heavy swing."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/machine-reverse-fly-start.webp",
+      "peak": "/images/exercises/machine-reverse-fly-peak.webp"
+    }
+  },
+  {
+    "id": "machine-shoulder-press",
+    "name": "Machine Shoulder Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "shoulder press machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A machine-based overhead pressing movement for the shoulders.",
+    "steps": [
+      "Sit in the machine with your back against the pad.",
+      "Grip the handles at shoulder level.",
+      "Press the handles overhead until arms are fully extended.",
+      "Lower with control to the starting position.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep your lower back pressed into the pad without overarching.",
+      "Keep your wrists stacked directly over your elbows as you press."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/machine-shoulder-press-start.webp",
+      "peak": "/images/exercises/machine-shoulder-press-peak.webp"
+    }
+  },
+  {
+    "id": "one-arm-dumbbell-shoulder-press",
+    "name": "One Arm Dumbbell Shoulder Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "lateral deltoid",
+      "obliques",
+      "serratus anterior",
+      "trapezius"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A standing overhead press performed with a single dumbbell. Working one side at a time loads the shoulder and triceps and makes the trunk resist leaning toward the empty hand.",
+    "steps": [
+      "Stand with the feet hip-width apart and hold a dumbbell at one shoulder with the palm facing forward.",
+      "Brace the abdominals and keep the free arm relaxed at your side.",
+      "Press the dumbbell straight overhead until the arm is fully extended.",
+      "Pause briefly at the top with the upper arm next to the ear.",
+      "Lower the dumbbell back to the shoulder under control.",
+      "Complete the repetitions on one arm, then switch sides."
+    ],
+    "formCues": [
+      "Keep the ribs down and the glutes tight; do not lean sideways to push the weight up.",
+      "Press in a straight line close to the head, not out in front.",
+      "Start lighter than you would with two dumbbells; the trunk has to stabilise the load."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/one-arm-dumbbell-shoulder-press-start.webp",
+      "peak": "/images/exercises/one-arm-dumbbell-shoulder-press-peak.webp"
+    }
+  },
+  {
+    "id": "one-arm-kettlebell-push-press",
+    "name": "One Arm Kettlebell Push Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "quadriceps",
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An explosive single-arm overhead press using leg drive to launch the kettlebell, allowing heavier loads than a strict press.",
+    "steps": [
+      "Hold a kettlebell in the racked position at one shoulder.",
+      "Stand with feet shoulder-width apart.",
+      "Dip by bending your knees slightly.",
+      "Drive explosively through your legs and press the kettlebell overhead.",
+      "Lock out your arm at the top.",
+      "Lower the kettlebell to your shoulder with control.",
+      "Complete reps on one side, then switch."
+    ],
+    "formCues": [
+      "Keep your torso upright during the dip, not tipping forward.",
+      "Time the press so your arm extends as your legs finish driving.",
+      "Keep the dip shallow and quick rather than a half squat."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/one-arm-kettlebell-push-press-start.webp",
+      "peak": "/images/exercises/one-arm-kettlebell-push-press-peak.webp"
+    }
+  },
+  {
+    "id": "one-arm-kettlebell-shoulder-press",
+    "name": "One Arm Kettlebell Shoulder Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "obliques",
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A strict single-arm overhead press from the rack position, training the shoulders while the core resists side-bending.",
+    "steps": [
+      "Hold a kettlebell in the racked position at one shoulder.",
+      "Stand tall with feet hip-width apart.",
+      "Press the kettlebell straight overhead until your arm is locked out.",
+      "Keep your core tight throughout.",
+      "Lower the kettlebell back to the rack position with control.",
+      "Complete reps on one side, then switch."
+    ],
+    "formCues": [
+      "Avoid leaning away from the kettlebell as it travels overhead.",
+      "Finish with your biceps close to your ear at lockout.",
+      "Squeeze your glutes to keep your ribs from flaring."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/one-arm-kettlebell-shoulder-press-start.webp",
+      "peak": "/images/exercises/one-arm-kettlebell-shoulder-press-peak.webp"
+    }
+  },
+  {
+    "id": "one-arm-dumbbell-push-press",
+    "name": "One-Arm Dumbbell Push Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "lateral deltoid",
+      "obliques",
+      "quadriceps",
+      "triceps brachii"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A unilateral push press using a single dumbbell. Leg drive lets you punch heavier loads overhead than a strict one-arm press, and the asymmetric load forces strong anti-lateral-flexion bracing.",
+    "steps": [
+      "Stand holding a dumbbell at one shoulder, palm facing inward (neutral).",
+      "Feet shoulder-width, core braced, free arm out to the side for balance.",
+      "Dip by bending the knees slightly, keeping the torso vertical.",
+      "Explosively extend the legs and press the dumbbell overhead in one motion.",
+      "Lock out overhead, then lower back to the shoulder under control.",
+      "Complete all reps on one side, then switch."
+    ],
+    "formCues": [
+      "Drive from the legs — the arm finishes, it does not start.",
+      "The torso must stay upright and square; do not side-bend away from the load.",
+      "Lighter weight and cleaner leg drive beat heavy with a leaning torso."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "strength",
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day"
+    ],
+    "images": {
+      "start": "/images/exercises/one-arm-dumbbell-push-press-start.webp",
+      "peak": "/images/exercises/one-arm-dumbbell-push-press-peak.webp"
+    }
+  },
+  {
+    "id": "one-arm-kettlebell-bottoms-up-press",
+    "name": "One-Arm Kettlebell Bottoms-Up Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "forearm flexors",
+      "lateral deltoid",
+      "serratus anterior",
+      "triceps brachii"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A strict overhead press with the kettlebell held upside-down — bell on top, handle at the palm. The inverted load demands heavy grip, perfect shoulder stability, and ruthless bar-path discipline.",
+    "steps": [
+      "Clean a light kettlebell to the rack position, then tilt it so the bell points up and the handle is at the palm.",
+      "Grip the handle hard; wrist absolutely straight and vertical.",
+      "Brace the core and press the bell straight up without letting it tip.",
+      "Lock out overhead with the bell still perfectly upright.",
+      "Lower slowly back to the rack position keeping the bell vertical the entire descent.",
+      "Complete all reps on one side, then switch."
+    ],
+    "formCues": [
+      "If the bell tips, the set is over — do not fight it down.",
+      "Start with a very light weight; this is a skill and stability lift, not a heavy press.",
+      "Grip hard throughout — any loosening and the bell falls."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "rehabilitation"
+    ],
+    "tags": [
+      "push_day",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/one-arm-kettlebell-bottoms-up-press-start.webp",
+      "peak": "/images/exercises/one-arm-kettlebell-bottoms-up-press-peak.webp"
+    }
+  },
+  {
+    "id": "one-arm-landmine-press",
+    "name": "One-Arm Landmine Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "obliques",
+      "serratus anterior",
+      "triceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A unilateral overhead press variation using a landmine setup that follows a natural arc, reducing shoulder impingement risk while building pressing strength.",
+    "steps": [
+      "Anchor one end of a barbell in a landmine attachment and load the free end.",
+      "Kneel on one knee or stand and grip the sleeve end at shoulder height with one hand.",
+      "Press the bar upward and forward along its arc until the arm is fully extended.",
+      "Lower the bar back to shoulder height under control.",
+      "Complete all reps before switching sides."
+    ],
+    "formCues": [
+      "Engage your core to prevent the torso from rotating toward the working arm.",
+      "The arc motion is more joint-friendly than a vertical overhead press.",
+      "Kneeling on the knee on the same side as the pressing arm, with the other foot planted in front, increases the core's anti-rotation demand."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "shoulder_focus",
+      "push_day"
+    ],
+    "images": {
+      "start": "/images/exercises/one-arm-landmine-press-start.webp",
+      "peak": "/images/exercises/one-arm-landmine-press-peak.webp"
+    }
+  },
+  {
+    "id": "paused-ohp",
+    "name": "Paused Overhead Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An overhead press variation that pauses the bar at the shoulders, removing momentum to build strict pressing strength and overhead stability.",
+    "steps": [
+      "Set up with a barbell racked at shoulder height, feet shoulder-width apart, and the core braced.",
+      "Press the bar straight overhead until the elbows are fully locked out.",
+      "Lower the bar under control back down to the front of the shoulders.",
+      "Hold a full one-second pause at the shoulders, keeping tension and eliminating any bounce.",
+      "Press back up from the dead stop without using leg drive."
+    ],
+    "formCues": [
+      "Keep the pause strict -- no rebounding the bar off the shoulders.",
+      "Brace hard and keep the bar path vertical over the mid-foot.",
+      "Use a weight you can control through the dead-stop start."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/paused-ohp-start.webp",
+      "peak": "/images/exercises/paused-ohp-peak.webp"
+    }
+  },
+  {
+    "id": "pike-push-ups",
+    "name": "Pike Push Ups",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A push-up performed with hips high in a pike position, pressing at a steep angle to load the shoulders.",
+    "steps": [
+      "Start in a downward dog position with hips high and hands shoulder-width apart.",
+      "Walk your feet closer to your hands.",
+      "Bend your elbows and lower your head toward the floor.",
+      "Keep your hips high throughout.",
+      "Press back up until your arms are fully extended.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "The higher your hips, the more the shoulders work.",
+      "Lower your head toward a spot slightly ahead of your hands.",
+      "Walk your feet closer to your hands to progress toward handstand push-ups."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/pike-push-ups-start.webp",
+      "peak": "/images/exercises/pike-push-ups-peak.webp"
+    }
+  },
+  {
+    "id": "plate-loaded-lateral-raise",
+    "name": "Plate-Loaded Lateral Raise",
+    "bodyPart": "shoulders",
+    "target": "lateral deltoid",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "trapezius"
+    ],
+    "equipment": "plate loaded lateral raise machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A seated lateral raise on a plate-loaded machine, where pads bear against the upper arms so the side deltoids lift the load without the hands gripping it.",
+    "steps": [
+      "Set the seat height so that the pivot of the arm pads lines up with the point of your shoulders when you sit down.",
+      "Load the plate horns evenly on both sides and sit with your back flat against the pad.",
+      "Place the outside of your upper arms against the pads with your elbows bent and your arms hanging down.",
+      "Push out and up against the pads until your upper arms are roughly level with your shoulders.",
+      "Lower under control until your arms are back at your sides, and repeat for the desired number of repetitions."
+    ],
+    "formCues": [
+      "Set the seat first. If the pivot sits below your shoulder the pads drive your arm across your body instead of out to the side, and the side deltoid stops being the muscle doing the work.",
+      "Push with the arm, not the hand. The handles are there to stop your arms sliding off the pads -- gripping hard pulls the biceps and forearms into a raise that should be all deltoid.",
+      "Stop at shoulder height. Going higher hands the last part of the rep to the traps, and the machine will happily let you."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/plate-loaded-lateral-raise-start.webp",
+      "peak": "/images/exercises/plate-loaded-lateral-raise-peak.webp"
+    }
+  },
+  {
+    "id": "puppy-pose",
+    "name": "Puppy Pose",
+    "bodyPart": "shoulders",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "erector spinae",
+      "trapezius"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A kneeling pose halfway between child's pose and downward dog: the hips stay over the knees while the chest melts towards the floor, opening the shoulders and the upper back.",
+    "steps": [
+      "Kneel on all fours with the hips over the knees and the hands under the shoulders.",
+      "Walk the hands forward and lower the chest towards the floor, keeping the hips high.",
+      "Rest the forehead or the chin on the mat and let the armpits soften downwards.",
+      "Hold the position for the prescribed time, breathing into the upper back.",
+      "Walk the hands back and sit onto the heels to come out."
+    ],
+    "formCues": [
+      "Keep the hips stacked over the knees; sitting back turns this into child's pose.",
+      "Press the palms down and lift the elbows off the floor to keep the arms working.",
+      "Rest the forehead on a block if the chest does not reach comfortably."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/puppy-pose-main.webp"
+    }
+  },
+  {
+    "id": "push-press",
+    "name": "Push Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "quadriceps",
+      "triceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A barbell overhead press using leg drive to press heavier loads overhead.",
+    "steps": [
+      "Stand with a barbell racked on your front deltoids.",
+      "Dip slightly at the knees.",
+      "Drive up with your legs and press the bar overhead.",
+      "Lock out fully.",
+      "Lower to the start.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Use leg drive only to initiate — finish with the shoulders.",
+      "Keep the core braced throughout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "power"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/push-press-start.webp",
+      "peak": "/images/exercises/push-press-peak.webp"
+    }
+  },
+  {
+    "id": "rear-delt-fly",
+    "name": "Rear Delt Fly",
+    "bodyPart": "shoulders",
+    "target": "posterior deltoid",
+    "secondaryMuscles": [
+      "trapezius"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An isolation movement targeting the posterior deltoids and upper back.",
+    "steps": [
+      "Hold dumbbells and hinge forward at the hips.",
+      "With a slight bend in elbows, raise the dumbbells out to the sides.",
+      "Squeeze your shoulder blades at the top.",
+      "Lower with control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Choose a light weight to keep the movement strict.",
+      "Avoid using momentum from the torso to swing the weights up.",
+      "Lead with your elbows rather than your hands."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/rear-delt-fly-start.webp",
+      "peak": "/images/exercises/rear-delt-fly-peak.webp"
+    }
+  },
+  {
+    "id": "seated-barbell-overhead-press",
+    "name": "Seated Barbell Overhead Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "lateral deltoid",
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A strict seated overhead press with a barbell, removing hip drive and isolating the deltoids and triceps.",
+    "steps": [
+      "Set an upright bench inside a rack with the pins at about shoulder height when seated.",
+      "Sit with your back flat against the pad and unrack the barbell at the front of the shoulders.",
+      "Press the bar overhead until the arms are fully extended, tucking the head through at the top.",
+      "Lower the bar back to the collarbones under control.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "Keep the ribs down and glutes tight; do not lean back into a bench press.",
+      "Drive the bar straight up, not forward."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/seated-barbell-overhead-press-start.webp",
+      "peak": "/images/exercises/seated-barbell-overhead-press-peak.webp"
+    }
+  },
+  {
+    "id": "seated-dumbbell-lateral-raise",
+    "name": "Seated Dumbbell Lateral Raise",
+    "bodyPart": "shoulders",
+    "target": "lateral deltoid",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "trapezius"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A seated isolation exercise raising dumbbells out to the sides, targeting the side deltoids without leg drive.",
+    "steps": [
+      "Sit on a bench with a dumbbell in each hand at your sides.",
+      "Keep your back upright and core braced.",
+      "Raise both dumbbells out to the sides until they reach shoulder height.",
+      "Keep a slight bend in your elbows.",
+      "Lower the dumbbells with control.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Use a light weight to keep the raise strict.",
+      "Lead with your elbows rather than your hands.",
+      "Raise to shoulder height and lower with control."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/seated-dumbbell-lateral-raise-start.webp",
+      "peak": "/images/exercises/seated-dumbbell-lateral-raise-peak.webp"
+    }
+  },
+  {
+    "id": "seated-db-press",
+    "name": "Seated Dumbbell Shoulder Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A seated pressing movement for the shoulders using dumbbells.",
+    "steps": [
+      "Sit on a bench with back support, holding dumbbells at shoulder height.",
+      "Press the dumbbells overhead until arms are fully extended.",
+      "Lower the dumbbells back to shoulder level.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep your lower back against the pad instead of arching excessively.",
+      "Avoid clanging the dumbbells together at the top.",
+      "Keep your forearms vertical under the dumbbells throughout the press."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "lower_back_safe",
+      "no_axial_load",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/seated-db-press-start.webp",
+      "peak": "/images/exercises/seated-db-press-peak.webp"
+    }
+  },
+  {
+    "id": "seated-smith-machine-shoulder-press",
+    "name": "Seated Smith Machine Shoulder Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "smith machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A seated overhead press on the Smith machine, using the fixed bar path to keep the focus on the deltoids.",
+    "steps": [
+      "Position a bench inside a Smith machine.",
+      "Sit facing forward with the bar at shoulder height.",
+      "Grip the bar slightly wider than shoulder-width.",
+      "Unrack and press the bar straight up until your arms are extended.",
+      "Lower the bar back to shoulder height with control.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Align the bench so the bar tracks just in front of your nose.",
+      "Brace your core to keep the lower back from over-arching.",
+      "Plant your feet firmly on the floor for a stable base."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/seated-smith-machine-shoulder-press-start.webp",
+      "peak": "/images/exercises/seated-smith-machine-shoulder-press-peak.webp"
+    }
+  },
+  {
+    "id": "side-lying-lateral-raise",
+    "name": "Side-Lying Lateral Raise",
+    "bodyPart": "shoulders",
+    "target": "lateral deltoid",
+    "secondaryMuscles": [
+      "supraspinatus",
+      "trapezius"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A dumbbell lateral deltoid isolation exercise performed lying on one side on a flat bench, providing constant tension and eliminating momentum from the standing position.",
+    "steps": [
+      "Lie on your side on a flat bench with your bottom arm supporting your head or gripping the bench edge.",
+      "Hold a dumbbell in your top hand with your arm resting along your side.",
+      "Keeping your elbow slightly bent, raise the dumbbell upward until your arm is perpendicular to the floor.",
+      "Pause briefly at the top, then lower the dumbbell slowly back to your side.",
+      "Complete all reps on one side before switching."
+    ],
+    "formCues": [
+      "Keep your torso still — only the working arm should move.",
+      "The lying position removes momentum and isolates the lateral deltoid effectively.",
+      "Use a lighter weight than your standing lateral raise — the leverage is more challenging."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "shoulder_focus",
+      "push_day",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/side-lying-lateral-raise-start.webp",
+      "peak": "/images/exercises/side-lying-lateral-raise-peak.webp"
+    }
+  },
+  {
+    "id": "single-arm-machine-shoulder-press",
+    "name": "Single-Arm Machine Shoulder Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "shoulder press machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A unilateral seated machine shoulder press that lets one arm press independently while the back stays supported and the machine controls the resistance path.",
+    "steps": [
+      "Adjust the seat so the working handle starts around shoulder height and sit with your back firmly against the pad.",
+      "Grip one handle with the wrist straight and keep the free hand on the support or resting comfortably.",
+      "Press the handle upward without leaning away from the back pad or rotating the torso.",
+      "Lower the handle under control until the elbow is just below the starting line, then repeat.",
+      "Complete the repetitions on one side, adjust the seat if needed, and train the other side."
+    ],
+    "formCues": [
+      "Start with the weaker arm and let it set the weight and repetitions for both sides.",
+      "Keep the ribs down and the back against the pad instead of leaning away from the working arm.",
+      "Stop short of a painful shoulder position; the machine path should feel controlled from bottom to top."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/single-arm-machine-shoulder-press-start.webp",
+      "peak": "/images/exercises/single-arm-machine-shoulder-press-peak.webp"
+    }
+  },
+  {
+    "id": "single-arm-plate-loaded-lateral-raise",
+    "name": "Single-Arm Plate-Loaded Lateral Raise",
+    "bodyPart": "shoulders",
+    "target": "lateral deltoid",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "trapezius"
+    ],
+    "equipment": "plate loaded lateral raise machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "The plate-loaded machine lateral raise worked one arm at a time, so each side lifts its own load and the two can be trained to the same standard.",
+    "steps": [
+      "Set the seat height so the pad pivot lines up with your shoulder, and load only the side you are about to work.",
+      "Sit with your back flat against the pad and place the outside of your working upper arm against its pad.",
+      "Hold the handle on the free side or rest that hand in your lap, and keep your torso square to the seat.",
+      "Push the working arm out and up against the pad until the upper arm is level with your shoulder, then lower it under control.",
+      "Complete all the repetitions on that side, then load and work the other side."
+    ],
+    "formCues": [
+      "Match the sides on the weaker arm, not the stronger one. Working one side at a time only tells you about an imbalance if you let the weaker side set the number.",
+      "Do not let the torso tip toward the working side. With load on one arm only, the machine no longer balances itself and leaning turns the raise into a side bend.",
+      "Start with the weaker arm so it sets the target, and give both sides the same rest."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/single-arm-plate-loaded-lateral-raise-start.webp",
+      "peak": "/images/exercises/single-arm-plate-loaded-lateral-raise-peak.webp"
+    }
+  },
+  {
+    "id": "smith-machine-shoulder-press",
+    "name": "Smith Machine Shoulder Press",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "smith machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A standing overhead press in the Smith machine, with the guided bar path providing stability for the shoulders.",
+    "steps": [
+      "Stand inside a Smith machine with your feet hip-width apart and the bar at shoulder level.",
+      "Grip the bar slightly wider than shoulder-width at shoulder level.",
+      "Unrack the bar and press it overhead until your arms are extended.",
+      "Lower the bar back to shoulder level under control.",
+      "Keep your core tight throughout.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Stand directly under the bar path before unracking.",
+      "Tilt your head back slightly as the bar passes your face.",
+      "Avoid flaring your ribs as the bar travels overhead."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/smith-machine-shoulder-press-start.webp",
+      "peak": "/images/exercises/smith-machine-shoulder-press-peak.webp"
+    }
+  },
+  {
+    "id": "smith-machine-upright-row",
+    "name": "Smith Machine Upright Row",
+    "bodyPart": "shoulders",
+    "target": "lateral deltoid",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "biceps brachii"
+    ],
+    "equipment": "smith machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An upright row on the Smith machine, pulling the guided bar up the front of the torso with the elbows leading, to work the side deltoids and the upper traps.",
+    "steps": [
+      "Set the bar at hip height, take an overhand grip a little wider than shoulder-width and stand close to it with your arms straight.",
+      "Unrack the bar and stand tall with your shoulders back and your core braced.",
+      "Pull the bar straight up the front of your body, leading with your elbows and keeping the bar close.",
+      "Stop when the bar reaches your lower chest and your elbows are level with your shoulders, then pause briefly.",
+      "Lower the bar under control until your arms are straight again, and repeat for the desired reps."
+    ],
+    "formCues": [
+      "Stop at chest height. Pulling the bar to the collarbone rotates the shoulder into the position that causes the impingement this exercise is known for.",
+      "Lead with the elbows, not the hands. If the wrists come up first the biceps take over and the side deltoids barely work.",
+      "Widen the grip if the movement pinches. A narrow grip forces more internal rotation, and the fixed bar path gives you nowhere else to go."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/smith-machine-upright-row-start.webp",
+      "peak": "/images/exercises/smith-machine-upright-row-peak.webp"
+    }
+  },
+  {
+    "id": "straight-bar-cable-front-raise",
+    "name": "Straight-Bar Cable Front Raise",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "lateral deltoid",
+      "pectoralis major"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A front raise on a low cable pulley with a straight bar attachment held in both hands. Unlike the one-armed cable front raise, both arms drive the same bar, and the cable keeps tension on the front delts through the whole range.",
+    "steps": [
+      "Attach a straight bar to a low cable pulley and stand facing away from the machine with the cable running forward past your legs.",
+      "Hold the bar with an overhand grip, hands about shoulder-width apart, arms hanging straight down in front of your thighs.",
+      "Keep the elbows almost straight and the core braced so the torso does not lean back.",
+      "Raise the bar forward in a smooth arc until it reaches shoulder height.",
+      "Lower it under control back to the thighs and repeat for the desired number of repetitions."
+    ],
+    "formCues": [
+      "Use a light weight — swinging the bar up with the legs or leaning back takes the work off the front delts.",
+      "Stop at shoulder height; raising the bar higher shifts the load onto the traps.",
+      "Keep the wrists neutral rather than letting them bend back under the bar."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/straight-bar-cable-front-raise-start.webp",
+      "peak": "/images/exercises/straight-bar-cable-front-raise-peak.webp"
+    }
+  },
+  {
+    "id": "three-legged-dog",
+    "name": "Three-Legged Downward Dog",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "hamstrings",
+      "trapezius"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "Downward dog with one leg lifted: the shoulders carry more load while the lifted leg extends in line with the spine and the hips stay square.",
+    "steps": [
+      "Set up in downward dog with the hands shoulder-width apart and the hips high.",
+      "Press both hands evenly into the floor and shift the weight slightly forward.",
+      "Lift one leg behind you until it is in line with the spine, keeping both hip points level.",
+      "Hold the position for the prescribed time with the standing heel reaching down.",
+      "Lower the leg and repeat on the other side."
+    ],
+    "formCues": [
+      "Keep the lifted hip from opening; a square pelvis matters more than height.",
+      "Press the base of the index finger down so the wrists stay comfortable.",
+      "Bend the standing knee slightly if the hamstring limits the shape."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "calisthenics"
+    ],
+    "images": {
+      "main": "/images/exercises/three-legged-dog-main.webp"
+    }
+  },
+  {
+    "id": "thruster",
+    "name": "Thruster",
+    "bodyPart": "shoulders",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A full-body barbell movement combining a front squat with an overhead press in one fluid drive.",
+    "steps": [
+      "Hold a barbell in a front rack position with elbows high.",
+      "Stand with feet shoulder-width apart.",
+      "Squat down to parallel while keeping your torso upright.",
+      "Drive up out of the squat and press the bar overhead in one motion.",
+      "Lock out your arms at the top with the bar overhead.",
+      "Lower the bar back to the front rack and repeat."
+    ],
+    "formCues": [
+      "Use the momentum from the squat drive to launch the press.",
+      "Keep your elbows high so the bar rests on your shoulders, not your wrists.",
+      "Finish each rep with the bar locked out over your ears."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/thruster-start.webp",
+      "peak": "/images/exercises/thruster-peak.webp"
+    }
+  },
+  {
+    "id": "trx-face-pull",
+    "name": "TRX Face Pull",
+    "bodyPart": "shoulders",
+    "target": "posterior deltoid",
+    "secondaryMuscles": [
+      "trapezius"
+    ],
+    "equipment": "suspension trainer",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "The TRX Face Pull is a compound pulling exercise targeting the posterior deltoids and rhomboids, using a suspension trainer to improve upper back strength and posture.",
+    "steps": [
+      "Grasp the TRX handles with an overhand grip, palms facing down.",
+      "Lean back until your arms are fully extended and your body forms a straight line.",
+      "Pull the handles towards your face, driving your elbows high and wide.",
+      "Squeeze your shoulder blades together at the peak contraction.",
+      "Slowly extend your arms back to the starting position with control."
+    ],
+    "formCues": [
+      "Maintain a rigid torso throughout the movement; avoid arching your lower back.",
+      "Focus on initiating the pull with your upper back muscles, not just your arms.",
+      "Adjust your body angle to modify difficulty: a more horizontal position is harder."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "mobility"
+    ],
+    "tags": [
+      "pull_day",
+      "calisthenics",
+      "shoulder_stability"
+    ],
+    "images": {
+      "start": "/images/exercises/trx-face-pull-start.webp",
+      "peak": "/images/exercises/trx-face-pull-peak.webp"
+    }
+  },
+  {
+    "id": "trx-y-fly",
+    "name": "TRX Y-Fly",
+    "bodyPart": "shoulders",
+    "target": "posterior deltoid",
+    "secondaryMuscles": [
+      "lateral deltoid",
+      "rhomboids"
+    ],
+    "equipment": "suspension trainer",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "This suspension trainer exercise targets the posterior deltoids and trapezius, improving shoulder health and posture by strengthening the upper back.",
+    "steps": [
+      "Stand facing the anchor point, holding the handles with an overhand grip, palms facing down.",
+      "Lean back, extending your arms straight in front of you, maintaining a plank position with your body.",
+      "Raise your arms up and out into a 'Y' overhead, pulling your shoulder blades together and down as your body rises toward the anchor.",
+      "Keep a slight, fixed bend in the elbows throughout and squeeze your shoulder blades at the top.",
+      "Slowly control the descent back to the starting position, resisting the pull of the straps."
+    ],
+    "formCues": [
+      "Adjust your body angle to modify difficulty: leaning further back increases the challenge.",
+      "Focus on retracting and depressing your shoulder blades throughout the movement.",
+      "Maintain a rigid core and straight body line to prevent sagging hips."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "mobility"
+    ],
+    "tags": [
+      "pull_day",
+      "calisthenics",
+      "shoulder_stability"
+    ],
+    "images": {
+      "start": "/images/exercises/trx-y-fly-start.webp",
+      "peak": "/images/exercises/trx-y-fly-peak.webp"
+    }
+  }
+]

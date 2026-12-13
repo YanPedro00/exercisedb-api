@@ -1,0 +1,49 @@
+{
+  "id": "side-lunge",
+  "name": "Side Lunge",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "hamstrings",
+    "hip flexors"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A lateral lunge stepping wide to one side, training the quads, glutes, and inner thighs through a side-to-side pattern.",
+  "steps": [
+    "Stand with feet hip-width apart and hands at your chest.",
+    "Step one leg wide to the side, keeping the other leg straight.",
+    "Bend the stepping knee and push your hips back into a lateral squat.",
+    "Keep your chest up and the working heel planted.",
+    "Drive through the bent leg to return to standing.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Push your hips back as you bend the stepping knee.",
+    "Keep your trailing leg straight and both heels planted.",
+    "Keep your chest up rather than rounding forward."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/side-lunge-start.webp",
+    "peak": "/images/exercises/side-lunge-peak.webp"
+  }
+}

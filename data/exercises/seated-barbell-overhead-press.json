@@ -1,0 +1,45 @@
+{
+  "id": "seated-barbell-overhead-press",
+  "name": "Seated Barbell Overhead Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "lateral deltoid",
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A strict seated overhead press with a barbell, removing hip drive and isolating the deltoids and triceps.",
+  "steps": [
+    "Set an upright bench inside a rack with the pins at about shoulder height when seated.",
+    "Sit with your back flat against the pad and unrack the barbell at the front of the shoulders.",
+    "Press the bar overhead until the arms are fully extended, tucking the head through at the top.",
+    "Lower the bar back to the collarbones under control.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "Keep the ribs down and glutes tight; do not lean back into a bench press.",
+    "Drive the bar straight up, not forward."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "hypertrophy"
+  ],
+  "tags": [
+    "push_day",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/seated-barbell-overhead-press-start.webp",
+    "peak": "/images/exercises/seated-barbell-overhead-press-peak.webp"
+  }
+}

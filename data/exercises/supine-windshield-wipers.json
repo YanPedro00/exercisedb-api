@@ -1,0 +1,45 @@
+{
+  "id": "supine-windshield-wipers",
+  "name": "Supine Windshield Wipers",
+  "bodyPart": "core",
+  "target": "obliques",
+  "secondaryMuscles": [
+    "hip flexors",
+    "transverse abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A lying rotation drill: with the knees bent or the legs raised, both legs swing from side to side like wipers while the shoulders stay pinned to the floor.",
+  "steps": [
+    "Lie on your back with the arms out to the sides and the knees bent over the hips.",
+    "Brace the trunk so the lower back does not lift off the floor.",
+    "Lower both legs together towards one side as far as the shoulders stay down.",
+    "Bring them back through the centre and lower to the other side.",
+    "Keep alternating for the desired number of repetitions."
+  ],
+  "formCues": [
+    "Both shoulders stay on the floor; the range is defined by them, not by the legs.",
+    "Keep the knees together so the pelvis moves as one unit.",
+    "Straighten the legs for a much harder version once the control is there."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/supine-windshield-wipers-start.webp",
+    "peak": "/images/exercises/supine-windshield-wipers-peak.webp"
+  }
+}

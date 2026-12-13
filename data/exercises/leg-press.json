@@ -1,0 +1,47 @@
+{
+  "id": "leg-press",
+  "name": "Leg Press",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "equipment": "leg press",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A machine-based compound movement for the quads and glutes.",
+  "steps": [
+    "Sit in the leg press machine with feet shoulder-width apart on the platform.",
+    "Release the safety catches and lower the platform by bending your knees.",
+    "Push the platform back up until legs are nearly straight.",
+    "Do not lock your knees at the top.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your lower back and hips pressed into the seat.",
+    "Lower only as far as you can without your hips tucking under.",
+    "Drive evenly through your whole foot, not just your toes."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/leg-press-start.webp",
+    "peak": "/images/exercises/leg-press-peak.webp"
+  }
+}

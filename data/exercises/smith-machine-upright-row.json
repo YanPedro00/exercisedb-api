@@ -1,0 +1,45 @@
+{
+  "id": "smith-machine-upright-row",
+  "name": "Smith Machine Upright Row",
+  "bodyPart": "shoulders",
+  "target": "lateral deltoid",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "biceps brachii"
+  ],
+  "equipment": "smith machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An upright row on the Smith machine, pulling the guided bar up the front of the torso with the elbows leading, to work the side deltoids and the upper traps.",
+  "steps": [
+    "Set the bar at hip height, take an overhand grip a little wider than shoulder-width and stand close to it with your arms straight.",
+    "Unrack the bar and stand tall with your shoulders back and your core braced.",
+    "Pull the bar straight up the front of your body, leading with your elbows and keeping the bar close.",
+    "Stop when the bar reaches your lower chest and your elbows are level with your shoulders, then pause briefly.",
+    "Lower the bar under control until your arms are straight again, and repeat for the desired reps."
+  ],
+  "formCues": [
+    "Stop at chest height. Pulling the bar to the collarbone rotates the shoulder into the position that causes the impingement this exercise is known for.",
+    "Lead with the elbows, not the hands. If the wrists come up first the biceps take over and the side deltoids barely work.",
+    "Widen the grip if the movement pinches. A narrow grip forces more internal rotation, and the fixed bar path gives you nowhere else to go."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/smith-machine-upright-row-start.webp",
+    "peak": "/images/exercises/smith-machine-upright-row-peak.webp"
+  }
+}

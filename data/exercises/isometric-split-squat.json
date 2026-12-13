@@ -1,0 +1,49 @@
+{
+  "id": "isometric-split-squat",
+  "name": "Isometric Split Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "adductors",
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 6,
+  "shortDescription": "A held version of the split squat: you stand in a long lunge stance and stay in the bottom position with your front thigh near parallel to the floor. The continuous tension builds strength and control in the quadriceps and glutes of the front leg.",
+  "steps": [
+    "Stand with one foot well forward and the other foot back, about a long stride apart, with your hands on your hips.",
+    "Keep your torso upright and lower straight down by bending both knees.",
+    "Lower until your front thigh is close to parallel with the floor and your back knee hovers just above the ground.",
+    "Keep your front heel flat and your front knee tracking over your toes.",
+    "Hold this position for the planned time, keeping your trunk tall and your weight spread through the front foot.",
+    "Press up to the top, then repeat on the other leg."
+  ],
+  "formCues": [
+    "Keep the back knee just off the floor so the front leg keeps working the whole time.",
+    "Do not let the front knee cave inward; push it gently over the middle toes.",
+    "Hold a lighter position higher up if the bottom is too intense; the quads should burn, not the knee joint."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [
+    "leg_day",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/isometric-split-squat-main.webp"
+  }
+}

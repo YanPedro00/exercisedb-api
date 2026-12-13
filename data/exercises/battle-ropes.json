@@ -1,0 +1,46 @@
+{
+  "id": "battle-ropes",
+  "name": "Battle Ropes",
+  "bodyPart": "full body",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "forearm flexors",
+    "quadriceps",
+    "rectus abdominis",
+    "trapezius"
+  ],
+  "equipment": "battle rope",
+  "difficulty": "intermediate",
+  "category": "cardio",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 10.3,
+  "shortDescription": "A high-intensity conditioning movement using thick ropes, training the upper back, shoulders, and grip.",
+  "steps": [
+    "Anchor the ropes to a fixed point and grab one end in each hand.",
+    "Step back so the ropes have moderate slack.",
+    "Drop into a quarter squat with feet shoulder-width.",
+    "Drive each arm up and down rapidly to send waves through the ropes.",
+    "Continue for the prescribed work interval."
+  ],
+  "formCues": [
+    "Stay in the quarter-squat the entire interval.",
+    "Drive force from the legs and hips, not just the arms.",
+    "Keep the waves consistent and tight."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "power"
+  ],
+  "tags": [
+    "full_body",
+    "conditioning"
+  ],
+  "images": {
+    "main": "/images/exercises/battle-ropes-main.webp"
+  }
+}

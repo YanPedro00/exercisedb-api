@@ -1,0 +1,45 @@
+{
+  "id": "burpees",
+  "name": "Burpees",
+  "bodyPart": "full body",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "rectus abdominis",
+    "triceps brachii"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "cardio",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 8,
+  "shortDescription": "A full-body conditioning movement combining a squat, plank, push-up, and jump.",
+  "steps": [
+    "Stand with feet shoulder-width apart.",
+    "Squat down and place the hands on the floor in front of you.",
+    "Jump or step the feet back into a plank, then perform a push-up.",
+    "Jump or step the feet forward to the hands.",
+    "Stand up and jump explosively, reaching the arms overhead."
+  ],
+  "formCues": [
+    "Keep the back flat in the plank — do not let the hips sag.",
+    "Land softly from the jump.",
+    "Scale by stepping the feet back instead of jumping."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "power"
+  ],
+  "tags": [
+    "full_body",
+    "conditioning"
+  ],
+  "images": {
+    "main": "/images/exercises/burpees-main.webp"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "single-arm-hammer-curl",
+  "name": "Single-Arm Hammer Curl",
+  "bodyPart": "upper arms",
+  "target": "brachialis",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "forearm flexors"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A unilateral dumbbell curl with a neutral grip that keeps the working elbow close to the torso while the brachialis and brachioradialis flex the elbow.",
+  "steps": [
+    "Stand with your feet about hip-width apart and hold one dumbbell at your side with the palm facing inward.",
+    "Brace your trunk and keep the working upper arm beside your ribs as the arm hangs straight.",
+    "Curl the dumbbell toward your shoulder without rotating the palm or swinging the torso.",
+    "Squeeze the elbow flexors at the top, then lower the dumbbell under control until the arm is straight.",
+    "Complete the repetitions on one side, then switch arms and repeat."
+  ],
+  "formCues": [
+    "Let the weaker arm set the repetitions and weight so both sides receive the same work.",
+    "Keep the wrist neutral and the shoulder quiet; the movement should come from bending the elbow.",
+    "Use a controlled lowering phase instead of dropping the dumbbell from the top."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/single-arm-hammer-curl-start.webp",
+    "peak": "/images/exercises/single-arm-hammer-curl-peak.webp"
+  }
+}

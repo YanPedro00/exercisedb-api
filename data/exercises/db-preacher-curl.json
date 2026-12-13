@@ -1,0 +1,48 @@
+{
+  "id": "db-preacher-curl",
+  "name": "Dumbbell Preacher Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis",
+    "brachioradialis"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A biceps isolation curl performed with a dumbbell in each hand and the upper arms supported on a preacher bench. The pad locks the elbows in place, so the biceps do the work with almost no swing.",
+  "steps": [
+    "Adjust the seat so the armpits rest against the top of the pad and the upper arms lie flat along it.",
+    "Hold a dumbbell in each hand with an underhand grip and let the arms hang down along the pad.",
+    "Curl both dumbbells up toward the shoulders without lifting the elbows off the pad.",
+    "Squeeze the biceps briefly at the top.",
+    "Lower the dumbbells slowly until the arms are almost fully extended, then repeat."
+  ],
+  "formCues": [
+    "Stop just short of full extension at the bottom to keep tension on the biceps and protect the elbows.",
+    "Keep the chest against the pad; leaning back lets the shoulders take over.",
+    "Lower the weights slowly; do not let them drop."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/db-preacher-curl-start.webp",
+    "peak": "/images/exercises/db-preacher-curl-peak.webp"
+  }
+}

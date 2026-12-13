@@ -1,0 +1,44 @@
+{
+  "id": "muscle-snatch",
+  "name": "Muscle Snatch",
+  "bodyPart": "full body",
+  "target": "lateral deltoid",
+  "secondaryMuscles": [
+    "erector spinae",
+    "gluteus maximus",
+    "hamstrings"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "olympic",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "A snatch variation pulling the barbell overhead without dropping under it, building pulling power and lockout strength.",
+  "steps": [
+    "Stand with feet hip-width apart and grip the bar wide with a hook grip.",
+    "Pull the bar explosively from the floor, keeping it close to your body.",
+    "Shrug hard and pull the bar overhead without dipping under.",
+    "Lock out the bar overhead with straight arms.",
+    "Lower the bar under control to the starting position.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Shrug hard and keep pulling the bar up high.",
+    "Stay tall; do not dip under the bar to catch it.",
+    "Keep the bar close to your body throughout the pull."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "strength"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/muscle-snatch-start.webp",
+    "peak": "/images/exercises/muscle-snatch-peak.webp"
+  }
+}

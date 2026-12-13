@@ -1,0 +1,48 @@
+{
+  "id": "handstand-push-ups",
+  "name": "Handstand Push Ups",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "lateral deltoid",
+    "rectus abdominis",
+    "trapezius"
+  ],
+  "equipment": "",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "An inverted press in a freestanding handstand on parallettes, lowering the head between the handles and pressing back up to straight arms.",
+  "steps": [
+    "Set two parallettes shoulder-width apart and kick up into a freestanding handstand on them.",
+    "Brace your core and keep your body straight, legs together.",
+    "Bend your elbows to lower your head between the handles.",
+    "Go down until your head is about level with the handles.",
+    "Press through the handles back to straight arms, keeping your balance.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Lower under control instead of dropping into the bottom position.",
+    "Keep the ribs down and the body stacked over the hands so the back does not arch.",
+    "Learn it against a wall and through pike push-ups before going freestanding."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/handstand-push-ups-start.webp",
+    "peak": "/images/exercises/handstand-push-ups-peak.webp"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "chin-ups",
+  "name": "Chin-Ups",
+  "bodyPart": "back",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "rhomboids"
+  ],
+  "equipment": "pull up bar",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A supinated-grip pull-up that strongly activates the biceps alongside the lats.",
+  "steps": [
+    "Hang from a bar with a shoulder-width underhand grip.",
+    "Pull yourself up until chin is above the bar.",
+    "Lower under control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep the core tight throughout.",
+    "Avoid excessive swinging."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "calisthenics",
+    "pull_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/chin-ups-start.webp",
+    "peak": "/images/exercises/chin-ups-peak.webp"
+  }
+}

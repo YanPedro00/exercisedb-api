@@ -1,0 +1,52 @@
+{
+  "id": "spiderman-push-up",
+  "name": "Spiderman Push-Up",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "hip flexors",
+    "obliques",
+    "rectus abdominis",
+    "serratus anterior"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A push-up in which one knee is drawn up toward the elbow on the same side as the body lowers, like a spider climbing a wall. It trains the chest, shoulders and triceps while the obliques and hip flexors hold the trunk steady.",
+  "steps": [
+    "Start in a high plank with the hands slightly wider than the shoulders and the body in a straight line.",
+    "Begin to lower the chest toward the floor and at the same time lift one foot off the floor.",
+    "Draw that knee out and up toward the elbow on the same side, keeping the hips low.",
+    "Press back up to the plank while returning the leg to the starting position.",
+    "Repeat on the other side and keep alternating."
+  ],
+  "formCues": [
+    "Keep the hips level; letting them pike or sag takes the work off the trunk.",
+    "Bring the knee toward the elbow without letting the foot touch the floor.",
+    "Lower with control and keep the elbows at about 45 degrees to the body."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "endurance"
+  ],
+  "tags": [
+    "push_day",
+    "calisthenics",
+    "core",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/spiderman-push-up-start.webp",
+    "peak": "/images/exercises/spiderman-push-up-peak.webp"
+  }
+}

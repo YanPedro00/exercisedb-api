@@ -1,0 +1,45 @@
+{
+  "id": "barbell-pullover",
+  "name": "Barbell Pullover",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "triceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A compound movement stretching and loading the lats and chest through a wide arc.",
+  "steps": [
+    "Lie across a bench with a barbell held over your chest.",
+    "Lower the bar back over your head in an arc.",
+    "Pull it back to the start over your chest.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep a slight bend in the elbows.",
+    "Engage the lats to drive the bar back."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "pull_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/barbell-pullover-start.webp",
+    "peak": "/images/exercises/barbell-pullover-peak.webp"
+  }
+}

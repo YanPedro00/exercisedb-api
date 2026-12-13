@@ -1,0 +1,46 @@
+{
+  "id": "db-lunge",
+  "name": "Dumbbell Lunge",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A unilateral lower-body exercise with dumbbells targeting quads and glutes through a stepping motion.",
+  "steps": [
+    "Stand holding dumbbells at your sides.",
+    "Step forward with one foot and lower your back knee toward the floor.",
+    "Push off the front foot to return.",
+    "Alternate legs.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your torso upright.",
+    "Front knee should track over your toes."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "endurance"
+  ],
+  "tags": [
+    "leg_day",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/db-lunge-start.webp",
+    "peak": "/images/exercises/db-lunge-peak.webp"
+  }
+}

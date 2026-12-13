@@ -1,0 +1,45 @@
+{
+  "id": "ring-face-pull",
+  "name": "Ring Face Pull",
+  "bodyPart": "back",
+  "target": "posterior deltoid",
+  "secondaryMuscles": [
+    "trapezius"
+  ],
+  "equipment": "rings",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A face pull using gymnastic rings for adjustable resistance and improved shoulder health.",
+  "steps": [
+    "Grip the rings and lean back so your body is at an angle.",
+    "Pull the rings toward your face, flaring elbows to the sides.",
+    "Hold briefly, then return.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Adjust your body angle to control difficulty.",
+    "Externally rotate your arms at the top."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "rehabilitation"
+  ],
+  "tags": [
+    "pull_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/ring-face-pull-start.webp",
+    "peak": "/images/exercises/ring-face-pull-peak.webp"
+  }
+}

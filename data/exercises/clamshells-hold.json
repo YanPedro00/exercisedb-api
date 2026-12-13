@@ -1,0 +1,45 @@
+{
+  "id": "clamshells-hold",
+  "name": "Clamshell Hold",
+  "bodyPart": "upper legs",
+  "target": "abductors",
+  "secondaryMuscles": [
+    "gluteus maximus"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "The top position of the clamshell held for time: lying on one side with the knees bent and stacked, the upper knee lifted and the pelvis square, so the glute medius works isometrically instead of through repetitions.",
+  "steps": [
+    "Lie on one side with the hips and knees bent about 45 and 90 degrees, heels together and knees stacked.",
+    "Stack the shoulders and hips vertically and brace the trunk so the pelvis cannot roll backwards.",
+    "Open the upper knee as far as it goes without the pelvis rotating, keeping the heels touching.",
+    "Hold that open position for the prescribed time, breathing normally.",
+    "Lower the knee under control and repeat on the other side."
+  ],
+  "formCues": [
+    "Stop the lift where the pelvis starts to roll back; the range is smaller than most people expect.",
+    "Keep the heels pressed together so the movement stays in the hip rather than the ankle.",
+    "Add a loop band above the knees only once the pelvis stays perfectly still."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/clamshells-hold-main.webp"
+  }
+}

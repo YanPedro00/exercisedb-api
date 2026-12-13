@@ -1,0 +1,48 @@
+{
+  "id": "one-arm-kettlebell-push-press",
+  "name": "One Arm Kettlebell Push Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "quadriceps",
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An explosive single-arm overhead press using leg drive to launch the kettlebell, allowing heavier loads than a strict press.",
+  "steps": [
+    "Hold a kettlebell in the racked position at one shoulder.",
+    "Stand with feet shoulder-width apart.",
+    "Dip by bending your knees slightly.",
+    "Drive explosively through your legs and press the kettlebell overhead.",
+    "Lock out your arm at the top.",
+    "Lower the kettlebell to your shoulder with control.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Keep your torso upright during the dip, not tipping forward.",
+    "Time the press so your arm extends as your legs finish driving.",
+    "Keep the dip shallow and quick rather than a half squat."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/one-arm-kettlebell-push-press-start.webp",
+    "peak": "/images/exercises/one-arm-kettlebell-push-press-peak.webp"
+  }
+}

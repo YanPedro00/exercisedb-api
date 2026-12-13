@@ -1,0 +1,44 @@
+{
+  "id": "single-db-svend-press",
+  "name": "Single Dumbbell Svend Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing chest press holding one dumbbell upright between the palms, where the inward squeeze rather than the load is what works the pecs.",
+  "steps": [
+    "Stand tall and hold a single dumbbell upright in front of your sternum, the handle running vertically between your flat palms.",
+    "Squeeze your palms hard into the dumbbell so the chest takes the tension and the weight cannot slip.",
+    "Press the dumbbell straight forward until your arms are almost straight, keeping it at chest height the whole way out.",
+    "Pause briefly without letting the squeeze go, then draw the dumbbell back to your chest under control.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "The squeeze on the dumbbell is what makes the exercise. If you are gripping the handle instead of crushing the weight between flat palms, the chest is not working.",
+    "Use a light dumbbell. Your palms hold it up on friction alone, so the grip sets the ceiling long before the chest does.",
+    "Keep the elbows slightly bent at the lockout and the dumbbell at sternum height throughout; letting it sag toward the hips takes the pecs out of it."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "push_day",
+    "chest_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/single-db-svend-press-start.webp",
+    "peak": "/images/exercises/single-db-svend-press-peak.webp"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "ball-pike",
+  "name": "Ball Pike",
+  "bodyPart": "core",
+  "target": "obliques",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "hip flexors",
+    "serratus anterior"
+  ],
+  "equipment": "stability ball",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An advanced core exercise where the hips pike up while the feet roll a stability ball toward the chest.",
+  "steps": [
+    "Place the shins on a stability ball and hands on the floor in a high plank.",
+    "Brace the core and keep the legs straight.",
+    "Pike the hips up, rolling the ball toward the chest as the body forms an inverted V.",
+    "Pause briefly at the top.",
+    "Roll the ball back out to the starting plank."
+  ],
+  "formCues": [
+    "Keep the legs straight throughout — no knee bend.",
+    "Move at the hips, not the lower back.",
+    "Build up with knee tucks first if the pike is too hard."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "core_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/ball-pike-start.webp",
+    "peak": "/images/exercises/ball-pike-peak.webp"
+  }
+}

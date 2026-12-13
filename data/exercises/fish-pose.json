@@ -1,0 +1,43 @@
+{
+  "id": "fish-pose",
+  "name": "Fish Pose",
+  "bodyPart": "chest",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "hip flexors"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A supine backbend supported on the forearms with the chest lifted and the head tilted back, opening the front of the chest and the throat.",
+  "steps": [
+    "Lie on your back with the legs straight and the arms alongside the body, palms down under the hips.",
+    "Press the forearms into the floor and lift the chest towards the ceiling.",
+    "Let the crown of the head rest lightly on the floor without putting weight through the neck.",
+    "Hold the position for the prescribed time, breathing into the upper chest.",
+    "Lift the head, then lower the back down."
+  ],
+  "formCues": [
+    "Carry the weight in the forearms, not the head; the neck only guides the position.",
+    "Place a block lengthwise under the upper back if the floor version pinches.",
+    "Keep the legs active and the thighs rolling slightly inwards."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/fish-pose-main.webp"
+  }
+}

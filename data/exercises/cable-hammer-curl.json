@@ -1,0 +1,43 @@
+{
+  "id": "cable-hammer-curl",
+  "name": "Cable Hammer Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "forearm flexors"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A cable curl using a rope attachment with a neutral grip to target the brachialis and brachioradialis with constant tension.",
+  "steps": [
+    "Attach a rope to a low cable pulley and stand facing the machine.",
+    "Grip the rope with a neutral (hammer) grip, palms facing each other.",
+    "Curl the rope upward toward your shoulders, keeping elbows pinned at your sides.",
+    "Squeeze at the top, then lower slowly to full extension.",
+    "Repeat for the desired reps."
+  ],
+  "formCues": [
+    "Keep your elbows stationary throughout the movement.",
+    "Pull the rope ends apart slightly at the top to increase contraction.",
+    "Avoid swinging the torso."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "pull_day"
+  ],
+  "images": {
+    "start": "/images/exercises/cable-hammer-curl-start.webp",
+    "peak": "/images/exercises/cable-hammer-curl-peak.webp"
+  }
+}

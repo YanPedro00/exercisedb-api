@@ -1,0 +1,49 @@
+{
+  "id": "balance-dome-squat-hold",
+  "name": "Balance Dome Squat Hold",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gastrocnemius",
+    "hamstrings",
+    "soleus"
+  ],
+  "equipment": "bosu ball",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A static squat held on a balance dome: you stand on the domed top and lower into a partial squat with your arms reaching forward, then stay there while the unstable surface keeps shifting. The quadriceps and glutes hold the position and the ankles and trunk work to keep you balanced.",
+  "steps": [
+    "Place the balance dome on a flat floor with the domed side up and step onto the middle of it with both feet, about hip-width apart.",
+    "Stand tall and find your balance before you start to squat.",
+    "Push your hips back and bend your knees until your thighs are close to parallel with the floor.",
+    "Reach your arms straight out in front of you to counterbalance and keep your chest up.",
+    "Hold the position for the planned time, keeping your knees in line with your toes.",
+    "Stand up slowly and step off one foot at a time."
+  ],
+  "formCues": [
+    "Master the plain balance dome stand first; the squat adds load to an unstable surface.",
+    "Spread your weight across the whole foot and do not let your heels lift or your knees cave inward.",
+    "Hold a wall or a rack with one hand while you learn the position."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [
+    "leg_day",
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "main": "/images/exercises/balance-dome-squat-hold-main.webp"
+  }
+}

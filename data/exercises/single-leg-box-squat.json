@@ -1,0 +1,50 @@
+{
+  "id": "single-leg-box-squat",
+  "name": "Single-Leg Box Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "adductors",
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "plyo box",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A single-leg squat in which you sit back onto a box and stand up again on the same leg, with the other leg held out in front of you. The box limits the depth and gives you a target to reach, so it is a controlled way to build toward the pistol squat.",
+  "steps": [
+    "Stand in front of a sturdy box or bench that is about knee height, with your back to it.",
+    "Shift your weight onto one leg and lift the other leg out in front of you, with your arms stretched forward for balance.",
+    "Push your hips back and bend the standing knee, lowering yourself under control toward the box.",
+    "Sit lightly on the box without dropping onto it, keeping your chest up and the free leg off the floor.",
+    "Press through the whole standing foot and straighten that leg to stand up again.",
+    "Complete the planned repetitions, then repeat on the other leg."
+  ],
+  "formCues": [
+    "Choose a higher box to start; lower it as your strength and control improve.",
+    "Keep the knee of the standing leg tracking over your toes and your heel on the floor.",
+    "Touch the box with your hips rather than relaxing onto it, and use the arms as a counterweight."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "calisthenics",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/single-leg-box-squat-start.webp",
+    "peak": "/images/exercises/single-leg-box-squat-peak.webp"
+  }
+}

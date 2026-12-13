@@ -1,0 +1,46 @@
+{
+  "id": "db-pullover",
+  "name": "Dumbbell Pullover",
+  "bodyPart": "chest",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "triceps brachii"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A compound movement targeting the lats and chest with a stretching motion.",
+  "steps": [
+    "Lie on a flat bench with a dumbbell held above your chest, arms extended.",
+    "Lower the dumbbell behind your head in an arc, keeping slight bend in elbows.",
+    "Stretch until you feel tension in your lats and chest.",
+    "Pull the dumbbell back to the starting position.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Cup one end of the dumbbell with both hands for a secure grip.",
+    "Avoid excessive arching in your lower back during the stretch.",
+    "Lower only as far as your shoulder mobility comfortably allows."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/db-pullover-start.webp",
+    "peak": "/images/exercises/db-pullover-peak.webp"
+  }
+}

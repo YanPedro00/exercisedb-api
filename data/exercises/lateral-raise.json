@@ -1,0 +1,44 @@
+{
+  "id": "lateral-raise",
+  "name": "Dumbbell Lateral Raise",
+  "bodyPart": "shoulders",
+  "target": "lateral deltoid",
+  "secondaryMuscles": [
+    "anterior deltoid"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An isolation movement targeting the lateral deltoid for shoulder width.",
+  "steps": [
+    "Stand holding dumbbells at your sides.",
+    "Raise the dumbbells out to the sides until arms are parallel to the floor.",
+    "Lower under control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Slight bend in the elbows.",
+    "Lead with your elbows, not your hands."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/lateral-raise-start.webp",
+    "peak": "/images/exercises/lateral-raise-peak.webp"
+  }
+}

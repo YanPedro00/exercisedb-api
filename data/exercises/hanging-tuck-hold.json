@@ -1,0 +1,49 @@
+{
+  "id": "hanging-tuck-hold",
+  "name": "Hanging Tuck Hold",
+  "bodyPart": "core",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "forearm flexors",
+    "latissimus dorsi",
+    "obliques",
+    "transverse abdominis"
+  ],
+  "equipment": "pull up bar",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A static core hold hanging from a bar with the knees pulled up toward the chest. It trains the abdominals and hip flexors and is a step toward the hanging L-sit.",
+  "steps": [
+    "Hang from a pull-up bar with an overhand grip and the arms straight.",
+    "Brace the abdominals and pull the knees up toward the chest, rounding the lower back slightly.",
+    "Keep the knees together and the thighs at or above hip height.",
+    "Hold the tucked position without swinging and breathe steadily.",
+    "Lower the legs under control to a full hang."
+  ],
+  "formCues": [
+    "Curl the pelvis up rather than just lifting the knees; the abdominals should do the work.",
+    "Keep the shoulders pulled away from the ears.",
+    "End the set when the knees start to drop or the body starts to swing."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [
+    "core_focus",
+    "calisthenics",
+    "grip_focus",
+    "knee_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "main": "/images/exercises/hanging-tuck-hold-main.webp"
+  }
+}

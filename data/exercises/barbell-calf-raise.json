@@ -1,0 +1,45 @@
+{
+  "id": "barbell-calf-raise",
+  "name": "Barbell Calf Raise",
+  "bodyPart": "lower legs",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "soleus"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing calf raise loaded with a barbell across the upper back, using a raised platform for a deeper heel stretch.",
+  "steps": [
+    "Place a barbell across your upper back as in a squat.",
+    "Stand with the balls of your feet on a raised platform.",
+    "Push up onto your toes as high as possible.",
+    "Pause and squeeze your calves at the top.",
+    "Lower your heels below the platform and repeat."
+  ],
+  "formCues": [
+    "Avoid bouncing out of the bottom stretch position.",
+    "Keep your knees straight but not locked throughout the set.",
+    "Move slowly to stay balanced under the bar."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/barbell-calf-raise-start.webp",
+    "peak": "/images/exercises/barbell-calf-raise-peak.webp"
+  }
+}

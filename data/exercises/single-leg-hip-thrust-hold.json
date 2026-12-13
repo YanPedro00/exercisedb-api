@@ -1,0 +1,51 @@
+{
+  "id": "single-leg-hip-thrust-hold",
+  "name": "Single-Leg Hip Thrust Hold",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "hamstrings",
+    "quadriceps"
+  ],
+  "equipment": "flat bench",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A held top position of the hip thrust on one leg: with your upper back on a bench and one foot on the floor, you lift your hips until your body is flat and keep the other knee raised. Holding it loads the glute of the working leg through the full contraction.",
+  "steps": [
+    "Sit on the floor with your back to a flat bench and rest your upper back against its edge, just below your shoulder blades.",
+    "Plant both feet flat on the floor with your knees bent, then lift one knee toward your chest.",
+    "Keep the other foot planted under that knee and your chin tucked toward your chest.",
+    "Drive through the planted heel and push your hips up until your body is flat from shoulders to knee.",
+    "Keep your ribs down and hold the top position for the planned time.",
+    "Lower your hips under control and repeat on the other leg."
+  ],
+  "formCues": [
+    "Do not arch the lower back at the top; finish the lift by squeezing the glute rather than thrusting the ribs up.",
+    "Keep the working shin close to vertical so the glute, not the hamstring, does most of the effort.",
+    "Anchor the bench against a wall so it cannot slide as you push."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [
+    "glute_focus",
+    "leg_day",
+    "lower_back_safe",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "requires_bench"
+  ],
+  "images": {
+    "main": "/images/exercises/single-leg-hip-thrust-hold-main.webp"
+  }
+}

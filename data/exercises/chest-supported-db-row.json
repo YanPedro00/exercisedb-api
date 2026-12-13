@@ -1,0 +1,46 @@
+{
+  "id": "chest-supported-db-row",
+  "name": "Chest-Supported Dumbbell Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "posterior deltoid"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A dumbbell row with chest support to eliminate lower back strain and isolate the back muscles.",
+  "steps": [
+    "Lie face-down on an incline bench with dumbbells hanging beneath.",
+    "Row the dumbbells up to your sides.",
+    "Squeeze at the top, then lower.",
+    "Repeat."
+  ],
+  "formCues": [
+    "The chest support eliminates back fatigue.",
+    "Focus on squeezing the shoulder blades together."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "pull_day",
+    "lower_back_safe",
+    "knee_safe",
+    "no_axial_load",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/chest-supported-db-row-start.webp",
+    "peak": "/images/exercises/chest-supported-db-row-peak.webp"
+  }
+}

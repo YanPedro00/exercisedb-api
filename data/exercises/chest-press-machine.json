@@ -1,0 +1,47 @@
+{
+  "id": "chest-press-machine",
+  "name": "Machine Chest Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "chest press machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A machine-based pressing movement for the chest, ideal for beginners.",
+  "steps": [
+    "Sit in the machine with your back flat against the pad.",
+    "Grip the handles at chest level.",
+    "Push the handles forward until your arms are fully extended.",
+    "Slowly return to the starting position.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Adjust the seat so the handles line up with mid-chest.",
+    "Keep your shoulder blades pulled back against the pad as you press.",
+    "Press to full extension without forcefully locking your elbows."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/chest-press-machine-start.webp",
+    "peak": "/images/exercises/chest-press-machine-peak.webp"
+  }
+}

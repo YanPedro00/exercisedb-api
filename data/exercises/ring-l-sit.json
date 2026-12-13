@@ -1,0 +1,47 @@
+{
+  "id": "ring-l-sit",
+  "name": "Ring L-Sit",
+  "bodyPart": "core",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "latissimus dorsi",
+    "quadriceps",
+    "triceps brachii"
+  ],
+  "equipment": "rings",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A static L-sit performed in the support position on gymnastic rings: the arms are locked, the body is held off the floor and the legs reach straight forward. The unstable rings make it a demanding test of core, shoulder and arm strength.",
+  "steps": [
+    "Set the rings at about hip height and grip them with the arms straight beside the body.",
+    "Press down on the rings and lift the body into the support position, with the shoulders pushed down and away from the ears.",
+    "Turn the rings out slightly, brace the abdominals and raise the straight legs until they are parallel to the floor.",
+    "Hold the position, keeping the rings steady and the knees locked.",
+    "Lower the legs, then the body, under control."
+  ],
+  "formCues": [
+    "Keep the arms locked and the shoulders pushed down; do not sag between the rings.",
+    "Build up from tucked holds, and from parallettes or a dip station, before moving to rings.",
+    "Point the toes and squeeze the legs together."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength"
+  ],
+  "tags": [
+    "core_focus",
+    "calisthenics",
+    "knee_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "main": "/images/exercises/ring-l-sit-main.webp"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "trx-side-plank",
+  "name": "TRX Side Plank",
+  "bodyPart": "core",
+  "target": "obliques",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "lateral deltoid"
+  ],
+  "equipment": "suspension trainer",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A side plank with both feet suspended in TRX cradles, intensifying the demand on the obliques.",
+  "steps": [
+    "Place both feet in the TRX foot cradles and lie on your side.",
+    "Prop up on your bottom forearm with your elbow under your shoulder.",
+    "Lift your hips so your body forms a straight line.",
+    "Stack your top foot over the bottom foot.",
+    "Hold the position while breathing steadily.",
+    "Lower and switch sides after the set."
+  ],
+  "formCues": [
+    "Brace your obliques before lifting your hips off the floor.",
+    "Do not let your hips drop toward the floor.",
+    "Press the forearm into the floor to keep the shoulder active."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "knee_safe",
+    "no_axial_load",
+    "shoulder_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/trx-side-plank-main.webp"
+  }
+}

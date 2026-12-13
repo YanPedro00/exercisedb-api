@@ -1,0 +1,49 @@
+{
+  "id": "wide-stance-leg-press",
+  "name": "Wide-Stance Leg Press",
+  "bodyPart": "upper legs",
+  "target": "adductors",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "hamstrings",
+    "quadriceps"
+  ],
+  "equipment": "leg press",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A leg press with a wide, slightly turned-out stance that increases the contribution of the adductors alongside hip and knee extension while the back stays supported.",
+  "steps": [
+    "Set the back pad and seat so your lower back remains supported at the bottom of the repetition.",
+    "Place your feet wide on the platform with the toes turned out only as far as the knees can follow comfortably.",
+    "Lower the sled by bending the hips and knees while keeping the knees aligned with the toes and the feet flat.",
+    "Press through the whole foot and extend the hips and knees without forcing the knees into lockout.",
+    "Lower the sled under control and repeat for the desired number of repetitions."
+  ],
+  "formCues": [
+    "Use a width and toe angle that your hips can control; wider is not automatically better.",
+    "Keep the knees moving in the same direction as the toes rather than letting them collapse inward.",
+    "Stop the descent before the pelvis rolls under and the lower back loses contact with the pad."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/wide-stance-leg-press-start.webp",
+    "peak": "/images/exercises/wide-stance-leg-press-peak.webp"
+  }
+}

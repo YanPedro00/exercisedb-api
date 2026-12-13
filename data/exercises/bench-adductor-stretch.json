@@ -1,0 +1,41 @@
+{
+  "id": "bench-adductor-stretch",
+  "name": "Bench Adductor Stretch",
+  "bodyPart": "upper legs",
+  "target": "adductors",
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "equipment": "flat bench",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing stretch with one straight leg resting on a bench out to the side to lengthen the inner thigh.",
+  "steps": [
+    "Stand side-on to a bench.",
+    "Rest one straight leg up on the bench out to the side.",
+    "Keep your torso upright and shift gently toward the bench.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Keep both legs straight.",
+    "Keep the standing foot pointing forward."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/bench-adductor-stretch-main.webp"
+  }
+}

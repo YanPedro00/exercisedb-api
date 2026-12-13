@@ -1,0 +1,49 @@
+{
+  "id": "wide-grip-pull-ups",
+  "name": "Wide Grip Pull Ups",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "posterior deltoid",
+    "rhomboids",
+    "trapezius"
+  ],
+  "equipment": "pull up bar",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A pull-up performed with a wide overhand grip, emphasizing the lats and upper-back width.",
+  "steps": [
+    "Grip the pull-up bar with an overhand grip wider than shoulder-width.",
+    "Hang with arms fully extended and core braced.",
+    "Pull your chest toward the bar by driving your elbows down.",
+    "Keep your shoulders pulled back as you rise.",
+    "Lower yourself under control to full extension.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Initiate each rep by depressing your shoulder blades before bending the arms.",
+    "Avoid kipping or swinging your legs for momentum.",
+    "Squeeze the bar firmly and keep your wrists straight."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/wide-grip-pull-ups-start.webp",
+    "peak": "/images/exercises/wide-grip-pull-ups-peak.webp"
+  }
+}

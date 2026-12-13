@@ -1,0 +1,45 @@
+{
+  "id": "plyo-lunge",
+  "name": "Plyo Lunge",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "plyometrics",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 7,
+  "shortDescription": "An explosive split-stance jump that switches the legs in mid-air, alternating each rep.",
+  "steps": [
+    "Start in a forward lunge with one foot ahead of the other.",
+    "Drop into a deep lunge with the back knee almost touching the floor.",
+    "Drive both feet off the floor, switching legs in mid-air.",
+    "Land softly in a lunge with the opposite leg forward.",
+    "Continue alternating without pausing."
+  ],
+  "formCues": [
+    "Land softly with bent knees to absorb impact.",
+    "Switch the leg position fully — do not just hop in place.",
+    "Keep the torso upright — do not pitch forward."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "endurance"
+  ],
+  "tags": [
+    "leg_day",
+    "conditioning"
+  ],
+  "images": {
+    "start": "/images/exercises/plyo-lunge-start.webp",
+    "peak": "/images/exercises/plyo-lunge-peak.webp"
+  }
+}

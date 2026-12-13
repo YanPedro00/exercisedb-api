@@ -1,0 +1,44 @@
+{
+  "id": "standing-side-bend-flow",
+  "name": "Standing Side Bend Flow",
+  "bodyPart": "core",
+  "target": "obliques",
+  "secondaryMuscles": [
+    "latissimus dorsi",
+    "quadratus lumborum"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A standing lateral flow: the arms reach overhead and the trunk bends from side to side in a controlled rhythm, lengthening the side body without holding either end position.",
+  "steps": [
+    "Stand with the feet hip-width apart and reach both arms overhead.",
+    "Bend the trunk to one side, keeping both feet planted and the hips level.",
+    "Return through the centre with the ribs stacked over the pelvis.",
+    "Bend to the other side in the same way.",
+    "Keep alternating for the desired number of repetitions."
+  ],
+  "formCues": [
+    "Bend sideways only: letting the chest rotate turns it into a twist.",
+    "Keep both heels down so the movement stays in the trunk.",
+    "Move with the breath rather than bouncing at the end of the range."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "start": "/images/exercises/standing-side-bend-flow-start.webp",
+    "peak": "/images/exercises/standing-side-bend-flow-peak.webp"
+  }
+}

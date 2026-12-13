@@ -1,0 +1,46 @@
+{
+  "id": "ring-row",
+  "name": "Ring Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "posterior deltoid",
+    "trapezius"
+  ],
+  "equipment": "rings",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A bodyweight row on gymnastic rings, performed at an angle for back and biceps work.",
+  "steps": [
+    "Set the rings at hip to chest height.",
+    "Grip the rings with palms facing each other, lean back at an angle with arms straight.",
+    "Brace the core and pull the chest toward the rings.",
+    "Squeeze the shoulder blades together at the top.",
+    "Lower under control to a full-arm extension."
+  ],
+  "formCues": [
+    "The lower the body angle, the harder the row.",
+    "Keep the body in a straight line — do not let the hips sag.",
+    "Pull the elbows back, not flared out, for more lat involvement."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "pull_day",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/ring-row-start.webp",
+    "peak": "/images/exercises/ring-row-peak.webp"
+  }
+}

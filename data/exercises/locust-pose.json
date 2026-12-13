@@ -1,0 +1,43 @@
+{
+  "id": "locust-pose",
+  "name": "Locust Pose",
+  "bodyPart": "back",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "hamstrings",
+    "posterior deltoid"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A prone hold in which the chest, arms and legs lift away from the floor, so the whole back line works isometrically without any load.",
+  "steps": [
+    "Lie face down with the arms alongside the body and the forehead on the mat.",
+    "Lengthen the back of the neck and reach the fingertips towards the feet.",
+    "Lift the chest, arms and both legs off the floor at the same time.",
+    "Hold the lifted position for the prescribed time, keeping the gaze down.",
+    "Lower everything down together and rest."
+  ],
+  "formCues": [
+    "Lift with the length of the spine rather than cranking the head up.",
+    "Keep the legs about hip-width apart and the knees straight.",
+    "Start with the legs only, then add the chest, if the full lift is too much."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "calisthenics"
+  ],
+  "images": {
+    "main": "/images/exercises/locust-pose-main.webp"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "air-bike",
+  "name": "Air Bike",
+  "bodyPart": "full body",
+  "target": "hamstrings",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "latissimus dorsi",
+    "pectoralis major",
+    "rectus abdominis"
+  ],
+  "equipment": "air bike",
+  "difficulty": "intermediate",
+  "category": "cardio",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "A full-body conditioning exercise on the air bike, combining pedaling with an arm push-pull for sustained power output.",
+  "steps": [
+    "Sit on the air bike and grip the moving handles.",
+    "Place your feet on the pedals and brace your core.",
+    "Push and pull the handles while pedaling at a steady pace.",
+    "Drive with both arms and legs to maintain power output.",
+    "Continue for the desired duration or distance."
+  ],
+  "formCues": [
+    "Keep your torso upright and avoid slumping over the handles.",
+    "Breathe rhythmically to sustain effort over longer intervals.",
+    "Pull the handles with your back, not just your arms."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/air-bike-main.webp"
+  }
+}

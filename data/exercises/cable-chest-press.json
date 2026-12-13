@@ -1,0 +1,48 @@
+{
+  "id": "cable-chest-press",
+  "name": "Cable Chest Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "serratus anterior",
+    "triceps brachii"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A standing chest press on the cable machine, providing constant tension while the staggered stance demands core stability.",
+  "steps": [
+    "Set the cables to chest height and face away from the machine.",
+    "Grip a handle in each hand and step forward into a staggered stance.",
+    "Press the handles forward until your arms are extended.",
+    "Squeeze your chest at the top.",
+    "Return under control and repeat."
+  ],
+  "formCues": [
+    "Press both handles evenly to avoid twisting your torso.",
+    "Brace your core against the backward pull of the stack.",
+    "Step forward enough that the cables stay taut throughout each rep."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/cable-chest-press-start.webp",
+    "peak": "/images/exercises/cable-chest-press-peak.webp"
+  }
+}

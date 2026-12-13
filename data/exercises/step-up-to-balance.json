@@ -1,0 +1,51 @@
+{
+  "id": "step-up-to-balance",
+  "name": "Step-Up to Balance",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gastrocnemius",
+    "gluteus medius",
+    "hip flexors"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A single-leg step-up that finishes with a balance hold: you step onto a low platform, drive the free knee up in front of you and stand tall on the working leg before stepping back down. The quadriceps and glutes lift the body while the hips and ankle work to keep you steady.",
+  "steps": [
+    "Stand facing a low, stable step or bench and place one foot flat on top of it.",
+    "Press through the whole of the front foot and straighten that leg to lift your body onto the step.",
+    "As you rise, drive the other knee up in front of you until the thigh is about hip height.",
+    "Stand tall on the working leg and hold the knee-up position for a moment without leaning back.",
+    "Lower the free foot back to the floor under control, then step the working leg down as well.",
+    "Complete the planned repetitions on one leg, then switch to the other."
+  ],
+  "formCues": [
+    "Keep the whole foot on the step and push through it; pushing off the floor leg takes the work away from the front leg.",
+    "Keep the trunk upright and your hips level during the balance hold rather than tilting toward the lifted knee.",
+    "Choose a step low enough to stand up on without hopping; use a hand on a wall to start if balance is a limit."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "hypertrophy"
+  ],
+  "tags": [
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load",
+    "knee_safe",
+    "requires_bench",
+    "core"
+  ],
+  "images": {
+    "start": "/images/exercises/step-up-to-balance-start.webp",
+    "peak": "/images/exercises/step-up-to-balance-peak.webp"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "overhead-tricep-extension",
+  "name": "Overhead Tricep Extension",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An isolation exercise for the triceps emphasizing the long head.",
+  "steps": [
+    "Stand or sit holding a dumbbell overhead with both hands.",
+    "Lower the dumbbell behind your head by bending your elbows.",
+    "Extend your arms back to the starting position.",
+    "Keep your elbows close to your head throughout.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your ribs down and avoid arching your lower back.",
+    "Lower until you feel a deep stretch in your triceps.",
+    "Check your grip is secure before lowering the dumbbell behind your head."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/overhead-tricep-extension-start.webp",
+    "peak": "/images/exercises/overhead-tricep-extension-peak.webp"
+  }
+}

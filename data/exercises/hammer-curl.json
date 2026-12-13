@@ -1,0 +1,45 @@
+{
+  "id": "hammer-curl",
+  "name": "Dumbbell Hammer Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "forearm flexors"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A bicep curl variation with a neutral grip targeting the brachioradialis.",
+  "steps": [
+    "Stand holding dumbbells at your sides with palms facing each other.",
+    "Curl the weights up while keeping your palms facing inward.",
+    "Squeeze at the top, then lower under control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your elbows pinned to your sides throughout.",
+    "Keep your wrists straight and rigid throughout the curl.",
+    "Avoid leaning back or swinging the weights up."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/hammer-curl-start.webp",
+    "peak": "/images/exercises/hammer-curl-peak.webp"
+  }
+}

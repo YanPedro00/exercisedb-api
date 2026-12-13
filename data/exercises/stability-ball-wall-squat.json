@@ -1,0 +1,42 @@
+{
+  "id": "stability-ball-wall-squat",
+  "name": "Stability Ball Wall Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "equipment": "stability ball",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A bodyweight squat with a stability ball pinned between the lower back and a wall, keeping the spine guided.",
+  "steps": [
+    "Place a stability ball between your lower back and a wall.",
+    "Step the feet forward about a foot, slightly wider than shoulder-width.",
+    "Squat down, letting the ball roll up the back as you descend.",
+    "Stop when thighs are parallel to the floor.",
+    "Drive through the heels to stand back up."
+  ],
+  "formCues": [
+    "Keep the weight in the heels and mid-foot.",
+    "Do not let the knees travel past the toes.",
+    "The ball should roll smoothly — do not lean off it."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day"
+  ],
+  "images": {
+    "start": "/images/exercises/stability-ball-wall-squat-start.webp",
+    "peak": "/images/exercises/stability-ball-wall-squat-peak.webp"
+  }
+}

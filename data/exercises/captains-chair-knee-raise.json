@@ -1,0 +1,44 @@
+{
+  "id": "captains-chair-knee-raise",
+  "name": "Captain's Chair Knee Raise",
+  "bodyPart": "core",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "obliques",
+    "transverse abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A bodyweight core exercise performed on a captain's chair that targets the lower abs and hip flexors.",
+  "steps": [
+    "Position yourself in the captain's chair with your back flat against the pad and forearms on the armrests.",
+    "Let your legs hang straight down.",
+    "Engage your core and raise your knees toward your chest.",
+    "Hold briefly at the top, then lower slowly to the starting position.",
+    "Repeat for the desired reps."
+  ],
+  "formCues": [
+    "Avoid swinging the legs for momentum.",
+    "Exhale as you raise your knees.",
+    "Keep your back pressed against the pad throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "core_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/captains-chair-knee-raise-start.webp",
+    "peak": "/images/exercises/captains-chair-knee-raise-peak.webp"
+  }
+}

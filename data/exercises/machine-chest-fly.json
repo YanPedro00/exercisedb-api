@@ -1,0 +1,47 @@
+{
+  "id": "machine-chest-fly",
+  "name": "Machine Chest Fly",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "serratus anterior"
+  ],
+  "equipment": "chest fly machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A chest isolation exercise performed on a machine that arcs the handles together in front of the body.",
+  "steps": [
+    "Sit in the chest fly machine and adjust the seat so the handles align with your chest.",
+    "Grip the handles with a slight bend in your elbows.",
+    "Bring the handles together in front of your chest in a smooth arc.",
+    "Squeeze your pectorals at the point of peak contraction.",
+    "Return under control to the starting position without slamming the weight.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep a slight, fixed bend in your elbows throughout.",
+    "Focus on squeezing the chest rather than pushing with the arms.",
+    "Control the return instead of letting the weight stack slam."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/machine-chest-fly-start.webp",
+    "peak": "/images/exercises/machine-chest-fly-peak.webp"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "band-shoulder-external-rotation",
+  "name": "Band Shoulder External Rotation",
+  "bodyPart": "shoulders",
+  "target": "infraspinatus teres minor",
+  "secondaryMuscles": [
+    "posterior deltoid"
+  ],
+  "equipment": "resistance band",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A rotator cuff exercise with a resistance band. With your elbow tucked against your side and bent to a right angle, you rotate your forearm outward against the pull of the band and then return slowly. It strengthens the small muscles at the back of the shoulder that turn the arm outward and keep the joint steady.",
+  "steps": [
+    "Anchor a resistance band at about elbow height and stand sideways to it, so that the arm you are training is on the side away from the anchor.",
+    "Hold the band in that hand, bend your elbow to 90 degrees and tuck it against your side; a small folded towel between elbow and ribs helps keep it there.",
+    "Start with your forearm pointing across your stomach and the band under light tension.",
+    "Rotate your forearm outward, away from your body and the anchor, keeping your elbow fixed at your side and your wrist straight.",
+    "Pause when your forearm points slightly outward, without leaning or twisting your trunk.",
+    "Return slowly to the start against the band, repeat for the planned repetitions, and then switch arms."
+  ],
+  "formCues": [
+    "Use a light band and slow repetitions; these small muscles tire quickly.",
+    "Keep your elbow pinned to your side; if it drifts away, the larger shoulder muscles take over from the rotator cuff.",
+    "Stop if you feel a pinch at the front of the shoulder and keep the movement pain-free."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "rehabilitation",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/band-shoulder-external-rotation-start.webp",
+    "peak": "/images/exercises/band-shoulder-external-rotation-peak.webp"
+  }
+}

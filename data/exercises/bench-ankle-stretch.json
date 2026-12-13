@@ -1,0 +1,41 @@
+{
+  "id": "bench-ankle-stretch",
+  "name": "Bench Ankle Stretch",
+  "bodyPart": "lower legs",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "soleus"
+  ],
+  "equipment": "flat bench",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing stretch with the foot flat on a bench, driving the knee forward over the toes to flex the ankle.",
+  "steps": [
+    "Place one whole foot flat on top of a bench.",
+    "Keep your torso upright.",
+    "Drive that knee forward over your toes.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Keep your heel down on the bench.",
+    "Move slowly and keep the foot flat."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/bench-ankle-stretch-main.webp"
+  }
+}

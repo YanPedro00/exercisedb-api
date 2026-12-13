@@ -1,0 +1,44 @@
+{
+  "id": "hang-snatch",
+  "name": "Hang Snatch",
+  "bodyPart": "full body",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "erector spinae",
+    "hamstrings"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "olympic",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "An Olympic lift in which a barbell is pulled from the hang position, just above the knees, to overhead in one explosive movement and caught in a squat. It builds power through the hips, back and shoulders.",
+  "steps": [
+    "Stand with a wide snatch grip on a barbell held at the thighs and the feet about hip-width apart.",
+    "Hinge at the hips to lower the bar to just above the knees, keeping the back flat and the shoulders over the bar.",
+    "Explosively extend the hips, knees and ankles, shrugging as the bar rises.",
+    "Pull yourself under the bar and catch it overhead with locked arms in a squat.",
+    "Stand up fully with the bar overhead and stable.",
+    "Lower the bar under control back to the thighs and reset."
+  ],
+  "formCues": [
+    "Keep the bar close to the body throughout the pull.",
+    "Finish the pull with full extension before dropping under the bar.",
+    "Learn the movement with a light bar or a dowel; the wide overhead catch needs good shoulder and hip mobility."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "strength"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/hang-snatch-start.webp",
+    "peak": "/images/exercises/hang-snatch-peak.webp"
+  }
+}

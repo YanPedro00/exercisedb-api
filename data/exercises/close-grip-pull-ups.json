@@ -1,0 +1,45 @@
+{
+  "id": "close-grip-pull-ups",
+  "name": "Close-Grip Pull-Ups",
+  "bodyPart": "back",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "rhomboids"
+  ],
+  "equipment": "pull up bar",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A pull-up with a narrow overhand grip that increases biceps and inner-back activation.",
+  "steps": [
+    "Hang from a pull-up bar with hands shoulder-width or narrower, palms away.",
+    "Pull yourself up until chin clears the bar.",
+    "Lower under control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "The narrow grip increases biceps involvement.",
+    "Avoid kipping for strength development."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "calisthenics",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/close-grip-pull-ups-start.webp",
+    "peak": "/images/exercises/close-grip-pull-ups-peak.webp"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "calf-raise-hold",
+  "name": "Calf Raise Hold",
+  "bodyPart": "lower legs",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "soleus"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "An isometric calf exercise: you rise onto the balls of your feet with the knees straight and hold the top position. The gastrocnemius and the soleus stay under constant tension at the point where a calf raise is hardest, with no movement to hide behind.",
+  "steps": [
+    "Stand tall with your feet about hip-width apart and your arms relaxed at your sides.",
+    "Push through the balls of your feet and rise onto your toes as high as you can.",
+    "Keep your knees straight and your weight over the middle of your feet, not rolling out to the little toes.",
+    "Stop at the top and hold the position, heels as high as possible.",
+    "Keep your hips level, your chest tall and your breathing slow while you hold for the planned time.",
+    "Lower your heels slowly to the floor and rest."
+  ],
+  "formCues": [
+    "Hold on to a wall or a rack with one hand if you wobble; the aim is the calf contraction, not the balance.",
+    "Do not let the heels sink during the hold; if they drop, end the set instead of bouncing back up.",
+    "Add a pair of dumbbells or a loaded backpack once you can hold bodyweight for a full minute."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "calf_focus",
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "main": "/images/exercises/calf-raise-hold-main.webp"
+  }
+}

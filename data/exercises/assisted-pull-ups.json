@@ -1,0 +1,49 @@
+{
+  "id": "assisted-pull-ups",
+  "name": "Assisted Pull Ups",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "forearm flexors",
+    "posterior deltoid",
+    "rhomboids"
+  ],
+  "equipment": "assisted pullup machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A machine-assisted pull-up reducing the effective body weight, allowing beginners to train the lats through a full range.",
+  "steps": [
+    "Place your knees on the assisted pull-up machine pad.",
+    "Grip the bar with palms facing away, slightly wider than shoulders.",
+    "Pull your chest toward the bar by driving your elbows down.",
+    "Lower yourself under control to a full hang.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Pull your shoulder blades down before bending your arms.",
+    "Avoid swinging or using momentum from the knee pad.",
+    "Decrease the assistance over time to progress toward unassisted reps."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/assisted-pull-ups-start.webp",
+    "peak": "/images/exercises/assisted-pull-ups-peak.webp"
+  }
+}

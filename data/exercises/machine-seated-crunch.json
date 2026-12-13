@@ -1,0 +1,47 @@
+{
+  "id": "machine-seated-crunch",
+  "name": "Machine Seated Crunch",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "obliques",
+    "transverse abdominis"
+  ],
+  "equipment": "ab crunch machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An abdominal isolation exercise performed on a seated machine that flexes the spine against resistance.",
+  "steps": [
+    "Sit in the abdominal crunch machine and grip the handles.",
+    "Position the chest pad against your upper body.",
+    "Contract your abs to crunch your torso forward and down.",
+    "Squeeze at the bottom of the movement.",
+    "Return to the starting position with control.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Initiate the movement with your abs, not your arms.",
+    "Exhale as you crunch forward.",
+    "Avoid using momentum by rocking your body."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/machine-seated-crunch-start.webp",
+    "peak": "/images/exercises/machine-seated-crunch-peak.webp"
+  }
+}

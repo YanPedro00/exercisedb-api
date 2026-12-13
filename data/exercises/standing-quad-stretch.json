@@ -1,0 +1,41 @@
+{
+  "id": "standing-quad-stretch",
+  "name": "Standing Quad Stretch",
+  "bodyPart": "upper legs",
+  "target": "quadriceps",
+  "secondaryMuscles": [
+    "hip flexors"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A standing balance stretch that lengthens the quadriceps by pulling the heel toward the glute.",
+  "steps": [
+    "Stand on one leg, holding a wall for balance if needed.",
+    "Bend the other knee and grab that ankle behind you.",
+    "Pull the heel toward your glute, keeping knees together.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Tuck your pelvis under to deepen the stretch.",
+    "Keep your knees close together throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/standing-quad-stretch-main.webp"
+  }
+}

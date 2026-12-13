@@ -1,0 +1,49 @@
+{
+  "id": "sissy-squat",
+  "name": "Sissy Squat",
+  "bodyPart": "upper legs",
+  "target": "quadriceps",
+  "secondaryMuscles": [
+    "hip flexors",
+    "rectus abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 6,
+  "shortDescription": "A bodyweight exercise for the quadriceps. You rise onto your toes, push your knees forward and lean back as you lower, keeping your hips open and your body in one line from knees to shoulders. The knees travel far in front of the toes, which makes it a very demanding exercise for the front of the thigh.",
+  "steps": [
+    "Stand tall with your feet about hip-width apart and your arms stretched out in front of you for balance.",
+    "Rise onto the balls of your feet and keep your hips extended so that your body forms a straight line.",
+    "Bend your knees and let them travel forward and down while you lean your upper body back, keeping the line from knees to shoulders.",
+    "Lower until your knees are close to the floor, or as far as you can control.",
+    "Press through the front of your feet and push your knees back to straighten your legs and stand up again.",
+    "Complete the planned repetitions."
+  ],
+  "formCues": [
+    "Hold on to a wall or a sturdy post with one hand at first to keep your balance.",
+    "This exercise loads the knees heavily; shorten the range if you feel pain at the front of the knee, and build up gradually.",
+    "Keep your hips pushed forward; if you sit them back it becomes an ordinary squat and the work leaves the quadriceps."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "calisthenics",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/sissy-squat-start.webp",
+    "peak": "/images/exercises/sissy-squat-peak.webp"
+  }
+}

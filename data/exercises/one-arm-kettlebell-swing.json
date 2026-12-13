@@ -1,0 +1,47 @@
+{
+  "id": "one-arm-kettlebell-swing",
+  "name": "One Arm Kettlebell Swing",
+  "bodyPart": "full body",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "erector spinae",
+    "obliques"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "A single-arm variation of the kettlebell swing, adding grip and anti-rotation demands to the explosive hip hinge.",
+  "steps": [
+    "Stand with feet shoulder-width apart and a kettlebell on the floor in front of you.",
+    "Hinge at the hips and grip the kettlebell with one hand.",
+    "Hike the kettlebell back between your legs.",
+    "Drive your hips forward to swing the kettlebell to chest height.",
+    "Let gravity bring the kettlebell back between your legs.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Keep your shoulders square as the offset load tries to rotate you.",
+    "Power the movement with your hips, not by lifting with your arm.",
+    "Hinge with a flat back rather than squatting the swing."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "shoulder_safe",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/one-arm-kettlebell-swing-start.webp",
+    "peak": "/images/exercises/one-arm-kettlebell-swing-peak.webp"
+  }
+}

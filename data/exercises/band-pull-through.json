@@ -1,0 +1,49 @@
+{
+  "id": "band-pull-through",
+  "name": "Band Pull-Through",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae"
+  ],
+  "equipment": "resistance band",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A hip-hinge exercise in which you stand facing away from a low anchor with a resistance band running between your legs and drive your hips forward to stand tall. The pull of the band behind you loads the glutes and hamstrings, which makes it a light, joint-friendly way to practise the hinge.",
+  "steps": [
+    "Anchor a resistance band at floor level and stand facing away from it, with the band passing between your legs and its free end held in both hands.",
+    "Step forward until the band is under tension and set your feet about shoulder-width apart with your knees slightly bent.",
+    "Push your hips back and hinge forward at the hips with a flat back, letting your hands travel down between your legs.",
+    "Drive your hips forward and squeeze your glutes to stand tall, bringing your hands up in front of your hips.",
+    "Pause with your body in one line, without leaning back, and then hinge down again under control.",
+    "Complete the planned repetitions."
+  ],
+  "formCues": [
+    "The movement comes from your hips, not from your lower back; think of closing a car door with your hips.",
+    "Keep your back flat and the band under tension the whole time; step further from the anchor if it goes slack at the top.",
+    "Stand tall at the top without leaning back or over-arching your lower back."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "glute_focus",
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/band-pull-through-start.webp",
+    "peak": "/images/exercises/band-pull-through-peak.webp"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "single-arm-machine-shoulder-press",
+  "name": "Single-Arm Machine Shoulder Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "shoulder press machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A unilateral seated machine shoulder press that lets one arm press independently while the back stays supported and the machine controls the resistance path.",
+  "steps": [
+    "Adjust the seat so the working handle starts around shoulder height and sit with your back firmly against the pad.",
+    "Grip one handle with the wrist straight and keep the free hand on the support or resting comfortably.",
+    "Press the handle upward without leaning away from the back pad or rotating the torso.",
+    "Lower the handle under control until the elbow is just below the starting line, then repeat.",
+    "Complete the repetitions on one side, adjust the seat if needed, and train the other side."
+  ],
+  "formCues": [
+    "Start with the weaker arm and let it set the weight and repetitions for both sides.",
+    "Keep the ribs down and the back against the pad instead of leaning away from the working arm.",
+    "Stop short of a painful shoulder position; the machine path should feel controlled from bottom to top."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/single-arm-machine-shoulder-press-start.webp",
+    "peak": "/images/exercises/single-arm-machine-shoulder-press-peak.webp"
+  }
+}

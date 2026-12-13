@@ -1,0 +1,46 @@
+{
+  "id": "floor-ez-bar-press",
+  "name": "Floor EZ-Bar Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "ez bar",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A floor press variation using an EZ-bar for a more comfortable wrist and elbow position.",
+  "steps": [
+    "Lie on the floor holding an EZ-bar over your chest.",
+    "Lower the bar until your elbows touch the floor.",
+    "Press back up to full extension.",
+    "Repeat."
+  ],
+  "formCues": [
+    "The EZ-bar reduces wrist strain vs. a straight bar.",
+    "Keep your feet flat on the floor."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/floor-ez-bar-press-start.webp",
+    "peak": "/images/exercises/floor-ez-bar-press-peak.webp"
+  }
+}

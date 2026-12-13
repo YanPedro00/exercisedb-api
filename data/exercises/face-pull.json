@@ -1,0 +1,47 @@
+{
+  "id": "face-pull",
+  "name": "Cable Face Pull",
+  "bodyPart": "shoulders",
+  "target": "posterior deltoid",
+  "secondaryMuscles": [
+    "trapezius"
+  ],
+  "equipment": "cable",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A cable exercise targeting the rear deltoids and external rotators.",
+  "steps": [
+    "Attach a rope to a high cable pulley.",
+    "Pull the rope toward your face, separating the ends.",
+    "Squeeze your rear deltoids and external rotators.",
+    "Return to the starting position with control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your elbows high, roughly in line with your shoulders.",
+    "Choose a light weight and prioritize control over load.",
+    "Avoid leaning back or shrugging your shoulders as you pull."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "rehabilitation"
+  ],
+  "tags": [
+    "pull_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/face-pull-start.webp",
+    "peak": "/images/exercises/face-pull-peak.webp"
+  }
+}

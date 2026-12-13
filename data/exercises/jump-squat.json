@@ -1,0 +1,45 @@
+{
+  "id": "jump-squat",
+  "name": "Jump Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gastrocnemius",
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "plyometrics",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 7,
+  "shortDescription": "A plyometric bodyweight squat where you explode upward into a vertical jump.",
+  "steps": [
+    "Stand with feet shoulder-width apart.",
+    "Drop into a quarter-squat with the arms back.",
+    "Explode upward, swinging the arms up and jumping as high as you can.",
+    "Land softly back into a quarter-squat to absorb impact.",
+    "Repeat without pausing for the prescribed reps."
+  ],
+  "formCues": [
+    "Land softly with bent knees to absorb impact.",
+    "Drive the arms up to add height to the jump.",
+    "Keep the chest up — do not let the torso collapse."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "endurance"
+  ],
+  "tags": [
+    "leg_day",
+    "conditioning"
+  ],
+  "images": {
+    "start": "/images/exercises/jump-squat-start.webp",
+    "peak": "/images/exercises/jump-squat-peak.webp"
+  }
+}

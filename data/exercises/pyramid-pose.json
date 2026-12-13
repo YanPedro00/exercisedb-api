@@ -1,0 +1,43 @@
+{
+  "id": "pyramid-pose",
+  "name": "Pyramid Pose",
+  "bodyPart": "upper legs",
+  "target": "hamstrings",
+  "secondaryMuscles": [
+    "erector spinae",
+    "gastrocnemius"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A standing forward fold over a straight front leg in a short split stance, which isolates the hamstring of the front leg while both hips stay square.",
+  "steps": [
+    "Step one foot back about a leg's length and turn the back foot out slightly.",
+    "Square both hip points towards the front of the mat and keep both legs straight.",
+    "Hinge from the hips and fold over the front leg, bringing the hands to the floor, blocks or the shin.",
+    "Hold the fold for the prescribed time with the spine long rather than rounded.",
+    "Press into the feet to come up and repeat on the other side."
+  ],
+  "formCues": [
+    "Shorten the stance until both hips can face forward; length is worth less than square hips.",
+    "Use blocks under the hands so the chest can keep reaching towards the shin.",
+    "Micro-bend the front knee if the hamstring grips."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/pyramid-pose-main.webp"
+  }
+}

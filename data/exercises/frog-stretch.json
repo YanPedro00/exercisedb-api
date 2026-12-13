@@ -1,0 +1,44 @@
+{
+  "id": "frog-stretch",
+  "name": "Frog Stretch",
+  "bodyPart": "upper legs",
+  "target": "adductors",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "hip flexors"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A floor stretch for the inner thighs and groin: on your hands and knees, you slide the knees wide apart with the feet turned out and rock your hips back toward your heels. The wide knees open the adductors while the hips stay low.",
+  "steps": [
+    "Start on your hands and knees on the floor, with your wrists under your shoulders.",
+    "Slide your knees out to the sides as far as is comfortable and turn your feet out, keeping your shins in line with your knees.",
+    "Lower onto your forearms and keep your back straight, not rounded.",
+    "Rock your hips back toward your heels until you feel a strong stretch along your inner thighs.",
+    "Hold the position and breathe slowly, keeping your hips level.",
+    "Come out by sliding the knees together and sitting back before you stand."
+  ],
+  "formCues": [
+    "Put a folded towel or mat under your knees if the floor is hard.",
+    "Go only as wide as you can keep your hips level; letting the pelvis tilt takes the stretch out of the inner thighs.",
+    "Rock back slowly and ease out of the position if you feel any pinching at the front of the hips."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/frog-stretch-main.webp"
+  }
+}

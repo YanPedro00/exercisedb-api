@@ -1,0 +1,48 @@
+{
+  "id": "close-grip-ez-bar-bench-press",
+  "name": "Close-Grip EZ-Bar Bench Press",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "pectoralis major"
+  ],
+  "equipment": "ez bar",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A triceps-focused press using an EZ-bar with a narrow grip for wrist comfort.",
+  "steps": [
+    "Lie on a flat bench and grip the inner curves of the EZ-bar.",
+    "Lower the bar to your chest with elbows tucked.",
+    "Press back up to full extension.",
+    "Repeat."
+  ],
+  "formCues": [
+    "The EZ-bar reduces wrist discomfort.",
+    "Keep the movement controlled."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "arm_day",
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/close-grip-ez-bar-bench-press-start.webp",
+    "peak": "/images/exercises/close-grip-ez-bar-bench-press-peak.webp"
+  }
+}

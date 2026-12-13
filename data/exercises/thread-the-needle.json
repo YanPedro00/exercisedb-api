@@ -1,0 +1,43 @@
+{
+  "id": "thread-the-needle",
+  "name": "Thread the Needle",
+  "bodyPart": "back",
+  "target": "posterior deltoid",
+  "secondaryMuscles": [
+    "erector spinae",
+    "obliques"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A kneeling rotation: one arm slides under the body and the shoulder and side of the head rest on the floor, rotating the thoracic spine passively.",
+  "steps": [
+    "Start on all fours with the hands under the shoulders and the knees under the hips.",
+    "Slide one arm underneath the body, palm facing up, until the shoulder and the side of the head rest on the mat.",
+    "Keep the hips stacked over the knees and walk the top hand forward or wrap it behind the back.",
+    "Hold the twist for the prescribed time, breathing into the upper back.",
+    "Press the top hand into the floor to come up and repeat on the other side."
+  ],
+  "formCues": [
+    "Keep the hips high over the knees; dropping them turns the rotation into a side bend.",
+    "Rest the head on a block if the shoulder cannot reach the floor comfortably.",
+    "Let the shoulder settle with the breath instead of pushing the twist deeper by force."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/thread-the-needle-main.webp"
+  }
+}

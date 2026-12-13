@@ -1,0 +1,46 @@
+{
+  "id": "weighted-wall-crunch",
+  "name": "Weighted Wall Crunch",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "obliques"
+  ],
+  "equipment": "plates",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A crunch variation with the legs parked out of the way -- feet braced against a wall or box, or the legs simply held up -- so the hips stay quiet and the abs do the work.",
+  "steps": [
+    "Lie on your back and park your legs so your hips cannot help: brace your feet against a wall or a box, or hold your legs up with the knees bent.",
+    "Hold a weight against your chest with both hands -- a plate, a dumbbell, or a kettlebell all work.",
+    "Crunch up, lifting your shoulder blades off the floor.",
+    "Lower with control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Exhale as you crunch up and inhale on the way down.",
+    "Keep your neck relaxed instead of pulling your head forward.",
+    "Press your lower back into the floor throughout the movement."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "core",
+    "lower_back_safe",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/weighted-wall-crunch-start.webp",
+    "peak": "/images/exercises/weighted-wall-crunch-peak.webp"
+  }
+}

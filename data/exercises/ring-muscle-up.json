@@ -1,0 +1,46 @@
+{
+  "id": "ring-muscle-up",
+  "name": "Ring Muscle-Up",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "biceps brachii",
+    "rhomboids"
+  ],
+  "equipment": "rings",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An advanced calisthenics movement combining a pull-up and a dip on gymnastic rings.",
+  "steps": [
+    "Hang from the rings with a false grip, palms facing each other.",
+    "Pull explosively, driving the chest up to the rings.",
+    "Transition the elbows over the rings as the chest rises.",
+    "Press to full arm extension at the top.",
+    "Lower under control through the transition back to the hang."
+  ],
+  "formCues": [
+    "A false grip is essential for the transition.",
+    "Drive the elbows down hard during the transition.",
+    "Build the strength with negatives and band-assisted reps first."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "power"
+  ],
+  "tags": [
+    "pull_day",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/ring-muscle-up-start.webp",
+    "peak": "/images/exercises/ring-muscle-up-peak.webp"
+  }
+}

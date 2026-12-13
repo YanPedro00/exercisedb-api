@@ -1,0 +1,49 @@
+{
+  "id": "knee-push-ups",
+  "name": "Knee Push Ups",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "rectus abdominis",
+    "triceps brachii"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A beginner-friendly push-up variation performed from the knees, reducing bodyweight load while building chest and triceps strength.",
+  "steps": [
+    "Start in a push-up position with your knees on the floor.",
+    "Place your hands shoulder-width apart on the ground.",
+    "Keep your body in a straight line from knees to shoulders.",
+    "Lower your chest toward the floor by bending your elbows.",
+    "Press through your hands to return to the starting position.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Squeeze your glutes to keep your hips from sagging.",
+    "Keep your elbows at roughly a 45-degree angle from your torso.",
+    "Lower with control instead of dropping your chest quickly."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/knee-push-ups-start.webp",
+    "peak": "/images/exercises/knee-push-ups-peak.webp"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "cross-body-shoulder-stretch",
+  "name": "Cross-Body Shoulder Stretch",
+  "bodyPart": "shoulders",
+  "target": "posterior deltoid",
+  "secondaryMuscles": [
+    "rhomboids"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A standing stretch that targets the rear shoulder by drawing one arm horizontally across the chest.",
+  "steps": [
+    "Stand tall and bring one straight arm across your chest.",
+    "Hook your other forearm under it.",
+    "Gently pull the arm closer to your chest.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Keep the stretching shoulder down, not shrugged.",
+    "Do not pull on the elbow joint itself."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/cross-body-shoulder-stretch-main.webp"
+  }
+}

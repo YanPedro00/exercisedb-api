@@ -1,0 +1,46 @@
+{
+  "id": "dead-bug",
+  "name": "Dead Bug",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "hip flexors"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A supine core exercise coordinating opposite limb extension to train deep core stability.",
+  "steps": [
+    "Lie on your back with arms extended toward the ceiling and knees at 90 degrees.",
+    "Lower your right arm and left leg toward the floor while keeping the lower back pressed down.",
+    "Return to start.",
+    "Repeat on the other side.",
+    "Alternate."
+  ],
+  "formCues": [
+    "Press your lower back into the floor at all times.",
+    "Move slowly."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "rehabilitation"
+  ],
+  "tags": [
+    "core",
+    "lower_back_safe",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/dead-bug-start.webp",
+    "peak": "/images/exercises/dead-bug-peak.webp"
+  }
+}

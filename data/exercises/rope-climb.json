@@ -1,0 +1,44 @@
+{
+  "id": "rope-climb",
+  "name": "Rope Climb",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "forearm flexors",
+    "rectus abdominis"
+  ],
+  "equipment": "climbing rope",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A total-body pulling exercise that climbs a vertical rope hand-over-hand, loading the lats, biceps, grip, and core isometrically.",
+  "steps": [
+    "Grip the rope as high as you can with both hands.",
+    "Either wrap the rope around one foot (S-hook or J-hook) or pinch it between both feet.",
+    "Pull with your arms and bring your knees up, then clamp the rope with your feet and stand up on the foot lock.",
+    "Reach higher with one hand, then the other, release the feet, and clamp the rope again higher up.",
+    "Repeat until you reach the top of the rope.",
+    "Descend hand-under-hand with the feet controlling the speed — never slide."
+  ],
+  "formCues": [
+    "Learn the foot lock before attempting longer climbs; it doubles your work capacity.",
+    "Never drop from the top; controlled descent is part of the exercise."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [
+    "calisthenics"
+  ],
+  "images": {
+    "main": "/images/exercises/rope-climb-main.webp"
+  }
+}

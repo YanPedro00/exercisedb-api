@@ -1,0 +1,44 @@
+{
+  "id": "low-lunge-to-half-split",
+  "name": "Low Lunge to Half Split",
+  "bodyPart": "upper legs",
+  "target": "hamstrings",
+  "secondaryMuscles": [
+    "gastrocnemius",
+    "hip flexors"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A moving hamstring and hip-flexor sequence: from a low lunge the hips shift back over the rear knee and the front leg straightens into a half split, then the hips travel forward into the lunge again.",
+  "steps": [
+    "Start in a low lunge with the back knee on the floor and the front knee over the ankle.",
+    "Press the hands into the floor or onto blocks either side of the front foot.",
+    "Shift the hips back over the back knee and straighten the front leg, flexing that foot.",
+    "Hold the half split briefly, then glide the hips forward into the low lunge again.",
+    "Repeat for the desired number of repetitions and change sides."
+  ],
+  "formCues": [
+    "Keep the back of the front leg long: bend the knee slightly rather than rounding the spine to reach.",
+    "Move the hips, not the front foot; the foot stays where it started.",
+    "Pad the back knee and use blocks under the hands if the floor is out of reach."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "start": "/images/exercises/low-lunge-to-half-split-start.webp",
+    "peak": "/images/exercises/low-lunge-to-half-split-peak.webp"
+  }
+}

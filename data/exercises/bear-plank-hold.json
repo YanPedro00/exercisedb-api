@@ -1,0 +1,50 @@
+{
+  "id": "bear-plank-hold",
+  "name": "Bear Plank Hold",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "obliques",
+    "quadriceps",
+    "serratus anterior"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A static core hold on hands and knees in which the knees hover just above the floor while the back stays flat. It trains the abdominals and shoulders to stabilise the trunk and is a stepping stone to the full plank.",
+  "steps": [
+    "Start on hands and knees with the hands under the shoulders and the knees under the hips.",
+    "Tuck the toes under and brace the abdominals so the back is flat.",
+    "Press into the hands and lift the knees a couple of inches off the floor.",
+    "Hold the position with the hips level and the head in line with the spine.",
+    "Breathe steadily, then lower the knees to rest."
+  ],
+  "formCues": [
+    "Keep the knees close to the floor; lifting them higher turns the hold into a pike.",
+    "Spread the fingers and push the floor away so the shoulders do not collapse.",
+    "Keep the neck long and look at the floor slightly ahead of the hands."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "calisthenics",
+    "lower_back_safe",
+    "knee_safe",
+    "no_axial_load",
+    "shoulder_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/bear-plank-hold-main.webp"
+  }
+}

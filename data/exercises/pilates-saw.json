@@ -1,0 +1,44 @@
+{
+  "id": "pilates-saw",
+  "name": "Pilates Saw",
+  "bodyPart": "back",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "adductors",
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A seated twist and reach: sitting tall with the legs wide, the torso rotates and then folds over the opposite leg so the reaching hand passes the little toe like a saw.",
+  "steps": [
+    "Sit tall with the legs straight and slightly wider than the hips, arms out to the sides.",
+    "Rotate the torso to one side, keeping both sit bones on the floor.",
+    "Fold forward over that leg and reach the opposite hand past the little toe.",
+    "Roll back up through the spine and return to the centre.",
+    "Repeat to the other side and continue alternating."
+  ],
+  "formCues": [
+    "Anchor both sit bones; lifting one of them turns the twist into a lean.",
+    "Rotate first, then fold - the order is what makes the exercise work.",
+    "Sit on a folded blanket if the pelvis cannot stay upright."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "start": "/images/exercises/pilates-saw-start.webp",
+    "peak": "/images/exercises/pilates-saw-peak.webp"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "inverted-row",
+  "name": "Inverted Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "posterior deltoid",
+    "rectus abdominis"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A horizontal bodyweight pulling exercise performed under a fixed bar, pulling the chest to the bar while keeping the body rigid.",
+  "steps": [
+    "Set a barbell in a rack at about waist height.",
+    "Lie underneath and grip the bar slightly wider than shoulder-width with an overhand grip.",
+    "Hang with arms extended, heels on the floor, body straight from head to ankles.",
+    "Pull your chest to the bar, squeezing the shoulder blades together.",
+    "Lower yourself under control until arms are fully extended.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep the core braced — no hip sag.",
+    "To make it harder, elevate your feet; to make it easier, walk your feet in toward the bar.",
+    "Pause briefly at the top with the chest against the bar."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/inverted-row-start.webp",
+    "peak": "/images/exercises/inverted-row-peak.webp"
+  }
+}

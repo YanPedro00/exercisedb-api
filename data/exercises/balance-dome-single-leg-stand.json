@@ -1,0 +1,49 @@
+{
+  "id": "balance-dome-single-leg-stand",
+  "name": "Balance Dome Single-Leg Stand",
+  "bodyPart": "lower legs",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "hip flexors",
+    "tibialis anterior"
+  ],
+  "equipment": "bosu ball",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A balance hold on one leg on a balance dome, with the other knee lifted in front of you. The ankle, calf and hip muscles of the standing leg constantly adjust to the tilting surface, which makes it a demanding balance and rehabilitation exercise.",
+  "steps": [
+    "Place the balance dome on a flat floor with the domed side up, next to a wall or a sturdy support.",
+    "Step onto the middle of the dome with one foot and stand tall with your knee slightly bent.",
+    "Shift your weight onto that leg and lift the other knee in front of you until the thigh is about hip height.",
+    "Keep your hips level, your chest tall and your eyes on a fixed point ahead.",
+    "Hold for the planned time, letting your ankle and calf make small corrections.",
+    "Lower the foot, rest and repeat on the other leg."
+  ],
+  "formCues": [
+    "Learn the two-foot balance dome stand first and keep a wall within reach.",
+    "Press the whole foot into the dome and let your toes spread; do not grip the surface with them.",
+    "Do not look down at your feet; a fixed point ahead helps your balance."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "rehabilitation",
+    "strength"
+  ],
+  "tags": [
+    "rehab",
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "main": "/images/exercises/balance-dome-single-leg-stand-main.webp"
+  }
+}

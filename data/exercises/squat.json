@@ -1,0 +1,46 @@
+{
+  "id": "squat",
+  "name": "Barbell Back Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "hamstrings"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A compound lower-body movement targeting the quadriceps, glutes, and hamstrings.",
+  "steps": [
+    "Position the bar on your upper traps.",
+    "Unrack and step back, feet shoulder-width apart.",
+    "Brace your core and squat down until thighs are parallel.",
+    "Drive through your heels to stand back up.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your chest up throughout the movement.",
+    "Push your knees out in line with your toes."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength",
+    "power"
+  ],
+  "tags": [
+    "powerlifting",
+    "leg_day",
+    "big_three"
+  ],
+  "images": {
+    "start": "/images/exercises/squat-start.webp",
+    "peak": "/images/exercises/squat-peak.webp"
+  }
+}

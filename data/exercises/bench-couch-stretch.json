@@ -1,0 +1,39 @@
+{
+  "id": "bench-couch-stretch",
+  "name": "Bench Couch Stretch",
+  "bodyPart": "upper legs",
+  "target": "hip flexors",
+  "secondaryMuscles": [],
+  "equipment": "flat bench",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A deep quad and hip-flexor stretch with the rear shin running up the front of a bench.",
+  "steps": [
+    "Kneel with your rear shin against the front of a bench.",
+    "Place the front foot flat on the floor.",
+    "Bring your torso upright until the front of the thigh stretches.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Squeeze the rear glute to protect your lower back.",
+    "Pad the rear knee on a cushion for comfort."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/bench-couch-stretch-main.webp"
+  }
+}

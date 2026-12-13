@@ -1,0 +1,41 @@
+{
+  "id": "overhead-triceps-stretch",
+  "name": "Overhead Triceps Stretch",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [
+    "latissimus dorsi"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A standing stretch that lengthens the triceps and lat by reaching the hand down the upper back.",
+  "steps": [
+    "Raise one arm overhead and bend the elbow.",
+    "Let your hand drop down behind your head.",
+    "Use the other hand to press the bent elbow back.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Keep your head upright, do not push it forward.",
+    "Relax and keep breathing throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/overhead-triceps-stretch-main.webp"
+  }
+}

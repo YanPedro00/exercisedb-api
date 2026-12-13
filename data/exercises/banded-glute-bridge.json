@@ -1,0 +1,46 @@
+{
+  "id": "banded-glute-bridge",
+  "name": "Banded Glute Bridge",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "loop band",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A glute bridge with a loop band placed above the knees. Driving the knees out against the band recruits the gluteus medius alongside the prime glute-max bridge — a cheap accessory that doubles as hip activation.",
+  "steps": [
+    "Lie on your back with the knees bent and feet flat on the floor, shoulder-width apart.",
+    "Place a loop band around both legs just above the knees.",
+    "Press the lower back into the floor and brace the core.",
+    "Drive through the heels and squeeze the glutes to lift the hips into a bridge — keep the band tension by pushing the knees outward.",
+    "At the top, the body forms a straight line from shoulders to knees. Pause briefly.",
+    "Lower under control to the start and repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "The knees want to cave inward — that is the band telling you to push them out.",
+    "Stop the lift when your hips are level with your shoulders and knees; do not hyperextend the lower back.",
+    "Squeeze hard at the top — a fast, half-rep bridge feels easy because it is."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "rehabilitation",
+    "endurance"
+  ],
+  "tags": [
+    "leg_day"
+  ],
+  "images": {
+    "start": "/images/exercises/banded-glute-bridge-start.webp",
+    "peak": "/images/exercises/banded-glute-bridge-peak.webp"
+  }
+}

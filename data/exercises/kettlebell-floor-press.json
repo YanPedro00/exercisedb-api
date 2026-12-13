@@ -1,0 +1,44 @@
+{
+  "id": "kettlebell-floor-press",
+  "name": "Kettlebell Floor Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A two-arm chest press performed lying on the floor with a kettlebell in each hand. The floor caps the ROM (triceps hit the floor before full stretch), making it shoulder-friendly and a great home option.",
+  "steps": [
+    "Lie on your back on the floor with knees bent, feet flat.",
+    "Hold a kettlebell in each hand at the chest, bells resting on the outer forearms.",
+    "Press both kettlebells straight up until the arms are fully extended.",
+    "Lower under control until the triceps touch the floor — do not bounce.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "Elbows stay about 45 degrees from the torso; do not flare.",
+    "The grip matters: keep the bells stable against the outside of the forearms.",
+    "The floor limits ROM by design — this is the feature, not the bug."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "push_day"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-floor-press-start.webp",
+    "peak": "/images/exercises/kettlebell-floor-press-peak.webp"
+  }
+}

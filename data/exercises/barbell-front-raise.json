@@ -1,0 +1,47 @@
+{
+  "id": "barbell-front-raise",
+  "name": "Barbell Front Raise",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "lateral deltoid",
+    "pectoralis major",
+    "serratus anterior"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An isolation exercise raising a barbell from the thighs to shoulder height, targeting the front deltoids.",
+  "steps": [
+    "Stand holding a barbell with an overhand grip at thigh level.",
+    "Keep your arms straight and core braced.",
+    "Raise the barbell in front of you to shoulder height.",
+    "Pause briefly at the top.",
+    "Lower under control and repeat."
+  ],
+  "formCues": [
+    "Use a light weight to avoid swinging the bar up.",
+    "Avoid leaning back as the bar rises.",
+    "Keep your wrists neutral rather than letting them bend backward."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/barbell-front-raise-start.webp",
+    "peak": "/images/exercises/barbell-front-raise-peak.webp"
+  }
+}

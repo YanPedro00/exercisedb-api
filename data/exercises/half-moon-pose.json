@@ -1,0 +1,44 @@
+{
+  "id": "half-moon-pose",
+  "name": "Half Moon Pose",
+  "bodyPart": "core",
+  "target": "gluteus medius",
+  "secondaryMuscles": [
+    "erector spinae",
+    "quadriceps"
+  ],
+  "equipment": "",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A standing side balance on one leg and one hand, with the top leg lifted to hip height and the chest turned open towards the ceiling.",
+  "steps": [
+    "From a wide standing stance, bend the front knee and place the bottom hand on the floor or a block ahead of the front foot.",
+    "Shift the weight forward and lift the back leg until it is parallel to the floor.",
+    "Straighten the standing leg and stack the top hip over the bottom one, reaching the top arm to the ceiling.",
+    "Hold the balance for the prescribed time with the lifted foot flexed.",
+    "Lower the back foot down and repeat on the other side."
+  ],
+  "formCues": [
+    "Use a block under the bottom hand; reaching the floor is not the point of the pose.",
+    "Press the lifted heel towards the wall behind you to keep the leg switched on.",
+    "Look at the floor instead of up if the balance keeps breaking."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "calisthenics"
+  ],
+  "images": {
+    "main": "/images/exercises/half-moon-pose-main.webp"
+  }
+}

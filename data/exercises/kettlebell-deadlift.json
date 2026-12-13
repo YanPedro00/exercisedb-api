@@ -1,0 +1,46 @@
+{
+  "id": "kettlebell-deadlift",
+  "name": "Kettlebell Deadlift",
+  "bodyPart": "back",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "forearm flexors",
+    "quadriceps"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A foundational hip-hinge pull lifting a kettlebell from the floor, training the glutes, hamstrings, and lower back.",
+  "steps": [
+    "Stand with feet shoulder-width apart and kettlebell between your feet.",
+    "Hinge at the hips and bend your knees to grip the handle.",
+    "Brace your core and set your back flat.",
+    "Drive through your heels to stand up with the kettlebell.",
+    "Lock out at the top with shoulders pulled back.",
+    "Lower the kettlebell back to the floor with control."
+  ],
+  "formCues": [
+    "Keep the kettlebell close to your shins as you lift.",
+    "Think of pushing the floor away rather than lifting with your back.",
+    "Look at a spot on the floor ahead to keep your neck neutral."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "shoulder_safe",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-deadlift-start.webp",
+    "peak": "/images/exercises/kettlebell-deadlift-peak.webp"
+  }
+}

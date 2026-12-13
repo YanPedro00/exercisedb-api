@@ -1,0 +1,44 @@
+{
+  "id": "hack-squat-calf-raise",
+  "name": "Hack Squat Calf Raise",
+  "bodyPart": "lower legs",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [],
+  "equipment": "hack squat",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A calf raise performed in the hack squat machine, loading the calves heavily without balancing a bar.",
+  "steps": [
+    "Load yourself into a hack squat machine with shoulders under the pads.",
+    "Place the balls of your feet on the platform with heels hanging off.",
+    "Keep your legs straight with a slight knee bend.",
+    "Press through the balls of your feet to raise your heels.",
+    "Lower your heels back below the platform for a stretch.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Rise as high onto the balls of your feet as possible.",
+    "Pause in the bottom stretch instead of bouncing out of it.",
+    "Keep your knees straight but not locked to keep tension on the calves."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/hack-squat-calf-raise-start.webp",
+    "peak": "/images/exercises/hack-squat-calf-raise-peak.webp"
+  }
+}

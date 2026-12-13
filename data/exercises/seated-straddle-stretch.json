@@ -1,0 +1,40 @@
+{
+  "id": "seated-straddle-stretch",
+  "name": "Seated Straddle Stretch",
+  "bodyPart": "upper legs",
+  "target": "adductors",
+  "secondaryMuscles": [
+    "erector spinae"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A wide-legged seated stretch for the inner thighs and hamstrings, folding the torso forward between the legs.",
+  "steps": [
+    "Sit with your legs straight and spread wide in a V.",
+    "Keep your back long and hinge forward from the hips.",
+    "Walk your hands forward along the floor.",
+    "Hold for 20 to 30 seconds, breathing steadily."
+  ],
+  "formCues": [
+    "Keep your toes pointing up, not rolled in.",
+    "Ease into the stretch slowly — never bounce."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/seated-straddle-stretch-main.webp"
+  }
+}

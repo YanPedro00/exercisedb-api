@@ -1,0 +1,3140 @@
+[
+  {
+    "id": "archer-push-ups",
+    "name": "Archer Push Ups",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "rectus abdominis",
+      "serratus anterior",
+      "triceps brachii"
+    ],
+    "equipment": "",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A wide push-up lowering toward one hand while the opposite arm stays straight, loading one side at a time.",
+    "steps": [
+      "Set up in a wide push-up position with arms straight.",
+      "Lower yourself toward one hand while keeping the other arm straight.",
+      "Keep your core tight and body in a straight line.",
+      "Press back up to the start position.",
+      "Alternate sides each rep for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your hips square to the floor as you shift sideways.",
+      "Let the straight arm assist as little as possible.",
+      "Start from wide push-ups and shift a little further each session."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/archer-push-ups-start.webp",
+      "peak": "/images/exercises/archer-push-ups-peak.webp"
+    }
+  },
+  {
+    "id": "balance-dome-push-up",
+    "name": "Balance Dome Push-Up",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "rectus abdominis",
+      "serratus anterior"
+    ],
+    "equipment": "bosu ball",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A push-up with the hands on a balance dome turned flat side up. The dome tilts under your hands, so the chest, shoulders and triceps press you up while the shoulder stabilisers and the trunk keep you steady.",
+    "steps": [
+      "Turn the balance dome over so that its flat platform faces up, and place your hands on the platform at about shoulder-width.",
+      "Step your feet back into a high plank with your body in a straight line from head to heels.",
+      "Brace your trunk and lower your chest toward the platform by bending your elbows.",
+      "Lower until your chest is just above the platform, keeping your elbows about 45 degrees from your body.",
+      "Press the platform away to straighten your arms, keeping the dome as level as you can.",
+      "Repeat for the planned repetitions."
+    ],
+    "formCues": [
+      "Do plain push-ups first; the dome adds instability to a movement you should already control.",
+      "Keep your hips level and do not let the dome tilt to one side; look slightly ahead of your hands.",
+      "Place the dome on a non-slip floor and make sure the platform is flat before you put your weight on it."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day",
+      "calisthenics",
+      "lower_back_safe",
+      "no_axial_load",
+      "shoulder_stability"
+    ],
+    "images": {
+      "start": "/images/exercises/balance-dome-push-up-start.webp",
+      "peak": "/images/exercises/balance-dome-push-up-peak.webp"
+    }
+  },
+  {
+    "id": "banded-chest-stretch",
+    "name": "Banded Chest Stretch",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid"
+    ],
+    "equipment": "resistance band",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A standing stretch that opens the chest by holding a band behind the back and drawing the arms apart.",
+    "steps": [
+      "Hold a band behind your back with both hands.",
+      "Straighten your arms and draw them apart.",
+      "Lift your chest and squeeze your shoulder blades.",
+      "Hold for 20 to 30 seconds, breathing steadily."
+    ],
+    "formCues": [
+      "Keep your shoulders down away from your ears.",
+      "Stretch to mild tension, never to pain."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/banded-chest-stretch-main.webp"
+    }
+  },
+  {
+    "id": "banded-push-up",
+    "name": "Banded Push-Up",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "serratus anterior"
+    ],
+    "equipment": "resistance band",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A push-up with a resistance band stretched across your upper back and held under your hands. The band adds resistance that grows as you press up, so the top of the movement becomes the hardest part. It trains the chest, the front of the shoulders and the triceps.",
+    "steps": [
+      "Place a resistance band across your upper back, just below your neck, and hold each end under the palm of the same hand on the floor.",
+      "Start in a high plank with your hands slightly wider than your shoulders and your body in a straight line from head to heels.",
+      "Lower your chest toward the floor by bending your elbows, keeping them at about 45 degrees to your body.",
+      "Press the floor away and straighten your arms against the pull of the band until you are back in the plank.",
+      "Keep your core tight and your hips level during the whole repetition.",
+      "Complete the planned repetitions, or drop to your knees if you cannot keep your body in one line."
+    ],
+    "formCues": [
+      "Start with a lighter band; its tension grows toward the top of the press, where a push-up is already hardest.",
+      "Keep the band across your shoulder blades and off your neck.",
+      "Do not let your hips sag or lift; your body should move as one plank."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "calisthenics",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/banded-push-up-start.webp",
+      "peak": "/images/exercises/banded-push-up-peak.webp"
+    }
+  },
+  {
+    "id": "bench-press",
+    "name": "Barbell Bench Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A compound pushing movement that targets the chest, shoulders, and triceps.",
+    "steps": [
+      "Lie flat on a bench with your eyes under the bar.",
+      "Grip the bar slightly wider than shoulder-width.",
+      "Unrack the bar and lower it to your mid-chest.",
+      "Press the bar back up to full arm extension.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your feet flat on the floor.",
+      "Maintain a slight arch in your lower back.",
+      "Drive through your legs for stability."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength",
+      "power"
+    ],
+    "tags": [
+      "powerlifting",
+      "push_day",
+      "big_three",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/bench-press-start.webp",
+      "peak": "/images/exercises/bench-press-peak.webp"
+    }
+  },
+  {
+    "id": "bench-chest-stretch",
+    "name": "Bench Chest Stretch",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid"
+    ],
+    "equipment": "flat bench",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A kneeling stretch with the hands behind on a bench, sinking the hips to open the chest and shoulders.",
+    "steps": [
+      "Kneel with your back to a bench.",
+      "Place both hands behind you on the edge of the bench.",
+      "Sink your hips down to open the chest.",
+      "Hold for 20 to 30 seconds, breathing steadily."
+    ],
+    "formCues": [
+      "Keep your shoulders down away from your ears.",
+      "Stretch to mild tension, never to pain."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/bench-chest-stretch-main.webp"
+    }
+  },
+  {
+    "id": "cable-chest-press",
+    "name": "Cable Chest Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "serratus anterior",
+      "triceps brachii"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A standing chest press on the cable machine, providing constant tension while the staggered stance demands core stability.",
+    "steps": [
+      "Set the cables to chest height and face away from the machine.",
+      "Grip a handle in each hand and step forward into a staggered stance.",
+      "Press the handles forward until your arms are extended.",
+      "Squeeze your chest at the top.",
+      "Return under control and repeat."
+    ],
+    "formCues": [
+      "Press both handles evenly to avoid twisting your torso.",
+      "Brace your core against the backward pull of the stack.",
+      "Step forward enough that the cables stay taut throughout each rep."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/cable-chest-press-start.webp",
+      "peak": "/images/exercises/cable-chest-press-peak.webp"
+    }
+  },
+  {
+    "id": "cable-fly",
+    "name": "Cable Fly",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An isolation movement for the chest using cable resistance for constant tension.",
+    "steps": [
+      "Stand between two cable columns with handles attached to high pulleys.",
+      "With a slight bend in your elbows, open your arms wide.",
+      "Bring your hands together in front of your chest in a hugging motion.",
+      "Slowly return to the starting position.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Maintain the same elbow bend throughout; do not press the weight.",
+      "Step one foot forward for a stable, balanced stance.",
+      "Control the stretch; do not let the cables yank your arms back."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/cable-fly-start.webp",
+      "peak": "/images/exercises/cable-fly-peak.webp"
+    }
+  },
+  {
+    "id": "dips",
+    "name": "Chest Dips",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid"
+    ],
+    "equipment": "dip station",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A compound bodyweight exercise targeting the lower chest and triceps.",
+    "steps": [
+      "Grip parallel dip bars and lift yourself to the top position with arms locked.",
+      "Lean your torso forward slightly.",
+      "Lower your body by bending your elbows until shoulders are below elbows.",
+      "Press back up to the starting position.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep your shoulders pulled down away from your ears.",
+      "Bend your knees and cross your ankles to minimize swinging.",
+      "Stop the descent if you feel pinching in your shoulders."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "calisthenics",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/dips-start.webp",
+      "peak": "/images/exercises/dips-peak.webp"
+    }
+  },
+  {
+    "id": "clap-push-ups",
+    "name": "Clap Push-Ups",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "triceps brachii"
+    ],
+    "equipment": "",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 7,
+    "shortDescription": "An explosive plyometric push-up developing chest power and fast-twitch muscle fibers.",
+    "steps": [
+      "Begin in a standard push-up position.",
+      "Lower your chest to the floor.",
+      "Explosively push up so hands leave the ground.",
+      "Clap your hands together and land softly, returning to start.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Land with soft elbows to absorb impact.",
+      "Ensure you have enough upper body strength before attempting."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "endurance"
+    ],
+    "tags": [
+      "calisthenics",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/clap-push-ups-start.webp",
+      "peak": "/images/exercises/clap-push-ups-peak.webp"
+    }
+  },
+  {
+    "id": "close-grip-push-ups",
+    "name": "Close Grip Push Ups",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "serratus anterior"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A push-up variation with hands placed close together to emphasize the triceps.",
+    "steps": [
+      "Assume a push-up position with hands directly under your shoulders.",
+      "Keep your elbows tucked close to your ribs.",
+      "Lower your chest toward the floor.",
+      "Press back up to the starting position.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your elbows tracking backward, not flared out.",
+      "Maintain a rigid plank position throughout.",
+      "Slow the descent for greater triceps activation."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/close-grip-push-ups-start.webp",
+      "peak": "/images/exercises/close-grip-push-ups-peak.webp"
+    }
+  },
+  {
+    "id": "decline-bench-press-barbell",
+    "name": "Decline Barbell Bench Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A barbell compound press on a decline bench emphasizing the lower chest.",
+    "steps": [
+      "Set the bench to a decline angle. Lie down and secure your feet.",
+      "Grip the bar slightly wider than shoulder-width.",
+      "Lower the bar to your lower chest, then press back up.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Control the descent.",
+      "Keep elbows at about 45 degrees to the torso."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/decline-bench-press-barbell-start.webp",
+      "peak": "/images/exercises/decline-bench-press-barbell-peak.webp"
+    }
+  },
+  {
+    "id": "decline-bench-press",
+    "name": "Decline Bench Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A compound chest press on a decline bench with a dumbbell in each hand, targeting the lower pectorals.",
+    "steps": [
+      "Set the bench to a decline angle. Lie down and secure your feet.",
+      "Hold a dumbbell in each hand above your chest, then lower them to the sides of your lower chest.",
+      "Press the dumbbells back up to the start.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep your back flat on the bench.",
+      "Use a spotter when working with heavier loads."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/decline-bench-press-start.webp",
+      "peak": "/images/exercises/decline-bench-press-peak.webp"
+    }
+  },
+  {
+    "id": "decline-db-fly",
+    "name": "Decline Dumbbell Fly",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An isolation fly movement performed on a decline bench to emphasize the lower chest.",
+    "steps": [
+      "Lie on a decline bench holding dumbbells above your chest.",
+      "With a slight elbow bend, lower the dumbbells wide to each side.",
+      "Squeeze the chest to bring them back up.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Do not fully lock out the elbows.",
+      "Focus on the stretch at the bottom."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/decline-db-fly-start.webp",
+      "peak": "/images/exercises/decline-db-fly-peak.webp"
+    }
+  },
+  {
+    "id": "decline-bench-press-ez-bar",
+    "name": "Decline EZ-Bar Bench Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "ez bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A decline press using an EZ-bar for a wrist-friendly grip targeting the lower chest.",
+    "steps": [
+      "Set the bench to a decline. Secure your feet and grip the EZ-bar.",
+      "Lower the bar to your lower chest.",
+      "Press back up explosively.",
+      "Repeat."
+    ],
+    "formCues": [
+      "The angled grip reduces wrist strain.",
+      "Keep your core braced."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/decline-bench-press-ez-bar-start.webp",
+      "peak": "/images/exercises/decline-bench-press-ez-bar-peak.webp"
+    }
+  },
+  {
+    "id": "decline-push-up",
+    "name": "Decline Push-Up",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A bodyweight push-up with feet elevated to increase upper chest and shoulder activation.",
+    "steps": [
+      "Place your feet on an elevated surface and hands on the ground.",
+      "Lower your chest to the floor in a controlled manner.",
+      "Push back up to the start.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep your body in a straight line.",
+      "The higher the elevation, the more upper chest is targeted."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "endurance"
+    ],
+    "tags": [
+      "calisthenics",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/decline-push-up-start.webp",
+      "peak": "/images/exercises/decline-push-up-peak.webp"
+    }
+  },
+  {
+    "id": "deficit-push-ups",
+    "name": "Deficit Push Ups",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "serratus anterior",
+      "triceps brachii"
+    ],
+    "equipment": "",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A push-up variation with hands on raised supports, lowering the chest below hand level for a greater range of motion.",
+    "steps": [
+      "Place your hands on two elevated surfaces like parallettes or blocks.",
+      "Assume a plank position with hands under your shoulders.",
+      "Lower your chest below the level of your hands.",
+      "Press back up to extend your arms.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Avoid letting your hips sag during the deep stretch.",
+      "Work within a pain-free depth and increase it gradually.",
+      "Keep your elbows tracking back rather than flaring wide."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/deficit-push-ups-start.webp",
+      "peak": "/images/exercises/deficit-push-ups-peak.webp"
+    }
+  },
+  {
+    "id": "diamond-push-ups",
+    "name": "Diamond Push Ups",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "serratus anterior"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A close-hand push-up with thumbs and index fingers forming a diamond, shifting the emphasis onto the triceps.",
+    "steps": [
+      "Assume a push-up position with hands close together forming a diamond.",
+      "Keep your elbows tucked close to your sides.",
+      "Lower your chest toward your hands.",
+      "Press back up to extend your arms.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your elbows tracking back along your sides, not flared out.",
+      "Hold your body in a rigid straight line from head to heels.",
+      "Lower with control until your chest reaches your hands."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/diamond-push-ups-start.webp",
+      "peak": "/images/exercises/diamond-push-ups-peak.webp"
+    }
+  },
+  {
+    "id": "doorway-chest-stretch",
+    "name": "Doorway Chest Stretch",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "An open-arm stretch that lengthens the chest and front shoulders by drawing the arms back.",
+    "steps": [
+      "Stand tall and raise your arms into a goalpost position.",
+      "Bend your elbows ninety degrees, forearms vertical.",
+      "Draw your elbows back and squeeze your shoulder blades.",
+      "Hold for 20 to 30 seconds, breathing steadily."
+    ],
+    "formCues": [
+      "Keep your ribs down and avoid arching your back.",
+      "Stretch to mild tension, never to pain."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/doorway-chest-stretch-main.webp"
+    }
+  },
+  {
+    "id": "db-bench-press",
+    "name": "Dumbbell Bench Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A compound chest exercise using dumbbells, allowing a greater range of motion than the barbell bench press.",
+    "steps": [
+      "Lie on a flat bench holding a dumbbell in each hand at chest level.",
+      "Press the dumbbells up until your arms are fully extended.",
+      "Lower them slowly back to the start.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep wrists neutral throughout.",
+      "Squeeze your chest at the top of the movement."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/db-bench-press-start.webp",
+      "peak": "/images/exercises/db-bench-press-peak.webp"
+    }
+  },
+  {
+    "id": "dumbbell-floor-press",
+    "name": "Dumbbell Floor Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A dumbbell press performed lying on the floor, restricting the range of motion for joint-friendly pressing.",
+    "steps": [
+      "Lie on the floor with a dumbbell in each hand at chest level.",
+      "Press the dumbbells upward until arms are extended.",
+      "Lower under control until elbows touch the floor.",
+      "Repeat."
+    ],
+    "formCues": [
+      "The floor limits shoulder strain at the bottom.",
+      "Keep wrists stacked over elbows."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/dumbbell-floor-press-start.webp",
+      "peak": "/images/exercises/dumbbell-floor-press-peak.webp"
+    }
+  },
+  {
+    "id": "db-fly",
+    "name": "Dumbbell Fly",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An isolation exercise that stretches and contracts the pectorals through a wide arc of motion.",
+    "steps": [
+      "Lie flat on a bench with dumbbells held above your chest, palms facing each other.",
+      "With a slight bend in the elbows, lower the dumbbells out to the sides.",
+      "Return to the start by squeezing your chest.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep a consistent bend in the elbows throughout.",
+      "Do not let the dumbbells go too low."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/db-fly-start.webp",
+      "peak": "/images/exercises/db-fly-peak.webp"
+    }
+  },
+  {
+    "id": "db-pullover",
+    "name": "Dumbbell Pullover",
+    "bodyPart": "chest",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "triceps brachii"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A compound movement targeting the lats and chest with a stretching motion.",
+    "steps": [
+      "Lie on a flat bench with a dumbbell held above your chest, arms extended.",
+      "Lower the dumbbell behind your head in an arc, keeping slight bend in elbows.",
+      "Stretch until you feel tension in your lats and chest.",
+      "Pull the dumbbell back to the starting position.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Cup one end of the dumbbell with both hands for a secure grip.",
+      "Avoid excessive arching in your lower back during the stretch.",
+      "Lower only as far as your shoulder mobility comfortably allows."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/db-pullover-start.webp",
+      "peak": "/images/exercises/db-pullover-peak.webp"
+    }
+  },
+  {
+    "id": "db-svend-press",
+    "name": "Dumbbell Svend Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A standing chest exercise pressing two dumbbells together in front of the body, where the inward squeeze keeps the pecs under constant tension.",
+    "steps": [
+      "Stand and press two dumbbells together horizontally at chest height.",
+      "Maintain the inward squeeze on the dumbbells throughout.",
+      "Press the dumbbells forward until your arms are almost straight.",
+      "Pull them back to the chest under control.",
+      "Repeat for the prescribed reps."
+    ],
+    "formCues": [
+      "The squeeze on the dumbbells is what makes the exercise — do not let them separate.",
+      "Use a light load — pec activation is the goal, not load.",
+      "Keep the elbows slightly bent at the lockout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day",
+      "chest_focus"
+    ],
+    "images": {
+      "start": "/images/exercises/db-svend-press-start.webp",
+      "peak": "/images/exercises/db-svend-press-peak.webp"
+    }
+  },
+  {
+    "id": "ez-bar-bench-press",
+    "name": "EZ-Bar Bench Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "ez bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A flat-bench chest press performed with an EZ bar, whose angled grips are easier on the wrists while still loading the pectorals, front delts, and triceps.",
+    "steps": [
+      "Lie flat on a bench with your feet planted on the floor, gripping the EZ bar's angled bends over your chest.",
+      "Unrack the bar and hold it over your lower chest with your arms extended.",
+      "Lower the bar under control toward your lower chest.",
+      "Press the bar back up to full arm extension.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your feet flat on the floor and maintain a slight arch in your lower back for a stable base.",
+      "The EZ bar's angled grip is easier on the wrists than a straight barbell.",
+      "Lower the bar to your lower chest and keep your elbows tucked at roughly 45 degrees to protect the shoulders."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/ez-bar-bench-press-start.webp",
+      "peak": "/images/exercises/ez-bar-bench-press-peak.webp"
+    }
+  },
+  {
+    "id": "fish-pose",
+    "name": "Fish Pose",
+    "bodyPart": "chest",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "hip flexors"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A supine backbend supported on the forearms with the chest lifted and the head tilted back, opening the front of the chest and the throat.",
+    "steps": [
+      "Lie on your back with the legs straight and the arms alongside the body, palms down under the hips.",
+      "Press the forearms into the floor and lift the chest towards the ceiling.",
+      "Let the crown of the head rest lightly on the floor without putting weight through the neck.",
+      "Hold the position for the prescribed time, breathing into the upper chest.",
+      "Lift the head, then lower the back down."
+    ],
+    "formCues": [
+      "Carry the weight in the forearms, not the head; the neck only guides the position.",
+      "Place a block lengthwise under the upper back if the floor version pinches.",
+      "Keep the legs active and the thighs rolling slightly inwards."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/fish-pose-main.webp"
+    }
+  },
+  {
+    "id": "floor-ez-bar-press",
+    "name": "Floor EZ-Bar Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "ez bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A floor press variation using an EZ-bar for a more comfortable wrist and elbow position.",
+    "steps": [
+      "Lie on the floor holding an EZ-bar over your chest.",
+      "Lower the bar until your elbows touch the floor.",
+      "Press back up to full extension.",
+      "Repeat."
+    ],
+    "formCues": [
+      "The EZ-bar reduces wrist strain vs. a straight bar.",
+      "Keep your feet flat on the floor."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/floor-ez-bar-press-start.webp",
+      "peak": "/images/exercises/floor-ez-bar-press-peak.webp"
+    }
+  },
+  {
+    "id": "floor-press",
+    "name": "Floor Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A barbell pressing movement performed on the floor, limiting range of motion and taking the lower body out of the equation.",
+    "steps": [
+      "Lie on the floor and position yourself under a barbell in a rack.",
+      "Unrack the bar and lower it to your chest until your upper arms touch the floor.",
+      "Press back up to lockout.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Elbows touching the floor provides a natural stopping point.",
+      "Useful for addressing lockout weakness."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/floor-press-start.webp",
+      "peak": "/images/exercises/floor-press-peak.webp"
+    }
+  },
+  {
+    "id": "incline-bench-press",
+    "name": "Incline Barbell Bench Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A barbell pressing movement on an incline bench targeting the upper chest.",
+    "steps": [
+      "Lie on an incline bench set to 30-45 degrees.",
+      "Grip the bar slightly wider than shoulder-width and unrack.",
+      "Lower the bar to your upper chest.",
+      "Press the bar back up to full extension.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep your shoulder blades pinched together against the bench.",
+      "Lower the bar without bouncing it off your chest.",
+      "Keep your feet planted and your glutes on the bench."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/incline-bench-press-start.webp",
+      "peak": "/images/exercises/incline-bench-press-peak.webp"
+    }
+  },
+  {
+    "id": "incline-dumbbell-fly",
+    "name": "Incline Dumbbell Fly",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "biceps brachii"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An incline isolation exercise opening dumbbells in a wide arc, stretching and targeting the upper chest.",
+    "steps": [
+      "Lie back on an incline bench holding dumbbells above your chest.",
+      "Press the dumbbells up with palms facing each other.",
+      "Maintain a slight bend in your elbows throughout.",
+      "Lower the dumbbells in a wide arc until you feel a chest stretch.",
+      "Squeeze your chest to bring the dumbbells back together.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep a fixed slight bend in your elbows throughout.",
+      "Lower only as far as a comfortable chest stretch allows.",
+      "Squeeze your chest to bring the dumbbells back together."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/incline-dumbbell-fly-start.webp",
+      "peak": "/images/exercises/incline-dumbbell-fly-peak.webp"
+    }
+  },
+  {
+    "id": "incline-db-press",
+    "name": "Incline Dumbbell Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An incline pressing movement emphasizing the upper chest.",
+    "steps": [
+      "Set bench to 30-degree incline and sit back with dumbbells at shoulder level.",
+      "Press dumbbells up and together until arms are fully extended.",
+      "Lower dumbbells back to shoulder level with control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep your wrists stacked directly over your elbows.",
+      "Press up without banging the dumbbells together at the top.",
+      "Keep your shoulder blades pulled back against the bench."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/incline-db-press-start.webp",
+      "peak": "/images/exercises/incline-db-press-peak.webp"
+    }
+  },
+  {
+    "id": "incline-bench-ez-bar-press",
+    "name": "Incline EZ-Bar Bench Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "ez bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An incline press with an EZ-bar targeting the upper chest with a joint-friendly grip.",
+    "steps": [
+      "Set bench to 30–45 degrees. Grip the EZ-bar with hands on the angled sections.",
+      "Lower the bar to your upper chest.",
+      "Press back up to full extension.",
+      "Repeat."
+    ],
+    "formCues": [
+      "The incline shifts emphasis to the upper pectorals.",
+      "Control the descent to avoid shoulder strain."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/incline-bench-ez-bar-press-start.webp",
+      "peak": "/images/exercises/incline-bench-ez-bar-press-peak.webp"
+    }
+  },
+  {
+    "id": "incline-push-ups",
+    "name": "Incline Push-Up",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A beginner-friendly push-up variation with hands elevated on a bench or step.",
+    "steps": [
+      "Place your hands on a bench or elevated surface, shoulder-width apart.",
+      "Extend your legs behind you into a plank position.",
+      "Lower your chest toward the bench by bending your elbows.",
+      "Push back up to the starting position.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Check that the elevated surface is stable before starting.",
+      "Keep your elbows tucked rather than flared out wide.",
+      "Progress to a lower surface as you get stronger."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "endurance"
+    ],
+    "tags": [
+      "calisthenics",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/incline-push-ups-start.webp",
+      "peak": "/images/exercises/incline-push-ups-peak.webp"
+    }
+  },
+  {
+    "id": "kettlebell-floor-press",
+    "name": "Kettlebell Floor Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A two-arm chest press performed lying on the floor with a kettlebell in each hand. The floor caps the ROM (triceps hit the floor before full stretch), making it shoulder-friendly and a great home option.",
+    "steps": [
+      "Lie on your back on the floor with knees bent, feet flat.",
+      "Hold a kettlebell in each hand at the chest, bells resting on the outer forearms.",
+      "Press both kettlebells straight up until the arms are fully extended.",
+      "Lower under control until the triceps touch the floor — do not bounce.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "Elbows stay about 45 degrees from the torso; do not flare.",
+      "The grip matters: keep the bells stable against the outside of the forearms.",
+      "The floor limits ROM by design — this is the feature, not the bug."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day"
+    ],
+    "images": {
+      "start": "/images/exercises/kettlebell-floor-press-start.webp",
+      "peak": "/images/exercises/kettlebell-floor-press-peak.webp"
+    }
+  },
+  {
+    "id": "kettlebell-svend-press",
+    "name": "Kettlebell Svend Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A standing chest exercise pressing one kettlebell forward from the chest, held by the handle with both hands; squeezing the hands together on the handle keeps the pecs under tension.",
+    "steps": [
+      "Stand holding one kettlebell by the handle with both hands at chest height, the bell hanging below your hands.",
+      "Squeeze your hands together on the handle to tense the chest.",
+      "Press the kettlebell forward until your arms are almost straight.",
+      "Pull it back to the chest under control.",
+      "Repeat for the prescribed reps."
+    ],
+    "formCues": [
+      "Keep pushing the hands toward each other on the handle throughout; without that squeeze it turns into a front-shoulder raise.",
+      "Use a light kettlebell — the long lever of straight arms dictates the load.",
+      "Keep the elbows slightly bent at the lockout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day",
+      "chest_focus"
+    ],
+    "images": {
+      "start": "/images/exercises/kettlebell-svend-press-start.webp",
+      "peak": "/images/exercises/kettlebell-svend-press-peak.webp"
+    }
+  },
+  {
+    "id": "knee-push-ups",
+    "name": "Knee Push Ups",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "rectus abdominis",
+      "triceps brachii"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A beginner-friendly push-up variation performed from the knees, reducing bodyweight load while building chest and triceps strength.",
+    "steps": [
+      "Start in a push-up position with your knees on the floor.",
+      "Place your hands shoulder-width apart on the ground.",
+      "Keep your body in a straight line from knees to shoulders.",
+      "Lower your chest toward the floor by bending your elbows.",
+      "Press through your hands to return to the starting position.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Squeeze your glutes to keep your hips from sagging.",
+      "Keep your elbows at roughly a 45-degree angle from your torso.",
+      "Lower with control instead of dropping your chest quickly."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/knee-push-ups-start.webp",
+      "peak": "/images/exercises/knee-push-ups-peak.webp"
+    }
+  },
+  {
+    "id": "machine-chest-fly",
+    "name": "Machine Chest Fly",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "serratus anterior"
+    ],
+    "equipment": "chest fly machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A chest isolation exercise performed on a machine that arcs the handles together in front of the body.",
+    "steps": [
+      "Sit in the chest fly machine and adjust the seat so the handles align with your chest.",
+      "Grip the handles with a slight bend in your elbows.",
+      "Bring the handles together in front of your chest in a smooth arc.",
+      "Squeeze your pectorals at the point of peak contraction.",
+      "Return under control to the starting position without slamming the weight.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep a slight, fixed bend in your elbows throughout.",
+      "Focus on squeezing the chest rather than pushing with the arms.",
+      "Control the return instead of letting the weight stack slam."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/machine-chest-fly-start.webp",
+      "peak": "/images/exercises/machine-chest-fly-peak.webp"
+    }
+  },
+  {
+    "id": "chest-press-machine",
+    "name": "Machine Chest Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "chest press machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A machine-based pressing movement for the chest, ideal for beginners.",
+    "steps": [
+      "Sit in the machine with your back flat against the pad.",
+      "Grip the handles at chest level.",
+      "Push the handles forward until your arms are fully extended.",
+      "Slowly return to the starting position.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Adjust the seat so the handles line up with mid-chest.",
+      "Keep your shoulder blades pulled back against the pad as you press.",
+      "Press to full extension without forcefully locking your elbows."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/chest-press-machine-start.webp",
+      "peak": "/images/exercises/chest-press-machine-peak.webp"
+    }
+  },
+  {
+    "id": "one-arm-kettlebell-floor-glute-bridge-press",
+    "name": "One Arm Kettlebell Floor Glute Bridge Press",
+    "bodyPart": "chest",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "hamstrings",
+      "triceps brachii"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A combined glute bridge and single-arm floor press, training the glutes and chest in one movement.",
+    "steps": [
+      "Lie on your back with knees bent and feet flat on the floor.",
+      "Hold a kettlebell in one hand at your shoulder.",
+      "Drive your hips up into a glute bridge.",
+      "Press the kettlebell straight up toward the ceiling.",
+      "Lower the kettlebell and your hips with control.",
+      "Complete reps on one side, then switch."
+    ],
+    "formCues": [
+      "Hold the bridge steady at the top while pressing.",
+      "Keep your wrist straight and stacked under the kettlebell.",
+      "Extend your free arm along the floor for extra stability."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/one-arm-kettlebell-floor-glute-bridge-press-start.webp",
+      "peak": "/images/exercises/one-arm-kettlebell-floor-glute-bridge-press-peak.webp"
+    }
+  },
+  {
+    "id": "one-arm-kettlebell-floor-press",
+    "name": "One Arm Kettlebell Floor Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A unilateral kettlebell press performed lying on the floor, where the limited range reduces shoulder strain.",
+    "steps": [
+      "Lie flat on the floor with knees bent.",
+      "Hold a kettlebell at your shoulder with one hand.",
+      "Press the kettlebell straight up until your arm is fully extended.",
+      "Lower the kettlebell until your upper arm touches the floor.",
+      "Keep your core braced throughout.",
+      "Complete reps on one side, then switch."
+    ],
+    "formCues": [
+      "Keep your forearm vertical throughout the press.",
+      "Tuck your elbow to roughly 45 degrees from your torso.",
+      "Let your upper arm touch down gently rather than bouncing off the floor."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/one-arm-kettlebell-floor-press-start.webp",
+      "peak": "/images/exercises/one-arm-kettlebell-floor-press-peak.webp"
+    }
+  },
+  {
+    "id": "paused-bench-press",
+    "name": "Paused Bench Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A bench press variation pausing the bar on the chest, removing momentum to build strict pressing strength.",
+    "steps": [
+      "Lie on a flat bench and grip the barbell slightly wider than shoulder-width.",
+      "Unrack the bar and lower it to your chest.",
+      "Pause on your chest for 1-2 seconds.",
+      "Press the bar back up until your arms are fully extended.",
+      "Control the descent on every rep.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Stay tight during the pause instead of letting the bar sink.",
+      "Keep your shoulder blades pinched and your feet planted throughout.",
+      "Touch the bar to the same spot on your chest every rep."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/paused-bench-press-start.webp",
+      "peak": "/images/exercises/paused-bench-press-peak.webp"
+    }
+  },
+  {
+    "id": "paused-incline-bench-press",
+    "name": "Paused Incline Bench Press",
+    "bodyPart": "chest",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "triceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An incline bench press with a pause on the upper chest, emphasizing strict control and upper-pec strength.",
+    "steps": [
+      "Lie on an incline bench and grip the barbell slightly wider than shoulder-width.",
+      "Unrack the bar and lower it to your upper chest.",
+      "Pause on your chest for 1-2 seconds.",
+      "Press the bar back up until your arms are fully extended.",
+      "Keep your shoulder blades retracted throughout.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your wrists stacked over your elbows during the pause.",
+      "Maintain full-body tension while the bar rests on your chest.",
+      "Avoid bouncing the bar off your chest after the pause."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/paused-incline-bench-press-start.webp",
+      "peak": "/images/exercises/paused-incline-bench-press-peak.webp"
+    }
+  },
+  {
+    "id": "pec-deck",
+    "name": "Pec Deck",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "serratus anterior"
+    ],
+    "equipment": "pec deck",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A chest isolation machine with swinging handles that targets the pectorals through horizontal adduction.",
+    "steps": [
+      "Sit in the pec deck machine and grip the handles with your arms out to the sides, elbows slightly bent.",
+      "Adjust the seat so the handles align with mid-chest height.",
+      "Squeeze the handles together in front of your chest.",
+      "Hold the contraction briefly at the center.",
+      "Return under control to the starting position.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your shoulders down and back against the seat.",
+      "Avoid letting the handles fly back past a comfortable stretch.",
+      "Focus on squeezing your chest rather than pressing with your arms."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/pec-deck-start.webp",
+      "peak": "/images/exercises/pec-deck-peak.webp"
+    }
+  },
+  {
+    "id": "planche",
+    "name": "Planche",
+    "bodyPart": "chest",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "serratus anterior",
+      "triceps brachii"
+    ],
+    "equipment": "",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 6,
+    "shortDescription": "An advanced calisthenics hold requiring exceptional upper body and core strength to hold the body parallel to the ground.",
+    "steps": [
+      "Begin in a push-up position with your hands turned outward on the floor, or on parallettes.",
+      "Lean forward until your center of mass is over your hands.",
+      "Lift your feet off the ground keeping the body horizontal.",
+      "Hold the position.",
+      "Return to the floor with control."
+    ],
+    "formCues": [
+      "Progress through tuck, straddle, and full planche.",
+      "Build wrist and shoulder strength before attempting."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "power"
+    ],
+    "tags": [
+      "calisthenics",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/planche-main.webp"
+    }
+  },
+  {
+    "id": "planche-lean-floor",
+    "name": "Planche Lean",
+    "bodyPart": "chest",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "rectus abdominis",
+      "serratus anterior",
+      "triceps brachii"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A floor progression toward the planche: from a high plank position, you lean your shoulders forward past your hands and hold, so that more of your bodyweight loads the shoulders and chest. It builds the straight-arm strength needed for the full planche.",
+    "steps": [
+      "Start in a high plank with your hands on the floor, a little below your hips and turned out slightly.",
+      "Lock your elbows and protract your shoulder blades so your upper back is slightly rounded and strong.",
+      "Lean your body forward until your shoulders are well in front of your hands.",
+      "Keep your whole body in a straight line, with your glutes squeezed and your core braced.",
+      "Hold the lean for the planned time while breathing steadily.",
+      "Shift back to the neutral plank to finish."
+    ],
+    "formCues": [
+      "Keep your arms straight; bending the elbows turns the hold into a push-up.",
+      "Push the floor away so your shoulder blades stay wide rather than sinking between the shoulders.",
+      "Lean only as far as you can keep the hold for several seconds; increase the lean gradually over weeks."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength"
+    ],
+    "tags": [
+      "calisthenics",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_stability"
+    ],
+    "images": {
+      "main": "/images/exercises/planche-lean-floor-main.webp"
+    }
+  },
+  {
+    "id": "plyo-push-up",
+    "name": "Plyo Push-Up",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "plyometrics",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 7,
+    "shortDescription": "An explosive push-up where the hands leave the floor at the top, training upper-body power.",
+    "steps": [
+      "Set up in a standard push-up position with hands shoulder-width.",
+      "Lower yourself with control until the chest nearly touches the floor.",
+      "Drive up explosively so the hands leave the floor.",
+      "Land softly with the elbows slightly bent.",
+      "Repeat without pausing for the prescribed reps."
+    ],
+    "formCues": [
+      "Keep the body in a straight line — no piking or sagging.",
+      "Land softly with bent elbows to absorb impact.",
+      "Drop to knees if you cannot clear the floor cleanly."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power"
+    ],
+    "tags": [
+      "push_day",
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/plyo-push-up-start.webp",
+      "peak": "/images/exercises/plyo-push-up-peak.webp"
+    }
+  },
+  {
+    "id": "pseudo-planche-push-ups",
+    "name": "Pseudo Planche Push Ups",
+    "bodyPart": "chest",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "serratus anterior",
+      "triceps brachii"
+    ],
+    "equipment": "",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A push-up with hands turned back and shoulders leaned far past the wrists, mimicking planche loading.",
+    "steps": [
+      "Start in a push-up position with your hands turned so fingers point back.",
+      "Lean your shoulders forward past your wrists.",
+      "Lower your chest toward the floor by bending your elbows.",
+      "Keep your body in a straight line.",
+      "Press back up while maintaining the forward lean.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "The further you lean forward, the harder each rep becomes.",
+      "Keep your elbows close to your body as you lower.",
+      "Keep your shoulder blades protracted and your body rigid."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/pseudo-planche-push-ups-start.webp",
+      "peak": "/images/exercises/pseudo-planche-push-ups-peak.webp"
+    }
+  },
+  {
+    "id": "push-up",
+    "name": "Push-Up",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A fundamental bodyweight exercise for the chest, shoulders, and triceps.",
+    "steps": [
+      "Start in a high plank position with hands shoulder-width apart.",
+      "Lower your body until your chest nearly touches the floor.",
+      "Push back up to the starting position.",
+      "Keep your body in a straight line throughout.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Tuck your elbows toward your body rather than flaring them out wide.",
+      "Brace your core and squeeze your glutes to prevent sagging hips.",
+      "Keep your neck neutral by gazing slightly ahead of your hands."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "endurance"
+    ],
+    "tags": [
+      "push_day",
+      "calisthenics",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/push-up-start.webp",
+      "peak": "/images/exercises/push-up-peak.webp"
+    }
+  },
+  {
+    "id": "ring-dips",
+    "name": "Ring Dips",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid"
+    ],
+    "equipment": "rings",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A challenging bodyweight dip performed on gymnastic rings, demanding greater stabilization than bar dips.",
+    "steps": [
+      "Support yourself on the rings with arms locked out.",
+      "Lower your body by bending the elbows until upper arms are parallel to the ground.",
+      "Press back up to the starting position.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep the rings close to your body.",
+      "Turn the rings out at the top for additional chest activation."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "calisthenics",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/ring-dips-start.webp",
+      "peak": "/images/exercises/ring-dips-peak.webp"
+    }
+  },
+  {
+    "id": "ring-push-up",
+    "name": "Ring Push-Up",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "serratus anterior"
+    ],
+    "equipment": "rings",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A push-up performed on gymnastic rings, increasing the demand on stabilizers in the chest, shoulders, and core.",
+    "steps": [
+      "Set the rings just above floor height.",
+      "Grip the rings and assume a plank position with arms straight.",
+      "Lower the chest toward the rings, keeping the elbows close to the body.",
+      "Press back up to full arm extension.",
+      "Repeat for the prescribed reps."
+    ],
+    "formCues": [
+      "Keep the rings turned out at the top to engage the chest.",
+      "Brace the core — the rings will magnify any wobble.",
+      "Drop to knees to scale the difficulty."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/ring-push-up-start.webp",
+      "peak": "/images/exercises/ring-push-up-peak.webp"
+    }
+  },
+  {
+    "id": "ring-support-hold",
+    "name": "Ring Support Hold",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "latissimus dorsi",
+      "serratus anterior"
+    ],
+    "equipment": "rings",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "The basic gymnastic rings position: you hold yourself above the rings with your arms locked and your body tall. The unstable rings force the shoulders, chest and triceps to keep the arms steady, and it is the foundation for ring dips and many other ring skills.",
+    "steps": [
+      "Hang the rings at about hip height and take one ring in each hand, with your thumbs wrapped around the ring.",
+      "Press up so that your arms are straight and your body is lifted off the floor above the rings.",
+      "Turn your palms slightly outward so the rings sit beside your hips, with your elbows locked.",
+      "Push down on the rings and keep your shoulders away from your ears, with your chest lifted.",
+      "Squeeze your glutes and keep your legs together, with your feet pointed.",
+      "Hold the position for the planned time, then lower down under control."
+    ],
+    "formCues": [
+      "Keep the rings close to your body and still; any wobble tells you which side needs more control.",
+      "Press the shoulders down and away from the ears instead of letting them shrug up.",
+      "Start with the rings low and your feet on the floor if you cannot hold the position with straight arms."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength"
+    ],
+    "tags": [
+      "calisthenics",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_stability"
+    ],
+    "images": {
+      "main": "/images/exercises/ring-support-hold-main.webp"
+    }
+  },
+  {
+    "id": "single-arm-dumbbell-bench-press",
+    "name": "Single Arm Dumbbell Bench Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "obliques",
+      "serratus anterior"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A flat-bench press performed with one dumbbell at a time. The unilateral load trains the chest, shoulder and triceps while the trunk works to keep the body from rotating off the bench.",
+    "steps": [
+      "Lie back on a flat bench with the feet planted on the floor and a dumbbell held at chest level in one hand.",
+      "Rest the free hand on your stomach or hold it out to the side for balance.",
+      "Press the dumbbell up over the chest until the arm is straight.",
+      "Pause briefly at the top without letting the body roll toward the pressing arm.",
+      "Lower the dumbbell slowly to the side of the chest.",
+      "Complete the repetitions on one side, then switch arms."
+    ],
+    "formCues": [
+      "Squeeze the glutes and keep the shoulder blades pinned to the bench to resist rotation.",
+      "Lower to the side of the chest, with the elbow about 45 degrees from the body.",
+      "Use a weight you can hold level without twisting; add load only when both sides match."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/single-arm-dumbbell-bench-press-start.webp",
+      "peak": "/images/exercises/single-arm-dumbbell-bench-press-peak.webp"
+    }
+  },
+  {
+    "id": "single-db-svend-press",
+    "name": "Single Dumbbell Svend Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A standing chest press holding one dumbbell upright between the palms, where the inward squeeze rather than the load is what works the pecs.",
+    "steps": [
+      "Stand tall and hold a single dumbbell upright in front of your sternum, the handle running vertically between your flat palms.",
+      "Squeeze your palms hard into the dumbbell so the chest takes the tension and the weight cannot slip.",
+      "Press the dumbbell straight forward until your arms are almost straight, keeping it at chest height the whole way out.",
+      "Pause briefly without letting the squeeze go, then draw the dumbbell back to your chest under control.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "The squeeze on the dumbbell is what makes the exercise. If you are gripping the handle instead of crushing the weight between flat palms, the chest is not working.",
+      "Use a light dumbbell. Your palms hold it up on friction alone, so the grip sets the ceiling long before the chest does.",
+      "Keep the elbows slightly bent at the lockout and the dumbbell at sternum height throughout; letting it sag toward the hips takes the pecs out of it."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day",
+      "chest_focus"
+    ],
+    "images": {
+      "start": "/images/exercises/single-db-svend-press-start.webp",
+      "peak": "/images/exercises/single-db-svend-press-peak.webp"
+    }
+  },
+  {
+    "id": "smith-machine-bench-press",
+    "name": "Smith Machine Bench Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "smith machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A bench press variation in the Smith machine, where the guided bar path adds stability for the chest.",
+    "steps": [
+      "Lie on a flat bench set inside a Smith machine.",
+      "Grip the bar slightly wider than shoulder-width and unrack it.",
+      "Lower the bar under control to your mid-chest.",
+      "Pause briefly without bouncing.",
+      "Press the bar back up until your arms are fully extended.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Align the bench so the bar lands at mid-chest, not the neck.",
+      "Keep your shoulder blades pulled back and down against the bench.",
+      "Keep your feet planted and your glutes on the bench."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/smith-machine-bench-press-start.webp",
+      "peak": "/images/exercises/smith-machine-bench-press-peak.webp"
+    }
+  },
+  {
+    "id": "smith-machine-decline-bench-press",
+    "name": "Smith Machine Decline Bench Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "smith machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A bench press on a decline bench under the Smith machine, where the head-down angle and the guided bar path put the work on the lower chest.",
+    "steps": [
+      "Set a decline bench in the machine so the bar lines up with your lower chest when you lie down, and hook your legs under the pads.",
+      "Lie back with your head at the low end, take an overhand grip slightly wider than your shoulders and unrack the bar.",
+      "Lower the bar under control until it touches your lower chest, keeping your elbows at roughly forty-five degrees from your torso.",
+      "Press the bar back up until your arms are extended, without locking the elbows out hard.",
+      "Repeat for the desired number of repetitions, then rack the bar before releasing your legs."
+    ],
+    "formCues": [
+      "Line the bench up before you load it. The bar only moves in one plane, so if the bench is a few centimetres out the bar will meet your throat or your stomach instead of your lower chest.",
+      "Secure your legs under the pads first. Head-down and unsecured, you slide toward the low end of the bench on the first hard rep.",
+      "Come down and sit up slowly between sets. Long sets with the head below the heart make people light-headed, and this variation is where it happens."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/smith-machine-decline-bench-press-start.webp",
+      "peak": "/images/exercises/smith-machine-decline-bench-press-peak.webp"
+    }
+  },
+  {
+    "id": "smith-machine-incline-bench-press",
+    "name": "Smith Machine Incline Bench Press",
+    "bodyPart": "chest",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "triceps brachii"
+    ],
+    "equipment": "smith machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An incline press in the Smith machine, guiding the bar to target the upper chest and front delts.",
+    "steps": [
+      "Set an incline bench at 30-45 degrees inside a Smith machine.",
+      "Lie back and grip the bar slightly wider than shoulder-width.",
+      "Unrack and lower the bar to your upper chest.",
+      "Pause briefly at the bottom.",
+      "Press the bar back up until your arms are extended.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Position the bench so the bar lands on the upper chest, not the throat.",
+      "Stack your wrists directly above your elbows.",
+      "Avoid driving your head forward off the bench as you press."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/smith-machine-incline-bench-press-start.webp",
+      "peak": "/images/exercises/smith-machine-incline-bench-press-peak.webp"
+    }
+  },
+  {
+    "id": "spiderman-push-up",
+    "name": "Spiderman Push-Up",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "hip flexors",
+      "obliques",
+      "rectus abdominis",
+      "serratus anterior"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A push-up in which one knee is drawn up toward the elbow on the same side as the body lowers, like a spider climbing a wall. It trains the chest, shoulders and triceps while the obliques and hip flexors hold the trunk steady.",
+    "steps": [
+      "Start in a high plank with the hands slightly wider than the shoulders and the body in a straight line.",
+      "Begin to lower the chest toward the floor and at the same time lift one foot off the floor.",
+      "Draw that knee out and up toward the elbow on the same side, keeping the hips low.",
+      "Press back up to the plank while returning the leg to the starting position.",
+      "Repeat on the other side and keep alternating."
+    ],
+    "formCues": [
+      "Keep the hips level; letting them pike or sag takes the work off the trunk.",
+      "Bring the knee toward the elbow without letting the foot touch the floor.",
+      "Lower with control and keep the elbows at about 45 degrees to the body."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "endurance"
+    ],
+    "tags": [
+      "push_day",
+      "calisthenics",
+      "core",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/spiderman-push-up-start.webp",
+      "peak": "/images/exercises/spiderman-push-up-peak.webp"
+    }
+  },
+  {
+    "id": "spoto-press",
+    "name": "Spoto Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A bench press variation pausing the bar just above the chest to build control and pressing power.",
+    "steps": [
+      "Lie on a flat bench and grip the barbell slightly wider than shoulders.",
+      "Unrack the bar and hold it over your chest with arms extended.",
+      "Lower the bar until it is one inch above your chest.",
+      "Pause there for a full second without touching the chest.",
+      "Press the bar back up until your arms are extended.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your shoulder blades retracted and pinned to the bench.",
+      "Hold the bar motionless during the pause instead of letting it drift.",
+      "Use a lighter load than your standard bench press."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/spoto-press-start.webp",
+      "peak": "/images/exercises/spoto-press-peak.webp"
+    }
+  },
+  {
+    "id": "stability-ball-push-up",
+    "name": "Stability Ball Push-Up",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "rectus abdominis",
+      "serratus anterior",
+      "triceps brachii"
+    ],
+    "equipment": "stability ball",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A push-up performed with the feet on a stability ball, adding a strong anti-rotation demand to a standard push-up.",
+    "steps": [
+      "Kneel in front of a stability ball and place your shins or feet on top of it.",
+      "Set the hands on the floor under the shoulders in a high-plank position.",
+      "Brace the core hard — the ball will want to roll sideways.",
+      "Lower the chest to the floor by bending the elbows.",
+      "Press back up to the starting position without letting the ball wobble.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "Start with shins on the ball; feet-only is much harder.",
+      "If the ball drifts side to side, you're lacking core bracing — slow down."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "core"
+    ],
+    "tags": [
+      "push_day",
+      "calisthenics",
+      "core"
+    ],
+    "images": {
+      "start": "/images/exercises/stability-ball-push-up-start.webp",
+      "peak": "/images/exercises/stability-ball-push-up-peak.webp"
+    }
+  },
+  {
+    "id": "stability-ball-push-up-hands-on-ball",
+    "name": "Stability Ball Push-Up (Hands on Ball)",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "rectus abdominis",
+      "serratus anterior",
+      "triceps brachii"
+    ],
+    "equipment": "stability ball",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An incline push-up performed with both hands on a stability ball and the feet on the floor. The unstable surface forces the chest, shoulders, and triceps to work harder while the core fights to keep the body rigid.",
+    "steps": [
+      "Place both hands on top of a stability ball and walk your feet back into a straight-arm plank, body in a straight line from head to heels.",
+      "Brace your core and keep the ball steady beneath your hands.",
+      "Bend your elbows to lower your chest toward the ball under control.",
+      "Press back up to full arm extension without letting the ball roll.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your body in a rigid straight line — do not let your hips sag or pike up.",
+      "Move slowly and deliberately; the wobble of the ball is what makes the exercise work, so resist it rather than fight it fast.",
+      "Set your hands slightly wider than shoulder width on the ball for a more stable base, and keep your elbows tucked to about 45 degrees."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "core"
+    ],
+    "tags": [
+      "push_day",
+      "calisthenics",
+      "core"
+    ],
+    "images": {
+      "start": "/images/exercises/stability-ball-push-up-hands-on-ball-start.webp",
+      "peak": "/images/exercises/stability-ball-push-up-hands-on-ball-peak.webp"
+    }
+  },
+  {
+    "id": "straight-bar-dips",
+    "name": "Straight Bar Dips",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "triceps brachii"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A dip performed on top of a single straight bar instead of parallel bars: from a straight-arm support over the bar, the body lowers until the chest nears the bar, then presses back up.",
+    "steps": [
+      "Grip a straight bar overhand, slightly wider than shoulder-width, and jump into a straight-arm support on top of it with the bar at your hips.",
+      "Lean your chest slightly forward and bend your elbows to lower yourself toward the bar, keeping the elbows pointing back.",
+      "Stop when the bar is close to your upper chest or at the deepest point you can control.",
+      "Press down through the bar to straighten your arms and return to the support position.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Lean the chest forward over the bar as you lower; the bar is in front of you, so staying upright tips you backwards.",
+      "Engage your core to keep your body from swinging.",
+      "This is a harder wrist and shoulder position than standard dips -- build up volume gradually."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "calisthenics",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/straight-bar-dips-start.webp",
+      "peak": "/images/exercises/straight-bar-dips-peak.webp"
+    }
+  },
+  {
+    "id": "svend-press",
+    "name": "Svend Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "plates",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A plate-squeeze press that loads the pecs through isometric adduction as you extend the weight away from the chest.",
+    "steps": [
+      "Stand upright holding a single weight plate (or two pressed together) between your palms at chest height.",
+      "Squeeze the plates hard to generate tension through the pecs.",
+      "Press the plates straight out in front of you until the arms are fully extended.",
+      "Pause briefly, keeping the squeeze, then return the plates to the chest.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "The harder you squeeze the plates, the more chest activation you get.",
+      "Keep the plates at sternum height throughout — do not let them drop toward the hips."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day"
+    ],
+    "images": {
+      "start": "/images/exercises/svend-press-start.webp",
+      "peak": "/images/exercises/svend-press-peak.webp"
+    }
+  },
+  {
+    "id": "trx-chest-press",
+    "name": "TRX Chest Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "rectus abdominis",
+      "triceps brachii"
+    ],
+    "equipment": "suspension trainer",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A compound push exercise using a suspension trainer to build chest strength and stability.",
+    "steps": [
+      "Adjust the suspension trainer handles to mid-calf height.",
+      "Stand facing away from the anchor point, holding a handle in each hand, arms extended.",
+      "Lean forward into a plank position, keeping your body straight from head to heels.",
+      "Lower your chest towards your hands by bending your elbows, maintaining tension in the straps.",
+      "Press back up to the starting position, fully extending your arms and squeezing your chest."
+    ],
+    "formCues": [
+      "Keep your core engaged throughout the movement to maintain a rigid plank.",
+      "Control the eccentric (lowering) phase for better muscle activation.",
+      "Adjust your foot position to modify difficulty: closer to the anchor (more horizontal) is harder, further away (more upright) is easier.",
+      "Ensure your elbows track slightly out and back, not flaring wide."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day",
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/trx-chest-press-start.webp",
+      "peak": "/images/exercises/trx-chest-press-peak.webp"
+    }
+  },
+  {
+    "id": "wall-push-ups",
+    "name": "Wall Push Ups",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A beginner-friendly push-up performed standing against a wall, reducing load on the chest and arms.",
+    "steps": [
+      "Stand facing a wall and place your palms on it at shoulder height.",
+      "Step your feet back until your arms are fully extended.",
+      "Bend your elbows to bring your chest toward the wall.",
+      "Keep your body in a straight line throughout.",
+      "Press back to the starting position.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Avoid flaring your elbows straight out to the sides.",
+      "Step your feet farther from the wall to increase the difficulty.",
+      "Keep your core engaged so your hips do not sag."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/wall-push-ups-start.webp",
+      "peak": "/images/exercises/wall-push-ups-peak.webp"
+    }
+  },
+  {
+    "id": "weighted-dips",
+    "name": "Weighted Dips",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid"
+    ],
+    "equipment": "dip station",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A parallel-bar dip performed with extra load — most often a plate hung from a dip belt between the legs — to keep the movement in a strength rep range once bodyweight dips are easy.",
+    "steps": [
+      "Attach a plate to a dip belt around your waist so the weight hangs between your legs.",
+      "Grip the parallel dip bars and press yourself up to the top position with your arms locked out and your feet off the floor.",
+      "Lean your torso slightly forward and lower your body by bending your elbows until your shoulders are below them.",
+      "Press back up through your palms until your arms are locked out again, keeping the hanging plate from swinging.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Add weight only once you can do clean bodyweight dips through a full range — small jumps of 2.5–5 kg are enough, since the load stacks on top of your own bodyweight.",
+      "Keep your legs together and your core braced so the plate does not start swinging; a swinging weight throws off the bottom of the rep.",
+      "Keep your shoulders pulled down away from your ears and stop the descent if you feel pinching at the front of the shoulder."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "hypertrophy"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/weighted-dips-start.webp",
+      "peak": "/images/exercises/weighted-dips-peak.webp"
+    }
+  },
+  {
+    "id": "wide-grip-push-ups",
+    "name": "Wide Grip Push Ups",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "serratus anterior",
+      "triceps brachii"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A push-up variation with a wider hand placement to emphasize the chest.",
+    "steps": [
+      "Start in a high plank with hands wider than shoulder-width.",
+      "Keep your body in a straight line from head to heels.",
+      "Lower your chest toward the floor by bending your elbows.",
+      "Keep your core braced and glutes engaged.",
+      "Press back up until your arms are extended.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your elbows at roughly 45 degrees from your torso.",
+      "Maintain a straight line from head to heels.",
+      "Lower until your chest is close to the floor."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/wide-grip-push-ups-start.webp",
+      "peak": "/images/exercises/wide-grip-push-ups-peak.webp"
+    }
+  },
+  {
+    "id": "wide-grip-bench-press",
+    "name": "Wide-Grip Bench Press",
+    "bodyPart": "chest",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A bench press variation with a wider-than-shoulder-width grip to maximize chest activation.",
+    "steps": [
+      "Lie on a flat bench. Grip the barbell wider than shoulder-width.",
+      "Lower the bar to mid-chest.",
+      "Press back up to full extension.",
+      "Repeat."
+    ],
+    "formCues": [
+      "A wider grip reduces triceps involvement.",
+      "Avoid excessive wrist bending."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/wide-grip-bench-press-start.webp",
+      "peak": "/images/exercises/wide-grip-bench-press-peak.webp"
+    }
+  }
+]

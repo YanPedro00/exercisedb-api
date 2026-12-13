@@ -1,0 +1,50 @@
+{
+  "id": "standing-hip-abduction",
+  "name": "Standing Hip Abduction",
+  "bodyPart": "upper legs",
+  "target": "abductors",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "quadratus lumborum"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A bodyweight leg raise to the side while standing on the other leg. It trains the gluteus medius on the side of the lifted leg and, on the standing leg, the muscles that keep your hips level.",
+  "steps": [
+    "Stand tall with your hands on your hips and your feet close together.",
+    "Shift your weight onto one leg and keep that knee slightly bent.",
+    "Lift the other leg straight out to the side, keeping the toes pointing forward and your trunk upright.",
+    "Raise the leg only as high as you can without leaning your upper body away from it.",
+    "Lower the leg slowly back next to the standing foot.",
+    "Complete the planned repetitions, then repeat on the other leg."
+  ],
+  "formCues": [
+    "Keep your hips square and your trunk still; leaning away from the lifted leg takes the work away from the hip.",
+    "Move with control on the way down as well; do not let the leg swing.",
+    "Hold on to a wall or a chair if you cannot stay balanced; add a loop band around your thighs once the movement is easy."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "rehabilitation"
+  ],
+  "tags": [
+    "leg_day",
+    "glute_focus",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/standing-hip-abduction-start.webp",
+    "peak": "/images/exercises/standing-hip-abduction-peak.webp"
+  }
+}

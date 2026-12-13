@@ -1,0 +1,48 @@
+{
+  "id": "split-squat",
+  "name": "Split Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 6,
+  "shortDescription": "A stationary lunge lowering straight down in a split stance, building single-leg strength without a step.",
+  "steps": [
+    "Stand in a split stance with one foot forward and one back.",
+    "Keep your torso upright and core braced.",
+    "Lower your hips straight down by bending both knees.",
+    "Stop when the back knee is just above the floor.",
+    "Drive through the front heel to return to the start.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Lower straight down rather than lunging forward.",
+    "Keep most of your weight over the front foot.",
+    "Keep the front heel planted throughout the rep."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/split-squat-start.webp",
+    "peak": "/images/exercises/split-squat-peak.webp"
+  }
+}

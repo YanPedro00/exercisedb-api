@@ -1,0 +1,50 @@
+{
+  "id": "single-arm-dumbbell-bench-press",
+  "name": "Single Arm Dumbbell Bench Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "obliques",
+    "serratus anterior"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A flat-bench press performed with one dumbbell at a time. The unilateral load trains the chest, shoulder and triceps while the trunk works to keep the body from rotating off the bench.",
+  "steps": [
+    "Lie back on a flat bench with the feet planted on the floor and a dumbbell held at chest level in one hand.",
+    "Rest the free hand on your stomach or hold it out to the side for balance.",
+    "Press the dumbbell up over the chest until the arm is straight.",
+    "Pause briefly at the top without letting the body roll toward the pressing arm.",
+    "Lower the dumbbell slowly to the side of the chest.",
+    "Complete the repetitions on one side, then switch arms."
+  ],
+  "formCues": [
+    "Squeeze the glutes and keep the shoulder blades pinned to the bench to resist rotation.",
+    "Lower to the side of the chest, with the elbow about 45 degrees from the body.",
+    "Use a weight you can hold level without twisting; add load only when both sides match."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/single-arm-dumbbell-bench-press-start.webp",
+    "peak": "/images/exercises/single-arm-dumbbell-bench-press-peak.webp"
+  }
+}

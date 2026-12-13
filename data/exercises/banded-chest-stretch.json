@@ -1,0 +1,40 @@
+{
+  "id": "banded-chest-stretch",
+  "name": "Banded Chest Stretch",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid"
+  ],
+  "equipment": "resistance band",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing stretch that opens the chest by holding a band behind the back and drawing the arms apart.",
+  "steps": [
+    "Hold a band behind your back with both hands.",
+    "Straighten your arms and draw them apart.",
+    "Lift your chest and squeeze your shoulder blades.",
+    "Hold for 20 to 30 seconds, breathing steadily."
+  ],
+  "formCues": [
+    "Keep your shoulders down away from your ears.",
+    "Stretch to mild tension, never to pain."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/banded-chest-stretch-main.webp"
+  }
+}

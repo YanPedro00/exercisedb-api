@@ -1,0 +1,44 @@
+{
+  "id": "kettlebell-swing-clean",
+  "name": "Kettlebell Swing Clean",
+  "bodyPart": "full body",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "erector spinae",
+    "trapezius"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "olympic",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "A hip-driven clean swinging the kettlebell from between the legs up to the shoulder rack position.",
+  "steps": [
+    "Stand with feet shoulder-width apart, kettlebell between your feet.",
+    "Hinge at the hips and grip the handle with one hand.",
+    "Swing the kettlebell back between your legs.",
+    "Drive your hips forward to pull the kettlebell up to your shoulder.",
+    "Catch the kettlebell in the rack position on your shoulder.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Keep the kettlebell close to your body on the way up.",
+    "Let the kettlebell roll around your wrist rather than flipping over it.",
+    "Relax your grip slightly at the top for a soft catch."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "strength"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/kettlebell-swing-clean-start.webp",
+    "peak": "/images/exercises/kettlebell-swing-clean-peak.webp"
+  }
+}

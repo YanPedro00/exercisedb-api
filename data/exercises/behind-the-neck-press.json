@@ -1,0 +1,44 @@
+{
+  "id": "behind-the-neck-press",
+  "name": "Behind the Neck Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An overhead press performed with the barbell starting behind the neck, emphasizing the front and side deltoids.",
+  "steps": [
+    "Sit or stand with a barbell resting on your upper traps behind your neck.",
+    "Grip the bar wider than shoulder width.",
+    "Press the bar straight up overhead until your arms are extended.",
+    "Lower the bar back to the starting position under control.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Lower the bar only as far as your shoulders allow comfortably.",
+    "Keep your forearms vertical under the bar throughout the press.",
+    "Brace your core to avoid arching the lower back overhead."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/behind-the-neck-press-start.webp",
+    "peak": "/images/exercises/behind-the-neck-press-peak.webp"
+  }
+}

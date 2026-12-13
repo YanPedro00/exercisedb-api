@@ -1,0 +1,48 @@
+{
+  "id": "mountain-climbers",
+  "name": "Mountain Climbers",
+  "bodyPart": "core",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "obliques",
+    "quadriceps"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "cardio",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 8,
+  "shortDescription": "A dynamic bodyweight exercise combining core work with cardio.",
+  "steps": [
+    "Start in a high plank position.",
+    "Drive one knee toward your chest.",
+    "Quickly switch legs, driving the other knee forward.",
+    "Continue alternating at a brisk pace.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your hips level and low rather than piking upward.",
+    "Keep your shoulders stacked directly over your wrists.",
+    "Maintain a steady breathing rhythm as the pace increases."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance"
+  ],
+  "tags": [
+    "core",
+    "cardio",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/mountain-climbers-start.webp",
+    "peak": "/images/exercises/mountain-climbers-peak.webp"
+  }
+}

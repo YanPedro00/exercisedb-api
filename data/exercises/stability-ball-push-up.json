@@ -1,0 +1,48 @@
+{
+  "id": "stability-ball-push-up",
+  "name": "Stability Ball Push-Up",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "rectus abdominis",
+    "serratus anterior",
+    "triceps brachii"
+  ],
+  "equipment": "stability ball",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A push-up performed with the feet on a stability ball, adding a strong anti-rotation demand to a standard push-up.",
+  "steps": [
+    "Kneel in front of a stability ball and place your shins or feet on top of it.",
+    "Set the hands on the floor under the shoulders in a high-plank position.",
+    "Brace the core hard — the ball will want to roll sideways.",
+    "Lower the chest to the floor by bending the elbows.",
+    "Press back up to the starting position without letting the ball wobble.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "Start with shins on the ball; feet-only is much harder.",
+    "If the ball drifts side to side, you're lacking core bracing — slow down."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "core"
+  ],
+  "tags": [
+    "push_day",
+    "calisthenics",
+    "core"
+  ],
+  "images": {
+    "start": "/images/exercises/stability-ball-push-up-start.webp",
+    "peak": "/images/exercises/stability-ball-push-up-peak.webp"
+  }
+}

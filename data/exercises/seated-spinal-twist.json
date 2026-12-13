@@ -1,0 +1,41 @@
+{
+  "id": "seated-spinal-twist",
+  "name": "Seated Spinal Twist",
+  "bodyPart": "back",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "gluteus maximus"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A seated rotation that stretches the obliques, mid-back and glutes by twisting toward a bent knee.",
+  "steps": [
+    "Sit with one leg straight and cross the other foot over it.",
+    "Brace the opposite elbow against the outside of the bent knee.",
+    "Rotate your torso toward the bent knee and look over your shoulder.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Sit tall and lengthen your spine before twisting.",
+    "Twist from the mid-back, not the lower back."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/seated-spinal-twist-main.webp"
+  }
+}

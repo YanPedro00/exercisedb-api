@@ -1,0 +1,46 @@
+{
+  "id": "v-sit",
+  "name": "V-Sit",
+  "bodyPart": "core",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "obliques",
+    "quadriceps"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A static core hold balancing on the sit bones with the legs and torso lifted into a V, challenging the abdominals and hip flexors.",
+  "steps": [
+    "Sit on the floor with your legs extended in front of you.",
+    "Lean back slightly and lift your legs off the floor.",
+    "Reach your arms forward so your body forms a V shape.",
+    "Balance on your sit bones with core tight.",
+    "Hold the position while breathing steadily.",
+    "Lower your legs and torso to exit."
+  ],
+  "formCues": [
+    "Keep your chest lifted and spine long rather than rounding the back.",
+    "Bend the knees if you cannot hold straight legs yet."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/v-sit-main.webp"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "pilates-roll-over",
+  "name": "Pilates Roll Over",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "erector spinae",
+    "hip flexors"
+  ],
+  "equipment": "",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A controlled inversion from the mat: with the arms pressing down, the straight legs travel overhead until the toes reach towards the floor, then the spine rolls back down one segment at a time.",
+  "steps": [
+    "Lie on your back with the legs straight and the arms pressed into the mat beside you.",
+    "Lift both legs to vertical without letting the lower back arch.",
+    "Press the arms down and take the legs overhead until they are parallel to the floor behind you.",
+    "Open the legs slightly, flex the feet, and roll the spine down one vertebra at a time.",
+    "Return the legs to vertical and repeat for the desired number of repetitions."
+  ],
+  "formCues": [
+    "Drive the movement with the abdominals, not by throwing the legs.",
+    "Keep the weight off the neck: the roll stops at the shoulder blades.",
+    "Skip this exercise if you have neck complaints, and build it up with smaller curls first."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/pilates-roll-over-start.webp",
+    "peak": "/images/exercises/pilates-roll-over-peak.webp"
+  }
+}

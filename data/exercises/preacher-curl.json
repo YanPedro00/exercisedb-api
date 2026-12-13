@@ -1,0 +1,47 @@
+{
+  "id": "preacher-curl",
+  "name": "Preacher Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis"
+  ],
+  "equipment": "ez bar",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A curl variation using a preacher bench to isolate the biceps.",
+  "steps": [
+    "Sit at a preacher bench with your upper arms resting on the pad.",
+    "Hold an EZ-bar with an underhand grip.",
+    "Curl the bar up toward your shoulders.",
+    "Lower with control until arms are nearly straight.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Avoid bouncing at the bottom to protect the biceps tendon.",
+    "Keep your wrists neutral rather than letting them bend back.",
+    "Don't shrug your shoulders as the bar rises."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/preacher-curl-start.webp",
+    "peak": "/images/exercises/preacher-curl-peak.webp"
+  }
+}

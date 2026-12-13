@@ -1,0 +1,46 @@
+{
+  "id": "bird-dog",
+  "name": "Bird-Dog",
+  "bodyPart": "core",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "gluteus maximus"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A core stability exercise extending opposite arm and leg to challenge the erector spinae and deep core.",
+  "steps": [
+    "Start on all fours with a neutral spine.",
+    "Extend your right arm forward and left leg back simultaneously.",
+    "Hold for a moment, then return.",
+    "Repeat on the other side.",
+    "Alternate."
+  ],
+  "formCues": [
+    "Move slowly and with control.",
+    "Keep hips level throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "rehabilitation"
+  ],
+  "tags": [
+    "core",
+    "lower_back_safe",
+    "knee_safe",
+    "no_axial_load",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/bird-dog-start.webp",
+    "peak": "/images/exercises/bird-dog-peak.webp"
+  }
+}

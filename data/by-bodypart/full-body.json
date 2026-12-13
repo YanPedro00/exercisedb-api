@@ -1,0 +1,2385 @@
+[
+  {
+    "id": "air-bike",
+    "name": "Air Bike",
+    "bodyPart": "full body",
+    "target": "hamstrings",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "latissimus dorsi",
+      "pectoralis major",
+      "rectus abdominis"
+    ],
+    "equipment": "air bike",
+    "difficulty": "intermediate",
+    "category": "cardio",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "A full-body conditioning exercise on the air bike, combining pedaling with an arm push-pull for sustained power output.",
+    "steps": [
+      "Sit on the air bike and grip the moving handles.",
+      "Place your feet on the pedals and brace your core.",
+      "Push and pull the handles while pedaling at a steady pace.",
+      "Drive with both arms and legs to maintain power output.",
+      "Continue for the desired duration or distance."
+    ],
+    "formCues": [
+      "Keep your torso upright and avoid slumping over the handles.",
+      "Breathe rhythmically to sustain effort over longer intervals.",
+      "Pull the handles with your back, not just your arms."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "knee_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/air-bike-main.webp"
+    }
+  },
+  {
+    "id": "back-lever",
+    "name": "Back Lever",
+    "bodyPart": "full body",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "gluteus maximus",
+      "rectus abdominis"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An advanced gymnastic isometric: hanging from a bar, the body is held horizontal and face-down in a straight line, demanding total-body tension through the lats, core, and posterior chain.",
+    "steps": [
+      "Hang from a bar with an overhand grip and rotate backward through the arms until inverted.",
+      "Lower the body forward and down until it is horizontal, facing the floor.",
+      "Keep the arms straight and the whole body in one rigid line from head to heels.",
+      "Brace the core and squeeze the glutes so the hips and shoulders do not sag.",
+      "Hold for time, then rotate back up under control."
+    ],
+    "formCues": [
+      "Build up with tucked and one-leg progressions before the full straight-body lever.",
+      "Depress and retract the shoulder blades to protect the shoulders.",
+      "Stay rigid -- any pike or arch collapses the hold."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength"
+    ],
+    "tags": [],
+    "images": {
+      "main": "/images/exercises/back-lever-main.webp"
+    }
+  },
+  {
+    "id": "battle-rope-double-slam",
+    "name": "Battle Rope Double Slam",
+    "bodyPart": "full body",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "forearm flexors",
+      "gluteus maximus",
+      "obliques",
+      "quadriceps",
+      "rectus abdominis",
+      "trapezius"
+    ],
+    "equipment": "battle rope",
+    "difficulty": "intermediate",
+    "category": "cardio",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 10.3,
+    "shortDescription": "A conditioning movement in which both rope ends are driven up and slammed down together, producing one large wave per rep instead of the alternating waves of the standard battle rope drill.",
+    "steps": [
+      "Take one rope end in each hand and face the anchor, standing far enough back that the ropes have a slight slack.",
+      "Set your feet slightly wider than your hips and sit into a quarter squat with your chest up.",
+      "Swing both arms up together, letting the ropes rise in front of you as you extend through the hips.",
+      "Slam both ends down to the floor at the same time, hinging at the hips and driving through your lats.",
+      "Ride the rebound straight back into the next slam, keeping both arms moving in unison rather than alternating.",
+      "Keep slamming for the desired time or number of reps."
+    ],
+    "formCues": [
+      "Both arms move together — the moment they start alternating you are doing the standard wave drill, which is a different exercise.",
+      "Drive the slam with your hips and lats rather than your arms, or your shoulders will burn out long before your lungs do.",
+      "Stand at the right distance from the anchor: too close and the rope goes slack, too far and you cannot get a wave into it at all."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "power"
+    ],
+    "tags": [
+      "full_body",
+      "conditioning"
+    ],
+    "images": {
+      "start": "/images/exercises/battle-rope-double-slam-start.webp",
+      "peak": "/images/exercises/battle-rope-double-slam-peak.webp"
+    }
+  },
+  {
+    "id": "battle-ropes",
+    "name": "Battle Ropes",
+    "bodyPart": "full body",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "forearm flexors",
+      "quadriceps",
+      "rectus abdominis",
+      "trapezius"
+    ],
+    "equipment": "battle rope",
+    "difficulty": "intermediate",
+    "category": "cardio",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 10.3,
+    "shortDescription": "A high-intensity conditioning movement using thick ropes, training the upper back, shoulders, and grip.",
+    "steps": [
+      "Anchor the ropes to a fixed point and grab one end in each hand.",
+      "Step back so the ropes have moderate slack.",
+      "Drop into a quarter squat with feet shoulder-width.",
+      "Drive each arm up and down rapidly to send waves through the ropes.",
+      "Continue for the prescribed work interval."
+    ],
+    "formCues": [
+      "Stay in the quarter-squat the entire interval.",
+      "Drive force from the legs and hips, not just the arms.",
+      "Keep the waves consistent and tight."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "power"
+    ],
+    "tags": [
+      "full_body",
+      "conditioning"
+    ],
+    "images": {
+      "main": "/images/exercises/battle-ropes-main.webp"
+    }
+  },
+  {
+    "id": "bear-crawl",
+    "name": "Bear Crawl",
+    "bodyPart": "full body",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "obliques",
+      "quadriceps",
+      "triceps brachii"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A quadruped bodyweight crawl on hands and toes with the knees hovering just off the floor, building shoulder stability and core control as you travel forward.",
+    "steps": [
+      "Start on all fours with your hands under your shoulders and knees under your hips.",
+      "Tuck your toes and lift your knees a few centimeters off the floor.",
+      "Keeping your back flat and hips low, step your right hand and left foot forward together.",
+      "Then move your left hand and right foot, crawling forward in a controlled rhythm.",
+      "Keep your core braced and your hips from swaying side to side."
+    ],
+    "formCues": [
+      "Move opposite hand and foot together, like an exaggerated crawl.",
+      "Keep your knees low and hips level — do not let them pop up or rock."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance"
+    ],
+    "tags": [
+      "full_body",
+      "conditioning",
+      "core",
+      "bodyweight"
+    ],
+    "images": {
+      "start": "/images/exercises/bear-crawl-start.webp",
+      "peak": "/images/exercises/bear-crawl-peak.webp"
+    }
+  },
+  {
+    "id": "burpees",
+    "name": "Burpees",
+    "bodyPart": "full body",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "rectus abdominis",
+      "triceps brachii"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "cardio",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 8,
+    "shortDescription": "A full-body conditioning movement combining a squat, plank, push-up, and jump.",
+    "steps": [
+      "Stand with feet shoulder-width apart.",
+      "Squat down and place the hands on the floor in front of you.",
+      "Jump or step the feet back into a plank, then perform a push-up.",
+      "Jump or step the feet forward to the hands.",
+      "Stand up and jump explosively, reaching the arms overhead."
+    ],
+    "formCues": [
+      "Keep the back flat in the plank — do not let the hips sag.",
+      "Land softly from the jump.",
+      "Scale by stepping the feet back instead of jumping."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "power"
+    ],
+    "tags": [
+      "full_body",
+      "conditioning"
+    ],
+    "images": {
+      "main": "/images/exercises/burpees-main.webp"
+    }
+  },
+  {
+    "id": "chin-tuck-hold",
+    "name": "Chin Tuck Hold",
+    "bodyPart": "full body",
+    "target": "trapezius",
+    "secondaryMuscles": [
+      "rhomboids"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A static neck drill that retracts the head straight back to strengthen the deep neck flexors and counter forward-head posture.",
+    "steps": [
+      "Stand or sit tall with your shoulders relaxed.",
+      "Pull your chin straight back, creating a double chin.",
+      "Keep your head level without tilting.",
+      "Hold the position for the desired duration.",
+      "Release and repeat for multiple sets."
+    ],
+    "formCues": [
+      "Imagine sliding your head back over your spine, not nodding down.",
+      "Keep your gaze level and your breathing relaxed."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/chin-tuck-hold-main.webp"
+    }
+  },
+  {
+    "id": "clean",
+    "name": "Clean",
+    "bodyPart": "full body",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "erector spinae",
+      "hamstrings",
+      "trapezius"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "olympic",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "An Olympic lift pulling a barbell explosively from the floor to the front-rack position on the shoulders.",
+    "steps": [
+      "Stand over a loaded barbell with feet hip-width apart.",
+      "Grip the bar just outside your knees with an overhand grip.",
+      "Drive explosively through your legs and extend your hips.",
+      "Pull yourself under the bar and catch it on your front deltoids.",
+      "Stand fully upright to complete the lift."
+    ],
+    "formCues": [
+      "Keep the bar close to your body as it travels up.",
+      "Finish your leg drive fully before pulling under the bar.",
+      "Catch with your elbows high so the bar rests on your shoulders."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "strength"
+    ],
+    "tags": [],
+    "images": {
+      "start": "/images/exercises/clean-start.webp",
+      "peak": "/images/exercises/clean-peak.webp"
+    }
+  },
+  {
+    "id": "clean-and-jerk",
+    "name": "Clean and Jerk",
+    "bodyPart": "full body",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "erector spinae",
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "olympic",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "A two-part Olympic lift cleaning a barbell to the shoulders, then driving it overhead.",
+    "steps": [
+      "Pull a loaded barbell from the floor to your shoulders as in a clean.",
+      "Stand fully with the bar racked on your front delts.",
+      "Dip slightly and drive the bar overhead explosively.",
+      "Drop into a partial squat under the bar as your arms lock out overhead, feet staying about hip-width apart.",
+      "Stand up fully and hold the bar steady overhead before lowering it."
+    ],
+    "formCues": [
+      "Stand fully and reset your position before starting the jerk.",
+      "Drive the bar up with your legs, not just your arms.",
+      "Lock your arms out as you drop under the bar, then stand and hold the finish briefly."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "strength"
+    ],
+    "tags": [],
+    "images": {
+      "start": "/images/exercises/clean-and-jerk-start.webp",
+      "peak": "/images/exercises/clean-and-jerk-peak.webp"
+    }
+  },
+  {
+    "id": "savasana",
+    "name": "Corpse Pose",
+    "bodyPart": "full body",
+    "target": "",
+    "secondaryMuscles": [],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 1.3,
+    "shortDescription": "The closing rest of a practice: lying flat on the back with the body completely passive, letting the effects of the session settle.",
+    "steps": [
+      "Lie on your back with the legs a comfortable distance apart and the feet falling open.",
+      "Rest the arms slightly away from the body with the palms facing up.",
+      "Let the whole body soften into the floor, including the jaw, the eyes and the hands.",
+      "Stay for the prescribed time, breathing naturally without controlling the breath.",
+      "Bend the knees and roll to one side before sitting up slowly."
+    ],
+    "formCues": [
+      "Place a bolster under the knees if the lower back does not settle.",
+      "Cover yourself with a blanket; the body cools quickly once it stops moving.",
+      "This pose is meant to require no effort at all — resist the urge to adjust constantly."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/savasana-main.webp"
+    }
+  },
+  {
+    "id": "double-kettlebell-dead-clean",
+    "name": "Double Kettlebell Dead Clean",
+    "bodyPart": "full body",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "erector spinae",
+      "forearm flexors",
+      "quadriceps",
+      "trapezius"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "olympic",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "An explosive kettlebell movement cleaning two bells from the floor to the rack position, with each rep starting from a dead stop.",
+    "steps": [
+      "Set two kettlebells on the floor between your feet.",
+      "Hinge down and grip both handles.",
+      "Drive explosively through your legs and hips.",
+      "Pull the kettlebells up and rotate them to the rack position.",
+      "Lower them back to the floor and repeat."
+    ],
+    "formCues": [
+      "Guide the bells close to your body as they travel up.",
+      "Keep your wrists straight as the bells settle into the rack.",
+      "Reset a tight hinge position before every rep."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "strength"
+    ],
+    "tags": [],
+    "images": {
+      "start": "/images/exercises/double-kettlebell-dead-clean-start.webp",
+      "peak": "/images/exercises/double-kettlebell-dead-clean-peak.webp"
+    }
+  },
+  {
+    "id": "double-kettlebell-dead-split-snatch",
+    "name": "Double Kettlebell Dead Split Snatch",
+    "bodyPart": "full body",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "erector spinae",
+      "hamstrings",
+      "quadriceps",
+      "trapezius"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "olympic",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "An Olympic-style kettlebell lift snatching two bells from the floor to overhead, caught in a split stance.",
+    "steps": [
+      "Set two kettlebells on the floor between your feet.",
+      "Hinge down and grip both handles firmly.",
+      "Explosively pull the kettlebells overhead in one motion.",
+      "Drop into a split stance to catch them at lockout.",
+      "Recover by stepping feet back together."
+    ],
+    "formCues": [
+      "Punch up through the handles to achieve a stable overhead lockout.",
+      "Keep your front knee tracking over your foot in the split.",
+      "Stay tall through your torso as you drop under the bells."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "strength"
+    ],
+    "tags": [],
+    "images": {
+      "start": "/images/exercises/double-kettlebell-dead-split-snatch-start.webp",
+      "peak": "/images/exercises/double-kettlebell-dead-split-snatch-peak.webp"
+    }
+  },
+  {
+    "id": "double-kettlebell-split-jerk",
+    "name": "Double Kettlebell Split Jerk",
+    "bodyPart": "full body",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "olympic",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "An explosive overhead lift driving two kettlebells from the rack to lockout, caught in a split stance.",
+    "steps": [
+      "Clean two kettlebells to the rack position at your shoulders.",
+      "Dip slightly by bending your knees.",
+      "Drive the kettlebells overhead explosively.",
+      "Split your legs to catch them with locked arms.",
+      "Recover by stepping feet back together."
+    ],
+    "formCues": [
+      "Keep your heels down during the dip to maintain power.",
+      "Time the split so your arms lock as your feet land.",
+      "Drive with your legs; your arms mainly guide the bells."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "strength"
+    ],
+    "tags": [],
+    "images": {
+      "start": "/images/exercises/double-kettlebell-split-jerk-start.webp",
+      "peak": "/images/exercises/double-kettlebell-split-jerk-peak.webp"
+    }
+  },
+  {
+    "id": "double-kettlebell-swing-snatch",
+    "name": "Double Kettlebell Swing Snatch",
+    "bodyPart": "full body",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "erector spinae",
+      "forearm flexors",
+      "trapezius"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "olympic",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "A ballistic kettlebell exercise swinging two bells from between the legs to an overhead lockout in one motion.",
+    "steps": [
+      "Stand with feet shoulder-width apart holding two kettlebells.",
+      "Hinge at the hips to swing the bells between your legs.",
+      "Explosively drive your hips forward to swing the bells up.",
+      "Punch through to catch both kettlebells overhead with locked arms.",
+      "Lower under control and repeat."
+    ],
+    "formCues": [
+      "Keep your arms relaxed and let your hips generate the power.",
+      "Let the bells roll smoothly around your wrists rather than flipping over.",
+      "Maintain a flat back during every backswing."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "strength"
+    ],
+    "tags": [],
+    "images": {
+      "start": "/images/exercises/double-kettlebell-swing-snatch-start.webp",
+      "peak": "/images/exercises/double-kettlebell-swing-snatch-peak.webp"
+    }
+  },
+  {
+    "id": "downward-dog",
+    "name": "Downward-Facing Dog",
+    "bodyPart": "full body",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "erector spinae",
+      "gluteus maximus",
+      "latissimus dorsi"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "An inverted-V stretch that lengthens the hamstrings, calves, shoulders and back at once.",
+    "steps": [
+      "Start on all fours with hands slightly ahead of your shoulders.",
+      "Tuck your toes and lift your hips up and back.",
+      "Straighten your legs and press your heels toward the floor.",
+      "Hold for 20 to 30 seconds, breathing steadily."
+    ],
+    "formCues": [
+      "Bend your knees if your lower back rounds.",
+      "Press the floor away to lengthen your spine."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/downward-dog-main.webp"
+    }
+  },
+  {
+    "id": "dumbbell-clean-and-press",
+    "name": "Dumbbell Clean and Press",
+    "bodyPart": "full body",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "erector spinae",
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "olympic",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "A full-body power exercise in which two dumbbells are cleaned to the shoulders and then pressed overhead in one flowing sequence. It builds explosive hip power and strong shoulders and triceps.",
+    "steps": [
+      "Stand with the feet hip-width apart and a dumbbell in each hand, hanging at your sides.",
+      "Hinge at the hips and bend the knees slightly to lower the dumbbells to just below the knees.",
+      "Explosively extend the hips and knees and shrug to pull the dumbbells up to the shoulders, catching them with the elbows forward.",
+      "Dip slightly at the knees and drive the dumbbells straight overhead until the arms are locked out.",
+      "Lower the dumbbells back to the shoulders, then to your sides, under control.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "formCues": [
+      "Let the legs and hips produce the power; the arms only guide the dumbbells.",
+      "Keep the dumbbells close to the body on the way up.",
+      "Finish each press with the ribs down and the glutes tight."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "strength"
+    ],
+    "tags": [],
+    "images": {
+      "start": "/images/exercises/dumbbell-clean-and-press-start.webp",
+      "peak": "/images/exercises/dumbbell-clean-and-press-peak.webp"
+    }
+  },
+  {
+    "id": "dumbbell-farmers-walk",
+    "name": "Dumbbell Farmer's Walk",
+    "bodyPart": "full body",
+    "target": "forearm flexors",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "obliques",
+      "quadriceps",
+      "rectus abdominis"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5.5,
+    "shortDescription": "This full-body exercise involves walking while holding heavy dumbbells, effectively building grip strength, core stability, and overall muscular endurance.",
+    "steps": [
+      "Stand tall with a dumbbell in each hand, arms extended at your sides.",
+      "Retract your shoulder blades and brace your core, maintaining a neutral spine.",
+      "Walk slowly and deliberately for a set distance or duration, taking short, controlled steps.",
+      "Keep your chest up and avoid leaning to one side as you walk.",
+      "Focus on maintaining a strong, stable posture throughout the movement."
+    ],
+    "formCues": [
+      "Use the heaviest dumbbells you can control without compromising form.",
+      "Breathe deeply and rhythmically to maintain core tension.",
+      "Imagine you are balancing a glass of water on your head."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "full_body",
+      "grip_focus"
+    ],
+    "images": {
+      "main": "/images/exercises/dumbbell-farmers-walk-main.webp"
+    }
+  },
+  {
+    "id": "dumbbell-snatch",
+    "name": "Dumbbell Snatch",
+    "bodyPart": "full body",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "erector spinae",
+      "hamstrings",
+      "quadriceps"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "olympic",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "An explosive single-arm lift driving a dumbbell from the floor to overhead in one fluid motion.",
+    "steps": [
+      "Stand with feet shoulder-width apart, dumbbell on the floor between your feet.",
+      "Hinge and grip the dumbbell with one hand.",
+      "Explosively extend hips, knees, and ankles to pull the dumbbell upward.",
+      "Punch the dumbbell overhead in one fluid motion.",
+      "Lock out your arm and stabilize at the top.",
+      "Complete reps on one side, then switch."
+    ],
+    "formCues": [
+      "Extend your hips and knees fully before pulling with your arm.",
+      "Punch the dumbbell up to a stable overhead lockout.",
+      "Keep the dumbbell close to your body as it rises."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "strength"
+    ],
+    "tags": [],
+    "images": {
+      "start": "/images/exercises/dumbbell-snatch-start.webp",
+      "peak": "/images/exercises/dumbbell-snatch-peak.webp"
+    }
+  },
+  {
+    "id": "dumbbell-windmill",
+    "name": "Dumbbell Windmill",
+    "bodyPart": "full body",
+    "target": "lateral deltoid",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "gluteus medius",
+      "hamstrings"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "This full-body exercise builds core stability, shoulder strength, and hip mobility by rotating the torso while holding a dumbbell overhead, primarily targeting the obliques and lateral deltoids.",
+    "steps": [
+      "Stand with feet shoulder-width apart, holding a dumbbell overhead in one hand, arm locked.",
+      "Turn your feet slightly away from the dumbbell side, keeping the arm straight and eyes on the weight.",
+      "Hinge at your hips, pushing them out to the side of the dumbbell, and slowly lower your torso towards the floor.",
+      "Keep your back straight and the dumbbell arm vertical as you reach your free hand towards your foot or the floor.",
+      "Reverse the motion by driving through your hips and obliques to return to the starting position.",
+      "Complete all reps on one side, then switch and repeat for the other side."
+    ],
+    "formCues": [
+      "Maintain a tight core throughout the movement to protect your spine and enhance stability.",
+      "Keep your eyes fixed on the dumbbell overhead to help maintain balance and a straight arm.",
+      "Focus on hinging at the hips, not rounding your back, to engage the hamstrings and glutes.",
+      "Start with a light weight to master the form before progressing to heavier loads."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility",
+      "strength"
+    ],
+    "tags": [
+      "core_focus",
+      "shoulder_stability"
+    ],
+    "images": {
+      "start": "/images/exercises/dumbbell-windmill-start.webp",
+      "peak": "/images/exercises/dumbbell-windmill-peak.webp"
+    }
+  },
+  {
+    "id": "elliptical-trainer",
+    "name": "Elliptical Trainer",
+    "bodyPart": "full body",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "gastrocnemius",
+      "hamstrings",
+      "latissimus dorsi",
+      "pectoralis major",
+      "soleus",
+      "triceps brachii"
+    ],
+    "equipment": "elliptical",
+    "difficulty": "beginner",
+    "category": "cardio",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "A low-impact cardio machine movement in which the feet trace a continuous oval on the foot plates while the moving handles push and pull, working the legs and upper body together.",
+    "steps": [
+      "Step onto the foot plates one at a time, holding the fixed centre post until you are steady, then take a moving handle in each hand.",
+      "Start the pedals turning forward, keeping your whole foot down on the plate rather than lifting your heel.",
+      "Push one handle away as the opposite foot travels forward, and pull the other back, so the arms and legs work in opposition.",
+      "Stand tall with your hips over the pedals and your core braced instead of hanging back on the handles.",
+      "Set the resistance and ramp so you can hold a smooth stride, and continue for the desired time or distance."
+    ],
+    "formCues": [
+      "Drive the handles rather than letting the legs push them for you — the arm work is most of what makes the elliptical a full-body machine.",
+      "Keep your heels down on the plates. Riding on the toes cramps the calves and cuts the glutes out of the stride.",
+      "Pedalling backwards for part of the session shifts the emphasis toward the hamstrings and glutes and breaks up a long steady effort."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance"
+    ],
+    "tags": [
+      "full_body",
+      "conditioning",
+      "no_axial_load",
+      "knee_safe",
+      "lower_back_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/elliptical-trainer-main.webp"
+    }
+  },
+  {
+    "id": "hang-clean",
+    "name": "Hang Clean",
+    "bodyPart": "full body",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "erector spinae",
+      "hamstrings"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "olympic",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "A clean variation starting with the barbell at the thighs, training explosive triple extension and a fast catch.",
+    "steps": [
+      "Stand holding a barbell with a shoulder-width grip at your thighs.",
+      "Hinge at the hips to lower the bar just above your knees.",
+      "Explosively extend your hips, knees, and ankles.",
+      "Shrug your shoulders and pull the bar up.",
+      "Pull yourself under the bar and catch it on your front shoulders in a full squat.",
+      "Stand up tall, then return to the hang position."
+    ],
+    "formCues": [
+      "Hinge to just above the knees before exploding upward.",
+      "Shrug and pull the bar up close to your body.",
+      "Catch the bar on your shoulders as you sit into the squat."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "strength"
+    ],
+    "tags": [],
+    "images": {
+      "start": "/images/exercises/hang-clean-start.webp",
+      "peak": "/images/exercises/hang-clean-peak.webp"
+    }
+  },
+  {
+    "id": "hang-power-clean",
+    "name": "Hang Power Clean",
+    "bodyPart": "full body",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "erector spinae",
+      "hamstrings"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "olympic",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "A clean from the hang caught in a partial squat, building explosive power without dropping into a full squat.",
+    "steps": [
+      "Stand with feet hip-width apart holding a barbell at your thighs.",
+      "Hinge at the hips to lower the bar to just above the knees.",
+      "Drive through your hips and legs explosively.",
+      "Pull the bar up and catch it on your front shoulders in a partial squat.",
+      "Stand tall with the bar racked on your shoulders.",
+      "Lower the bar back to the hang position."
+    ],
+    "formCues": [
+      "Drive through your hips and legs before the arms pull.",
+      "Receive the bar with your thighs above parallel.",
+      "Keep your back flat as you hinge to the start position."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "strength"
+    ],
+    "tags": [],
+    "images": {
+      "start": "/images/exercises/hang-power-clean-start.webp",
+      "peak": "/images/exercises/hang-power-clean-peak.webp"
+    }
+  },
+  {
+    "id": "hang-snatch",
+    "name": "Hang Snatch",
+    "bodyPart": "full body",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "erector spinae",
+      "hamstrings"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "olympic",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "An Olympic lift in which a barbell is pulled from the hang position, just above the knees, to overhead in one explosive movement and caught in a squat. It builds power through the hips, back and shoulders.",
+    "steps": [
+      "Stand with a wide snatch grip on a barbell held at the thighs and the feet about hip-width apart.",
+      "Hinge at the hips to lower the bar to just above the knees, keeping the back flat and the shoulders over the bar.",
+      "Explosively extend the hips, knees and ankles, shrugging as the bar rises.",
+      "Pull yourself under the bar and catch it overhead with locked arms in a squat.",
+      "Stand up fully with the bar overhead and stable.",
+      "Lower the bar under control back to the thighs and reset."
+    ],
+    "formCues": [
+      "Keep the bar close to the body throughout the pull.",
+      "Finish the pull with full extension before dropping under the bar.",
+      "Learn the movement with a light bar or a dowel; the wide overhead catch needs good shoulder and hip mobility."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "strength"
+    ],
+    "tags": [],
+    "images": {
+      "start": "/images/exercises/hang-snatch-start.webp",
+      "peak": "/images/exercises/hang-snatch-peak.webp"
+    }
+  },
+  {
+    "id": "heel-flicks",
+    "name": "Heel Flicks",
+    "bodyPart": "full body",
+    "target": "hamstrings",
+    "secondaryMuscles": [
+      "gastrocnemius",
+      "gluteus maximus",
+      "hip flexors"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "cardio",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 8,
+    "shortDescription": "A running warm-up drill that alternates the heels towards the glutes, raising the cadence while dynamically flexing the knees and preparing the hamstrings.",
+    "steps": [
+      "Stand tall with the feet under the hips and the arms bent as for running.",
+      "Begin jogging lightly in place.",
+      "Flick one heel up towards the same-side glute without driving the knee forward.",
+      "Switch feet quickly and continue alternating at an even rhythm.",
+      "Stay light on the forefeet and keep the torso upright for the full interval."
+    ],
+    "formCues": [
+      "Aim for quick relaxed contacts rather than forcing the heel into the glute.",
+      "Keep the knees pointing down instead of lifting them like high knees.",
+      "Start slowly and increase cadence only after the rhythm feels smooth."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance"
+    ],
+    "tags": [
+      "cardio",
+      "conditioning",
+      "full_body",
+      "warm_up",
+      "bodyweight"
+    ],
+    "images": {
+      "main": "/images/exercises/heel-flicks-main.webp"
+    }
+  },
+  {
+    "id": "high-knees",
+    "name": "High Knees",
+    "bodyPart": "full body",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "gastrocnemius",
+      "rectus abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "cardio",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 8,
+    "shortDescription": "A bodyweight cardio drill where the knees are driven up to hip height in rapid alternation.",
+    "steps": [
+      "Stand tall with feet hip-width apart.",
+      "Drive one knee up toward the chest while pumping the opposite arm.",
+      "Quickly switch legs, mirroring the arm action.",
+      "Continue alternating at a fast pace.",
+      "Continue for the prescribed work interval."
+    ],
+    "formCues": [
+      "Drive the knees up to at least hip height.",
+      "Stay light on the balls of the feet.",
+      "Keep the torso upright — do not lean back."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance"
+    ],
+    "tags": [
+      "full_body",
+      "warm_up"
+    ],
+    "images": {
+      "main": "/images/exercises/high-knees-main.webp"
+    }
+  },
+  {
+    "id": "inchworm",
+    "name": "Inchworm",
+    "bodyPart": "full body",
+    "target": "hamstrings",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "gastrocnemius",
+      "pectoralis major",
+      "rectus abdominis",
+      "serratus anterior",
+      "triceps brachii"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A bodyweight warm-up and mobility drill: from a standing forward fold you walk your hands out along the floor until your body is in a low plank, with the elbows bent as at the bottom of a push-up, then walk them back toward your feet. It stretches the hamstrings and calves while the shoulders, chest and trunk hold the low plank.",
+    "steps": [
+      "Stand tall with your feet about hip-width apart.",
+      "Hinge forward at the hips and place your hands on the floor in front of your feet, bending the knees slightly if you need to.",
+      "Walk your hands forward one at a time, keeping your legs as straight as you comfortably can, until your body is in a straight line close to the floor.",
+      "Bend your elbows so your chest hovers just above the floor, as at the bottom of a push-up, and pause briefly with your trunk braced.",
+      "Walk your hands back toward your feet in small steps, raising your hips, until you are back in the forward fold.",
+      "Stand up, or go straight into the next repetition."
+    ],
+    "formCues": [
+      "Keep the knees as straight as you can so the hamstrings and calves get the stretch; a slight bend is fine if your hands do not reach the floor.",
+      "Brace the trunk in the low plank so the hips do not sag or pike up. For an easier version, stop in a straight-arm plank and skip the lowering.",
+      "Take small, controlled steps; walking out too far, too fast makes you collapse onto the floor."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "mobility"
+    ],
+    "tags": [
+      "full_body",
+      "core",
+      "calisthenics",
+      "knee_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/inchworm-start.webp",
+      "peak": "/images/exercises/inchworm-peak.webp"
+    }
+  },
+  {
+    "id": "incline-treadmill-walk",
+    "name": "Incline Treadmill Walk",
+    "bodyPart": "full body",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "gastrocnemius",
+      "hamstrings",
+      "soleus"
+    ],
+    "equipment": "treadmill",
+    "difficulty": "beginner",
+    "category": "cardio",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "A steady uphill walk on an inclined treadmill belt, keeping one foot in contact with the belt throughout so the glutes and hamstrings work hard with almost no impact.",
+    "steps": [
+      "Start the belt at a slow walking speed and step on, then raise the incline to your target gradient.",
+      "Walk with a long, deliberate stride, rolling from heel to toe and pushing the belt away behind you with each step.",
+      "Stand tall and lean from the ankles with the hill rather than folding forward at the waist.",
+      "Keep at least one foot on the belt at all times — walk the hill, do not break into a jog.",
+      "Let your arms swing naturally, or rest them lightly on the rails for balance without carrying your weight on them.",
+      "Hold the gradient for the desired time, then lower the incline and walk level for a few minutes to finish."
+    ],
+    "formCues": [
+      "Pick a speed you can still walk at. As soon as you need a flight phase to keep up, drop the speed or the incline — it is a walk, not a run.",
+      "Hanging your bodyweight off the handrails removes most of the work the hill is there to create; touch them for balance only.",
+      "The steep grade is what moves the effort from the quads into the glutes and hamstrings, so raise the incline before you raise the speed."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance"
+    ],
+    "tags": [
+      "full_body",
+      "conditioning",
+      "warm_up",
+      "knee_safe",
+      "lower_back_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/incline-treadmill-walk-main.webp"
+    }
+  },
+  {
+    "id": "jump-rope",
+    "name": "Jump Rope",
+    "bodyPart": "full body",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "forearm flexors",
+      "quadriceps"
+    ],
+    "equipment": "jump rope",
+    "difficulty": "beginner",
+    "category": "cardio",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 11.8,
+    "shortDescription": "A classic cardio drill that trains calves, ankles, and timing with a rope and rhythmic hops.",
+    "steps": [
+      "Hold a jump rope handle in each hand with the rope behind you.",
+      "Swing the rope overhead and forward in a smooth arc.",
+      "Hop just high enough for the rope to pass under your feet.",
+      "Land softly on the balls of the feet, knees slightly bent.",
+      "Keep a steady rhythm for the prescribed interval."
+    ],
+    "formCues": [
+      "Use the wrists to spin the rope, not the shoulders.",
+      "Hop low — only an inch or two off the floor.",
+      "Stay tall with elbows close to the sides."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance"
+    ],
+    "tags": [
+      "full_body",
+      "warm_up",
+      "conditioning"
+    ],
+    "images": {
+      "main": "/images/exercises/jump-rope-main.webp"
+    }
+  },
+  {
+    "id": "jumping-jacks",
+    "name": "Jumping Jacks",
+    "bodyPart": "full body",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "abductors",
+      "quadriceps",
+      "soleus"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "cardio",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 8,
+    "shortDescription": "This classic full-body dynamic exercise elevates heart rate and targets the calves, shoulders, quads, and glutes, making it an excellent warm-up or conditioning movement.",
+    "steps": [
+      "Stand tall with feet together and arms at your sides.",
+      "Simultaneously jump your feet out wide and raise your arms overhead.",
+      "Ensure your arms meet or nearly meet above your head.",
+      "Jump your feet back together while lowering your arms to your sides.",
+      "Maintain a continuous, rhythmic motion."
+    ],
+    "formCues": [
+      "Land softly on the balls of your feet to absorb impact.",
+      "Keep your core engaged throughout the movement.",
+      "Control your breathing; inhale as you jump out, exhale as you jump in.",
+      "Increase speed for a greater cardiovascular challenge."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance"
+    ],
+    "tags": [
+      "full_body",
+      "warm_up"
+    ],
+    "images": {
+      "start": "/images/exercises/jumping-jacks-start.webp",
+      "peak": "/images/exercises/jumping-jacks-peak.webp"
+    }
+  },
+  {
+    "id": "kettlebell-farmers-walk",
+    "name": "Kettlebell Farmer's Walk",
+    "bodyPart": "full body",
+    "target": "forearm flexors",
+    "secondaryMuscles": [
+      "erector spinae",
+      "gluteus maximus",
+      "quadriceps",
+      "rectus abdominis"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5.5,
+    "shortDescription": "A loaded carry with heavy kettlebells at the sides, building grip strength and full-body stability.",
+    "steps": [
+      "Stand between two heavy kettlebells.",
+      "Hinge and grip the handles firmly with a neutral grip.",
+      "Stand tall with shoulders back and core braced.",
+      "Walk forward with short, controlled steps.",
+      "Maintain an upright posture throughout the walk.",
+      "Set the weights down at the end of the distance."
+    ],
+    "formCues": [
+      "Keep your shoulders level and avoid leaning to either side.",
+      "Breathe steadily rather than holding your breath under load.",
+      "If your grip fails, set the weights down away from your feet."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "power"
+    ],
+    "tags": [
+      "knee_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/kettlebell-farmers-walk-main.webp"
+    }
+  },
+  {
+    "id": "kettlebell-lunge-press",
+    "name": "Kettlebell Lunge Press",
+    "bodyPart": "full body",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "hamstrings",
+      "rectus abdominis",
+      "triceps brachii"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A combination exercise pressing a kettlebell overhead with one arm while lunging, training legs, shoulders, and core.",
+    "steps": [
+      "Hold a kettlebell at shoulder height with one arm.",
+      "Step forward into a lunge with the opposite leg.",
+      "As you lunge, press the kettlebell overhead.",
+      "Lock out the arm at the top of the press.",
+      "Step back to standing while lowering the kettlebell.",
+      "Complete reps on one side, then switch."
+    ],
+    "formCues": [
+      "Brace your core to resist leaning toward the loaded side.",
+      "Keep your front knee tracking in line with your toes.",
+      "Avoid arching your back as you lock out overhead."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "lower_back_safe",
+      "no_axial_load",
+      "knee_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/kettlebell-lunge-press-start.webp",
+      "peak": "/images/exercises/kettlebell-lunge-press-peak.webp"
+    }
+  },
+  {
+    "id": "kettlebell-offset-reverse-lunge-and-press",
+    "name": "Kettlebell Offset Reverse Lunge and Press",
+    "bodyPart": "full body",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "hamstrings",
+      "obliques",
+      "triceps brachii"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A reverse lunge with a single kettlebell pressed overhead, the offset load challenging balance and core stability.",
+    "steps": [
+      "Hold a kettlebell at shoulder height on one side.",
+      "Step backward into a reverse lunge with the opposite leg.",
+      "As you reach the bottom of the lunge, press the kettlebell overhead.",
+      "Drive through your front heel to return to standing.",
+      "Lower the kettlebell back to shoulder height.",
+      "Complete reps on one side, then switch."
+    ],
+    "formCues": [
+      "Keep your hips square as you step back into the lunge.",
+      "Brace your trunk to resist bending toward the loaded side.",
+      "Lower your back knee with control instead of dropping into the bottom."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "lower_back_safe",
+      "no_axial_load",
+      "knee_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/kettlebell-offset-reverse-lunge-and-press-start.webp",
+      "peak": "/images/exercises/kettlebell-offset-reverse-lunge-and-press-peak.webp"
+    }
+  },
+  {
+    "id": "kettlebell-swing-clean",
+    "name": "Kettlebell Swing Clean",
+    "bodyPart": "full body",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "erector spinae",
+      "trapezius"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "olympic",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "A hip-driven clean swinging the kettlebell from between the legs up to the shoulder rack position.",
+    "steps": [
+      "Stand with feet shoulder-width apart, kettlebell between your feet.",
+      "Hinge at the hips and grip the handle with one hand.",
+      "Swing the kettlebell back between your legs.",
+      "Drive your hips forward to pull the kettlebell up to your shoulder.",
+      "Catch the kettlebell in the rack position on your shoulder.",
+      "Complete reps on one side, then switch."
+    ],
+    "formCues": [
+      "Keep the kettlebell close to your body on the way up.",
+      "Let the kettlebell roll around your wrist rather than flipping over it.",
+      "Relax your grip slightly at the top for a soft catch."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "strength"
+    ],
+    "tags": [],
+    "images": {
+      "start": "/images/exercises/kettlebell-swing-clean-start.webp",
+      "peak": "/images/exercises/kettlebell-swing-clean-peak.webp"
+    }
+  },
+  {
+    "id": "kettlebell-turkish-get-ups",
+    "name": "Kettlebell Turkish Get Ups",
+    "bodyPart": "full body",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "obliques",
+      "quadriceps",
+      "triceps brachii"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A full-body kettlebell exercise that moves from lying to standing while holding the weight locked out overhead, training total-body strength, stability, and mobility.",
+    "steps": [
+      "Lie on your back holding a kettlebell pressed overhead in one hand.",
+      "Bend the knee on the same side and plant the foot flat.",
+      "Roll up onto your opposite elbow, then to your hand.",
+      "Drive your hips up and sweep your straight leg back into a lunge.",
+      "Stand up fully while keeping the kettlebell locked out overhead.",
+      "Reverse the sequence to return to the start."
+    ],
+    "formCues": [
+      "Keep your eyes on the kettlebell until you are standing, then look forward.",
+      "Move slowly through each step — the get-up is a sequence, not one motion."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "knee_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/kettlebell-turkish-get-ups-start.webp",
+      "peak": "/images/exercises/kettlebell-turkish-get-ups-peak.webp"
+    }
+  },
+  {
+    "id": "kettlebell-windmills",
+    "name": "Kettlebell Windmills",
+    "bodyPart": "full body",
+    "target": "adductors",
+    "secondaryMuscles": [
+      "erector spinae",
+      "gluteus maximus",
+      "hamstrings"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A kettlebell exercise hinging sideways under a locked-out overhead weight, training oblique strength and shoulder stability.",
+    "steps": [
+      "Stand holding a kettlebell locked out overhead in one hand.",
+      "Turn your feet about 45 degrees away from the working arm.",
+      "Keeping the kettlebell up, hinge at the hips sideways.",
+      "Reach your opposite hand down toward your foot.",
+      "Drive your hips back to stand up tall.",
+      "Complete reps on one side, then switch."
+    ],
+    "formCues": [
+      "Keep your eyes on the kettlebell throughout the movement.",
+      "Push your hips out to the side instead of rounding your spine.",
+      "Start light until the hinge pattern feels stable and controlled."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "knee_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/kettlebell-windmills-start.webp",
+      "peak": "/images/exercises/kettlebell-windmills-peak.webp"
+    }
+  },
+  {
+    "id": "l-sit",
+    "name": "L Sit",
+    "bodyPart": "full body",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "latissimus dorsi",
+      "quadriceps",
+      "triceps brachii"
+    ],
+    "equipment": "dip station",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An advanced static hold with legs extended parallel to the floor, demanding hip flexor and core strength.",
+    "steps": [
+      "Sit on the floor or press up on parallel bars with arms straight.",
+      "Lock your elbows and depress your shoulders.",
+      "Lift your legs straight out in front of you parallel to the floor.",
+      "Form an L shape with your body.",
+      "Hold the position for the prescribed duration.",
+      "Lower your legs with control to exit."
+    ],
+    "formCues": [
+      "Bend your knees into a tuck position if the full hold is too hard.",
+      "Point your toes and squeeze your quads to keep legs straight.",
+      "Breathe steadily during the hold rather than holding your breath."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/l-sit-main.webp"
+    }
+  },
+  {
+    "id": "mountain-pose",
+    "name": "Mountain Pose",
+    "bodyPart": "full body",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "gastrocnemius",
+      "quadriceps"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 2,
+    "shortDescription": "The basic standing posture: feet grounded, legs active, spine tall and shoulders relaxed. It is the reference alignment every other standing pose is measured against.",
+    "steps": [
+      "Stand with the feet hip-width apart and spread the weight evenly across both feet.",
+      "Engage the thighs lightly and let the tailbone drop so the pelvis is neutral.",
+      "Stack the ribs over the pelvis and the head over the ribs, arms relaxed by the sides.",
+      "Hold the posture for the prescribed time, breathing evenly.",
+      "Notice where the weight sits and rebalance it towards the middle of each foot."
+    ],
+    "formCues": [
+      "Lift and spread the toes once, then set them down; it resets the arch of the foot.",
+      "Keep the knees soft rather than locked back.",
+      "Let the shoulders roll back and down without pinning the shoulder blades together."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/mountain-pose-main.webp"
+    }
+  },
+  {
+    "id": "muscle-snatch",
+    "name": "Muscle Snatch",
+    "bodyPart": "full body",
+    "target": "lateral deltoid",
+    "secondaryMuscles": [
+      "erector spinae",
+      "gluteus maximus",
+      "hamstrings"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "olympic",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "A snatch variation pulling the barbell overhead without dropping under it, building pulling power and lockout strength.",
+    "steps": [
+      "Stand with feet hip-width apart and grip the bar wide with a hook grip.",
+      "Pull the bar explosively from the floor, keeping it close to your body.",
+      "Shrug hard and pull the bar overhead without dipping under.",
+      "Lock out the bar overhead with straight arms.",
+      "Lower the bar under control to the starting position.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Shrug hard and keep pulling the bar up high.",
+      "Stay tall; do not dip under the bar to catch it.",
+      "Keep the bar close to your body throughout the pull."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "strength"
+    ],
+    "tags": [],
+    "images": {
+      "start": "/images/exercises/muscle-snatch-start.webp",
+      "peak": "/images/exercises/muscle-snatch-peak.webp"
+    }
+  },
+  {
+    "id": "one-arm-kettlebell-swing",
+    "name": "One Arm Kettlebell Swing",
+    "bodyPart": "full body",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "erector spinae",
+      "obliques"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "A single-arm variation of the kettlebell swing, adding grip and anti-rotation demands to the explosive hip hinge.",
+    "steps": [
+      "Stand with feet shoulder-width apart and a kettlebell on the floor in front of you.",
+      "Hinge at the hips and grip the kettlebell with one hand.",
+      "Hike the kettlebell back between your legs.",
+      "Drive your hips forward to swing the kettlebell to chest height.",
+      "Let gravity bring the kettlebell back between your legs.",
+      "Complete reps on one side, then switch."
+    ],
+    "formCues": [
+      "Keep your shoulders square as the offset load tries to rotate you.",
+      "Power the movement with your hips, not by lifting with your arm.",
+      "Hinge with a flat back rather than squatting the swing."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "shoulder_safe",
+      "knee_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/one-arm-kettlebell-swing-start.webp",
+      "peak": "/images/exercises/one-arm-kettlebell-swing-peak.webp"
+    }
+  },
+  {
+    "id": "one-arm-dumbbell-swing",
+    "name": "One-Arm Dumbbell Swing",
+    "bodyPart": "full body",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "erector spinae",
+      "forearm flexors",
+      "lateral deltoid"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "This dynamic exercise builds explosive power in the glutes and hamstrings through a powerful hip hinge, engaging the core and shoulders for a full-body workout.",
+    "steps": [
+      "Stand with feet shoulder-width apart, a dumbbell on the floor slightly in front of you.",
+      "Hinge at your hips, keeping a flat back, and grasp the dumbbell with one hand.",
+      "Hike the dumbbell back between your legs, then explosively drive your hips forward.",
+      "Swing the dumbbell up to chest height, keeping your arm relaxed and straight.",
+      "Allow the dumbbell to swing back down, hinging at the hips as it descends.",
+      "Repeat for desired reps per side, maintaining control."
+    ],
+    "formCues": [
+      "Focus on driving with your hips, not pulling with your arm.",
+      "Keep your core braced throughout the movement for stability.",
+      "Maintain a neutral spine; avoid rounding your back.",
+      "Control the eccentric phase as the dumbbell swings down."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "endurance"
+    ],
+    "tags": [
+      "full_body",
+      "ballistic"
+    ],
+    "images": {
+      "start": "/images/exercises/one-arm-dumbbell-swing-start.webp",
+      "peak": "/images/exercises/one-arm-dumbbell-swing-peak.webp"
+    }
+  },
+  {
+    "id": "push-jerk",
+    "name": "Push Jerk",
+    "bodyPart": "full body",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "quadriceps",
+      "trapezius"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "olympic",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "An overhead lift using a leg dip and drive to launch the barbell overhead, caught in a quarter squat.",
+    "steps": [
+      "Hold a barbell in the front rack position at your shoulders.",
+      "Stand with feet hip-width apart.",
+      "Dip by bending your knees slightly.",
+      "Drive explosively through your legs and press the bar overhead.",
+      "Drop into a quarter-squat under the bar and lock out your arms.",
+      "Stand up fully and lower the bar to repeat."
+    ],
+    "formCues": [
+      "Keep your torso upright during the dip.",
+      "Drive with your legs before pressing with your arms.",
+      "Lock your arms out as you drop under the bar."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "strength"
+    ],
+    "tags": [],
+    "images": {
+      "start": "/images/exercises/push-jerk-start.webp",
+      "peak": "/images/exercises/push-jerk-peak.webp"
+    }
+  },
+  {
+    "id": "rowing-machine",
+    "name": "Rowing Machine",
+    "bodyPart": "full body",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "erector spinae",
+      "gluteus maximus",
+      "hamstrings",
+      "rhomboids",
+      "trapezius"
+    ],
+    "equipment": "rower",
+    "difficulty": "beginner",
+    "category": "cardio",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "A full-body cardio machine movement in which each stroke drives with the legs, swings the torso back and pulls the handle to the ribs, training the legs, back and arms in one continuous cycle.",
+    "steps": [
+      "Sit on the rower, strap your feet into the footplates and take the handle with an overhand grip.",
+      "Slide forward into the catch: shins vertical, torso leaning slightly ahead of the hips, arms straight out toward the flywheel.",
+      "Drive through your legs first, pushing the seat back until your knees are almost straight.",
+      "Swing your torso back past vertical, then pull the handle in to your lower ribs with your elbows travelling past your sides.",
+      "Reverse the order on the recovery — arms away, torso forward, then bend the knees — and slide back to the catch for the next stroke.",
+      "Continue for the desired time, distance or number of strokes."
+    ],
+    "formCues": [
+      "Keep the order: legs, then body, then arms on the drive, and arms, body, legs on the recovery. Breaking the arms early wastes the strongest part of the stroke.",
+      "Row with a flat back and a braced core — rounding the lower back at the catch is what turns rowing into a back ache instead of conditioning.",
+      "Let the handle travel in a straight, level line to the lower ribs, and make the recovery about twice as slow as the drive rather than rushing back to the catch."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "power"
+    ],
+    "tags": [
+      "full_body",
+      "conditioning",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/rowing-machine-start.webp",
+      "peak": "/images/exercises/rowing-machine-peak.webp"
+    }
+  },
+  {
+    "id": "running",
+    "name": "Running",
+    "bodyPart": "full body",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "hamstrings",
+      "hip flexors",
+      "soleus"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "cardio",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 8,
+    "shortDescription": "Unaided running over ground, with a flight phase in every stride where neither foot is down — the impact and the effort that separates it from walking.",
+    "steps": [
+      "Start from an easy jog and build into your pace over the first few minutes rather than setting off at target speed.",
+      "Land with your foot under your hips, not out in front, and keep the contact with the ground short and quiet.",
+      "Run tall through the hips with a slight forward lean from the ankles, not a fold at the waist.",
+      "Bend your elbows to about ninety degrees and drive your arms forward and back, keeping them off your chest.",
+      "Breathe rhythmically and keep your shoulders, jaw and hands loose.",
+      "Hold the pace for the desired time or distance, then jog and walk for a few minutes to finish."
+    ],
+    "formCues": [
+      "Build weekly distance gradually. Almost every running injury comes from adding volume faster than the tendons and bones adapt, not from a single hard run.",
+      "Most of your running should be easy enough to talk in. Running every session at a middling hard pace is the fastest way to plateau.",
+      "Shorten your stride and let your cadence rise if you feel yourself thudding — reaching for a longer stride puts the brakes on with every footfall."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance"
+    ],
+    "tags": [
+      "full_body",
+      "conditioning"
+    ],
+    "images": {
+      "main": "/images/exercises/running-main.webp"
+    }
+  },
+  {
+    "id": "sandbag-carry",
+    "name": "Sandbag Carry",
+    "bodyPart": "full body",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "erector spinae",
+      "rectus abdominis"
+    ],
+    "equipment": "sandbag",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5.5,
+    "shortDescription": "A loaded carry in which you hold a sandbag against your chest in a bear hug and walk with it. The awkward, shifting load makes your legs, trunk and arms work together and challenges your grip and posture over the whole walk.",
+    "steps": [
+      "Stand over a sandbag, squat down and wrap both arms around it, with your hands or forearms locked together underneath it.",
+      "Lift the sandbag by standing up, and hold it tight against your chest.",
+      "Brace your trunk and keep your chest tall, with the bag high enough that it does not pull your shoulders forward.",
+      "Walk forward with short, controlled steps for the planned distance or time.",
+      "Keep squeezing the bag throughout the walk.",
+      "Lower the bag to the floor with a straight back by squatting down."
+    ],
+    "formCues": [
+      "Hold the bag high on your chest; if it slides down, your lower back takes the load.",
+      "Take short steps and keep your hips level rather than swaying with the bag.",
+      "Start with a lighter bag until you can walk the full distance with a tall posture."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "full_body",
+      "core",
+      "core_focus"
+    ],
+    "images": {
+      "main": "/images/exercises/sandbag-carry-main.webp"
+    }
+  },
+  {
+    "id": "ski-erg",
+    "name": "SkiErg",
+    "bodyPart": "full body",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "hamstrings",
+      "quadriceps"
+    ],
+    "equipment": "ski erg",
+    "difficulty": "intermediate",
+    "category": "cardio",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "A standing cardio exercise on a ski ergometer that combines a forceful double-pole pull with a small hip hinge to train full-body power and endurance.",
+    "steps": [
+      "Stand facing the SkiErg with the handles overhead and the feet about hip-width apart.",
+      "Brace the trunk and drive the handles down by pulling with the lats while hinging slightly at the hips.",
+      "Finish with the hands beside the thighs and the knees softly bent.",
+      "Let the cords retract as you return the arms overhead and stand tall.",
+      "Repeat smoothly while keeping the heels planted and the torso controlled."
+    ],
+    "formCues": [
+      "Lead the pull with the lats instead of turning it into an arm-only movement.",
+      "Keep the hinge compact; do not collapse into a deep squat.",
+      "Allow the handles to return under control so the cords stay taut."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "power"
+    ],
+    "tags": [
+      "cardio",
+      "conditioning",
+      "full_body",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/ski-erg-start.webp",
+      "peak": "/images/exercises/ski-erg-peak.webp"
+    }
+  },
+  {
+    "id": "sled-push",
+    "name": "Sled Push",
+    "bodyPart": "full body",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "hamstrings",
+      "rectus abdominis",
+      "triceps brachii"
+    ],
+    "equipment": "sled",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A conditioning and leg-strength exercise: leaning into the uprights of a loaded sled, you drive it across the floor with short, powerful steps. The legs and glutes push the load while the arms and trunk stay braced, and there is no weight on the spine.",
+    "steps": [
+      "Load the sled and stand behind it, holding the uprights with your hands at about chest height.",
+      "Lean forward so your body forms a straight diagonal line from your head to your back heel, with your arms extended.",
+      "Brace your trunk and drive one knee forward, pushing the floor away with the ball of your back foot.",
+      "Keep taking short, powerful steps, driving each leg back hard to move the sled forward.",
+      "Keep your hips low and your back flat, and look a short distance ahead of the sled.",
+      "Push for the planned distance or time, then stop under control and rest before the next push."
+    ],
+    "formCues": [
+      "Stay low with your arms locked or slightly bent; standing up tall makes you lose drive and push the sled with your arms.",
+      "Push through the balls of the feet with short, quick steps rather than long strides.",
+      "Pick a load you can keep moving at a steady pace; if the sled stops, the load is too heavy for the set."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "power",
+      "endurance"
+    ],
+    "tags": [
+      "full_body",
+      "leg_day",
+      "conditioning",
+      "no_axial_load",
+      "knee_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/sled-push-main.webp"
+    }
+  },
+  {
+    "id": "snatch",
+    "name": "Snatch",
+    "bodyPart": "full body",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "erector spinae",
+      "hamstrings",
+      "lateral deltoid"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "olympic",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "An Olympic lift pulling a barbell from the floor to overhead in one motion, caught in an overhead squat.",
+    "steps": [
+      "Stand with feet hip-width apart and grip the bar wide.",
+      "Hinge down, keeping your back flat and chest up.",
+      "Explosively extend hips, knees, and ankles to drive the bar up.",
+      "Pull yourself under the bar into an overhead squat.",
+      "Stand up with the bar locked out overhead.",
+      "Return the bar to the floor and repeat."
+    ],
+    "formCues": [
+      "Keep the bar close to your body as it travels up.",
+      "Extend your hips fully before pulling under the bar.",
+      "Lock your arms out and stabilize before standing up."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "strength"
+    ],
+    "tags": [],
+    "images": {
+      "start": "/images/exercises/snatch-start.webp",
+      "peak": "/images/exercises/snatch-peak.webp"
+    }
+  },
+  {
+    "id": "split-jerk",
+    "name": "Split Jerk",
+    "bodyPart": "full body",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "trapezius",
+      "triceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "olympic",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "An overhead lift driving the barbell up with a leg dip and receiving it in a split stance with locked arms.",
+    "steps": [
+      "Hold the barbell across your front rack with elbows high.",
+      "Dip straight down by bending your knees slightly.",
+      "Explosively drive the bar overhead with your legs and arms.",
+      "Split your feet forward and back as the bar locks out.",
+      "Stand up by bringing your feet back together under the bar.",
+      "Lower the bar and repeat."
+    ],
+    "formCues": [
+      "Dip straight down rather than letting your torso tip forward.",
+      "Split your feet front and back as the bar locks out.",
+      "Bring your front foot back first when recovering."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "strength"
+    ],
+    "tags": [],
+    "images": {
+      "start": "/images/exercises/split-jerk-start.webp",
+      "peak": "/images/exercises/split-jerk-peak.webp"
+    }
+  },
+  {
+    "id": "treadmill-running",
+    "name": "Treadmill Running",
+    "bodyPart": "full body",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "hamstrings",
+      "hip flexors",
+      "soleus"
+    ],
+    "equipment": "treadmill",
+    "difficulty": "beginner",
+    "category": "cardio",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 8,
+    "shortDescription": "A running cardio movement performed on a motorised belt, holding a chosen pace and distance indoors with the surface and gradient under your control.",
+    "steps": [
+      "Step onto the treadmill with a foot on each side rail, start the belt at a walking speed and step on once it is moving.",
+      "Build up to your running pace, landing under your hips rather than reaching out in front of you.",
+      "Run tall with your shoulders relaxed, your elbows bent at about ninety degrees and your arms swinging forward and back, not across your body.",
+      "Keep your eyes forward and stay in the middle of the belt instead of drifting back toward the rear roller.",
+      "Hold the pace for the desired time or distance, then slow the belt and walk for a few minutes before stepping off."
+    ],
+    "formCues": [
+      "Clip the safety key to your waistband — it is the only thing that stops the belt if you lose your footing.",
+      "Do not hold the handrails while running. Leaning on them shortens your stride, twists your posture and hides how hard you are actually working.",
+      "A one to two percent incline makes indoor running feel closer to running outdoors, where you have to push through air resistance."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance"
+    ],
+    "tags": [
+      "full_body",
+      "conditioning"
+    ],
+    "images": {
+      "main": "/images/exercises/treadmill-running-main.webp"
+    }
+  },
+  {
+    "id": "walking",
+    "name": "Walking",
+    "bodyPart": "full body",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "hamstrings",
+      "hip flexors",
+      "soleus"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "cardio",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 3.5,
+    "shortDescription": "Unaided gait on level ground, keeping one foot in contact with the floor throughout, which makes it the lowest-impact way to accumulate aerobic work.",
+    "steps": [
+      "Stand tall with your weight over the middle of your feet and your shoulders relaxed, not pulled back.",
+      "Step forward and land on your heel, then roll through the foot and push off the ball and toes.",
+      "Keep at least one foot on the ground at all times — as soon as both leave the floor you are running, not walking.",
+      "Let your arms swing naturally from the shoulder, opposite arm to opposite leg, with the elbows softly bent.",
+      "Look ahead rather than down at your feet, and breathe through a steady, repeatable rhythm.",
+      "Continue for the desired time or distance, picking a pace at which you could still hold a conversation."
+    ],
+    "formCues": [
+      "Pace is the whole variable here. A stroll and a brisk walk are different training stimuli, so pick one deliberately instead of drifting.",
+      "Lengthen the push behind you rather than reaching further in front — overstriding lands you on a straight leg and brakes every step.",
+      "This is the one piece of conditioning you can do daily without needing to recover from it, which is what makes it worth programming rather than leaving to chance."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance"
+    ],
+    "tags": [
+      "full_body",
+      "warm_up",
+      "knee_safe",
+      "lower_back_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/walking-main.webp"
+    }
+  },
+  {
+    "id": "wall-ball",
+    "name": "Wall Ball",
+    "bodyPart": "full body",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "rectus abdominis",
+      "triceps brachii"
+    ],
+    "equipment": "wall ball",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A full-body conditioning exercise that joins a front squat and a throw: holding a soft wall ball at your chest, you squat down, drive up and throw the ball to a target high on a wall, then catch it and go straight into the next squat. The legs and hips produce the power and the arms finish the throw.",
+    "steps": [
+      "Stand facing a wall about an arm's length away, feet shoulder-width apart, holding the ball at your chest with both hands.",
+      "Keep your elbows under the ball and your chest up.",
+      "Squat down until your hips are at or below knee height, keeping your heels on the floor.",
+      "Drive up hard through your legs and hips and, as you rise, throw the ball up to the target with both arms.",
+      "Catch the ball at chest height as it comes down, letting your arms absorb it.",
+      "Go straight into the next squat with the catch and repeat for the planned repetitions."
+    ],
+    "formCues": [
+      "Let the legs throw the ball: the push from the squat should carry it most of the way, the arms only finish the movement.",
+      "Keep your chest up and the ball close to your body in the squat so your back stays neutral.",
+      "Catch and squat in one movement; resting with the ball at the top breaks the rhythm and tires the shoulders."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "endurance"
+    ],
+    "tags": [
+      "full_body",
+      "leg_day",
+      "conditioning",
+      "ballistic"
+    ],
+    "images": {
+      "main": "/images/exercises/wall-ball-main.webp"
+    }
+  },
+  {
+    "id": "worlds-greatest-stretch",
+    "name": "World's Greatest Stretch",
+    "bodyPart": "full body",
+    "target": "hamstrings",
+    "secondaryMuscles": [
+      "adductors",
+      "gluteus maximus",
+      "obliques"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A flowing mobility drill that combines a deep lunge with a trunk rotation. From a low lunge with both hands on the floor, you turn your chest toward the front leg and reach one arm to the ceiling, opening the hips, the upper back and the shoulder in one movement.",
+    "steps": [
+      "Start in a push-up position with your hands under your shoulders and your body in a straight line.",
+      "Step one foot forward, outside the same-side hand, into a deep lunge and keep the back leg straight.",
+      "Keep the hand on the back-leg side planted under your shoulder and sink your hips toward the floor.",
+      "Rotate your chest toward the front leg, lifting the arm on that side up until it points at the ceiling, and follow your hand with your eyes.",
+      "Hold the open position for a breath, then lower your hand back to the floor.",
+      "Step back to the push-up position and repeat on the other side, alternating sides for the planned repetitions."
+    ],
+    "formCues": [
+      "Keep the back knee off the floor and the back leg active so the stretch runs through the front of the hip.",
+      "Rotate from the upper back rather than leaning sideways; the hips stay square and low throughout.",
+      "Move slowly and breathe out as you rotate; the stretch should feel open and controlled, never forced."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching",
+      "warm_up"
+    ],
+    "images": {
+      "start": "/images/exercises/worlds-greatest-stretch-start.webp",
+      "peak": "/images/exercises/worlds-greatest-stretch-peak.webp"
+    }
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "id": "double-kettlebell-rear-delt-row",
+  "name": "Double Kettlebell Rear Delt Row",
+  "bodyPart": "shoulders",
+  "target": "posterior deltoid",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "erector spinae",
+    "latissimus dorsi",
+    "trapezius"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A bent-over row with a kettlebell in each hand and the elbows driven out wide of the torso, which shifts the work off the lats and onto the posterior deltoids and upper back.",
+  "steps": [
+    "Stand a kettlebell just outside each foot with your feet about hip-width apart.",
+    "Hinge at the hips with a flat back until your torso is close to parallel with the floor, letting your knees bend slightly.",
+    "Take both handles with an overhand grip and let your arms hang straight down from your shoulders.",
+    "Row both bells up by driving your elbows out to the sides, away from your ribs rather than back along them.",
+    "Stop when your upper arms are roughly in line with your shoulders, and squeeze your shoulder blades together.",
+    "Lower the bells under control until your arms hang straight again, and repeat for the desired reps."
+  ],
+  "formCues": [
+    "The wide elbow is the whole exercise. Let it drift in against your ribs and you are doing an ordinary double kettlebell row, training your lats instead of your rear delts.",
+    "Use less weight than you would for a normal row. The flared elbow is a long lever and the rear delts are a far smaller engine than the lats.",
+    "Hold the hinge angle steady. Standing up as you pull hands the work to the traps and lower back and shortens the range where the rear delts actually work."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "pull_day",
+    "shoulder_focus",
+    "knee_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/double-kettlebell-rear-delt-row-start.webp",
+    "peak": "/images/exercises/double-kettlebell-rear-delt-row-peak.webp"
+  }
+}

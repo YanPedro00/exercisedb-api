@@ -1,0 +1,49 @@
+{
+  "id": "deep-squat-hold",
+  "name": "Deep Squat Hold",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "adductors",
+    "erector spinae",
+    "hamstrings",
+    "soleus"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A static bottom-position squat held with the hips below the knees, the heels flat and the hands clasped in front of the chest. It builds endurance and mobility in the hips, knees and ankles.",
+  "steps": [
+    "Stand with the feet slightly wider than the shoulders and the toes turned out.",
+    "Clasp the hands in front of the chest and sit the hips down between the heels.",
+    "Lower until the hips are below the knees while the heels stay flat on the floor.",
+    "Keep the chest up and press the elbows against the knees to push them out.",
+    "Hold the position, breathing steadily, then stand up."
+  ],
+  "formCues": [
+    "Keep the heels flat; if they lift, place a small plate or wedge under them.",
+    "Push the knees out in line with the toes and keep the spine long.",
+    "Build the hold time gradually, standing to reset between sets."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility",
+    "endurance"
+  ],
+  "tags": [
+    "leg_day",
+    "mobility",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "main": "/images/exercises/deep-squat-hold-main.webp"
+  }
+}

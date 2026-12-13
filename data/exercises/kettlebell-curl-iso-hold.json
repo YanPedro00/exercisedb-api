@@ -1,0 +1,49 @@
+{
+  "id": "kettlebell-curl-iso-hold",
+  "name": "Kettlebell Curl Iso Hold",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachioradialis",
+    "forearm flexors"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An isometric version of the kettlebell curl: you curl a kettlebell held by the handle in both hands until your forearms are level with the floor and hold it there. The biceps and the brachialis stay under constant tension at the point where the lift is hardest.",
+  "steps": [
+    "Stand with your feet about shoulder-width apart and hold the kettlebell by its handle with both hands, so it hangs in front of your thighs.",
+    "Keep your elbows close to your sides and your shoulders relaxed.",
+    "Curl the kettlebell up until your forearms are level with the floor and the elbows are bent to about 90 degrees.",
+    "Stop there and hold the kettlebell steady, hanging in front of your body.",
+    "Keep your upper arms still, your chest tall and your breathing slow while you hold for the planned time.",
+    "Lower the kettlebell under control and rest."
+  ],
+  "formCues": [
+    "Keep the kettlebell steady; swaying or letting it drop toward your thighs takes the load off the biceps.",
+    "Do not lean back to hold the weight; your trunk stays upright and your elbows stay close to your sides.",
+    "Choose a lighter kettlebell than for the curl itself, since the hold is hard at the halfway point."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [
+    "arm_day",
+    "pull_day",
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "main": "/images/exercises/kettlebell-curl-iso-hold-main.webp"
+  }
+}

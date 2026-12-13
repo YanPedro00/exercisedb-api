@@ -1,0 +1,44 @@
+{
+  "id": "overhead-squat",
+  "name": "Overhead Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "lateral deltoid",
+    "trapezius"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A squat with a barbell locked out overhead in a wide snatch grip, demanding mobility, stability, and a strong core.",
+  "steps": [
+    "Hold a barbell overhead with a wide snatch grip and arms locked out.",
+    "Stand with feet slightly wider than shoulder-width.",
+    "Squat down by pushing your hips back and bending your knees.",
+    "Keep the bar directly over the middle of your feet.",
+    "Drive through your heels to stand back up.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your armpits facing forward to lock the bar in place.",
+    "Keep the bar over mid-foot with a more upright torso than a back squat.",
+    "Work on shoulder and ankle mobility before adding load."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/overhead-squat-start.webp",
+    "peak": "/images/exercises/overhead-squat-peak.webp"
+  }
+}

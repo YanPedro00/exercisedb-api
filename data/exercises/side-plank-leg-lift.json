@@ -1,0 +1,52 @@
+{
+  "id": "side-plank-leg-lift",
+  "name": "Side Plank with Leg Lift",
+  "bodyPart": "core",
+  "target": "gluteus medius",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "rectus abdominis",
+    "transverse abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A side plank with the top leg raising up, combining lateral core work with hip abduction.",
+  "steps": [
+    "Lie on your side with the forearm on the floor, elbow under the shoulder.",
+    "Stack the feet and lift the hips into a side plank.",
+    "From this stable side plank, raise the top leg straight up toward the ceiling.",
+    "Lower the leg back down with control without dropping the hips.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Keep the hips lifted the entire set — do not let them sag.",
+    "Lead the leg lift with the heel, not the toes.",
+    "Keep the body in one straight line from head to bottom foot."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength",
+    "hypertrophy"
+  ],
+  "tags": [
+    "core",
+    "calisthenics",
+    "glute_focus",
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/side-plank-leg-lift-start.webp",
+    "peak": "/images/exercises/side-plank-leg-lift-peak.webp"
+  }
+}

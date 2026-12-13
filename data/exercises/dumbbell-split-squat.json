@@ -1,0 +1,48 @@
+{
+  "id": "dumbbell-split-squat",
+  "name": "Dumbbell Split Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A split-stance squat holding dumbbells at the sides, training the quads and glutes one leg at a time.",
+  "steps": [
+    "Stand in a split stance holding dumbbells at your sides.",
+    "Keep your torso upright and core braced.",
+    "Lower your back knee toward the floor by bending both knees.",
+    "Stop when your front thigh is parallel to the floor.",
+    "Drive through your front heel to return to standing.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Keep most of your weight on your front leg.",
+    "Lower your back knee straight down toward the floor.",
+    "Track your front knee over your toes without letting it cave inward."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/dumbbell-split-squat-start.webp",
+    "peak": "/images/exercises/dumbbell-split-squat-peak.webp"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "flexed-arm-hang",
+  "name": "Flexed Arm Hang",
+  "bodyPart": "back",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis",
+    "forearm flexors",
+    "rhomboids",
+    "trapezius"
+  ],
+  "equipment": "pull up bar",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A static pull-up hold in which the chin is kept above a bar with the elbows bent. It builds endurance and strength in the arms, lats and grip and is a classic stepping stone to the pull-up.",
+  "steps": [
+    "Grip a pull-up bar with the palms facing away, a little wider than shoulder-width, or facing you for an easier version.",
+    "Pull yourself up, or step up on a box, until the chin is above the bar.",
+    "Keep the elbows bent and pointing down, with the shoulders pulled away from the ears.",
+    "Hold the position without swinging, keeping the legs together and the trunk tight.",
+    "Lower slowly to a full hang when the chin begins to drop."
+  ],
+  "formCues": [
+    "Keep the chin clearly above the bar; once it drops below, the hold is over.",
+    "Squeeze the bar and pull the shoulder blades down and back.",
+    "Step up to the top position rather than jumping if you cannot yet pull up."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [
+    "pull_day",
+    "calisthenics",
+    "grip_focus",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/flexed-arm-hang-main.webp"
+  }
+}

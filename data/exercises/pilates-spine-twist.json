@@ -1,0 +1,44 @@
+{
+  "id": "pilates-spine-twist",
+  "name": "Pilates Spine Twist",
+  "bodyPart": "core",
+  "target": "obliques",
+  "secondaryMuscles": [
+    "erector spinae",
+    "transverse abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A seated rotation with the legs together and the arms wide: the trunk turns to each side in a controlled pulse while the pelvis and legs stay completely still.",
+  "steps": [
+    "Sit tall with the legs straight and together, feet flexed, arms out to the sides at shoulder height.",
+    "Grow tall through the spine and press both sit bones into the floor.",
+    "Rotate the trunk to one side as far as the hips stay square, then return to the centre.",
+    "Rotate to the other side in the same way.",
+    "Keep alternating for the desired number of repetitions."
+  ],
+  "formCues": [
+    "The legs are the anchor: if one foot slides forward, the pelvis has moved.",
+    "Lengthen upwards before each rotation instead of sinking into it.",
+    "Turn the head with the trunk rather than leading with it."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "start": "/images/exercises/pilates-spine-twist-start.webp",
+    "peak": "/images/exercises/pilates-spine-twist-peak.webp"
+  }
+}

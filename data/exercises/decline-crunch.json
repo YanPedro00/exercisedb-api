@@ -1,0 +1,47 @@
+{
+  "id": "decline-crunch",
+  "name": "Decline Crunch",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "hip flexors",
+    "obliques"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A crunch performed on a decline bench, increasing the range of motion and resistance on the abs.",
+  "steps": [
+    "Secure your feet at the top of a decline bench.",
+    "Lie back with hands crossed on your chest or behind your head.",
+    "Crunch up by flexing your spine toward your knees.",
+    "Squeeze your abs at the top.",
+    "Lower under control and repeat."
+  ],
+  "formCues": [
+    "Curl your spine up rather than pulling on your neck.",
+    "Exhale as you crunch and squeeze the abs at the top.",
+    "Lower slowly instead of dropping back to the bench."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/decline-crunch-start.webp",
+    "peak": "/images/exercises/decline-crunch-peak.webp"
+  }
+}

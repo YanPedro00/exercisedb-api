@@ -1,0 +1,48 @@
+{
+  "id": "scapular-pull-ups",
+  "name": "Scapular Pull Ups",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "forearm flexors",
+    "rhomboids"
+  ],
+  "equipment": "pull up bar",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A straight-arm hang exercise lifting the chest by depressing and retracting the shoulder blades, building pull-up strength.",
+  "steps": [
+    "Hang from a pull-up bar with arms fully extended.",
+    "Keep your arms straight throughout the movement.",
+    "Depress and retract your shoulder blades to lift your chest.",
+    "Pause briefly at the top of the movement.",
+    "Return to a fully hanging position.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Think of pulling your shoulder blades down into your back pockets.",
+    "Avoid swinging or kipping to keep the movement strict.",
+    "Focus on small, precise movement quality rather than maximum height."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/scapular-pull-ups-start.webp",
+    "peak": "/images/exercises/scapular-pull-ups-peak.webp"
+  }
+}

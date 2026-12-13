@@ -1,0 +1,42 @@
+{
+  "id": "front-squat",
+  "name": "Front Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "hamstrings"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A barbell squat with the bar held in front on the deltoids, emphasizing quads and core.",
+  "steps": [
+    "Clean or rack the bar to your front deltoids with elbows high.",
+    "Squat down keeping torso upright until thighs are parallel.",
+    "Drive back up.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Maintain high elbows to keep the bar stable.",
+    "A more upright torso increases quad activation."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day"
+  ],
+  "images": {
+    "start": "/images/exercises/front-squat-start.webp",
+    "peak": "/images/exercises/front-squat-peak.webp"
+  }
+}

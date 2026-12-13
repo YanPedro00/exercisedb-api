@@ -1,0 +1,49 @@
+{
+  "id": "handstand-hold",
+  "name": "Handstand Hold",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "forearm flexors",
+    "rectus abdominis",
+    "serratus anterior",
+    "trapezius"
+  ],
+  "equipment": "",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A freestanding static hold balanced upside down on the hands with the body stacked in a straight line. It builds shoulder strength, wrist and trunk stability and balance.",
+  "steps": [
+    "Place the hands about shoulder-width apart on the floor and kick up into an inverted position, one leg after the other.",
+    "Press tall through the shoulders and keep the arms locked.",
+    "Squeeze the glutes and abdominals so the body forms one straight line from the hands to the toes.",
+    "Keep the gaze between the hands and hold the position, making small corrections with the fingers.",
+    "Come down under control, one leg at a time, or step out of the hold."
+  ],
+  "formCues": [
+    "Practise against a wall until you can hold the line without leaning on it.",
+    "Push the floor away so the shoulders stay elevated, and pull the ribs in to avoid arching the back.",
+    "Warm up the wrists before holding."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [
+    "calisthenics",
+    "shoulder_focus",
+    "core",
+    "knee_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "main": "/images/exercises/handstand-hold-main.webp"
+  }
+}

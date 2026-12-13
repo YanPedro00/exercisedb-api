@@ -1,0 +1,49 @@
+{
+  "id": "one-arm-single-leg-kettlebell-romanian-deadlift",
+  "name": "One-Arm Single-Leg Kettlebell Romanian Deadlift",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "forearm flexors",
+    "gluteus medius",
+    "obliques"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "The kettlebell version of the one-arm single-leg RDL. The offset mass of the kettlebell and the lower hanging centre make this a subtly different challenge to the dumbbell variant — excellent for posterior-chain strength and balance under asymmetric load.",
+  "steps": [
+    "Stand on one leg holding a kettlebell in the opposite hand by the handle.",
+    "Free arm out to the side for balance, free leg hovering behind.",
+    "Hinge at the standing hip, pushing it back while the free leg extends to counterbalance.",
+    "Keep hips square to the floor; the kettlebell tracks straight down the shin.",
+    "Feel a deep hamstring stretch on the standing leg at the bottom.",
+    "Drive the hip forward to return to standing.",
+    "Complete all reps on one side, then switch."
+  ],
+  "formCues": [
+    "The kettlebell hangs lower than a dumbbell — shorten the ROM slightly to keep the back flat.",
+    "If the bell swings, you are moving too fast. Slow the eccentric.",
+    "Build up from the two-arm (dumbbell) single-leg RDL first."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "core"
+  ],
+  "images": {
+    "start": "/images/exercises/one-arm-single-leg-kettlebell-romanian-deadlift-start.webp",
+    "peak": "/images/exercises/one-arm-single-leg-kettlebell-romanian-deadlift-peak.webp"
+  }
+}

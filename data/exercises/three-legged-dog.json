@@ -1,0 +1,43 @@
+{
+  "id": "three-legged-dog",
+  "name": "Three-Legged Downward Dog",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "hamstrings",
+    "trapezius"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "Downward dog with one leg lifted: the shoulders carry more load while the lifted leg extends in line with the spine and the hips stay square.",
+  "steps": [
+    "Set up in downward dog with the hands shoulder-width apart and the hips high.",
+    "Press both hands evenly into the floor and shift the weight slightly forward.",
+    "Lift one leg behind you until it is in line with the spine, keeping both hip points level.",
+    "Hold the position for the prescribed time with the standing heel reaching down.",
+    "Lower the leg and repeat on the other side."
+  ],
+  "formCues": [
+    "Keep the lifted hip from opening; a square pelvis matters more than height.",
+    "Press the base of the index finger down so the wrists stay comfortable.",
+    "Bend the standing knee slightly if the hamstring limits the shape."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "calisthenics"
+  ],
+  "images": {
+    "main": "/images/exercises/three-legged-dog-main.webp"
+  }
+}

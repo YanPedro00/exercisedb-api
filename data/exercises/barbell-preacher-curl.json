@@ -1,0 +1,45 @@
+{
+  "id": "barbell-preacher-curl",
+  "name": "Barbell Preacher Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "This isolation exercise targets the biceps brachii and brachialis by fixing the upper arms on a preacher bench, minimizing momentum and maximizing tension.",
+  "steps": [
+    "Sit on a preacher bench with your chest against the pad, gripping a barbell with an underhand, shoulder-width grip.",
+    "Position your upper arms firmly against the pad, ensuring your elbows are slightly bent at the start.",
+    "Curl the barbell upwards by contracting your biceps, keeping your upper arms stationary on the pad.",
+    "Squeeze your biceps at the top of the movement, focusing on peak contraction.",
+    "Slowly lower the barbell back to the starting position, controlling the eccentric phase.",
+    "Lower until your arms are almost fully extended to get a full stretch in the biceps."
+  ],
+  "formCues": [
+    "Maintain constant tension on the biceps throughout the entire range of motion.",
+    "Avoid lifting your elbows off the pad; this indicates you're using too much weight or momentum.",
+    "Lower the bar slowly and under control; the stretched bottom position is where the elbows are most exposed.",
+    "Keep your wrists straight and aligned with your forearms to prevent strain."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "pull_day"
+  ],
+  "images": {
+    "start": "/images/exercises/barbell-preacher-curl-start.webp",
+    "peak": "/images/exercises/barbell-preacher-curl-peak.webp"
+  }
+}

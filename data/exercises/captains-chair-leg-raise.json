@@ -1,0 +1,44 @@
+{
+  "id": "captains-chair-leg-raise",
+  "name": "Captain's Chair Leg Raise",
+  "bodyPart": "core",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "obliques",
+    "transverse abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A bodyweight core exercise on a captain's chair that targets the lower abs and hip flexors with straight legs for greater difficulty.",
+  "steps": [
+    "Position yourself in the captain's chair with your back flat against the pad and forearms on the armrests.",
+    "Let your legs hang straight down.",
+    "Keeping your legs straight, raise them until parallel with the floor or higher.",
+    "Hold briefly at the top, then lower slowly.",
+    "Repeat for the desired reps."
+  ],
+  "formCues": [
+    "Keep your legs as straight as possible throughout.",
+    "Avoid swinging — control the movement with your core.",
+    "For less difficulty, bend the knees slightly."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "core_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/captains-chair-leg-raise-start.webp",
+    "peak": "/images/exercises/captains-chair-leg-raise-peak.webp"
+  }
+}

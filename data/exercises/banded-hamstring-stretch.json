@@ -1,0 +1,41 @@
+{
+  "id": "banded-hamstring-stretch",
+  "name": "Banded Hamstring Stretch",
+  "bodyPart": "upper legs",
+  "target": "hamstrings",
+  "secondaryMuscles": [
+    "gastrocnemius"
+  ],
+  "equipment": "resistance band",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A lying stretch that uses a band around the foot to draw a straight leg toward the torso and lengthen the hamstring.",
+  "steps": [
+    "Lie on your back and loop a band around one foot.",
+    "Raise that leg straight up, holding the band in both hands.",
+    "Gently pull the band to draw the leg toward you.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Keep the raised leg as straight as you can.",
+    "Keep the other leg flat on the floor."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/banded-hamstring-stretch-main.webp"
+  }
+}

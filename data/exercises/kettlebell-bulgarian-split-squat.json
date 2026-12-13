@@ -1,0 +1,46 @@
+{
+  "id": "kettlebell-bulgarian-split-squat",
+  "name": "Kettlebell Bulgarian Split Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "This unilateral squat variation builds lower body strength, muscle, and stability by elevating the rear foot and holding a kettlebell in each hand, primarily targeting the quadriceps and glutes.",
+  "steps": [
+    "Stand facing away from a bench, placing one foot on it behind you, laces down. Hold a kettlebell in each hand at your sides.",
+    "Maintain an upright torso and engage your core.",
+    "Lower your body by bending both knees, allowing your front knee to track over your toes.",
+    "Descend until your front thigh is parallel to the floor or slightly below, keeping your rear knee close to the ground.",
+    "Drive through your front heel to return to the starting position, extending your hips and knees.",
+    "Complete all reps per side before switching."
+  ],
+  "formCues": [
+    "Ensure your front foot is far enough from the bench to allow a full range of motion without discomfort.",
+    "Keep your torso upright throughout the movement to maximize glute and quad engagement.",
+    "Control the eccentric (lowering) phase to build strength and stability.",
+    "With only one kettlebell, hold it in the hand opposite the front leg for an extra balance challenge."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-bulgarian-split-squat-start.webp",
+    "peak": "/images/exercises/kettlebell-bulgarian-split-squat-peak.webp"
+  }
+}

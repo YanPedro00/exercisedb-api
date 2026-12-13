@@ -1,0 +1,44 @@
+{
+  "id": "lean-back-90-90-hold",
+  "name": "Lean-Back 90/90 Hold",
+  "bodyPart": "upper legs",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "gluteus medius"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A gentler version of the 90/90 hip hold: from the same 90/90 leg position, you lean your trunk back and support it on your hands behind you. Leaning back takes some load off the hips while keeping the front leg turned out and the back leg turned in.",
+  "steps": [
+    "Sit on the floor with your front leg bent in front of you to about 90 degrees and your back leg out to the side, also bent to about 90 degrees.",
+    "Place your hands on the floor behind your hips, fingers pointing back or to the side.",
+    "Lean your trunk back onto your hands, keeping your arms straight and your chest open.",
+    "Let both knees settle toward the floor without forcing them.",
+    "Hold the position, breathing slowly, feeling a mild stretch in the outer hip of the front leg and the front of the hip of the back leg.",
+    "Hold for the planned time, then switch the legs and hold on the other side."
+  ],
+  "formCues": [
+    "Use this version when the upright 90/90 is too intense; lean further back on your hands to ease the stretch.",
+    "Keep your shoulders down and away from your ears rather than hanging on your arms.",
+    "Move slowly into the position and keep it pain-free, especially at the knees."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/lean-back-90-90-hold-main.webp"
+  }
+}

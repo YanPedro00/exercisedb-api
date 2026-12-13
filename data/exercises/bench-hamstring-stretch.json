@@ -1,0 +1,41 @@
+{
+  "id": "bench-hamstring-stretch",
+  "name": "Bench Hamstring Stretch",
+  "bodyPart": "upper legs",
+  "target": "hamstrings",
+  "secondaryMuscles": [
+    "erector spinae"
+  ],
+  "equipment": "flat bench",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing stretch with the heel on a bench, hinging forward over the straight raised leg to lengthen the hamstring.",
+  "steps": [
+    "Place one heel on a bench with that leg straight.",
+    "Stand tall on the supporting leg.",
+    "Hinge forward from the hips over the raised leg.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Keep your back flat as you fold forward.",
+    "Keep the raised leg straight, toes up."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/bench-hamstring-stretch-main.webp"
+  }
+}

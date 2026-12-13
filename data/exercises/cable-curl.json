@@ -1,0 +1,46 @@
+{
+  "id": "cable-curl",
+  "name": "Cable Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis"
+  ],
+  "equipment": "cable",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A bicep curl using cable resistance for constant tension.",
+  "steps": [
+    "Stand facing a low cable pulley with a straight bar or EZ-bar attachment.",
+    "Grip the bar with an underhand grip, elbows at your sides.",
+    "Curl the bar up toward your shoulders.",
+    "Lower with control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your elbows from drifting forward as you curl.",
+    "Straighten your arms fully at the bottom of each rep.",
+    "Avoid leaning back to help lift the weight."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/cable-curl-start.webp",
+    "peak": "/images/exercises/cable-curl-peak.webp"
+  }
+}

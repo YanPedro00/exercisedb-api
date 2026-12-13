@@ -1,0 +1,45 @@
+{
+  "id": "banded-standing-hip-abduction",
+  "name": "Banded Standing Hip Abduction",
+  "bodyPart": "upper legs",
+  "target": "gluteus medius",
+  "secondaryMuscles": [
+    "gluteus maximus"
+  ],
+  "equipment": "loop band",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "This isolation exercise targets the gluteus medius and maximus, improving hip stability and strength by abducting the leg against band resistance.",
+  "steps": [
+    "Place a loop band around your ankles or just above your knees.",
+    "Stand tall with a slight bend in your knees and brace your core.",
+    "Shift your weight onto one leg, maintaining a stable torso.",
+    "Slowly abduct the free leg out to the side, feeling the glute contract.",
+    "Control the movement as you return the leg to the starting position.",
+    "Complete all reps per side before switching."
+  ],
+  "formCues": [
+    "Keep your torso upright and avoid leaning to the side.",
+    "Focus on a controlled movement, not momentum.",
+    "Ensure the band maintains tension throughout the entire range of motion.",
+    "Initiate the movement from your hip, not your foot."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "glute_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/banded-standing-hip-abduction-start.webp",
+    "peak": "/images/exercises/banded-standing-hip-abduction-peak.webp"
+  }
+}

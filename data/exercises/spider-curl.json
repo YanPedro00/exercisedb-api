@@ -1,0 +1,47 @@
+{
+  "id": "spider-curl",
+  "name": "Spider Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A curl lying face-down on an incline bench with arms hanging vertical, isolating the biceps through a strict range.",
+  "steps": [
+    "Lie face down on an incline bench with arms hanging straight down.",
+    "Hold a dumbbell in each hand with an underhand grip.",
+    "Keep your upper arms vertical as you curl the weights up.",
+    "Squeeze the biceps hard at the top.",
+    "Lower the dumbbells under control to full extension.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your chest glued to the pad for the whole set.",
+    "Squeeze at the top without letting the elbows drift backward.",
+    "Use the full range — the stretch at the bottom is half the value."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/spider-curl-start.webp",
+    "peak": "/images/exercises/spider-curl-peak.webp"
+  }
+}

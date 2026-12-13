@@ -1,0 +1,45 @@
+{
+  "id": "stability-ball-hip-bridge",
+  "name": "Stability Ball Hip Bridge",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "hamstrings",
+    "rectus abdominis"
+  ],
+  "equipment": "stability ball",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A glute bridge with the feet on a stability ball, adding an anti-rotation and balance demand to the basic bridge pattern.",
+  "steps": [
+    "Lie face-up on the floor and place both feet on top of a stability ball.",
+    "Arms rest at the sides on the floor for balance.",
+    "Squeeze the glutes and press the heels into the ball to raise the hips.",
+    "Finish with a straight line from shoulders to knees.",
+    "Lower the hips under control without the ball rolling away.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "The ball will try to drift — keep the feet pressed straight down.",
+    "No hyperextension at the top; stop when the body is in a line."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "rehabilitation"
+  ],
+  "tags": [
+    "leg_day",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/stability-ball-hip-bridge-start.webp",
+    "peak": "/images/exercises/stability-ball-hip-bridge-peak.webp"
+  }
+}

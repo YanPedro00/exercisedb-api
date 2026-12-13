@@ -1,0 +1,48 @@
+{
+  "id": "pec-deck",
+  "name": "Pec Deck",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "serratus anterior"
+  ],
+  "equipment": "pec deck",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A chest isolation machine with swinging handles that targets the pectorals through horizontal adduction.",
+  "steps": [
+    "Sit in the pec deck machine and grip the handles with your arms out to the sides, elbows slightly bent.",
+    "Adjust the seat so the handles align with mid-chest height.",
+    "Squeeze the handles together in front of your chest.",
+    "Hold the contraction briefly at the center.",
+    "Return under control to the starting position.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your shoulders down and back against the seat.",
+    "Avoid letting the handles fly back past a comfortable stretch.",
+    "Focus on squeezing your chest rather than pressing with your arms."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/pec-deck-start.webp",
+    "peak": "/images/exercises/pec-deck-peak.webp"
+  }
+}

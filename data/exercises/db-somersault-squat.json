@@ -1,0 +1,44 @@
+{
+  "id": "db-somersault-squat",
+  "name": "Dumbbell Somersault Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "hamstrings",
+    "obliques"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A single-arm reaching squat with a dumbbell that adds rotation and shoulder mobility to a squat pattern.",
+  "steps": [
+    "Stand with feet shoulder-width holding a dumbbell in one hand at the shoulder.",
+    "Squat down while reaching the dumbbell forward and across the body.",
+    "Reach the bottom of the squat with the dumbbell extended past the opposite knee.",
+    "Drive through the heels to stand up, returning the dumbbell to the shoulder.",
+    "Complete reps per side, then switch."
+  ],
+  "formCues": [
+    "Move slowly through the rotation to keep the spine controlled.",
+    "Use a light dumbbell — the long lever taxes the shoulder.",
+    "Push the knees out to keep the squat track stable."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "mobility"
+  ],
+  "tags": [
+    "leg_day"
+  ],
+  "images": {
+    "start": "/images/exercises/db-somersault-squat-start.webp",
+    "peak": "/images/exercises/db-somersault-squat-peak.webp"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "db-svend-press",
+  "name": "Dumbbell Svend Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing chest exercise pressing two dumbbells together in front of the body, where the inward squeeze keeps the pecs under constant tension.",
+  "steps": [
+    "Stand and press two dumbbells together horizontally at chest height.",
+    "Maintain the inward squeeze on the dumbbells throughout.",
+    "Press the dumbbells forward until your arms are almost straight.",
+    "Pull them back to the chest under control.",
+    "Repeat for the prescribed reps."
+  ],
+  "formCues": [
+    "The squeeze on the dumbbells is what makes the exercise — do not let them separate.",
+    "Use a light load — pec activation is the goal, not load.",
+    "Keep the elbows slightly bent at the lockout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "push_day",
+    "chest_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/db-svend-press-start.webp",
+    "peak": "/images/exercises/db-svend-press-peak.webp"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "shrimp-squat",
+  "name": "Shrimp Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "gastrocnemius",
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 6,
+  "shortDescription": "An advanced single-leg squat in which you hold the rear foot behind you and lower until your back knee touches the floor. The working leg does all the lifting through a deep range, which makes it a demanding test of quad strength, hip control and balance.",
+  "steps": [
+    "Stand on one leg, bend the other knee and hold that foot behind you with the same-side hand.",
+    "Hold your arms and chest steady and begin to bend the standing knee, sitting your hips down and slightly back.",
+    "Lower until the back knee lightly touches the floor behind the standing foot.",
+    "Keep your chest up and your standing heel on the floor throughout the descent.",
+    "Press through the whole standing foot and straighten that leg to return to standing without letting go of the rear foot.",
+    "Complete the planned repetitions, then repeat on the other leg."
+  ],
+  "formCues": [
+    "Touch the floor with the knee lightly and do not drop onto it; control the descent with the standing leg.",
+    "Lean the trunk forward a little to keep your balance; the front knee tracks over the toes and the heel stays down.",
+    "Learn the movement first by holding a support with your free hand or lowering onto a folded mat."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "calisthenics",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/shrimp-squat-start.webp",
+    "peak": "/images/exercises/shrimp-squat-peak.webp"
+  }
+}

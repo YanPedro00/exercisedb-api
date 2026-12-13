@@ -1,0 +1,44 @@
+{
+  "id": "behind-the-neck-lat-pulldown",
+  "name": "Behind-the-Neck Lat Pulldown",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "posterior deltoid",
+    "rhomboids",
+    "trapezius"
+  ],
+  "equipment": "lat pulldown machine",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A wide-grip lat pulldown taken behind the head, targeting the upper lats and traps — requires full overhead shoulder mobility.",
+  "steps": [
+    "Sit at a lat pulldown station with thighs secured under the pad.",
+    "Grip the bar with a wide, overhand grip — wider than shoulder-width.",
+    "Keep the torso upright and tuck the chin slightly forward.",
+    "Pull the bar down behind the head until it touches the base of the neck.",
+    "Return under control to the full overhead stretch.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "Only perform this if you have full, pain-free overhead shoulder mobility.",
+    "Use a moderate load — this is not a strength lift, it's a hypertrophy accessory."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "pull_day"
+  ],
+  "images": {
+    "start": "/images/exercises/behind-the-neck-lat-pulldown-start.webp",
+    "peak": "/images/exercises/behind-the-neck-lat-pulldown-peak.webp"
+  }
+}

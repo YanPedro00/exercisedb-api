@@ -1,0 +1,46 @@
+{
+  "id": "clamshells",
+  "name": "Clamshells",
+  "bodyPart": "upper legs",
+  "target": "abductors",
+  "secondaryMuscles": [
+    "gluteus maximus"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A side-lying hip exercise opening the top knee against gravity to activate the gluteus medius.",
+  "steps": [
+    "Lie on your side with knees bent and stacked on top of each other.",
+    "Keep your feet together and hips stacked.",
+    "Open your top knee toward the ceiling without rotating your hips.",
+    "Squeeze your outer glute at the top.",
+    "Lower under control. Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Place a hand on your top hip to check for unwanted rolling.",
+    "Keep the movement small and controlled rather than forcing the knee high.",
+    "Rest your head on your lower arm to keep your spine neutral."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/clamshells-start.webp",
+    "peak": "/images/exercises/clamshells-peak.webp"
+  }
+}

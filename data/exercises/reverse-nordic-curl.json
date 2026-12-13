@@ -1,0 +1,47 @@
+{
+  "id": "reverse-nordic-curl",
+  "name": "Reverse Nordic Curl",
+  "bodyPart": "upper legs",
+  "target": "quadriceps",
+  "secondaryMuscles": [
+    "hip flexors",
+    "rectus abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A bodyweight quadriceps exercise performed kneeling, leaning the torso backward under control while keeping the hips extended.",
+  "steps": [
+    "Kneel on a pad with your knees hip-width apart, shins and the tops of your feet on the floor, and your torso upright.",
+    "Keep your hips extended and core braced.",
+    "Slowly lean your torso backward while keeping your body in a straight line.",
+    "Lower as far as you can control with your quadriceps.",
+    "Pull yourself back up to the starting position.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your hips extended throughout — don't let them fold.",
+    "Lower only as far as you can control.",
+    "Use a pad under the knees for comfort."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/reverse-nordic-curl-start.webp",
+    "peak": "/images/exercises/reverse-nordic-curl-peak.webp"
+  }
+}

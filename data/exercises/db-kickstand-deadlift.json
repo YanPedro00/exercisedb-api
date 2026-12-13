@@ -1,0 +1,45 @@
+{
+  "id": "db-kickstand-deadlift",
+  "name": "Dumbbell Kickstand Deadlift",
+  "bodyPart": "back",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "adductors",
+    "erector spinae"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A staggered-stance hip hinge with one dumbbell that loads the front leg while the back foot provides light balance support.",
+  "steps": [
+    "Step one foot back so only the toes lightly touch the floor, and hinge at the hips with a flat back.",
+    "Hold a dumbbell in one hand, low beside the front foot.",
+    "Drive through the front heel and extend the hips to stand tall, the dumbbell at your side.",
+    "Keep most of your weight on the front foot throughout.",
+    "Hinge back down, lowering the dumbbell toward the floor with a flat back. Complete all reps, then switch sides."
+  ],
+  "formCues": [
+    "Keep the dumbbell close to the shin on the descent.",
+    "Stop when you feel a stretch in the front hamstring.",
+    "Complete all reps on one side before switching."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "pull_day"
+  ],
+  "images": {
+    "start": "/images/exercises/db-kickstand-deadlift-start.webp",
+    "peak": "/images/exercises/db-kickstand-deadlift-peak.webp"
+  }
+}

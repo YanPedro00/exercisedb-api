@@ -1,0 +1,44 @@
+{
+  "id": "double-kettlebell-dead-split-snatch",
+  "name": "Double Kettlebell Dead Split Snatch",
+  "bodyPart": "full body",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "erector spinae",
+    "hamstrings",
+    "quadriceps",
+    "trapezius"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "olympic",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "An Olympic-style kettlebell lift snatching two bells from the floor to overhead, caught in a split stance.",
+  "steps": [
+    "Set two kettlebells on the floor between your feet.",
+    "Hinge down and grip both handles firmly.",
+    "Explosively pull the kettlebells overhead in one motion.",
+    "Drop into a split stance to catch them at lockout.",
+    "Recover by stepping feet back together."
+  ],
+  "formCues": [
+    "Punch up through the handles to achieve a stable overhead lockout.",
+    "Keep your front knee tracking over your foot in the split.",
+    "Stay tall through your torso as you drop under the bells."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "strength"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/double-kettlebell-dead-split-snatch-start.webp",
+    "peak": "/images/exercises/double-kettlebell-dead-split-snatch-peak.webp"
+  }
+}

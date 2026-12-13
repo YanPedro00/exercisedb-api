@@ -1,0 +1,49 @@
+{
+  "id": "paused-bench-press",
+  "name": "Paused Bench Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A bench press variation pausing the bar on the chest, removing momentum to build strict pressing strength.",
+  "steps": [
+    "Lie on a flat bench and grip the barbell slightly wider than shoulder-width.",
+    "Unrack the bar and lower it to your chest.",
+    "Pause on your chest for 1-2 seconds.",
+    "Press the bar back up until your arms are fully extended.",
+    "Control the descent on every rep.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Stay tight during the pause instead of letting the bar sink.",
+    "Keep your shoulder blades pinched and your feet planted throughout.",
+    "Touch the bar to the same spot on your chest every rep."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/paused-bench-press-start.webp",
+    "peak": "/images/exercises/paused-bench-press-peak.webp"
+  }
+}

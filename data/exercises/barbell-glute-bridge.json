@@ -1,0 +1,47 @@
+{
+  "id": "barbell-glute-bridge",
+  "name": "Barbell Glute Bridge",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A weighted glute bridge using a barbell for increased resistance.",
+  "steps": [
+    "Lie on the floor with a barbell across your hips and knees bent.",
+    "Drive your hips up by squeezing your glutes.",
+    "Hold at the top with hips fully extended.",
+    "Lower with control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Drive through your heels rather than your toes.",
+    "Finish with your ribs down to avoid arching the lower back.",
+    "Keep your knees in line with your feet, not caving inward."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "lower_back_safe",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/barbell-glute-bridge-start.webp",
+    "peak": "/images/exercises/barbell-glute-bridge-peak.webp"
+  }
+}

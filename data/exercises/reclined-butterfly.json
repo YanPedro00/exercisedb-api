@@ -1,0 +1,44 @@
+{
+  "id": "reclined-butterfly",
+  "name": "Reclined Butterfly",
+  "bodyPart": "upper legs",
+  "target": "adductors",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "hip flexors"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A restful version of the butterfly stretch: lying back with the soles of your feet together and your knees dropped out to the sides, you open the inner thighs and hips under gravity. Resting your back and arms on the floor lets the legs relax into the stretch.",
+  "steps": [
+    "Lie on your back with your knees bent and the soles of your feet flat on the floor.",
+    "Bring the soles of your feet together and let both knees fall out to the sides.",
+    "Rest your arms on the floor with your palms up, or place your hands on your belly.",
+    "Keep your lower back resting on the floor and your shoulders relaxed.",
+    "Breathe slowly and let your knees sink toward the floor for the planned time.",
+    "Bring your knees together with your hands to finish."
+  ],
+  "formCues": [
+    "Do not push the knees down with your hands; let gravity do the work so the inner thighs relax.",
+    "Slide your feet further from the hips to ease the stretch, or closer to deepen it.",
+    "Put a pillow or folded blanket under each knee if the stretch feels too strong."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/reclined-butterfly-main.webp"
+  }
+}

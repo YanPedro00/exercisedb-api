@@ -1,0 +1,46 @@
+{
+  "id": "planche",
+  "name": "Planche",
+  "bodyPart": "chest",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "serratus anterior",
+    "triceps brachii"
+  ],
+  "equipment": "",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 6,
+  "shortDescription": "An advanced calisthenics hold requiring exceptional upper body and core strength to hold the body parallel to the ground.",
+  "steps": [
+    "Begin in a push-up position with your hands turned outward on the floor, or on parallettes.",
+    "Lean forward until your center of mass is over your hands.",
+    "Lift your feet off the ground keeping the body horizontal.",
+    "Hold the position.",
+    "Return to the floor with control."
+  ],
+  "formCues": [
+    "Progress through tuck, straddle, and full planche.",
+    "Build wrist and shoulder strength before attempting."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "power"
+  ],
+  "tags": [
+    "calisthenics",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/planche-main.webp"
+  }
+}

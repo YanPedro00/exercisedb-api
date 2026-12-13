@@ -1,0 +1,45 @@
+{
+  "id": "kettlebell-kickstand-deadlift",
+  "name": "Kettlebell Kickstand Deadlift",
+  "bodyPart": "back",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "adductors",
+    "erector spinae"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A staggered-stance hip hinge with one kettlebell that loads the front leg while the back foot lightly stabilizes.",
+  "steps": [
+    "Set a kettlebell on the floor beside the front foot and step the other foot back so only its toes touch the floor.",
+    "Hinge at the hips with a flat back and grip the kettlebell handle with one hand.",
+    "Drive through the front heel and extend the hips to stand tall, the kettlebell at your side.",
+    "Keep most of your weight on the front foot throughout.",
+    "Hinge back down, lowering the kettlebell toward the floor with a flat back. Switch sides after all reps."
+  ],
+  "formCues": [
+    "Keep the kettlebell close to the shin on the descent.",
+    "Stop at the point of hamstring stretch in the front leg.",
+    "Complete all reps on one side before switching."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "pull_day"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-kickstand-deadlift-start.webp",
+    "peak": "/images/exercises/kettlebell-kickstand-deadlift-peak.webp"
+  }
+}

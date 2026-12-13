@@ -1,0 +1,46 @@
+{
+  "id": "smith-machine-calf-raise",
+  "name": "Smith Machine Calf Raise",
+  "bodyPart": "lower legs",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "soleus"
+  ],
+  "equipment": "smith machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing calf raise in the Smith machine with the bar held behind the thighs at arm's length, the guided bar keeping the movement steady.",
+  "steps": [
+    "Stand in the Smith machine with your back to the bar, set just below hip height.",
+    "Reach back and grip the bar behind your thighs with both hands, arms straight.",
+    "Unrack the bar and raise up onto the balls of your feet.",
+    "Squeeze your calves hard at the top.",
+    "Lower your heels to the floor under control (below the edge if you stand on a low platform).",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Avoid bouncing out of the bottom stretch position.",
+    "Keep your knees straight but not forcefully locked.",
+    "Use a slow tempo through the full range rather than pumping short reps."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/smith-machine-calf-raise-start.webp",
+    "peak": "/images/exercises/smith-machine-calf-raise-peak.webp"
+  }
+}

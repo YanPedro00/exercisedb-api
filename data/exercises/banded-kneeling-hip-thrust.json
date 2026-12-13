@@ -1,0 +1,43 @@
+{
+  "id": "banded-kneeling-hip-thrust",
+  "name": "Banded Kneeling Hip Thrust",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "equipment": "loop band",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "This exercise strengthens the glutes and hamstrings by driving the hips forward against band resistance from a kneeling position.",
+  "steps": [
+    "Anchor a band low on a sturdy post, at the height of your hips when kneeling, and loop it around your hips. Kneel facing away from the post, torso upright and knees hip-width apart, far enough forward that the band is taut.",
+    "Sit your hips back toward your heels, leaning slightly forward with your back straight and core braced.",
+    "Initiate the movement by squeezing your glutes, driving your hips forward until your torso is upright.",
+    "Squeeze your glutes hard at the top, maintaining tension on the band.",
+    "Slowly reverse the movement, controlling the band's resistance as you return to the starting position."
+  ],
+  "formCues": [
+    "Focus on a strong glute contraction at the top of the movement.",
+    "Keep your core engaged throughout to prevent arching your lower back.",
+    "Kneel far enough from the post that the band stays taut even at the bottom."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "glute_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/banded-kneeling-hip-thrust-start.webp",
+    "peak": "/images/exercises/banded-kneeling-hip-thrust-peak.webp"
+  }
+}

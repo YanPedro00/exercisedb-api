@@ -1,0 +1,50 @@
+{
+  "id": "neutral-grip-pull-ups",
+  "name": "Neutral Grip Pull Ups",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "brachialis",
+    "forearm flexors",
+    "rhomboids"
+  ],
+  "equipment": "pull up bar",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A pull-up variation on parallel handles with palms facing each other, recruiting the lats with strong brachialis assistance.",
+  "steps": [
+    "Grip parallel bars with palms facing each other.",
+    "Hang with your arms fully extended.",
+    "Pull yourself up until your chin clears the bar.",
+    "Squeeze your lats at the top of the movement.",
+    "Lower yourself with control to the starting position.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Initiate each rep by pulling your shoulder blades down and back.",
+    "Drive your elbows down toward your ribs as you pull.",
+    "Avoid kipping or swinging your legs for momentum."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/neutral-grip-pull-ups-start.webp",
+    "peak": "/images/exercises/neutral-grip-pull-ups-peak.webp"
+  }
+}

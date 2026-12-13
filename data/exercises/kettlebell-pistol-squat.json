@@ -1,0 +1,48 @@
+{
+  "id": "kettlebell-pistol-squat",
+  "name": "Kettlebell Pistol Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "hamstrings",
+    "rectus abdominis"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An advanced single-leg squat performed holding a kettlebell at the chest for counterbalance.",
+  "steps": [
+    "Hold a kettlebell at your chest with both hands.",
+    "Stand on one leg with the other leg extended forward.",
+    "Lower your hips down into a one-legged squat.",
+    "Keep your raised leg off the floor throughout.",
+    "Drive through your standing heel to return to standing.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Keep your standing heel rooted to the floor throughout.",
+    "Descend slowly to stay in control at the bottom.",
+    "Push the kettlebell slightly forward to counterbalance as you sit back."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-pistol-squat-start.webp",
+    "peak": "/images/exercises/kettlebell-pistol-squat-peak.webp"
+  }
+}

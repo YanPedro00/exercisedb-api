@@ -1,0 +1,43 @@
+{
+  "id": "hero-pose",
+  "name": "Hero Pose",
+  "bodyPart": "upper legs",
+  "target": "quadriceps",
+  "secondaryMuscles": [
+    "erector spinae",
+    "hip flexors"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 1.5,
+  "shortDescription": "A kneeling seat with the hips settling between the heels, which lengthens the quadriceps and the front of the ankles while the spine stays tall.",
+  "steps": [
+    "Kneel with the knees together and the feet slightly wider than the hips, tops of the feet flat.",
+    "Sit the hips back and down between the heels, using a block or cushion if the floor is out of reach.",
+    "Stack the ribs over the pelvis and rest the hands on the thighs.",
+    "Hold the seat for the prescribed time, keeping the weight even on both sit bones.",
+    "Come out by pressing into the hands and straightening one leg at a time."
+  ],
+  "formCues": [
+    "Sit on a block whenever the knees complain; the height is a normal part of the pose.",
+    "Roll a towel under the ankles if the front of them feels strained.",
+    "Keep the feet pointing straight back rather than flaring out to the sides."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/hero-pose-main.webp"
+  }
+}

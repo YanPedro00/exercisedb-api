@@ -1,0 +1,44 @@
+{
+  "id": "tricep-kickback",
+  "name": "Dumbbell Tricep Kickback",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An isolation exercise for the triceps performed in a bent-over position with a dumbbell in each hand.",
+  "steps": [
+    "Hinge forward at the hips, holding a dumbbell in each hand with the elbows bent at 90 degrees.",
+    "Extend both arms straight back, squeezing the triceps.",
+    "Hold briefly at full extension.",
+    "Lower with control.",
+    "Repeat for the planned number of reps."
+  ],
+  "formCues": [
+    "Keep your elbows close to your sides and finish with your arms in line with your torso.",
+    "Use light dumbbells and avoid swinging them with momentum.",
+    "Keep your back flat and your knees slightly bent to hold the hinge."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/tricep-kickback-start.webp",
+    "peak": "/images/exercises/tricep-kickback-peak.webp"
+  }
+}

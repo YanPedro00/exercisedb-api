@@ -1,0 +1,46 @@
+{
+  "id": "bicycle-crunch",
+  "name": "Bicycle Crunch",
+  "bodyPart": "core",
+  "target": "obliques",
+  "secondaryMuscles": [
+    "hip flexors"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A dynamic crunch variation targeting both the rectus abdominis and obliques.",
+  "steps": [
+    "Lie on your back with hands behind your head and legs raised.",
+    "Bring one knee toward your chest while rotating your torso to meet it with the opposite elbow.",
+    "Extend that leg while bringing the other knee in.",
+    "Continue alternating in a pedaling motion.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Avoid pulling on your neck with your hands.",
+    "Lead the rotation with your shoulder, not your elbow.",
+    "Move slowly and deliberately rather than racing through reps."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "core",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/bicycle-crunch-start.webp",
+    "peak": "/images/exercises/bicycle-crunch-peak.webp"
+  }
+}

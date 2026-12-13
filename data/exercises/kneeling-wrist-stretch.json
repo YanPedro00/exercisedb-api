@@ -1,0 +1,38 @@
+{
+  "id": "kneeling-wrist-stretch",
+  "name": "Kneeling Wrist Stretch",
+  "bodyPart": "lower arms",
+  "target": "forearm flexors",
+  "secondaryMuscles": [],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A kneeling stretch for the forearm flexors and wrists, with palms down and fingers pointing back.",
+  "steps": [
+    "Kneel on all fours and place your palms flat on the floor.",
+    "Turn your hands so the fingers point back toward your knees.",
+    "Keep your palms down and rock your weight back gently.",
+    "Hold for 20 to 30 seconds, breathing steadily."
+  ],
+  "formCues": [
+    "Keep your palms flat as you lean back.",
+    "Stretch to mild tension, never to pain."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/kneeling-wrist-stretch-main.webp"
+  }
+}

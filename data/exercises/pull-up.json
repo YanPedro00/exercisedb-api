@@ -1,0 +1,48 @@
+{
+  "id": "pull-up",
+  "name": "Pull-Up",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "posterior deltoid",
+    "rhomboids"
+  ],
+  "equipment": "pull up bar",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A bodyweight compound pull targeting the lats and biceps.",
+  "steps": [
+    "Hang from a bar with an overhand grip, slightly wider than shoulder-width.",
+    "Pull yourself up until your chin is over the bar.",
+    "Lower yourself under control to a dead hang.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Avoid swinging or kipping.",
+    "Engage your lats by pulling your elbows down."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "pull_day",
+    "calisthenics",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/pull-up-start.webp",
+    "peak": "/images/exercises/pull-up-peak.webp"
+  }
+}

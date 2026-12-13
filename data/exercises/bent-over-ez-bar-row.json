@@ -1,0 +1,44 @@
+{
+  "id": "bent-over-ez-bar-row",
+  "name": "Bent-Over EZ-Bar Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "posterior deltoid"
+  ],
+  "equipment": "ez bar",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A horizontal pulling movement with an EZ-bar for a wrist-friendly back rowing exercise.",
+  "steps": [
+    "Hold an EZ-bar with an overhand grip, hinge at the hips to 45 degrees.",
+    "Pull the bar to your lower ribcage.",
+    "Lower under control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your back flat throughout.",
+    "Initiate with the elbows, not the hands."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "pull_day",
+    "knee_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/bent-over-ez-bar-row-start.webp",
+    "peak": "/images/exercises/bent-over-ez-bar-row-peak.webp"
+  }
+}

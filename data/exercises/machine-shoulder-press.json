@@ -1,0 +1,45 @@
+{
+  "id": "machine-shoulder-press",
+  "name": "Machine Shoulder Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "shoulder press machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A machine-based overhead pressing movement for the shoulders.",
+  "steps": [
+    "Sit in the machine with your back against the pad.",
+    "Grip the handles at shoulder level.",
+    "Press the handles overhead until arms are fully extended.",
+    "Lower with control to the starting position.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your lower back pressed into the pad without overarching.",
+    "Keep your wrists stacked directly over your elbows as you press."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/machine-shoulder-press-start.webp",
+    "peak": "/images/exercises/machine-shoulder-press-peak.webp"
+  }
+}

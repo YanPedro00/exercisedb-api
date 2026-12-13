@@ -1,0 +1,43 @@
+{
+  "id": "donkey-calf-raise",
+  "name": "Donkey Calf Raise",
+  "bodyPart": "lower legs",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "soleus"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A bent-over calf raise that maximizes calf stretch by hinging at the hips.",
+  "steps": [
+    "Bend at the hips and place your hands on the floor in front of you, hips high and legs nearly straight.",
+    "Set your feet hip-width apart with your weight on the balls of the feet.",
+    "Lower your heels as far as they go (below the edge if you stand on a raised platform) for a full stretch.",
+    "Drive up onto the toes as high as possible, squeezing the calves.",
+    "Lower under control to a deep stretch."
+  ],
+  "formCues": [
+    "Pause briefly at the top to maximize the contraction.",
+    "Use a slow eccentric for full stretch.",
+    "Add a partner or weight on the lower back for resistance."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "calf_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/donkey-calf-raise-start.webp",
+    "peak": "/images/exercises/donkey-calf-raise-peak.webp"
+  }
+}

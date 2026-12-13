@@ -1,0 +1,48 @@
+{
+  "id": "deficit-push-ups",
+  "name": "Deficit Push Ups",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "serratus anterior",
+    "triceps brachii"
+  ],
+  "equipment": "",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A push-up variation with hands on raised supports, lowering the chest below hand level for a greater range of motion.",
+  "steps": [
+    "Place your hands on two elevated surfaces like parallettes or blocks.",
+    "Assume a plank position with hands under your shoulders.",
+    "Lower your chest below the level of your hands.",
+    "Press back up to extend your arms.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Avoid letting your hips sag during the deep stretch.",
+    "Work within a pain-free depth and increase it gradually.",
+    "Keep your elbows tracking back rather than flaring wide."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/deficit-push-ups-start.webp",
+    "peak": "/images/exercises/deficit-push-ups-peak.webp"
+  }
+}

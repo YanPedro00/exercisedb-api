@@ -1,0 +1,48 @@
+{
+  "id": "smith-machine-hip-thrust",
+  "name": "Smith Machine Hip Thrust",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "equipment": "smith machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A hip thrust with the bar running in the Smith machine guides, so the load travels in a fixed vertical line across the hips while the shoulders stay supported on a bench.",
+  "steps": [
+    "Set a flat bench inside the Smith machine, parallel to the bar and positioned so the bar will sit over your hip crease.",
+    "Set the bar low enough that you can get under it while seated on the floor, then sit with your upper back against the bench.",
+    "Slide your hips under the bar so it sits over your hip crease, pad it if you need to, and unhook it with your feet flat and about hip-width apart.",
+    "Drive through your heels and extend your hips until your thighs and torso form a straight line, squeezing the glutes at the top.",
+    "Lower your hips under control until they are just off the floor, and repeat for the desired number of repetitions."
+  ],
+  "formCues": [
+    "Line the bench up before you load the bar. The bar can only move straight up and down, so if the bench is out of place the bar lands on your stomach or your thighs and there is no adjusting mid-set.",
+    "Set the safety stops where the bar sits at the bottom of your range. Getting out from under a loaded Smith bar on the floor is awkward, and the stops make it a non-event.",
+    "Look at a point in front of you rather than at the ceiling. Keeping the chin tucked stops the movement turning into a lower-back arch at lockout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "lower_back_safe",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/smith-machine-hip-thrust-start.webp",
+    "peak": "/images/exercises/smith-machine-hip-thrust-peak.webp"
+  }
+}

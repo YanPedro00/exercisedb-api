@@ -1,0 +1,41 @@
+{
+  "id": "ez-bar-wrist-curl",
+  "name": "EZ-Bar Wrist Curl",
+  "bodyPart": "lower arms",
+  "target": "forearm flexors",
+  "secondaryMuscles": [],
+  "equipment": "ez bar",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A wrist curl with the EZ-bar, friendlier on the wrists than a straight bar.",
+  "steps": [
+    "Sit on a bench with forearms resting on the thighs, palms up.",
+    "Grip an EZ-bar on the inner bends with hands shoulder-width.",
+    "Let the bar roll down to the fingertips.",
+    "Curl the bar up by flexing the wrists.",
+    "Lower under control."
+  ],
+  "formCues": [
+    "The EZ-bar's angle is gentler on the wrists than a straight bar.",
+    "Move only at the wrist — keep the forearms still.",
+    "Roll the bar to the fingertips for full range."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "grip_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/ez-bar-wrist-curl-start.webp",
+    "peak": "/images/exercises/ez-bar-wrist-curl-peak.webp"
+  }
+}

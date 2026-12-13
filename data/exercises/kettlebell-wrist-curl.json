@@ -1,0 +1,41 @@
+{
+  "id": "kettlebell-wrist-curl",
+  "name": "Kettlebell Wrist Curl",
+  "bodyPart": "lower arms",
+  "target": "forearm flexors",
+  "secondaryMuscles": [],
+  "equipment": "kettlebell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A wrist curl with a kettlebell in each hand, with the offset weight adding extra grip challenge.",
+  "steps": [
+    "Sit on a bench with your forearms on your thighs, palms up.",
+    "Hold a kettlebell by the handle in each hand, with the wrists hanging off the knees.",
+    "Let the kettlebells rotate down toward the fingertips.",
+    "Curl them up by flexing the wrists, controlling the offset weight.",
+    "Lower under control and repeat for the planned reps."
+  ],
+  "formCues": [
+    "Hold the handles, not the bells, so the offset weight loads the grip.",
+    "Move only at the wrists.",
+    "Use a lighter load than you would for a dumbbell."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "grip_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-wrist-curl-start.webp",
+    "peak": "/images/exercises/kettlebell-wrist-curl-peak.webp"
+  }
+}

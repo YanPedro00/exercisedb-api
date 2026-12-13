@@ -1,0 +1,47 @@
+{
+  "id": "dead-hang",
+  "name": "Dead Hang",
+  "bodyPart": "back",
+  "target": "forearm flexors",
+  "secondaryMuscles": [
+    "latissimus dorsi",
+    "rectus abdominis",
+    "trapezius"
+  ],
+  "equipment": "pull up bar",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 4.5,
+  "shortDescription": "A static hang from a pull-up bar with arms fully extended, primarily challenging grip and forearm strength.",
+  "steps": [
+    "Grip a pull-up bar with palms facing away, shoulder-width apart.",
+    "Hang with your arms fully extended and feet off the ground.",
+    "Relax your shoulders and let your body hang.",
+    "Keep your core lightly engaged.",
+    "Hold for the desired duration."
+  ],
+  "formCues": [
+    "Build up your hold time gradually across sessions.",
+    "Breathe steadily throughout the hold instead of holding your breath.",
+    "Land softly with bent knees when you release the bar."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/dead-hang-main.webp"
+  }
+}

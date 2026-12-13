@@ -1,0 +1,49 @@
+{
+  "id": "balance-dome-step-up",
+  "name": "Balance Dome Step-Up",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gastrocnemius",
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "bosu ball",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A single-leg step-up onto a balance dome: you place one foot on the domed top, stand up on it and then step back down. The surface tilts under your foot, so the quadriceps and glutes lift the body while the hips and ankle work to keep you steady.",
+  "steps": [
+    "Stand facing the balance dome, placed domed side up on a flat floor.",
+    "Place one foot flat in the middle of the dome.",
+    "Press through the whole foot and straighten that leg to stand up on the dome, bringing your other foot beside it.",
+    "Stand tall for a moment and keep your weight centred over the dome.",
+    "Step back down with the other foot first, then the working foot.",
+    "Complete the planned repetitions on one leg, then switch legs."
+  ],
+  "formCues": [
+    "Put your foot in the middle of the dome; stepping near the edge makes it tip.",
+    "Push through the heel and the whole foot rather than hopping up from the back leg.",
+    "Hold a wall or a rack with one hand until you can step up and down smoothly."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/balance-dome-step-up-start.webp",
+    "peak": "/images/exercises/balance-dome-step-up-peak.webp"
+  }
+}

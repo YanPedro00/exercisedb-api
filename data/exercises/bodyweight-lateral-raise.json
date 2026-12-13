@@ -1,0 +1,44 @@
+{
+  "id": "bodyweight-lateral-raise",
+  "name": "Bodyweight Lateral Raise",
+  "bodyPart": "shoulders",
+  "target": "lateral deltoid",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "trapezius"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A shoulder isolation movement performed without equipment to develop lateral deltoid width.",
+  "steps": [
+    "Stand upright with arms hanging at your sides.",
+    "Raise both arms out to the sides with a slight elbow bend until parallel with the floor.",
+    "Pause briefly at the top.",
+    "Lower slowly back to the starting position.",
+    "Repeat for the desired reps."
+  ],
+  "formCues": [
+    "Lead with your elbows, not your hands.",
+    "Avoid shrugging your shoulders at the top.",
+    "Control the descent to maximize time under tension."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "shoulder_focus",
+    "push_day"
+  ],
+  "images": {
+    "start": "/images/exercises/bodyweight-lateral-raise-start.webp",
+    "peak": "/images/exercises/bodyweight-lateral-raise-peak.webp"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "db-squat",
+  "name": "Dumbbell Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A squat loaded with a dumbbell in each hand at the sides, accessible without a barbell.",
+  "steps": [
+    "Stand with feet shoulder-width, a dumbbell in each hand at the sides.",
+    "Brace the core and keep the chest up.",
+    "Squat down by hinging at the hips and bending the knees.",
+    "Descend until the thighs are parallel or below.",
+    "Drive through the heels to stand back up."
+  ],
+  "formCues": [
+    "Keep the chest up and the back flat throughout.",
+    "Push the knees out in line with the toes.",
+    "Use straps if grip becomes the limiting factor."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day"
+  ],
+  "images": {
+    "start": "/images/exercises/db-squat-start.webp",
+    "peak": "/images/exercises/db-squat-peak.webp"
+  }
+}

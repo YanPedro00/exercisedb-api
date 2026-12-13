@@ -1,0 +1,49 @@
+{
+  "id": "kettlebell-rack-hold",
+  "name": "Kettlebell Rack Hold",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "forearm flexors",
+    "obliques",
+    "trapezius"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A one-arm hold with the kettlebell resting in the rack position, against your chest and the back of your forearm at the shoulder. The shoulder, the upper back and the trunk work to carry the bell comfortably, which is the starting position of the press, the squat and many other kettlebell lifts.",
+  "steps": [
+    "Clean a kettlebell to your shoulder so that the bell rests against the back of your forearm and your upper arm, with the handle in your palm.",
+    "Stand with your feet about shoulder-width apart and your free arm relaxed at your side.",
+    "Keep your elbow close to your ribs and your wrist straight, so that the bell sits on your chest and shoulder, not on your wrist.",
+    "Stand tall, squeeze your glutes and brace your core without leaning away from the bell.",
+    "Hold the position for the planned time, breathing slowly.",
+    "Lower the kettlebell to the floor with control and switch arms."
+  ],
+  "formCues": [
+    "Let the bell rest on your forearm and chest rather than gripping it hard, so that your forearm does not tire first.",
+    "Keep the elbow tucked and the wrist straight; a bent wrist is the most common cause of a sore forearm.",
+    "Do not lean back or shift your hips sideways to counter the weight; stay tall."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [
+    "shoulder_focus",
+    "knee_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "main": "/images/exercises/kettlebell-rack-hold-main.webp"
+  }
+}

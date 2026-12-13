@@ -1,0 +1,43 @@
+{
+  "id": "upward-dog",
+  "name": "Upward-Facing Dog",
+  "bodyPart": "core",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "pectoralis major"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A prone backbend on straight arms with the thighs lifted off the floor, so the arms and back extensors hold the chest open and the spine long.",
+  "steps": [
+    "Lie face down with the hands beside the lower ribs and the tops of the feet on the floor.",
+    "Press the hands down and straighten the arms, lifting the chest and then the thighs off the mat.",
+    "Draw the shoulders back and down and keep the neck long.",
+    "Hold the position for the prescribed time with only the hands and the tops of the feet on the floor.",
+    "Bend the arms and lower down under control."
+  ],
+  "formCues": [
+    "Keep the shoulders over the wrists rather than behind them.",
+    "Press the tops of the feet down; that is what lifts the thighs.",
+    "If the thighs cannot lift, stay in cobra instead of forcing the position."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/upward-dog-main.webp"
+  }
+}

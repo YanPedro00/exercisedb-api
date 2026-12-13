@@ -1,0 +1,45 @@
+{
+  "id": "one-arm-lat-pulldown",
+  "name": "One-Arm Lat Pulldown",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "posterior deltoid",
+    "rhomboids"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A unilateral cable pulldown that targets the latissimus dorsi with a single-arm handle, allowing a greater range of motion and bilateral strength imbalances to be addressed.",
+  "steps": [
+    "Attach a single-handle to the cable pulldown station and sit with your thighs secured under the pad.",
+    "Reach up and grasp the handle with one hand, arm fully extended.",
+    "Pull the handle down toward your shoulder, driving your elbow toward your hip.",
+    "Pause briefly at full contraction, then return to the starting position with control.",
+    "Complete all reps on one side before switching."
+  ],
+  "formCues": [
+    "Lean slightly away from the cable to increase lat stretch at the top.",
+    "Focus on pulling with your elbow, not your hand, to keep the lat engaged.",
+    "Control the eccentric to maximize lat tension throughout the range."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "pull_day",
+    "back_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/one-arm-lat-pulldown-start.webp",
+    "peak": "/images/exercises/one-arm-lat-pulldown-peak.webp"
+  }
+}

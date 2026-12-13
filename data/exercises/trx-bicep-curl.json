@@ -1,0 +1,47 @@
+{
+  "id": "trx-bicep-curl",
+  "name": "TRX Bicep Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis",
+    "brachioradialis"
+  ],
+  "equipment": "suspension trainer",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "This exercise uses a suspension trainer to isolate and strengthen the biceps brachii and brachialis muscles, building upper arm strength and hypertrophy.",
+  "steps": [
+    "Adjust the suspension trainer straps to a medium length.",
+    "Stand facing the anchor point, grasp the handles with an underhand grip, and lean back until your arms are fully extended.",
+    "Keep your body straight and core engaged, pull your chest towards your hands by bending your elbows.",
+    "Squeeze your biceps at the top of the movement.",
+    "Slowly extend your arms back to the starting position, controlling the descent.",
+    "Maintain tension throughout the set."
+  ],
+  "formCues": [
+    "Adjust your body angle to increase or decrease difficulty; leaning further back makes it harder.",
+    "Keep your elbows high and fixed to isolate the biceps effectively.",
+    "Avoid swinging your body or using momentum; focus on a controlled contraction.",
+    "Ensure a full range of motion, from full extension to a strong peak contraction."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "pull_day",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/trx-bicep-curl-start.webp",
+    "peak": "/images/exercises/trx-bicep-curl-peak.webp"
+  }
+}

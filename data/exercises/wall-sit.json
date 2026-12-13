@@ -1,0 +1,44 @@
+{
+  "id": "wall-sit",
+  "name": "Wall Sit",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A static isometric exercise holding a squat position against a wall to build quad endurance.",
+  "steps": [
+    "Stand with back against a wall.",
+    "Slide down until thighs are parallel to the floor.",
+    "Hold the position.",
+    "Stand back up when done."
+  ],
+  "formCues": [
+    "Keep knees at 90 degrees.",
+    "Press your back flat against the wall."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/wall-sit-main.webp"
+  }
+}

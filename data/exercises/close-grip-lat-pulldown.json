@@ -1,0 +1,49 @@
+{
+  "id": "close-grip-lat-pulldown",
+  "name": "Close Grip Lat Pulldown",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "brachialis",
+    "posterior deltoid",
+    "rhomboids"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A lat pulldown variation using a close, parallel-grip handle to emphasize the lower lats and biceps.",
+  "steps": [
+    "Sit at a lat pulldown machine and secure your thighs under the pad.",
+    "Grip the close-grip handle with palms facing each other.",
+    "Pull the handle down to your upper chest.",
+    "Squeeze your lats at the bottom.",
+    "Return under control and repeat."
+  ],
+  "formCues": [
+    "Lean back only slightly, not excessively.",
+    "Avoid using momentum to pull the handle down.",
+    "Drive your elbows down and back, not just your hands."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "knee_safe",
+    "no_axial_load",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/close-grip-lat-pulldown-start.webp",
+    "peak": "/images/exercises/close-grip-lat-pulldown-peak.webp"
+  }
+}

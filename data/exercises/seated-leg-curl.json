@@ -1,0 +1,42 @@
+{
+  "id": "seated-leg-curl",
+  "name": "Seated Leg Curl",
+  "bodyPart": "upper legs",
+  "target": "hamstrings",
+  "secondaryMuscles": [
+    "gastrocnemius"
+  ],
+  "equipment": "leg curl",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A machine isolation exercise for the hamstrings performed in a seated position, providing consistent tension and reduced hip flexor involvement compared to the lying variant.",
+  "steps": [
+    "Adjust the seat back and ankle pad so your knees align with the machine's pivot point.",
+    "Sit upright, place the backs of your ankles on top of the pad, and grip the handles.",
+    "Curl your lower legs down and back under the seat as far as the machine allows.",
+    "Pause at peak contraction, then return the weight slowly to the starting position.",
+    "Repeat for the desired reps."
+  ],
+  "formCues": [
+    "Keep your back firmly against the backrest throughout the movement.",
+    "Point toes slightly toward your shins at peak contraction to increase hamstring activation.",
+    "Control the eccentric phase — do not let the weight pull your legs back quickly."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day"
+  ],
+  "images": {
+    "start": "/images/exercises/seated-leg-curl-start.webp",
+    "peak": "/images/exercises/seated-leg-curl-peak.webp"
+  }
+}

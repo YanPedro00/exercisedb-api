@@ -1,0 +1,44 @@
+{
+  "id": "revolved-chair-pose",
+  "name": "Revolved Chair Pose",
+  "bodyPart": "core",
+  "target": "obliques",
+  "secondaryMuscles": [
+    "erector spinae",
+    "gluteus maximus"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "Chair pose with a closed twist: the hips stay level and low while the chest rotates and one elbow hooks outside the opposite thigh.",
+  "steps": [
+    "Set up in chair pose with the knees bent, the hips back and the palms together at the chest.",
+    "Keep the knees level with each other so the hips do not open into the twist.",
+    "Rotate the chest to one side and hook the opposite elbow outside that thigh.",
+    "Press the palms together and hold for the prescribed time, lengthening the spine on each inhale.",
+    "Come back to centre and repeat on the other side."
+  ],
+  "formCues": [
+    "Line the knees up before you twist; a knee sliding forward fakes most of the rotation.",
+    "Rotate from the mid-back rather than pulling with the arm against the leg.",
+    "Keep the weight in the heels so the position stays a squat, not a lean."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "calisthenics"
+  ],
+  "images": {
+    "main": "/images/exercises/revolved-chair-pose-main.webp"
+  }
+}

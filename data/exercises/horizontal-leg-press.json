@@ -1,0 +1,45 @@
+{
+  "id": "horizontal-leg-press",
+  "name": "Horizontal Leg Press",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "equipment": "leg press",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A machine leg press performed horizontally, targeting quads, glutes, and hamstrings.",
+  "steps": [
+    "Sit in a horizontal leg press with your back against the pad and your feet shoulder-width apart on the footplate.",
+    "Press through your feet to straighten your legs, stopping just short of locking the knees.",
+    "Bend your knees under control until they come toward your chest.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Do not let your lower back lift off the seat.",
+    "Avoid locking out the knees completely."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/horizontal-leg-press-start.webp",
+    "peak": "/images/exercises/horizontal-leg-press-peak.webp"
+  }
+}

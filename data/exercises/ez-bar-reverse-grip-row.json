@@ -1,0 +1,46 @@
+{
+  "id": "ez-bar-reverse-grip-row",
+  "name": "EZ Bar Reverse Grip Row",
+  "bodyPart": "back",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "posterior deltoid",
+    "rhomboids",
+    "trapezius"
+  ],
+  "equipment": "ez bar",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "This compound pulling exercise targets the latissimus dorsi and biceps, effectively building back thickness and arm strength with an underhand grip.",
+  "steps": [
+    "Stand with feet shoulder-width apart, holding an EZ bar with an underhand, shoulder-width grip.",
+    "Hinge at your hips, keeping a slight bend in your knees and your back straight, until your torso is nearly parallel to the floor.",
+    "Let the bar hang directly below your shoulders with arms fully extended.",
+    "Pull the bar towards your lower abdomen, squeezing your shoulder blades together and driving your elbows up.",
+    "Control the eccentric phase, slowly lowering the bar back to the starting position with full arm extension."
+  ],
+  "formCues": [
+    "Maintain a neutral spine throughout the movement to protect your lower back.",
+    "Focus on initiating the pull with your lats, not just your biceps.",
+    "Avoid shrugging your shoulders; keep them depressed and retracted.",
+    "Use a full range of motion, extending your arms completely at the bottom."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "pull_day"
+  ],
+  "images": {
+    "start": "/images/exercises/ez-bar-reverse-grip-row-start.webp",
+    "peak": "/images/exercises/ez-bar-reverse-grip-row-peak.webp"
+  }
+}

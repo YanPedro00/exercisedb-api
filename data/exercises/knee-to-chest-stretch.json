@@ -1,0 +1,41 @@
+{
+  "id": "knee-to-chest-stretch",
+  "name": "Knee-to-Chest Stretch",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A lying stretch that releases the glutes and lower back by hugging one knee into the chest.",
+  "steps": [
+    "Lie on your back with both legs straight.",
+    "Pull one knee in and hug it to your chest with both hands.",
+    "Keep the other leg relaxed on the floor.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Keep your head and shoulders relaxed on the floor.",
+    "Relax and keep breathing throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/knee-to-chest-stretch-main.webp"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "smith-machine-bench-press",
+  "name": "Smith Machine Bench Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "smith machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A bench press variation in the Smith machine, where the guided bar path adds stability for the chest.",
+  "steps": [
+    "Lie on a flat bench set inside a Smith machine.",
+    "Grip the bar slightly wider than shoulder-width and unrack it.",
+    "Lower the bar under control to your mid-chest.",
+    "Pause briefly without bouncing.",
+    "Press the bar back up until your arms are fully extended.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Align the bench so the bar lands at mid-chest, not the neck.",
+    "Keep your shoulder blades pulled back and down against the bench.",
+    "Keep your feet planted and your glutes on the bench."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/smith-machine-bench-press-start.webp",
+    "peak": "/images/exercises/smith-machine-bench-press-peak.webp"
+  }
+}

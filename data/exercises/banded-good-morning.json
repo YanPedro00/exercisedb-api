@@ -1,0 +1,43 @@
+{
+  "id": "banded-good-morning",
+  "name": "Banded Good Morning",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae"
+  ],
+  "equipment": "loop band",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A hip-hinge with a loop band over the upper back, targeting the hamstrings and glutes.",
+  "steps": [
+    "Stand on a loop band with both feet and pass it over the back of your neck.",
+    "Set feet hip-width with a soft bend in the knees.",
+    "Hinge at the hips, pushing them back with a flat back.",
+    "Lower until you feel a stretch in the hamstrings.",
+    "Drive the hips forward to return to standing."
+  ],
+  "formCues": [
+    "Move from the hips, not the lower back.",
+    "Keep the chest up and the back flat throughout.",
+    "Use a band light enough to allow full range of motion."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "pull_day",
+    "leg_day"
+  ],
+  "images": {
+    "start": "/images/exercises/banded-good-morning-start.webp",
+    "peak": "/images/exercises/banded-good-morning-peak.webp"
+  }
+}

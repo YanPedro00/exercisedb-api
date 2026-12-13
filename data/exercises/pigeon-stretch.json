@@ -1,0 +1,42 @@
+{
+  "id": "pigeon-stretch",
+  "name": "Pigeon Stretch",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "hip flexors"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A seated floor stretch that targets the glutes and outer hip with the front shin folded across the body.",
+  "steps": [
+    "From all fours, bring one knee forward and lay the shin across in front.",
+    "Extend the other leg straight back, top of the foot down.",
+    "Sink your hips toward the floor and keep them square.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Place a cushion under the hip if it does not reach the floor.",
+    "Walk your hands forward to deepen the stretch."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/pigeon-stretch-main.webp"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "bench-press",
+  "name": "Barbell Bench Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A compound pushing movement that targets the chest, shoulders, and triceps.",
+  "steps": [
+    "Lie flat on a bench with your eyes under the bar.",
+    "Grip the bar slightly wider than shoulder-width.",
+    "Unrack the bar and lower it to your mid-chest.",
+    "Press the bar back up to full arm extension.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your feet flat on the floor.",
+    "Maintain a slight arch in your lower back.",
+    "Drive through your legs for stability."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength",
+    "power"
+  ],
+  "tags": [
+    "powerlifting",
+    "push_day",
+    "big_three",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/bench-press-start.webp",
+    "peak": "/images/exercises/bench-press-peak.webp"
+  }
+}

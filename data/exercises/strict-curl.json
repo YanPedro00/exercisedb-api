@@ -1,0 +1,46 @@
+{
+  "id": "strict-curl",
+  "name": "Strict Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis",
+    "forearm flexors"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing curl performed without any body English — the torso stays still and the elbows stay pinned, so the biceps do all the work.",
+  "steps": [
+    "Stand tall with a dumbbell in each hand, arms at your sides and palms facing forward.",
+    "Pin your elbows against your sides and brace your core so your torso cannot swing.",
+    "Curl both dumbbells up by bending only at the elbows.",
+    "Lower them under control until your arms are straight.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Standing with your back against a wall or post is a useful self-check — if your shoulders or hips leave it, you are using momentum.",
+    "Keep the elbows from drifting forward; the upper arms should stay vertical throughout.",
+    "Lower slower than you lift — the strict version lives in the descent."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/strict-curl-start.webp",
+    "peak": "/images/exercises/strict-curl-peak.webp"
+  }
+}

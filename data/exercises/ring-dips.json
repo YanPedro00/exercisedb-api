@@ -1,0 +1,44 @@
+{
+  "id": "ring-dips",
+  "name": "Ring Dips",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid"
+  ],
+  "equipment": "rings",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A challenging bodyweight dip performed on gymnastic rings, demanding greater stabilization than bar dips.",
+  "steps": [
+    "Support yourself on the rings with arms locked out.",
+    "Lower your body by bending the elbows until upper arms are parallel to the ground.",
+    "Press back up to the starting position.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep the rings close to your body.",
+    "Turn the rings out at the top for additional chest activation."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "calisthenics",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/ring-dips-start.webp",
+    "peak": "/images/exercises/ring-dips-peak.webp"
+  }
+}

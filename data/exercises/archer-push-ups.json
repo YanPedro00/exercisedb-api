@@ -1,0 +1,49 @@
+{
+  "id": "archer-push-ups",
+  "name": "Archer Push Ups",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "rectus abdominis",
+    "serratus anterior",
+    "triceps brachii"
+  ],
+  "equipment": "",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A wide push-up lowering toward one hand while the opposite arm stays straight, loading one side at a time.",
+  "steps": [
+    "Set up in a wide push-up position with arms straight.",
+    "Lower yourself toward one hand while keeping the other arm straight.",
+    "Keep your core tight and body in a straight line.",
+    "Press back up to the start position.",
+    "Alternate sides each rep for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your hips square to the floor as you shift sideways.",
+    "Let the straight arm assist as little as possible.",
+    "Start from wide push-ups and shift a little further each session."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/archer-push-ups-start.webp",
+    "peak": "/images/exercises/archer-push-ups-peak.webp"
+  }
+}

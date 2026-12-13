@@ -1,0 +1,43 @@
+{
+  "id": "camel-pose",
+  "name": "Camel Pose",
+  "bodyPart": "core",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "pectoralis major",
+    "quadriceps"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A kneeling backbend that opens the front of the hips, the abdomen and the chest while the hands support the position on the heels or the lower back.",
+  "steps": [
+    "Kneel with the knees hip-width apart and the hips stacked over the knees.",
+    "Place the hands on the back of the pelvis with the fingers pointing down and lift the chest.",
+    "Press the hips forward and arch back, reaching for the heels if the position stays comfortable.",
+    "Hold the pose for the prescribed time, keeping the neck in line with the spine.",
+    "Bring the hands back to the pelvis and come up chest-first."
+  ],
+  "formCues": [
+    "Keep the hips over the knees; letting them travel back turns the pose into a collapse.",
+    "Tuck the toes under and rest the hands on raised heels if the full reach is too deep.",
+    "Come out slowly: lifting the head first is what usually makes people dizzy."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/camel-pose-main.webp"
+  }
+}

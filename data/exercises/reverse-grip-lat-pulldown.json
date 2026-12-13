@@ -1,0 +1,49 @@
+{
+  "id": "reverse-grip-lat-pulldown",
+  "name": "Reverse Grip Lat Pulldown",
+  "bodyPart": "back",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "posterior deltoid",
+    "rhomboids"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A lat pulldown variation using an underhand grip that increases biceps involvement.",
+  "steps": [
+    "Attach a straight bar to a lat pulldown machine.",
+    "Grip the bar with an underhand grip, shoulder-width apart.",
+    "Sit and secure your thighs under the pad.",
+    "Pull the bar down to your upper chest.",
+    "Squeeze your lats and biceps at the bottom.",
+    "Return the bar to the starting position with control.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your chest up and avoid leaning back excessively.",
+    "Pull with your elbows, not just your hands.",
+    "Squeeze your lats at the bottom of the movement."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "knee_safe",
+    "no_axial_load",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/reverse-grip-lat-pulldown-start.webp",
+    "peak": "/images/exercises/reverse-grip-lat-pulldown-peak.webp"
+  }
+}

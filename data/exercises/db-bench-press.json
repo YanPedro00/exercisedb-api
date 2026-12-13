@@ -1,0 +1,47 @@
+{
+  "id": "db-bench-press",
+  "name": "Dumbbell Bench Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A compound chest exercise using dumbbells, allowing a greater range of motion than the barbell bench press.",
+  "steps": [
+    "Lie on a flat bench holding a dumbbell in each hand at chest level.",
+    "Press the dumbbells up until your arms are fully extended.",
+    "Lower them slowly back to the start.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep wrists neutral throughout.",
+    "Squeeze your chest at the top of the movement."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/db-bench-press-start.webp",
+    "peak": "/images/exercises/db-bench-press-peak.webp"
+  }
+}

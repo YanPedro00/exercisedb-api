@@ -1,0 +1,49 @@
+{
+  "id": "bench-hollow-hold",
+  "name": "Bench Hollow Hold",
+  "bodyPart": "core",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "obliques",
+    "quadriceps",
+    "transverse abdominis"
+  ],
+  "equipment": "flat bench",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A static core hold performed lying on a flat bench: the arms reach overhead and the shoulders and straight legs are lifted into a shallow hollow shape while the lower back stays pressed into the bench.",
+  "steps": [
+    "Lie on your back on a flat bench with the glutes and lower back on the pad and the legs extended.",
+    "Reach the arms overhead beside the ears.",
+    "Brace the abdominals and press the lower back into the bench.",
+    "Lift the shoulders and the straight legs a few inches to form a shallow hollow.",
+    "Hold the position while breathing steadily, then lower to rest."
+  ],
+  "formCues": [
+    "If the lower back arches off the pad, raise the legs higher or bend the knees slightly.",
+    "Keep the ribs pulled down and the neck relaxed.",
+    "Hold only as long as you can keep the lower back flat."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [
+    "core_focus",
+    "calisthenics",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "requires_bench"
+  ],
+  "images": {
+    "main": "/images/exercises/bench-hollow-hold-main.webp"
+  }
+}

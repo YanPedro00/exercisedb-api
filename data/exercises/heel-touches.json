@@ -1,0 +1,46 @@
+{
+  "id": "heel-touches",
+  "name": "Heel Touches",
+  "bodyPart": "core",
+  "target": "obliques",
+  "secondaryMuscles": [],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A lying core exercise in which you crunch slightly to one side and reach the hand toward the heel, then alternate sides. It trains the obliques and the upper abdominals with the lower back kept on the floor.",
+  "steps": [
+    "Lie on your back with the knees bent and the feet flat on the floor, about hip-width apart.",
+    "Lift the head and shoulders slightly off the floor and reach the arms down along your sides.",
+    "Crunch to one side and reach that hand toward the heel on the same side.",
+    "Return to the center and reach toward the opposite heel.",
+    "Keep alternating sides in a smooth rhythm while the lower back stays on the floor.",
+    "Continue for the desired number of repetitions."
+  ],
+  "formCues": [
+    "Keep the neck long and the chin off the chest; lead with the ribcage, not the head.",
+    "Keep each reach small and controlled; the shoulder blades only just clear the floor.",
+    "Keep the feet planted and the lower back pressed into the floor throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "core_focus",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/heel-touches-start.webp",
+    "peak": "/images/exercises/heel-touches-peak.webp"
+  }
+}

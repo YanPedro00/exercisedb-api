@@ -1,0 +1,47 @@
+{
+  "id": "plank",
+  "name": "Plank",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "erector spinae"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "An isometric core exercise that strengthens the entire midsection.",
+  "steps": [
+    "Place your forearms on the floor with elbows under your shoulders.",
+    "Extend your legs back and rise onto your toes.",
+    "Keep your body in a straight line from head to heels.",
+    "Brace your core and squeeze your glutes.",
+    "Hold the position for the desired duration.",
+    "Lower your knees to exit the hold."
+  ],
+  "formCues": [
+    "Do not let your hips sag or pike up.",
+    "Squeeze your glutes and quads."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "calisthenics",
+    "lower_back_safe",
+    "knee_safe",
+    "no_axial_load",
+    "shoulder_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/plank-main.webp"
+  }
+}

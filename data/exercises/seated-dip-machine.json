@@ -1,0 +1,48 @@
+{
+  "id": "seated-dip-machine",
+  "name": "Seated Dip Machine",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "pectoralis major"
+  ],
+  "equipment": "dip machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A selectorized machine version of the dip: seated upright with your back against the pad, you press two lever arms down by your sides until your arms are straight. The movement follows the path of a bodyweight dip, but the load is the weight you select on the stack, and the seat takes your body weight.",
+  "steps": [
+    "Select your weight on the stack and adjust the seat so the handles are at about shoulder height when you are seated.",
+    "Sit upright with your back against the pad and grip the handles at your sides with your elbows bent.",
+    "Keep your shoulders down and your chest up, then press the handles down by straightening your elbows.",
+    "Squeeze your triceps at the bottom, with your arms straight but not locked out hard.",
+    "Let the handles rise back up under control until your elbows are bent to about 90 degrees.",
+    "Repeat for the planned repetitions, keeping your back against the pad."
+  ],
+  "formCues": [
+    "Keep the elbows close to your sides so the work stays on the triceps.",
+    "Do not let the shoulders roll forward or shrug as the handles rise; stop where the stretch in the chest and shoulders is comfortable.",
+    "Keep your back against the pad; leaning forward shifts the work toward the chest."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/seated-dip-machine-start.webp",
+    "peak": "/images/exercises/seated-dip-machine-peak.webp"
+  }
+}

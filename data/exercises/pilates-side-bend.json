@@ -1,0 +1,45 @@
+{
+  "id": "pilates-side-bend",
+  "name": "Pilates Side Bend",
+  "bodyPart": "core",
+  "target": "gluteus medius",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "transverse abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A lateral trunk exercise from a side-supported position: the hips lift and the top arm reaches overhead, bending the body sideways over the supporting arm.",
+  "steps": [
+    "Sit on one hip with the legs bent to the side and the supporting hand on the floor under the shoulder.",
+    "Press into the hand and the lower leg to lift the hips off the floor.",
+    "Reach the top arm overhead so the body forms a long arc from the hand to the feet.",
+    "Lower the hips under control back towards the mat.",
+    "Complete the repetitions and change sides."
+  ],
+  "formCues": [
+    "Push the floor away so the supporting shoulder stays stacked and stable.",
+    "Reach the top arm long rather than collapsing sideways.",
+    "Keep the movement smooth; the lift and the lower take the same time."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/pilates-side-bend-start.webp",
+    "peak": "/images/exercises/pilates-side-bend-peak.webp"
+  }
+}

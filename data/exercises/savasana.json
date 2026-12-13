@@ -1,0 +1,40 @@
+{
+  "id": "savasana",
+  "name": "Corpse Pose",
+  "bodyPart": "full body",
+  "target": "",
+  "secondaryMuscles": [],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 1.3,
+  "shortDescription": "The closing rest of a practice: lying flat on the back with the body completely passive, letting the effects of the session settle.",
+  "steps": [
+    "Lie on your back with the legs a comfortable distance apart and the feet falling open.",
+    "Rest the arms slightly away from the body with the palms facing up.",
+    "Let the whole body soften into the floor, including the jaw, the eyes and the hands.",
+    "Stay for the prescribed time, breathing naturally without controlling the breath.",
+    "Bend the knees and roll to one side before sitting up slowly."
+  ],
+  "formCues": [
+    "Place a bolster under the knees if the lower back does not settle.",
+    "Cover yourself with a blanket; the body cools quickly once it stops moving.",
+    "This pose is meant to require no effort at all — resist the urge to adjust constantly."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/savasana-main.webp"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "sled-push",
+  "name": "Sled Push",
+  "bodyPart": "full body",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "hamstrings",
+    "rectus abdominis",
+    "triceps brachii"
+  ],
+  "equipment": "sled",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A conditioning and leg-strength exercise: leaning into the uprights of a loaded sled, you drive it across the floor with short, powerful steps. The legs and glutes push the load while the arms and trunk stay braced, and there is no weight on the spine.",
+  "steps": [
+    "Load the sled and stand behind it, holding the uprights with your hands at about chest height.",
+    "Lean forward so your body forms a straight diagonal line from your head to your back heel, with your arms extended.",
+    "Brace your trunk and drive one knee forward, pushing the floor away with the ball of your back foot.",
+    "Keep taking short, powerful steps, driving each leg back hard to move the sled forward.",
+    "Keep your hips low and your back flat, and look a short distance ahead of the sled.",
+    "Push for the planned distance or time, then stop under control and rest before the next push."
+  ],
+  "formCues": [
+    "Stay low with your arms locked or slightly bent; standing up tall makes you lose drive and push the sled with your arms.",
+    "Push through the balls of the feet with short, quick steps rather than long strides.",
+    "Pick a load you can keep moving at a steady pace; if the sled stops, the load is too heavy for the set."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "power",
+    "endurance"
+  ],
+  "tags": [
+    "full_body",
+    "leg_day",
+    "conditioning",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/sled-push-main.webp"
+  }
+}

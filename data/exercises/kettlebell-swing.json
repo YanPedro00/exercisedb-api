@@ -1,0 +1,46 @@
+{
+  "id": "kettlebell-swing",
+  "name": "Kettlebell Swing",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "quadriceps"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "An explosive hip-hinge movement using a kettlebell for power and conditioning.",
+  "steps": [
+    "Stand with feet shoulder-width apart, kettlebell on the floor in front.",
+    "Hinge at the hips, grip the kettlebell, and hike it back between your legs.",
+    "Explosively drive your hips forward to swing the kettlebell to chest height.",
+    "Let the kettlebell swing back between your legs.",
+    "Repeat in a fluid motion."
+  ],
+  "formCues": [
+    "Power the swing with your hips, not your arms or shoulders.",
+    "Treat it as a hinge, not a squat, with minimal knee bend.",
+    "Finish each rep standing tall with glutes squeezed and core tight."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "endurance"
+  ],
+  "tags": [
+    "leg_day",
+    "shoulder_safe",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-swing-start.webp",
+    "peak": "/images/exercises/kettlebell-swing-peak.webp"
+  }
+}

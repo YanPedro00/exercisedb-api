@@ -1,0 +1,44 @@
+{
+  "id": "double-kettlebell-bicep-curl",
+  "name": "Double Kettlebell Bicep Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis",
+    "forearm flexors"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing biceps curl with one kettlebell in each hand, held by the handle. The offset mass at the bottom of the bell adds a mild grip and stability challenge.",
+  "steps": [
+    "Stand holding a kettlebell in each hand by the handle, palms facing forward.",
+    "Keep the elbows tucked to the sides and the bells hanging at arm length.",
+    "Curl both kettlebells up toward the shoulders by flexing the elbows.",
+    "Squeeze the biceps at the top, then lower under control to the starting position.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "Do not let the bells swing — control the eccentric.",
+    "Elbows stay pinned to the sides; no shoulder flexion.",
+    "Grip hard throughout; the bell wants to pull the wrist into extension."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "pull_day"
+  ],
+  "images": {
+    "start": "/images/exercises/double-kettlebell-bicep-curl-start.webp",
+    "peak": "/images/exercises/double-kettlebell-bicep-curl-peak.webp"
+  }
+}

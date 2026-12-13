@@ -1,0 +1,50 @@
+{
+  "id": "negative-pull-ups",
+  "name": "Negative Pull Ups",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "forearm flexors",
+    "posterior deltoid",
+    "rhomboids"
+  ],
+  "equipment": "pull up bar",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A pull-up regression emphasizing the slow lowering phase, building back and grip strength toward a full pull-up.",
+  "steps": [
+    "Use a box or jump to position yourself at the top of a pull-up.",
+    "Grip the bar with hands shoulder-width apart.",
+    "Hold your chin above the bar briefly.",
+    "Lower yourself slowly over 3-5 seconds with control.",
+    "Fully extend your arms at the bottom.",
+    "Reset and repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Fight for control during the final third of the descent.",
+    "Keep your shoulder blades engaged instead of hanging passively.",
+    "Stop the set once you can no longer lower slowly."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/negative-pull-ups-start.webp",
+    "peak": "/images/exercises/negative-pull-ups-peak.webp"
+  }
+}

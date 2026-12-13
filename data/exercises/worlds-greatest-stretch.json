@@ -1,0 +1,47 @@
+{
+  "id": "worlds-greatest-stretch",
+  "name": "World's Greatest Stretch",
+  "bodyPart": "full body",
+  "target": "hamstrings",
+  "secondaryMuscles": [
+    "adductors",
+    "gluteus maximus",
+    "obliques"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A flowing mobility drill that combines a deep lunge with a trunk rotation. From a low lunge with both hands on the floor, you turn your chest toward the front leg and reach one arm to the ceiling, opening the hips, the upper back and the shoulder in one movement.",
+  "steps": [
+    "Start in a push-up position with your hands under your shoulders and your body in a straight line.",
+    "Step one foot forward, outside the same-side hand, into a deep lunge and keep the back leg straight.",
+    "Keep the hand on the back-leg side planted under your shoulder and sink your hips toward the floor.",
+    "Rotate your chest toward the front leg, lifting the arm on that side up until it points at the ceiling, and follow your hand with your eyes.",
+    "Hold the open position for a breath, then lower your hand back to the floor.",
+    "Step back to the push-up position and repeat on the other side, alternating sides for the planned repetitions."
+  ],
+  "formCues": [
+    "Keep the back knee off the floor and the back leg active so the stretch runs through the front of the hip.",
+    "Rotate from the upper back rather than leaning sideways; the hips stay square and low throughout.",
+    "Move slowly and breathe out as you rotate; the stretch should feel open and controlled, never forced."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching",
+    "warm_up"
+  ],
+  "images": {
+    "start": "/images/exercises/worlds-greatest-stretch-start.webp",
+    "peak": "/images/exercises/worlds-greatest-stretch-peak.webp"
+  }
+}

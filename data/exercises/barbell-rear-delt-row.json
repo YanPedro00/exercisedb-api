@@ -1,0 +1,44 @@
+{
+  "id": "barbell-rear-delt-row",
+  "name": "Barbell Rear Delt Row",
+  "bodyPart": "shoulders",
+  "target": "posterior deltoid",
+  "secondaryMuscles": [
+    "latissimus dorsi",
+    "rhomboids",
+    "trapezius"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A bent-over barbell row with flared elbows that shifts emphasis from the lats to the posterior deltoids and upper back.",
+  "steps": [
+    "Hinge at the hips with a flat back until your torso is nearly parallel to the floor.",
+    "Hold a barbell with an overhand, wider-than-shoulder-width grip, arms hanging.",
+    "Row the bar up toward your upper chest with the elbows flaring out to the sides.",
+    "Pause and squeeze the rear delts and upper back at the top.",
+    "Lower the bar under control and repeat."
+  ],
+  "formCues": [
+    "Pull with the elbows, not the hands — think of driving them up and out.",
+    "Use a lighter load than a standard row; the wide grip reduces leverage."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "pull_day"
+  ],
+  "images": {
+    "start": "/images/exercises/barbell-rear-delt-row-start.webp",
+    "peak": "/images/exercises/barbell-rear-delt-row-peak.webp"
+  }
+}

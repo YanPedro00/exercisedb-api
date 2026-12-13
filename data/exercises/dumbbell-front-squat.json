@@ -1,0 +1,49 @@
+{
+  "id": "dumbbell-front-squat",
+  "name": "Dumbbell Front Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "hamstrings",
+    "rectus abdominis"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A squat holding dumbbells racked at the shoulders, keeping the torso upright and emphasizing the quads.",
+  "steps": [
+    "Hold a dumbbell in each hand resting on top of your shoulders.",
+    "Keep your elbows high and torso upright.",
+    "Lower your hips by bending knees until thighs are parallel to the floor.",
+    "Drive through your heels to stand back up.",
+    "Maintain a neutral spine throughout.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your elbows high so the dumbbells stay racked on your shoulders.",
+    "Sit down between your hips rather than folding forward.",
+    "Drive through the whole foot and keep your heels down."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/dumbbell-front-squat-start.webp",
+    "peak": "/images/exercises/dumbbell-front-squat-peak.webp"
+  }
+}

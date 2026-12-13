@@ -1,0 +1,45 @@
+{
+  "id": "dumbbell-upright-row",
+  "name": "Dumbbell Upright Row",
+  "bodyPart": "shoulders",
+  "target": "lateral deltoid",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "biceps brachii",
+    "rhomboids"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A compound pulling movement with dumbbells that targets the lateral deltoids and upper trapezius.",
+  "steps": [
+    "Stand holding two dumbbells in front of your thighs, palms facing your body.",
+    "Pull the dumbbells straight up along your body, leading with your elbows.",
+    "Raise until the dumbbells reach chin height and elbows are above the wrists.",
+    "Pause briefly, then lower with control.",
+    "Repeat for the desired reps."
+  ],
+  "formCues": [
+    "Keep the dumbbells close to your body throughout.",
+    "Lead with your elbows, not your hands.",
+    "Avoid pulling with a very narrow grip to reduce shoulder impingement risk."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "shoulder_focus",
+    "pull_day"
+  ],
+  "images": {
+    "start": "/images/exercises/dumbbell-upright-row-start.webp",
+    "peak": "/images/exercises/dumbbell-upright-row-peak.webp"
+  }
+}

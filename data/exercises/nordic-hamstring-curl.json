@@ -1,0 +1,47 @@
+{
+  "id": "nordic-hamstring-curl",
+  "name": "Nordic Hamstring Curl",
+  "bodyPart": "upper legs",
+  "target": "hamstrings",
+  "secondaryMuscles": [
+    "gastrocnemius",
+    "gluteus maximus"
+  ],
+  "equipment": "glute ham developer",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A knee-flexion exercise lowering the torso forward from a kneeling position, working the hamstrings eccentrically.",
+  "steps": [
+    "Kneel on a pad with your ankles anchored under a fixed support.",
+    "Keep your torso upright and your hips extended.",
+    "Slowly lower your body forward by resisting with your hamstrings.",
+    "Catch yourself with your hands just before hitting the floor.",
+    "Push back up and pull yourself to the starting position.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Lower as slowly as possible — the eccentric is the point.",
+    "Keep your hips extended; do not fold at the waist.",
+    "Catch yourself with your hands and push off lightly while building strength."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/nordic-hamstring-curl-start.webp",
+    "peak": "/images/exercises/nordic-hamstring-curl-peak.webp"
+  }
+}

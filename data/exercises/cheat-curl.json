@@ -1,0 +1,47 @@
+{
+  "id": "cheat-curl",
+  "name": "Cheat Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis",
+    "brachioradialis",
+    "erector spinae"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A momentum-assisted bicep curl using slight hip drive on the way up and a slow, controlled lowering phase.",
+  "steps": [
+    "Stand holding weight at thigh level with an underhand grip.",
+    "Use a slight hip drive to start the curl.",
+    "Curl the weight up toward your shoulders explosively.",
+    "Lower the weight slowly under control through the full range.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep the hip drive small so your biceps still do most of the work.",
+    "Avoid leaning back excessively to protect your lower back.",
+    "Keep your elbows close to your torso throughout the curl."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/cheat-curl-start.webp",
+    "peak": "/images/exercises/cheat-curl-peak.webp"
+  }
+}

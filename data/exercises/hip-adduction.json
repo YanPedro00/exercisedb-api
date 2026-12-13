@@ -1,0 +1,44 @@
+{
+  "id": "hip-adduction",
+  "name": "Hip Adduction",
+  "bodyPart": "upper legs",
+  "target": "adductors",
+  "secondaryMuscles": [],
+  "equipment": "hip adduction machine",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A machine exercise pressing the legs together against resistance, isolating and strengthening the inner-thigh adductors.",
+  "steps": [
+    "Sit on the hip adduction machine with your back against the pad.",
+    "Place your legs against the pads with the machine set to a comfortable stretch.",
+    "Squeeze your legs together until the pads meet in the middle.",
+    "Hold the squeeze briefly in the fully closed position.",
+    "Let your legs open back out under control to the start.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Choose a start width that stretches without straining your groin.",
+    "Move through the whole range at an even, controlled speed.",
+    "Do not let the weight stack slam down as your legs open back out."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/hip-adduction-start.webp",
+    "peak": "/images/exercises/hip-adduction-peak.webp"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "incline-hammer-curl",
+  "name": "Incline Hammer Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "forearm flexors"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A hammer curl performed on an incline bench for increased stretch and biceps long-head activation.",
+  "steps": [
+    "Sit on an incline bench holding dumbbells with a neutral grip.",
+    "Allow arms to hang straight.",
+    "Curl the dumbbells up in a hammer motion.",
+    "Lower slowly.",
+    "Repeat."
+  ],
+  "formCues": [
+    "The incline provides a greater stretch.",
+    "Avoid swinging."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/incline-hammer-curl-start.webp",
+    "peak": "/images/exercises/incline-hammer-curl-peak.webp"
+  }
+}

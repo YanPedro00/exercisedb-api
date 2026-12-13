@@ -1,0 +1,44 @@
+{
+  "id": "banded-seated-hip-abduction",
+  "name": "Banded Seated Hip Abduction",
+  "bodyPart": "upper legs",
+  "target": "gluteus medius",
+  "secondaryMuscles": [
+    "gluteus maximus"
+  ],
+  "equipment": "loop band",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "This isolation exercise targets the gluteus medius and maximus by externally rotating the hips against band resistance while seated.",
+  "steps": [
+    "Sit on a bench or chair with a loop band around your knees.",
+    "Keep your feet flat on the floor, hip-width apart, and maintain an upright posture.",
+    "Push your knees outwards against the band, engaging your glutes.",
+    "Hold the peak contraction briefly, then slowly return your knees to the starting position.",
+    "Control the movement throughout the entire range of motion."
+  ],
+  "formCues": [
+    "Focus on squeezing your glutes to initiate the movement.",
+    "Avoid leaning back or using momentum; keep your torso stable.",
+    "Choose a band resistance that allows for controlled movement.",
+    "Maintain tension on the band even in the starting position."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "glute_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/banded-seated-hip-abduction-start.webp",
+    "peak": "/images/exercises/banded-seated-hip-abduction-peak.webp"
+  }
+}

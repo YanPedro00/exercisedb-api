@@ -1,0 +1,46 @@
+{
+  "id": "leg-curl",
+  "name": "Lying Leg Curl",
+  "bodyPart": "upper legs",
+  "target": "hamstrings",
+  "secondaryMuscles": [
+    "gastrocnemius"
+  ],
+  "equipment": "leg curl",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An isolation exercise for the hamstrings using a leg curl machine.",
+  "steps": [
+    "Lie face down on the leg curl machine with ankles under the pad.",
+    "Curl your heels toward your glutes.",
+    "Squeeze your hamstrings at the top.",
+    "Lower with control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your hips pressed into the bench throughout the set.",
+    "Avoid jerking the weight up with your lower back.",
+    "Use a full range of motion without letting the stack slam down."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "lower_back_safe",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/leg-curl-start.webp",
+    "peak": "/images/exercises/leg-curl-peak.webp"
+  }
+}

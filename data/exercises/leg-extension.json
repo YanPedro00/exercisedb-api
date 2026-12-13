@@ -1,0 +1,44 @@
+{
+  "id": "leg-extension",
+  "name": "Leg Extension",
+  "bodyPart": "upper legs",
+  "target": "quadriceps",
+  "secondaryMuscles": [],
+  "equipment": "leg extension",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An isolation exercise for the quadriceps using a machine.",
+  "steps": [
+    "Sit in the leg extension machine with ankles behind the pad.",
+    "Extend your legs until they are straight.",
+    "Squeeze your quads at the top.",
+    "Lower with control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Adjust the seat so your knees align with the machine's pivot point.",
+    "Keep your back pressed against the pad throughout.",
+    "Avoid swinging the weight up with momentum."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/leg-extension-start.webp",
+    "peak": "/images/exercises/leg-extension-peak.webp"
+  }
+}

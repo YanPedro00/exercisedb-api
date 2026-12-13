@@ -1,0 +1,43 @@
+{
+  "id": "single-leg-glute-bridge-hold",
+  "name": "Single-Leg Glute Bridge Hold",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "The top of the single-leg glute bridge held for time: hips extended and level while one leg is lifted, so one glute carries the whole position.",
+  "steps": [
+    "Lie on your back with one knee bent and that foot flat, and lift the other leg so the thigh is roughly vertical.",
+    "Push through the heel of the planted foot and lift the hips until the body is straight from the knee to the shoulders.",
+    "Level the pelvis so the lifted side does not drop, and tuck the ribs down.",
+    "Hold the top position for the prescribed time, keeping the lifted knee still.",
+    "Lower the hips under control and repeat on the other side."
+  ],
+  "formCues": [
+    "Watch the pelvis rather than the height: a level hip at a lower position beats a high, twisted one.",
+    "Keep the planted heel close to the glute so the hamstring does not cramp.",
+    "Extend the free leg straight if the position feels easy, but only while the pelvis stays level."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "glute_focus"
+  ],
+  "images": {
+    "main": "/images/exercises/single-leg-glute-bridge-hold-main.webp"
+  }
+}

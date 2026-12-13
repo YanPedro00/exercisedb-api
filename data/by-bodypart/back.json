@@ -1,0 +1,5126 @@
+[
+  {
+    "id": "archer-pull-ups",
+    "name": "Archer Pull Ups",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "forearm flexors",
+      "posterior deltoid",
+      "rhomboids"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A unilateral pull-up shifting the body toward one hand while the other arm stays straight, building single-arm pulling strength.",
+    "steps": [
+      "Grip the bar wider than shoulder width with palms facing away.",
+      "Pull yourself up while shifting your body toward one hand.",
+      "Keep the opposite arm straight as a support.",
+      "Lower yourself under control back to the hang.",
+      "Alternate sides each rep or complete reps on one side first."
+    ],
+    "formCues": [
+      "Keep the straight arm fully extended and use it only as a guide.",
+      "Pull your chin toward the working hand, not straight up.",
+      "Master wide-grip pull-ups before progressing to archers."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/archer-pull-ups-start.webp",
+      "peak": "/images/exercises/archer-pull-ups-peak.webp"
+    }
+  },
+  {
+    "id": "assisted-pull-ups",
+    "name": "Assisted Pull Ups",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "forearm flexors",
+      "posterior deltoid",
+      "rhomboids"
+    ],
+    "equipment": "assisted pullup machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A machine-assisted pull-up reducing the effective body weight, allowing beginners to train the lats through a full range.",
+    "steps": [
+      "Place your knees on the assisted pull-up machine pad.",
+      "Grip the bar with palms facing away, slightly wider than shoulders.",
+      "Pull your chest toward the bar by driving your elbows down.",
+      "Lower yourself under control to a full hang.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Pull your shoulder blades down before bending your arms.",
+      "Avoid swinging or using momentum from the knee pad.",
+      "Decrease the assistance over time to progress toward unassisted reps."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/assisted-pull-ups-start.webp",
+      "peak": "/images/exercises/assisted-pull-ups-peak.webp"
+    }
+  },
+  {
+    "id": "back-extension",
+    "name": "Back Extension",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "hamstrings"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 3.5,
+    "shortDescription": "An isolation movement targeting the lower back erector spinae on a hyperextension bench.",
+    "steps": [
+      "Lie face down on a hyperextension bench with hips at the pad edge.",
+      "Lower your upper body toward the floor.",
+      "Raise your torso back up until your body is straight.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep movements controlled.",
+      "Do not hyperextend beyond neutral spine."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "rehabilitation"
+    ],
+    "tags": [
+      "leg_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/back-extension-start.webp",
+      "peak": "/images/exercises/back-extension-peak.webp"
+    }
+  },
+  {
+    "id": "band-assisted-pull-ups",
+    "name": "Band Assisted Pull Ups",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "forearm flexors",
+      "posterior deltoid",
+      "rhomboids"
+    ],
+    "equipment": "resistance band",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A pull-up variation using a resistance band for assistance, reducing the load to build toward unassisted reps.",
+    "steps": [
+      "Loop a resistance band over the pull-up bar and step one foot into it.",
+      "Grip the bar with palms facing away, shoulder-width apart.",
+      "Pull your chest toward the bar by driving your elbows down.",
+      "Lower yourself under control to a full hang.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Avoid letting the band's recoil bounce you out of the bottom.",
+      "Keep the banded foot steady so the band cannot slip off.",
+      "Progress to thinner bands as your pulling strength increases."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/band-assisted-pull-ups-start.webp",
+      "peak": "/images/exercises/band-assisted-pull-ups-peak.webp"
+    }
+  },
+  {
+    "id": "banded-lat-stretch",
+    "name": "Banded Lat Stretch",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "posterior deltoid"
+    ],
+    "equipment": "resistance band",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A standing stretch that lengthens the lats by hinging forward while holding a band overhead under tension.",
+    "steps": [
+      "Hold a band overhead with both hands under light tension.",
+      "Hinge forward at the hips with your arms reaching ahead.",
+      "Let your chest sink to lengthen the sides of your back.",
+      "Hold for 20 to 30 seconds, breathing steadily."
+    ],
+    "formCues": [
+      "Keep your arms straight and shoulders relaxed.",
+      "Relax and keep breathing throughout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/banded-lat-stretch-main.webp"
+    }
+  },
+  {
+    "id": "banded-standing-row",
+    "name": "Banded Standing Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid",
+      "trapezius"
+    ],
+    "equipment": "resistance band",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A standing row with a resistance band anchored in front of you at about chest height. You pull your elbows back toward your ribs and squeeze your shoulder blades together, then return slowly. It trains the muscles of the upper back and the rear of the shoulders without gym equipment.",
+    "steps": [
+      "Anchor a resistance band at about chest height, stand facing it with one end in each hand, and step back until the band is under light tension.",
+      "Stand tall with your feet hip-width apart and your knees slightly bent, with your arms stretched out in front of you.",
+      "Pull your elbows back along your sides and bring your hands toward your lower ribs.",
+      "Squeeze your shoulder blades together at the end of the pull without shrugging.",
+      "Slowly stretch your arms forward again, resisting the band.",
+      "Complete the planned repetitions."
+    ],
+    "formCues": [
+      "Lead with your elbows and keep your shoulders down, away from your ears.",
+      "Keep your trunk still; if you lean back to finish the pull, use a lighter band or step closer to the anchor.",
+      "Control the return; the slow release is half of the exercise."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/banded-standing-row-start.webp",
+      "peak": "/images/exercises/banded-standing-row-peak.webp"
+    }
+  },
+  {
+    "id": "deadlift",
+    "name": "Barbell Deadlift",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "quadriceps",
+      "trapezius"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A full-body compound lift that primarily targets the posterior chain.",
+    "steps": [
+      "Stand with feet hip-width apart, bar over mid-foot.",
+      "Hinge at the hips and grip the bar.",
+      "Brace your core and lift by extending hips and knees.",
+      "Stand tall at the top, then lower under control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep the bar close to your body.",
+      "Do not round your lower back."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength",
+      "power"
+    ],
+    "tags": [
+      "powerlifting",
+      "pull_day",
+      "big_three",
+      "shoulder_safe",
+      "knee_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/deadlift-start.webp",
+      "peak": "/images/exercises/deadlift-peak.webp"
+    }
+  },
+  {
+    "id": "barbell-pullover",
+    "name": "Barbell Pullover",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "triceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A compound movement stretching and loading the lats and chest through a wide arc.",
+    "steps": [
+      "Lie across a bench with a barbell held over your chest.",
+      "Lower the bar back over your head in an arc.",
+      "Pull it back to the start over your chest.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep a slight bend in the elbows.",
+      "Engage the lats to drive the bar back."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/barbell-pullover-start.webp",
+      "peak": "/images/exercises/barbell-pullover-peak.webp"
+    }
+  },
+  {
+    "id": "behind-the-back-barbell-shrug",
+    "name": "Behind the Back Barbell Shrug",
+    "bodyPart": "back",
+    "target": "trapezius",
+    "secondaryMuscles": [
+      "forearm flexors",
+      "rhomboids"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A shrug variation with the barbell held behind the body, targeting the trapezius.",
+    "steps": [
+      "Stand holding a barbell behind your back with an overhand grip.",
+      "Keep your arms straight and chest up.",
+      "Shrug your shoulders straight up toward your ears.",
+      "Pause and squeeze at the top.",
+      "Lower under control and repeat."
+    ],
+    "formCues": [
+      "Lift straight up and down without rolling the shoulders.",
+      "Avoid bending your elbows to heave the weight higher.",
+      "Stand tall with a neutral neck and look straight ahead."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/behind-the-back-barbell-shrug-start.webp",
+      "peak": "/images/exercises/behind-the-back-barbell-shrug-peak.webp"
+    }
+  },
+  {
+    "id": "behind-the-neck-lat-pulldown",
+    "name": "Behind-the-Neck Lat Pulldown",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "posterior deltoid",
+      "rhomboids",
+      "trapezius"
+    ],
+    "equipment": "lat pulldown machine",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A wide-grip lat pulldown taken behind the head, targeting the upper lats and traps — requires full overhead shoulder mobility.",
+    "steps": [
+      "Sit at a lat pulldown station with thighs secured under the pad.",
+      "Grip the bar with a wide, overhand grip — wider than shoulder-width.",
+      "Keep the torso upright and tuck the chin slightly forward.",
+      "Pull the bar down behind the head until it touches the base of the neck.",
+      "Return under control to the full overhead stretch.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "Only perform this if you have full, pain-free overhead shoulder mobility.",
+      "Use a moderate load — this is not a strength lift, it's a hypertrophy accessory."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day"
+    ],
+    "images": {
+      "start": "/images/exercises/behind-the-neck-lat-pulldown-start.webp",
+      "peak": "/images/exercises/behind-the-neck-lat-pulldown-peak.webp"
+    }
+  },
+  {
+    "id": "behind-the-neck-pull-ups",
+    "name": "Behind-the-Neck Pull-Up",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid",
+      "rhomboids",
+      "trapezius"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A wide-grip pull-up pulled high enough that the bar passes behind the head at the top instead of under the chin, which forces the shoulders into end-range external rotation.",
+    "steps": [
+      "Grip the pull-up bar with an overhand grip wider than shoulder-width and hang at full arm extension with your legs together.",
+      "Keep your torso vertical rather than leaning back, and pull your elbows down and out to the sides.",
+      "Continue pulling until the bar passes behind your head and the back of your neck comes level with it, without letting the bar touch your neck.",
+      "Lower yourself under control back to a full dead hang, keeping your head still rather than letting it snap forward.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "This variation is widely discouraged. Finishing behind the head loads the shoulder at the end of its external rotation, where the joint has the least capacity to protect itself, and any contact between the bar and the neck puts that load through the cervical spine.",
+      "A standard or wide-grip pull-up trains the same muscles through the same shoulder range — nothing about back development requires the bar to travel behind the head, so there is no benefit here to trade the risk against.",
+      "If you perform it anyway, stop well short of touching the bar to your neck and leave it out entirely if you lack full pain-free overhead shoulder mobility or have any history of shoulder or neck problems."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/behind-the-neck-pull-ups-start.webp",
+      "peak": "/images/exercises/behind-the-neck-pull-ups-peak.webp"
+    }
+  },
+  {
+    "id": "bench-childs-pose",
+    "name": "Bench Child's Pose",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [],
+    "equipment": "flat bench",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A kneeling stretch with the arms resting on a bench, sitting the hips back to lengthen the lats and lower back.",
+    "steps": [
+      "Kneel on the floor in front of a bench.",
+      "Extend both arms forward and rest them on the bench.",
+      "Sit your hips back toward your heels and let the chest sink.",
+      "Hold for 20 to 30 seconds, breathing steadily."
+    ],
+    "formCues": [
+      "Keep your arms straight and relax your neck.",
+      "Relax and keep breathing throughout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/bench-childs-pose-main.webp"
+    }
+  },
+  {
+    "id": "bench-lat-stretch",
+    "name": "Bench Lat Stretch",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "posterior deltoid"
+    ],
+    "equipment": "flat bench",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A kneeling stretch with the hands on a bench, sinking the chest toward the floor to lengthen the lats.",
+    "steps": [
+      "Kneel on the floor in front of a bench.",
+      "Place both hands on top of the bench.",
+      "Sit your hips back and let your chest sink down.",
+      "Hold for 20 to 30 seconds, breathing steadily."
+    ],
+    "formCues": [
+      "Keep your arms straight and head between your arms.",
+      "Relax and keep breathing throughout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/bench-lat-stretch-main.webp"
+    }
+  },
+  {
+    "id": "bench-pull",
+    "name": "Bench Pull",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid",
+      "trapezius"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A rowing exercise performed lying face down on an elevated bench, eliminating body momentum to target the lats and rhomboids.",
+    "steps": [
+      "Lie face down on an elevated bench with arms hanging straight down.",
+      "Grip a barbell or dumbbells below you.",
+      "Row the weight up to the underside of the bench.",
+      "Squeeze your shoulder blades at the top.",
+      "Lower under control and repeat."
+    ],
+    "formCues": [
+      "Keep your chest glued to the bench to prevent cheating.",
+      "Reach a full stretch at the bottom before each pull.",
+      "Drive your elbows up and back rather than curling the weight."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/bench-pull-start.webp",
+      "peak": "/images/exercises/bench-pull-peak.webp"
+    }
+  },
+  {
+    "id": "bent-arm-barbell-pullover",
+    "name": "Bent Arm Barbell Pullover",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "serratus anterior",
+      "triceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A pullover variation performed with elbows bent, lowering a barbell behind the head to stretch the lats and chest.",
+    "steps": [
+      "Lie on a bench holding a barbell above your chest with bent elbows.",
+      "Keep your elbows bent throughout the movement.",
+      "Lower the barbell behind your head in an arc.",
+      "Pull the barbell back over your chest using your lats.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your ribs down and avoid arching your lower back.",
+      "Limit the stretch to a range your shoulders can control.",
+      "Breathe in deeply as the bar lowers behind your head."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/bent-arm-barbell-pullover-start.webp",
+      "peak": "/images/exercises/bent-arm-barbell-pullover-peak.webp"
+    }
+  },
+  {
+    "id": "bent-arm-ez-bar-pullover",
+    "name": "Bent-Arm EZ-Bar Pullover",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "posterior deltoid",
+      "serratus anterior",
+      "triceps brachii"
+    ],
+    "equipment": "ez bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A bent-arm pullover on a flat bench using an EZ-bar — wrist-friendlier than the straight barbell version while keeping the deep lat and pec stretch.",
+    "steps": [
+      "Lie on a flat bench holding an EZ-bar with a narrow overhand grip on the inner bends.",
+      "Start with the bar above your chest, elbows bent to roughly 90 degrees.",
+      "Keep the elbow angle fixed and lower the bar back in an arc overhead until a deep stretch is felt in the lats and pecs.",
+      "Pull the bar back over the chest along the same arc, without straightening the elbows.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "The elbow angle stays fixed — only the shoulder moves.",
+      "Bent elbows shorten the lever, so you can usually handle a little more weight than in a straight-arm pullover.",
+      "If the lower back arches, plant the feet more firmly and brace the abs."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "pull_day",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/bent-arm-ez-bar-pullover-start.webp",
+      "peak": "/images/exercises/bent-arm-ez-bar-pullover-peak.webp"
+    }
+  },
+  {
+    "id": "barbell-row",
+    "name": "Bent-Over Barbell Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A compound pulling movement that targets the upper and middle back.",
+    "steps": [
+      "Hinge at the hips with a slight knee bend.",
+      "Grip the bar slightly wider than shoulder-width.",
+      "Pull the bar to your lower chest, squeezing your shoulder blades.",
+      "Lower the bar under control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep your torso at roughly 45 degrees.",
+      "Do not use momentum to swing the weight."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "pull_day",
+      "knee_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/barbell-row-start.webp",
+      "peak": "/images/exercises/barbell-row-peak.webp"
+    }
+  },
+  {
+    "id": "bent-over-db-row",
+    "name": "Bent-Over Dumbbell Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid",
+      "trapezius"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A two-arm bent-over row with a dumbbell in each hand. The free movement of independent dumbbells lets the elbows track natural and adds a stability demand that a barbell row hides.",
+    "steps": [
+      "Stand with feet hip-width, holding a dumbbell in each hand at the sides, palms facing in.",
+      "Hinge at the hips with a flat back until the torso is roughly 30–45 degrees from horizontal, dumbbells hanging directly below the shoulders.",
+      "Brace the core and pull both dumbbells up and slightly back, driving the elbows past the ribs.",
+      "Squeeze the upper back at the top, keeping the elbows tucked.",
+      "Lower under control to the starting position with the arms fully extended.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "The torso angle stays fixed throughout — no rocking up to help the dumbbells.",
+      "Pull to the lower ribs/belly, not to the chest; that line keeps the lats loaded.",
+      "If the lower back rounds, hinge less and reset before the next set."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "pull_day",
+      "back_day"
+    ],
+    "images": {
+      "start": "/images/exercises/bent-over-db-row-start.webp",
+      "peak": "/images/exercises/bent-over-db-row-peak.webp"
+    }
+  },
+  {
+    "id": "bent-over-ez-bar-row",
+    "name": "Bent-Over EZ-Bar Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid"
+    ],
+    "equipment": "ez bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A horizontal pulling movement with an EZ-bar for a wrist-friendly back rowing exercise.",
+    "steps": [
+      "Hold an EZ-bar with an overhand grip, hinge at the hips to 45 degrees.",
+      "Pull the bar to your lower ribcage.",
+      "Lower under control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep your back flat throughout.",
+      "Initiate with the elbows, not the hands."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "pull_day",
+      "knee_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/bent-over-ez-bar-row-start.webp",
+      "peak": "/images/exercises/bent-over-ez-bar-row-peak.webp"
+    }
+  },
+  {
+    "id": "bodyweight-good-morning",
+    "name": "Bodyweight Good Morning",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "gluteus maximus"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A bodyweight hip hinge with hands behind the head, strengthening the hamstrings and spinal erectors.",
+    "steps": [
+      "Stand with feet hip-width apart and hands behind your head.",
+      "Keep a slight bend in your knees and brace your core.",
+      "Hinge at the hips and lower your torso toward parallel.",
+      "Drive your hips forward to return to standing.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Push your hips back as if closing a door behind you.",
+      "Keep your spine neutral from head to tailbone throughout.",
+      "Stop the descent when your hamstrings reach their stretch limit."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/bodyweight-good-morning-start.webp",
+      "peak": "/images/exercises/bodyweight-good-morning-peak.webp"
+    }
+  },
+  {
+    "id": "bow-pose",
+    "name": "Bow Pose",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "hamstrings",
+      "pectoralis major"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A prone backbend in which the hands hold the ankles and the legs press away, lifting the chest and thighs off the floor and loading the whole back line.",
+    "steps": [
+      "Lie face down with the arms beside the body and the forehead resting on the mat.",
+      "Bend the knees and take hold of the outside of both ankles.",
+      "Press the shins back into the hands so the chest and thighs lift away from the floor.",
+      "Hold the lifted position for the prescribed time, keeping the neck long and the gaze forward.",
+      "Release the ankles and lower down under control."
+    ],
+    "formCues": [
+      "Drive the lift from the legs pressing into the hands, not from pulling with the arms.",
+      "Keep the knees roughly hip-width apart rather than letting them splay.",
+      "If the shoulders feel pinched, lift less and keep the chest open instead."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "calisthenics"
+    ],
+    "images": {
+      "main": "/images/exercises/bow-pose-main.webp"
+    }
+  },
+  {
+    "id": "cable-bent-over-row",
+    "name": "Cable Bent-Over Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A cable rowing variation providing constant tension throughout the movement.",
+    "steps": [
+      "Attach a straight or V-bar to a low cable pulley.",
+      "Hinge at the hips with knees slightly bent.",
+      "Pull the handle toward your lower chest.",
+      "Squeeze your shoulder blades at the top.",
+      "Lower with control and repeat."
+    ],
+    "formCues": [
+      "Hold the hinge position steady instead of standing up as you pull.",
+      "Keep your back flat from head to hips throughout.",
+      "Resist the cable's pull on the way back to full stretch."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day",
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/cable-bent-over-row-start.webp",
+      "peak": "/images/exercises/cable-bent-over-row-peak.webp"
+    }
+  },
+  {
+    "id": "cat-stretch",
+    "name": "Cat Stretch",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "rhomboids",
+      "trapezius"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A kneeling stretch that rounds the spine upward to lengthen the back muscles.",
+    "steps": [
+      "Start on all fours, hands under shoulders and knees under hips.",
+      "Round your spine up toward the ceiling.",
+      "Tuck your chin toward your chest.",
+      "Hold for 20 to 30 seconds, breathing steadily."
+    ],
+    "formCues": [
+      "Push the floor away with your hands to spread the shoulder blades.",
+      "Relax and keep breathing throughout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/cat-stretch-main.webp"
+    }
+  },
+  {
+    "id": "cat-cow",
+    "name": "Cat-Cow",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "transverse abdominis",
+      "trapezius"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A kneeling flow that alternates between rounding the spine towards the ceiling and letting it sag while the chest opens, moving every segment of the back through its range.",
+    "steps": [
+      "Start on all fours with the hands under the shoulders and the knees under the hips.",
+      "Exhale and round the spine towards the ceiling, tucking the tailbone and letting the head drop.",
+      "Inhale and reverse it: let the belly sink, lift the chest and tailbone, and look slightly forward.",
+      "Move between the two shapes slowly, one breath per position.",
+      "Finish in a neutral spine and sit back onto the heels."
+    ],
+    "formCues": [
+      "Let the breath set the tempo rather than rushing between the two positions.",
+      "Keep the hands pressing evenly so the shoulders do not collapse towards the floor.",
+      "Move the whole spine, including the neck, instead of hinging only at the lower back."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/cat-cow-main.webp"
+    }
+  },
+  {
+    "id": "chest-supported-dumbbell-shrug",
+    "name": "Chest Supported Dumbbell Shrug",
+    "bodyPart": "back",
+    "target": "trapezius",
+    "secondaryMuscles": [
+      "posterior deltoid",
+      "rhomboids"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A shrug performed face-down on an incline bench, the chest support isolating the traps and removing momentum.",
+    "steps": [
+      "Set an incline bench to about 30 degrees.",
+      "Lie face down on the bench holding dumbbells at arm's length.",
+      "Shrug your shoulders up and back toward your ears.",
+      "Squeeze your upper traps at the top.",
+      "Lower under control and repeat."
+    ],
+    "formCues": [
+      "Shrug up and back toward your ears rather than straight up.",
+      "Keep your chest pinned to the pad so you cannot use body english.",
+      "Pause and squeeze at the top before lowering under control."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/chest-supported-dumbbell-shrug-start.webp",
+      "peak": "/images/exercises/chest-supported-dumbbell-shrug-peak.webp"
+    }
+  },
+  {
+    "id": "chest-supported-db-row",
+    "name": "Chest-Supported Dumbbell Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A dumbbell row with chest support to eliminate lower back strain and isolate the back muscles.",
+    "steps": [
+      "Lie face-down on an incline bench with dumbbells hanging beneath.",
+      "Row the dumbbells up to your sides.",
+      "Squeeze at the top, then lower.",
+      "Repeat."
+    ],
+    "formCues": [
+      "The chest support eliminates back fatigue.",
+      "Focus on squeezing the shoulder blades together."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day",
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/chest-supported-db-row-start.webp",
+      "peak": "/images/exercises/chest-supported-db-row-peak.webp"
+    }
+  },
+  {
+    "id": "chest-supported-kettlebell-row",
+    "name": "Chest-Supported Kettlebell Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid",
+      "trapezius"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "This exercise targets your back muscles, primarily the latissimus dorsi and rhomboids, by rowing a kettlebell in each hand towards your hips while your torso is supported on an incline bench.",
+    "steps": [
+      "Lie face down on an incline bench, allowing your arms to hang freely with a kettlebell in each hand.",
+      "Brace your core and retract your shoulder blades.",
+      "Pull the kettlebells towards your hips, squeezing your shoulder blades together.",
+      "Pause briefly at the top, feeling the contraction in your back.",
+      "Slowly lower the kettlebells back to the starting position with control."
+    ],
+    "formCues": [
+      "Maintain a stable torso throughout the movement; avoid rocking.",
+      "Focus on initiating the pull with your back muscles, not just your arms.",
+      "Keep your elbows close to your body to emphasize the lats."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/chest-supported-kettlebell-row-start.webp",
+      "peak": "/images/exercises/chest-supported-kettlebell-row-peak.webp"
+    }
+  },
+  {
+    "id": "chest-supported-machine-row",
+    "name": "Chest-Supported Machine Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid",
+      "trapezius"
+    ],
+    "equipment": "seated row machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A seated rowing machine exercise with a chest pad that supports the torso, so the lats and the muscles between the shoulder blades do the pulling and the lower back stays out of it. You pull the handles back by driving the elbows behind you, then let them return forward with control.",
+    "steps": [
+      "Adjust the seat so the handles sit at lower-chest height, then sit with your chest against the pad and your feet planted.",
+      "Reach forward and take the handles with your arms extended and your shoulders relaxed.",
+      "Brace your trunk, then pull the handles back by driving your elbows behind you.",
+      "Squeeze your shoulder blades together at the end of the pull without lifting your chest off the pad.",
+      "Pause briefly, then extend your arms to return the handles forward under control.",
+      "Repeat for the planned repetitions, keeping your chest on the pad throughout."
+    ],
+    "formCues": [
+      "Pull with the elbows rather than the hands, so the lats and mid-back lead and the biceps assist.",
+      "Keep the chest on the pad and the shoulders down; shrugging or leaning back turns the row into an upper trapezius pull.",
+      "Let the shoulder blades spread forward at the start of each repetition to get a full stretch before the next pull."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "pull_day",
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/chest-supported-machine-row-start.webp",
+      "peak": "/images/exercises/chest-supported-machine-row-peak.webp"
+    }
+  },
+  {
+    "id": "chest-supported-smith-machine-row",
+    "name": "Chest-Supported Smith Machine Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid"
+    ],
+    "equipment": "smith machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A row performed against an inclined pad inside the Smith machine, where the chest support removes the lower back from the movement and the guided bar keeps the pull in one line.",
+    "steps": [
+      "Set an incline bench inside the Smith machine facing the bar, and set the bar low enough that your arms hang straight when you lean on the pad.",
+      "Stand astride the bench with your feet planted and your chest resting against the top of the pad.",
+      "Take an overhand grip a little wider than shoulder-width and unhook the bar with your arms extended.",
+      "Pull the bar up to your lower chest, leading with your elbows and squeezing the shoulder blades together at the top.",
+      "Lower the bar under control until your arms are straight again, and repeat for the desired number of repetitions."
+    ],
+    "formCues": [
+      "Keep your chest on the pad for every repetition. The moment you push off it to move the weight you have turned this back into a bent-over row and given up the reason for the setup.",
+      "Lead with the elbows and stop when they pass your torso. Pulling further only rolls the shoulders forward and the fixed bar path leaves nowhere for them to go.",
+      "Because your lower back is doing nothing here, this is the row to use on a day when a bent-over row is not an option -- match the weight to what your back can pull, not to what your legs could brace."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day",
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/chest-supported-smith-machine-row-start.webp",
+      "peak": "/images/exercises/chest-supported-smith-machine-row-peak.webp"
+    }
+  },
+  {
+    "id": "childs-pose",
+    "name": "Child's Pose",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "trapezius"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A kneeling rest stretch that lengthens the lats, lower back and shoulders with the arms reaching forward.",
+    "steps": [
+      "Kneel and sit your hips back toward your heels.",
+      "Fold your torso forward over your thighs.",
+      "Reach both arms out long on the floor in front.",
+      "Hold for 20 to 30 seconds, breathing steadily."
+    ],
+    "formCues": [
+      "Spread your knees wider to rest your chest lower.",
+      "Relax and keep breathing throughout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/childs-pose-main.webp"
+    }
+  },
+  {
+    "id": "chin-ups",
+    "name": "Chin-Ups",
+    "bodyPart": "back",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "rhomboids"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A supinated-grip pull-up that strongly activates the biceps alongside the lats.",
+    "steps": [
+      "Hang from a bar with a shoulder-width underhand grip.",
+      "Pull yourself up until chin is above the bar.",
+      "Lower under control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep the core tight throughout.",
+      "Avoid excessive swinging."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "calisthenics",
+      "pull_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/chin-ups-start.webp",
+      "peak": "/images/exercises/chin-ups-peak.webp"
+    }
+  },
+  {
+    "id": "close-grip-lat-pulldown",
+    "name": "Close Grip Lat Pulldown",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "brachialis",
+      "posterior deltoid",
+      "rhomboids"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A lat pulldown variation using a close, parallel-grip handle to emphasize the lower lats and biceps.",
+    "steps": [
+      "Sit at a lat pulldown machine and secure your thighs under the pad.",
+      "Grip the close-grip handle with palms facing each other.",
+      "Pull the handle down to your upper chest.",
+      "Squeeze your lats at the bottom.",
+      "Return under control and repeat."
+    ],
+    "formCues": [
+      "Lean back only slightly, not excessively.",
+      "Avoid using momentum to pull the handle down.",
+      "Drive your elbows down and back, not just your hands."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/close-grip-lat-pulldown-start.webp",
+      "peak": "/images/exercises/close-grip-lat-pulldown-peak.webp"
+    }
+  },
+  {
+    "id": "close-grip-pull-ups",
+    "name": "Close-Grip Pull-Ups",
+    "bodyPart": "back",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "rhomboids"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A pull-up with a narrow overhand grip that increases biceps and inner-back activation.",
+    "steps": [
+      "Hang from a pull-up bar with hands shoulder-width or narrower, palms away.",
+      "Pull yourself up until chin clears the bar.",
+      "Lower under control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "The narrow grip increases biceps involvement.",
+      "Avoid kipping for strength development."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "calisthenics",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/close-grip-pull-ups-start.webp",
+      "peak": "/images/exercises/close-grip-pull-ups-peak.webp"
+    }
+  },
+  {
+    "id": "commando-pull-up",
+    "name": "Commando Pull-Up",
+    "bodyPart": "back",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis",
+      "brachioradialis",
+      "forearm flexors",
+      "obliques",
+      "rhomboids",
+      "trapezius"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A pull-up variation done with a staggered grip: the hands sit one in front of the other on the bar and the body is turned sideways, so the head passes beside the bar on each repetition. It demands more from the lats, arms and trunk than a standard pull-up.",
+    "steps": [
+      "Grip the bar with the hands one in front of the other, palms facing each other, and hang with the arms straight and the body turned sideways.",
+      "Brace the trunk and pull the shoulder blades down to start the movement.",
+      "Pull yourself up, driving the elbows down, until your head clears the bar on one side of it.",
+      "Pause briefly at the top with the chest close to the bar.",
+      "Lower under control to a full hang.",
+      "Take the head to the other side of the bar on the next repetition, or swap the hand positions each set."
+    ],
+    "formCues": [
+      "Keep the legs and trunk still; swinging turns the pull into a kip.",
+      "Alternate the sides evenly so both arms and lats do the same work.",
+      "Start with a few repetitions per set: the staggered grip is harder than a regular pull-up."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day",
+      "calisthenics",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/commando-pull-up-start.webp",
+      "peak": "/images/exercises/commando-pull-up-peak.webp"
+    }
+  },
+  {
+    "id": "dead-hang",
+    "name": "Dead Hang",
+    "bodyPart": "back",
+    "target": "forearm flexors",
+    "secondaryMuscles": [
+      "latissimus dorsi",
+      "rectus abdominis",
+      "trapezius"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 4.5,
+    "shortDescription": "A static hang from a pull-up bar with arms fully extended, primarily challenging grip and forearm strength.",
+    "steps": [
+      "Grip a pull-up bar with palms facing away, shoulder-width apart.",
+      "Hang with your arms fully extended and feet off the ground.",
+      "Relax your shoulders and let your body hang.",
+      "Keep your core lightly engaged.",
+      "Hold for the desired duration."
+    ],
+    "formCues": [
+      "Build up your hold time gradually across sessions.",
+      "Breathe steadily throughout the hold instead of holding your breath.",
+      "Land softly with bent knees when you release the bar."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/dead-hang-main.webp"
+    }
+  },
+  {
+    "id": "deficit-deadlift",
+    "name": "Deficit Deadlift",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "latissimus dorsi",
+      "quadriceps",
+      "trapezius"
+    ],
+    "equipment": "barbell",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A deadlift performed standing on a low platform, extending the range of motion to build strength off the floor.",
+    "steps": [
+      "Stand on a small platform with a loaded barbell over your midfoot.",
+      "Hinge down and grip the bar just outside your knees.",
+      "Drive through your legs to stand up while keeping the bar close.",
+      "Lock out your hips and knees at the top.",
+      "Lower under control and repeat."
+    ],
+    "formCues": [
+      "Keep your back flat; the extra depth makes rounding more likely.",
+      "Use less weight than your conventional deadlift to maintain positioning.",
+      "Take the slack out of the bar before initiating the pull."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "shoulder_safe",
+      "knee_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/deficit-deadlift-start.webp",
+      "peak": "/images/exercises/deficit-deadlift-peak.webp"
+    }
+  },
+  {
+    "id": "double-db-kickstand-deadlift",
+    "name": "Double Dumbbell Kickstand Deadlift",
+    "bodyPart": "back",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "adductors",
+      "erector spinae"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A staggered-stance hip hinge with two dumbbells that distributes load primarily through the front leg while the back foot lightly grounds for balance.",
+    "steps": [
+      "Step one foot back so only the toes touch the floor, and hinge at the hips with a flat back.",
+      "Hold a dumbbell in each hand, low on either side of the front shin.",
+      "Drive through the front heel and extend the hips to stand tall, the dumbbells at your sides.",
+      "Keep most of your weight on the front foot throughout.",
+      "Hinge back down, lowering both dumbbells toward the floor with a flat back. Switch sides after all reps."
+    ],
+    "formCues": [
+      "Keep the dumbbells close to the legs throughout the movement.",
+      "Stop when you feel a stretch in the front hamstring.",
+      "Complete all reps on one side before switching."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "leg_day",
+      "pull_day"
+    ],
+    "images": {
+      "start": "/images/exercises/double-db-kickstand-deadlift-start.webp",
+      "peak": "/images/exercises/double-db-kickstand-deadlift-peak.webp"
+    }
+  },
+  {
+    "id": "double-kettlebell-row",
+    "name": "Double Kettlebell Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "erector spinae",
+      "trapezius"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A bent-over rowing exercise pulling two kettlebells to the hips, strengthening the lats and upper back.",
+    "steps": [
+      "Hold a kettlebell in each hand and hinge forward at the hips.",
+      "Let your arms hang straight down from your shoulders.",
+      "Row both kettlebells to your hips by driving elbows back.",
+      "Squeeze your shoulder blades at the top.",
+      "Lower under control and repeat."
+    ],
+    "formCues": [
+      "Hold your hinge angle steady; avoid standing up as you pull.",
+      "Keep your neck neutral by gazing at the floor ahead.",
+      "Brace your core to protect your lower back throughout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/double-kettlebell-row-start.webp",
+      "peak": "/images/exercises/double-kettlebell-row-peak.webp"
+    }
+  },
+  {
+    "id": "dumbbell-bench-pull",
+    "name": "Dumbbell Bench Pull",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A prone rowing movement on a bench for strict upper back work.",
+    "steps": [
+      "Lie face down on an incline bench holding dumbbells.",
+      "Let your arms hang straight down.",
+      "Pull the dumbbells up toward your chest, squeezing your shoulder blades.",
+      "Lower with control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep your chest glued to the bench throughout the pull.",
+      "Drive your elbows up and back rather than curling the weight.",
+      "Let your shoulder blades protract fully at the bottom for full range."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/dumbbell-bench-pull-start.webp",
+      "peak": "/images/exercises/dumbbell-bench-pull-peak.webp"
+    }
+  },
+  {
+    "id": "dumbbell-deadlift",
+    "name": "Dumbbell Deadlift",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "latissimus dorsi",
+      "quadriceps",
+      "trapezius"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A deadlift variation using a pair of dumbbells, training the glutes, hamstrings, and lower back.",
+    "steps": [
+      "Stand with feet hip-width apart, hinge at the hips with a flat back and hold the dumbbells low, at shin height.",
+      "Brace your core and keep the dumbbells close to your legs.",
+      "Drive through your heels and extend your hips to stand up tall.",
+      "Extend your hips fully at the top without hyperextending your lower back.",
+      "Hinge back down, lowering the dumbbells along your legs to your shins.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Brace your core before each rep to keep your spine stable.",
+      "Balance your weight over midfoot rather than your toes.",
+      "Keep your neck in line with your spine rather than looking up."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "shoulder_safe",
+      "knee_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/dumbbell-deadlift-start.webp",
+      "peak": "/images/exercises/dumbbell-deadlift-peak.webp"
+    }
+  },
+  {
+    "id": "dumbbell-face-pull",
+    "name": "Dumbbell Face Pull",
+    "bodyPart": "back",
+    "target": "posterior deltoid",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "trapezius"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A rear-delt and upper-back exercise performed by pulling dumbbells toward the face with a wide elbow path.",
+    "steps": [
+      "Stand or sit holding a dumbbell in each hand with arms extended forward.",
+      "Bend your elbows and pull the dumbbells toward your face.",
+      "Flare your elbows out wide to shoulder height.",
+      "Squeeze your rear delts and upper back at the peak.",
+      "Lower the dumbbells back under control.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Lead with your elbows, not your hands.",
+      "Keep your upper arms roughly parallel to the floor.",
+      "Use a lighter weight to prioritize form over load."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/dumbbell-face-pull-start.webp",
+      "peak": "/images/exercises/dumbbell-face-pull-peak.webp"
+    }
+  },
+  {
+    "id": "db-kickstand-deadlift",
+    "name": "Dumbbell Kickstand Deadlift",
+    "bodyPart": "back",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "adductors",
+      "erector spinae"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A staggered-stance hip hinge with one dumbbell that loads the front leg while the back foot provides light balance support.",
+    "steps": [
+      "Step one foot back so only the toes lightly touch the floor, and hinge at the hips with a flat back.",
+      "Hold a dumbbell in one hand, low beside the front foot.",
+      "Drive through the front heel and extend the hips to stand tall, the dumbbell at your side.",
+      "Keep most of your weight on the front foot throughout.",
+      "Hinge back down, lowering the dumbbell toward the floor with a flat back. Complete all reps, then switch sides."
+    ],
+    "formCues": [
+      "Keep the dumbbell close to the shin on the descent.",
+      "Stop when you feel a stretch in the front hamstring.",
+      "Complete all reps on one side before switching."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "leg_day",
+      "pull_day"
+    ],
+    "images": {
+      "start": "/images/exercises/db-kickstand-deadlift-start.webp",
+      "peak": "/images/exercises/db-kickstand-deadlift-peak.webp"
+    }
+  },
+  {
+    "id": "dumbbell-romanian-deadlift",
+    "name": "Dumbbell Romanian Deadlift",
+    "bodyPart": "back",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "erector spinae",
+      "forearm flexors"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A hip-hinge movement with dumbbells and soft knees, loading the hamstrings and glutes through a controlled stretch.",
+    "steps": [
+      "Stand holding dumbbells in front of your thighs with a soft knee bend.",
+      "Hinge at the hips and push your glutes back.",
+      "Lower the dumbbells along your legs until you feel a hamstring stretch.",
+      "Keep your back flat and shoulders pulled back.",
+      "Drive your hips forward to return to standing.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your knee angle constant; the movement is a hinge, not a squat.",
+      "Tuck your chin slightly to keep your spine in one straight line.",
+      "Squeeze your glutes at the top without leaning backward."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/dumbbell-romanian-deadlift-start.webp",
+      "peak": "/images/exercises/dumbbell-romanian-deadlift-peak.webp"
+    }
+  },
+  {
+    "id": "ez-bar-pullover",
+    "name": "EZ Bar Pullover",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "serratus anterior",
+      "triceps brachii"
+    ],
+    "equipment": "ez bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "This compound exercise targets the lats and pectorals by extending the arms overhead with an EZ bar, promoting upper body strength and hypertrophy.",
+    "steps": [
+      "Lie supine on a flat bench with your head slightly off the end, holding an EZ bar with a pronated grip.",
+      "Extend the bar straight above your chest, keeping a slight bend in your elbows.",
+      "Slowly lower the bar in an arc behind your head, feeling a stretch in your lats and chest.",
+      "Pull the bar back to the starting position using your lats and pectorals.",
+      "Maintain control throughout the movement, avoiding momentum."
+    ],
+    "formCues": [
+      "Keep your core braced to prevent arching your lower back excessively.",
+      "Focus on a deep stretch at the bottom of the movement.",
+      "Use a spotter for heavier loads to ensure safety.",
+      "Control the eccentric (lowering) phase for maximum muscle engagement."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day",
+      "push_day",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/ez-bar-pullover-start.webp",
+      "peak": "/images/exercises/ez-bar-pullover-peak.webp"
+    }
+  },
+  {
+    "id": "ez-bar-reverse-grip-row",
+    "name": "EZ Bar Reverse Grip Row",
+    "bodyPart": "back",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "posterior deltoid",
+      "rhomboids",
+      "trapezius"
+    ],
+    "equipment": "ez bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "This compound pulling exercise targets the latissimus dorsi and biceps, effectively building back thickness and arm strength with an underhand grip.",
+    "steps": [
+      "Stand with feet shoulder-width apart, holding an EZ bar with an underhand, shoulder-width grip.",
+      "Hinge at your hips, keeping a slight bend in your knees and your back straight, until your torso is nearly parallel to the floor.",
+      "Let the bar hang directly below your shoulders with arms fully extended.",
+      "Pull the bar towards your lower abdomen, squeezing your shoulder blades together and driving your elbows up.",
+      "Control the eccentric phase, slowly lowering the bar back to the starting position with full arm extension."
+    ],
+    "formCues": [
+      "Maintain a neutral spine throughout the movement to protect your lower back.",
+      "Focus on initiating the pull with your lats, not just your biceps.",
+      "Avoid shrugging your shoulders; keep them depressed and retracted.",
+      "Use a full range of motion, extending your arms completely at the bottom."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "pull_day"
+    ],
+    "images": {
+      "start": "/images/exercises/ez-bar-reverse-grip-row-start.webp",
+      "peak": "/images/exercises/ez-bar-reverse-grip-row-peak.webp"
+    }
+  },
+  {
+    "id": "flexed-arm-hang",
+    "name": "Flexed Arm Hang",
+    "bodyPart": "back",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis",
+      "forearm flexors",
+      "rhomboids",
+      "trapezius"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A static pull-up hold in which the chin is kept above a bar with the elbows bent. It builds endurance and strength in the arms, lats and grip and is a classic stepping stone to the pull-up.",
+    "steps": [
+      "Grip a pull-up bar with the palms facing away, a little wider than shoulder-width, or facing you for an easier version.",
+      "Pull yourself up, or step up on a box, until the chin is above the bar.",
+      "Keep the elbows bent and pointing down, with the shoulders pulled away from the ears.",
+      "Hold the position without swinging, keeping the legs together and the trunk tight.",
+      "Lower slowly to a full hang when the chin begins to drop."
+    ],
+    "formCues": [
+      "Keep the chin clearly above the bar; once it drops below, the hold is over.",
+      "Squeeze the bar and pull the shoulder blades down and back.",
+      "Step up to the top position rather than jumping if you cannot yet pull up."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "pull_day",
+      "calisthenics",
+      "grip_focus",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/flexed-arm-hang-main.webp"
+    }
+  },
+  {
+    "id": "floor-kettlebell-pullover",
+    "name": "Floor Kettlebell Pullover",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "serratus anterior",
+      "triceps brachii"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A pullover done lying on the floor with a kettlebell held by the handle or by the horns. The floor limits the range of motion compared to the bench version, which reduces shoulder strain and makes it a good home-gym or prehab option.",
+    "steps": [
+      "Lie face-up on the floor with knees bent and feet flat.",
+      "Hold a kettlebell by the handle with both hands above your chest, arms almost straight (slight elbow bend).",
+      "Keeping the elbow angle fixed, lower the bell overhead in an arc until the upper arms touch the floor.",
+      "Pull the bell back above the chest along the same arc.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "The floor caps the ROM; if it feels too short, use a bench version.",
+      "Grip the handle firmly and squeeze the lats at the top.",
+      "Keep the lower back flat against the floor throughout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day"
+    ],
+    "images": {
+      "start": "/images/exercises/floor-kettlebell-pullover-start.webp",
+      "peak": "/images/exercises/floor-kettlebell-pullover-peak.webp"
+    }
+  },
+  {
+    "id": "front-lever",
+    "name": "Front Lever",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "biceps brachii",
+      "erector spinae",
+      "rectus abdominis"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An advanced static hold under the bar with the body horizontal and chest facing upward, requiring straight-arm pulling strength through the lats and core.",
+    "steps": [
+      "Grip the bar with an overhand grip and hang.",
+      "Tuck your knees to your chest and pull your straight arms down toward your hips, leaning back until your torso is horizontal and your chest faces up.",
+      "Extend your body horizontally with arms straight and chest facing the ceiling.",
+      "Keep your body rigid and parallel to the floor.",
+      "Hold for the desired duration, then tuck and lower under control."
+    ],
+    "formCues": [
+      "Progress through tuck and straddle holds before attempting the full extension.",
+      "Squeeze your core and glutes to prevent the hips from dropping.",
+      "Keep the shoulders actively depressed away from the ears throughout the hold."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/front-lever-main.webp"
+    }
+  },
+  {
+    "id": "hex-bar-deadlift",
+    "name": "Hex Bar Deadlift",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "forearm flexors",
+      "hamstrings",
+      "trapezius"
+    ],
+    "equipment": "trap bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A deadlift standing inside a hex (trap) bar, keeping the load centered for a more upright, back-friendly pull.",
+    "steps": [
+      "Stand inside a loaded trap bar with feet shoulder-width apart.",
+      "Hinge at the hips and knees to grip the handles.",
+      "Brace your core and set your back flat.",
+      "Drive through your heels and extend hips and knees to stand up.",
+      "Lock out at the top with shoulders pulled back.",
+      "Lower the bar back to the floor under control."
+    ],
+    "formCues": [
+      "Keep your chest up and back flat as you set your grip.",
+      "Push the floor away rather than yanking the bar with your back.",
+      "Stand fully upright at the top without leaning back."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "shoulder_safe",
+      "knee_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/hex-bar-deadlift-start.webp",
+      "peak": "/images/exercises/hex-bar-deadlift-peak.webp"
+    }
+  },
+  {
+    "id": "hyperextension-hold-bench",
+    "name": "Hyperextension Bench Hold",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 3.5,
+    "shortDescription": "An isometric hold on a hyperextension bench: you lift your torso until your body forms one straight line from the heels to the head and hold it there. The erector spinae and the glutes stay under tension without the swinging of the dynamic back extension.",
+    "steps": [
+      "Adjust the bench so that the pad sits just below your hip bones and your heels are hooked firmly behind the roller or pad.",
+      "Cross your arms over your chest and lower your torso toward the floor with a straight back.",
+      "Raise your torso until your body is in one straight line from your head to your heels.",
+      "Stop in that line and hold, with your glutes squeezed and your neck in line with your spine.",
+      "Keep your breathing slow and do not arch your lower back past the straight line while you hold for the planned time.",
+      "Lower your torso under control and rest."
+    ],
+    "formCues": [
+      "Stop at a straight line; leaning back past it hands the work to your lower back joints instead of the muscles.",
+      "Squeeze the glutes during the whole hold, so that the hips stay extended and the lower back is not doing the job alone.",
+      "Hold a weight plate against your chest only after you can hold bodyweight for a full minute."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "rehabilitation"
+    ],
+    "tags": [
+      "back_day",
+      "back_focus",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "main": "/images/exercises/hyperextension-hold-bench-main.webp"
+    }
+  },
+  {
+    "id": "inverted-row",
+    "name": "Inverted Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid",
+      "rectus abdominis"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A horizontal bodyweight pulling exercise performed under a fixed bar, pulling the chest to the bar while keeping the body rigid.",
+    "steps": [
+      "Set a barbell in a rack at about waist height.",
+      "Lie underneath and grip the bar slightly wider than shoulder-width with an overhand grip.",
+      "Hang with arms extended, heels on the floor, body straight from head to ankles.",
+      "Pull your chest to the bar, squeezing the shoulder blades together.",
+      "Lower yourself under control until arms are fully extended.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep the core braced — no hip sag.",
+      "To make it harder, elevate your feet; to make it easier, walk your feet in toward the bar.",
+      "Pause briefly at the top with the chest against the bar."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/inverted-row-start.webp",
+      "peak": "/images/exercises/inverted-row-peak.webp"
+    }
+  },
+  {
+    "id": "jefferson-curl",
+    "name": "Jefferson Curl",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "gluteus maximus"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A loaded spinal-flexion drill: standing tall with a light weight, you round the spine one vertebra at a time and restack it, building segmental control and hamstring/spinal-erector flexibility under load.",
+    "steps": [
+      "Stand tall holding a light dumbbell with straight arms, feet roughly hip-width.",
+      "Tuck your chin and begin rounding the spine from the top, one vertebra at a time.",
+      "Curl down slowly, letting the weight hang and keeping the legs mostly straight.",
+      "Reach the bottom with the back fully rounded and a stretch through the hamstrings.",
+      "Reverse it, restacking the spine from the bottom up back to standing."
+    ],
+    "formCues": [
+      "Use a very light weight -- this is a controlled mobility drill, not a heavy lift.",
+      "Round segment by segment; do not hinge at the hips like a stiff-leg deadlift.",
+      "Move slowly and never bounce at the bottom."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [],
+    "images": {
+      "start": "/images/exercises/jefferson-curl-start.webp",
+      "peak": "/images/exercises/jefferson-curl-peak.webp"
+    }
+  },
+  {
+    "id": "kettlebell-deadlift",
+    "name": "Kettlebell Deadlift",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "forearm flexors",
+      "quadriceps"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A foundational hip-hinge pull lifting a kettlebell from the floor, training the glutes, hamstrings, and lower back.",
+    "steps": [
+      "Stand with feet shoulder-width apart and kettlebell between your feet.",
+      "Hinge at the hips and bend your knees to grip the handle.",
+      "Brace your core and set your back flat.",
+      "Drive through your heels to stand up with the kettlebell.",
+      "Lock out at the top with shoulders pulled back.",
+      "Lower the kettlebell back to the floor with control."
+    ],
+    "formCues": [
+      "Keep the kettlebell close to your shins as you lift.",
+      "Think of pushing the floor away rather than lifting with your back.",
+      "Look at a spot on the floor ahead to keep your neck neutral."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "shoulder_safe",
+      "knee_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/kettlebell-deadlift-start.webp",
+      "peak": "/images/exercises/kettlebell-deadlift-peak.webp"
+    }
+  },
+  {
+    "id": "kettlebell-kickstand-deadlift",
+    "name": "Kettlebell Kickstand Deadlift",
+    "bodyPart": "back",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "adductors",
+      "erector spinae"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A staggered-stance hip hinge with one kettlebell that loads the front leg while the back foot lightly stabilizes.",
+    "steps": [
+      "Set a kettlebell on the floor beside the front foot and step the other foot back so only its toes touch the floor.",
+      "Hinge at the hips with a flat back and grip the kettlebell handle with one hand.",
+      "Drive through the front heel and extend the hips to stand tall, the kettlebell at your side.",
+      "Keep most of your weight on the front foot throughout.",
+      "Hinge back down, lowering the kettlebell toward the floor with a flat back. Switch sides after all reps."
+    ],
+    "formCues": [
+      "Keep the kettlebell close to the shin on the descent.",
+      "Stop at the point of hamstring stretch in the front leg.",
+      "Complete all reps on one side before switching."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "leg_day",
+      "pull_day"
+    ],
+    "images": {
+      "start": "/images/exercises/kettlebell-kickstand-deadlift-start.webp",
+      "peak": "/images/exercises/kettlebell-kickstand-deadlift-peak.webp"
+    }
+  },
+  {
+    "id": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "serratus anterior",
+      "triceps brachii"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A pullover on a flat bench with a kettlebell held by the horns. The deep overhead stretch hits the lats, long-head triceps, and serratus.",
+    "steps": [
+      "Lie on a flat bench holding a kettlebell by the horns with both hands above the chest, arms nearly straight (slight elbow bend).",
+      "Keeping the elbow angle fixed, lower the bell overhead in an arc until the upper arms are in line with the torso.",
+      "Pull the bell back above the chest along the same arc.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "Keep the lower back pressed into the bench — do not arch to steal ROM.",
+      "Grip the horns hard; the bell will try to flip over at the bottom.",
+      "Go only as deep as your shoulder mobility allows without pain."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "pull_day",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/kettlebell-pullover-start.webp",
+      "peak": "/images/exercises/kettlebell-pullover-peak.webp"
+    }
+  },
+  {
+    "id": "kettlebell-shrug",
+    "name": "Kettlebell Shrug",
+    "bodyPart": "back",
+    "target": "trapezius",
+    "secondaryMuscles": [
+      "forearm flexors"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "This isolation exercise targets the upper trapezius muscles by elevating the shoulders, enhancing shoulder stability and neck strength.",
+    "steps": [
+      "Stand tall with feet hip-width apart, holding a kettlebell in each hand with palms facing your body.",
+      "Keep your arms straight and shoulders relaxed.",
+      "Elevate your shoulders straight up towards your ears, squeezing your traps at the top.",
+      "Hold the contraction briefly.",
+      "Slowly lower your shoulders back to the starting position with control.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "formCues": [
+      "Focus on moving only your shoulders, keeping your arms straight throughout the movement.",
+      "Avoid rolling your shoulders; move them straight up and down.",
+      "Maintain a neutral spine and engaged core to prevent lower back strain.",
+      "Use a weight that allows for full range of motion and controlled execution."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day"
+    ],
+    "images": {
+      "start": "/images/exercises/kettlebell-shrug-start.webp",
+      "peak": "/images/exercises/kettlebell-shrug-peak.webp"
+    }
+  },
+  {
+    "id": "kettlebell-single-leg-deadlift",
+    "name": "Kettlebell Single Leg Deadlift",
+    "bodyPart": "back",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "erector spinae",
+      "gluteus medius"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A single-leg hip hinge holding a kettlebell, training the hamstrings and glutes while challenging balance.",
+    "steps": [
+      "Hold a kettlebell in one hand and stand on the opposite leg.",
+      "Hinge at the hip and lower the kettlebell toward the floor.",
+      "Extend your free leg straight back for balance.",
+      "Lower until your torso is parallel to the floor.",
+      "Drive through your standing heel to return to standing.",
+      "Complete reps on one side, then switch."
+    ],
+    "formCues": [
+      "Keep your hips square to the floor as you hinge.",
+      "Keep a soft bend in your standing knee.",
+      "Fix your eyes on one spot to steady your balance."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "shoulder_safe",
+      "knee_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/kettlebell-single-leg-deadlift-start.webp",
+      "peak": "/images/exercises/kettlebell-single-leg-deadlift-peak.webp"
+    }
+  },
+  {
+    "id": "kneeling-cable-row",
+    "name": "Kneeling Cable Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid",
+      "rhomboids",
+      "trapezius"
+    ],
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A cable row performed from a tall kneeling position, eliminating hip drive and keeping tension on the upper back throughout.",
+    "steps": [
+      "Set a cable pulley to about chest height and attach a rope or double-D handle.",
+      "Kneel upright facing the stack far enough back that the weight stack doesn't bottom out.",
+      "Grab the handle with both hands and hold it out in front at chest height.",
+      "Row the handle to the sternum by driving the elbows back and squeezing the shoulder blades together.",
+      "Return under control to the stretched starting position.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "Stay tall — no leaning back to finish the rep.",
+      "The tall-kneeling stance forces the core to resist rotation on every pull."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/kneeling-cable-row-start.webp",
+      "peak": "/images/exercises/kneeling-cable-row-peak.webp"
+    }
+  },
+  {
+    "id": "lat-pulldown",
+    "name": "Lat Pulldown",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid",
+      "rhomboids"
+    ],
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A cable machine exercise targeting the latissimus dorsi.",
+    "steps": [
+      "Sit at the lat pulldown machine with thighs secured under the pads.",
+      "Grip the wide bar with an overhand grip.",
+      "Pull the bar down to your upper chest, squeezing your lats.",
+      "Slowly return the bar to the starting position.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Drive your elbows down and back rather than pulling with your hands.",
+      "Avoid leaning far back or using momentum to move the weight.",
+      "Keep your chest lifted and shoulders down away from your ears."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "pull_day",
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/lat-pulldown-start.webp",
+      "peak": "/images/exercises/lat-pulldown-peak.webp"
+    }
+  },
+  {
+    "id": "locust-pose",
+    "name": "Locust Pose",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "hamstrings",
+      "posterior deltoid"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A prone hold in which the chest, arms and legs lift away from the floor, so the whole back line works isometrically without any load.",
+    "steps": [
+      "Lie face down with the arms alongside the body and the forehead on the mat.",
+      "Lengthen the back of the neck and reach the fingertips towards the feet.",
+      "Lift the chest, arms and both legs off the floor at the same time.",
+      "Hold the lifted position for the prescribed time, keeping the gaze down.",
+      "Lower everything down together and rest."
+    ],
+    "formCues": [
+      "Lift with the length of the spine rather than cranking the head up.",
+      "Keep the legs about hip-width apart and the knees straight.",
+      "Start with the legs only, then add the chest, if the full lift is too much."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "calisthenics"
+    ],
+    "images": {
+      "main": "/images/exercises/locust-pose-main.webp"
+    }
+  },
+  {
+    "id": "machine-back-extension",
+    "name": "Machine Back Extension",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "hamstrings"
+    ],
+    "equipment": "back extension machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A seated machine isolation exercise for the lower back: with the hips and legs held in place, the torso is driven backwards against a padded lever to extend the spine against a weight stack.",
+    "steps": [
+      "Sit in the back extension machine with your feet flat on the foot platform and the roller pad set behind your upper back, just below the shoulder blades.",
+      "Grip the handles at your sides and let your torso come forward into a slight flexion — this is the starting position.",
+      "Push back against the pad by extending your spine until your torso is leaning back and your lower back is fully contracted.",
+      "Pause briefly at full extension, then return to the starting position under control, resisting the weight stack on the way back.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Set the pad across your upper back just below the shoulder blades — too high and it presses on your neck, too low and you lose range of motion.",
+      "Extend with your lower back rather than throwing your head and shoulders backwards, and keep both directions slow.",
+      "Stop at a neutral, fully extended trunk instead of forcing the spine past it, and start light — the lower back responds better to controlled reps than to heavy loads."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "rehabilitation"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/machine-back-extension-start.webp",
+      "peak": "/images/exercises/machine-back-extension-peak.webp"
+    }
+  },
+  {
+    "id": "muscle-ups",
+    "name": "Muscle Ups",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "biceps brachii",
+      "pectoralis major"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An advanced bar movement combining an explosive pull-up with a dip transition to finish above the bar.",
+    "steps": [
+      "Hang from a pull-up bar with a false grip.",
+      "Pull yourself up explosively toward the bar.",
+      "As your chest reaches the bar, rotate your elbows over and transition into a dip.",
+      "Press your body up until your arms are fully extended above the bar.",
+      "Lower back down with control through the same path.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Use a false grip so your wrists are already over the bar for the transition.",
+      "Pull explosively toward your sternum, not just your chin.",
+      "Drill the transition on low rings or with bands before full reps."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/muscle-ups-start.webp",
+      "peak": "/images/exercises/muscle-ups-peak.webp"
+    }
+  },
+  {
+    "id": "neck-side-stretch",
+    "name": "Neck Side Stretch",
+    "bodyPart": "back",
+    "target": "trapezius",
+    "secondaryMuscles": [],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A gentle stretch that lengthens the upper trapezius and side of the neck by tilting the ear toward the shoulder.",
+    "steps": [
+      "Sit or stand tall with your shoulders relaxed.",
+      "Tilt your head so one ear drops toward that shoulder.",
+      "Rest that hand lightly over your head for gentle weight.",
+      "Hold for 20 to 30 seconds, breathing steadily.",
+      "Switch sides and repeat."
+    ],
+    "formCues": [
+      "Let the weight of your hand do the work — do not pull hard.",
+      "Keep the opposite shoulder pressed down."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/neck-side-stretch-main.webp"
+    }
+  },
+  {
+    "id": "negative-pull-ups",
+    "name": "Negative Pull Ups",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "forearm flexors",
+      "posterior deltoid",
+      "rhomboids"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A pull-up regression emphasizing the slow lowering phase, building back and grip strength toward a full pull-up.",
+    "steps": [
+      "Use a box or jump to position yourself at the top of a pull-up.",
+      "Grip the bar with hands shoulder-width apart.",
+      "Hold your chin above the bar briefly.",
+      "Lower yourself slowly over 3-5 seconds with control.",
+      "Fully extend your arms at the bottom.",
+      "Reset and repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Fight for control during the final third of the descent.",
+      "Keep your shoulder blades engaged instead of hanging passively.",
+      "Stop the set once you can no longer lower slowly."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/negative-pull-ups-start.webp",
+      "peak": "/images/exercises/negative-pull-ups-peak.webp"
+    }
+  },
+  {
+    "id": "neutral-grip-pull-ups",
+    "name": "Neutral Grip Pull Ups",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "brachialis",
+      "forearm flexors",
+      "rhomboids"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A pull-up variation on parallel handles with palms facing each other, recruiting the lats with strong brachialis assistance.",
+    "steps": [
+      "Grip parallel bars with palms facing each other.",
+      "Hang with your arms fully extended.",
+      "Pull yourself up until your chin clears the bar.",
+      "Squeeze your lats at the top of the movement.",
+      "Lower yourself with control to the starting position.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Initiate each rep by pulling your shoulder blades down and back.",
+      "Drive your elbows down toward your ribs as you pull.",
+      "Avoid kipping or swinging your legs for momentum."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/neutral-grip-pull-ups-start.webp",
+      "peak": "/images/exercises/neutral-grip-pull-ups-peak.webp"
+    }
+  },
+  {
+    "id": "one-arm-kettlebell-row",
+    "name": "One Arm Kettlebell Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid",
+      "trapezius"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A unilateral rowing exercise with bench support, building the lats and mid-back one side at a time.",
+    "steps": [
+      "Place one hand and knee on a bench for support.",
+      "Hold a kettlebell in the opposite hand with your arm extended.",
+      "Pull the kettlebell toward your hip by driving your elbow back.",
+      "Squeeze your back at the top of the movement.",
+      "Lower the kettlebell with control.",
+      "Complete reps on one side, then switch."
+    ],
+    "formCues": [
+      "Keep your torso square to the floor throughout the set.",
+      "Pull with your back muscles rather than just your arm.",
+      "Keep your neck neutral, eyes on the floor just ahead."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/one-arm-kettlebell-row-start.webp",
+      "peak": "/images/exercises/one-arm-kettlebell-row-peak.webp"
+    }
+  },
+  {
+    "id": "one-arm-lat-pulldown",
+    "name": "One-Arm Lat Pulldown",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid",
+      "rhomboids"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A unilateral cable pulldown that targets the latissimus dorsi with a single-arm handle, allowing a greater range of motion and bilateral strength imbalances to be addressed.",
+    "steps": [
+      "Attach a single-handle to the cable pulldown station and sit with your thighs secured under the pad.",
+      "Reach up and grasp the handle with one hand, arm fully extended.",
+      "Pull the handle down toward your shoulder, driving your elbow toward your hip.",
+      "Pause briefly at full contraction, then return to the starting position with control.",
+      "Complete all reps on one side before switching."
+    ],
+    "formCues": [
+      "Lean slightly away from the cable to increase lat stretch at the top.",
+      "Focus on pulling with your elbow, not your hand, to keep the lat engaged.",
+      "Control the eccentric to maximize lat tension throughout the range."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day",
+      "back_focus"
+    ],
+    "images": {
+      "start": "/images/exercises/one-arm-lat-pulldown-start.webp",
+      "peak": "/images/exercises/one-arm-lat-pulldown-peak.webp"
+    }
+  },
+  {
+    "id": "one-arm-seated-cable-row",
+    "name": "One-Arm Seated Cable Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid",
+      "trapezius"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A unilateral seated cable row that trains the lats and upper back while the torso stays square and the working shoulder blade moves through a controlled reach and pull.",
+    "steps": [
+      "Sit at the cable row station and hold one handle with the working arm extended.",
+      "Plant the feet, sit tall and brace the trunk without leaning back.",
+      "Pull the handle towards the lower ribs while drawing the shoulder blade back.",
+      "Pause briefly without rotating the torso or shrugging the shoulder.",
+      "Extend the arm under control, finish the set and repeat on the other side."
+    ],
+    "formCues": [
+      "Keep both shoulders facing forward throughout the repetition.",
+      "Drive the elbow back close to the body rather than curling the handle.",
+      "Let the shoulder blade reach forward at the start without rounding the lower back."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "pull_day",
+      "back_day",
+      "back_focus",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/one-arm-seated-cable-row-start.webp",
+      "peak": "/images/exercises/one-arm-seated-cable-row-peak.webp"
+    }
+  },
+  {
+    "id": "pause-deadlift",
+    "name": "Pause Deadlift",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "quadriceps",
+      "trapezius"
+    ],
+    "equipment": "barbell",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A deadlift variation with a deliberate pause just above the knees, building strength and position through the upper half of the pull.",
+    "steps": [
+      "Set up for a conventional deadlift.",
+      "Pull the bar off the floor and pause when it passes your knees.",
+      "Hold for 2–3 seconds, then complete the lift.",
+      "Lower under control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "The pause removes momentum and builds strength and control from the knees to lockout.",
+      "Keep your back flat during the pause."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "power"
+    ],
+    "tags": [
+      "powerlifting",
+      "shoulder_safe",
+      "knee_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/pause-deadlift-start.webp",
+      "peak": "/images/exercises/pause-deadlift-peak.webp"
+    }
+  },
+  {
+    "id": "pause-pull-up",
+    "name": "Pause Pull-Up",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid",
+      "rhomboids",
+      "trapezius"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A pull-up variation that adds a brief isometric hold at the top of the movement, with the chin over the bar, before lowering back down.",
+    "steps": [
+      "Hang from a pull-up bar with an overhand grip, arms fully extended.",
+      "Pull yourself up until your chin clears the bar.",
+      "Pause and hold that top position for a moment.",
+      "Lower yourself back down under control to a full hang.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "The pause removes momentum, so the pull is harder than a regular pull-up -- expect fewer reps.",
+      "Keep your shoulders engaged during the hold instead of relaxing into the bar.",
+      "Lower slowly instead of dropping straight into the next rep."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "calisthenics",
+      "pull_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/pause-pull-up-start.webp",
+      "peak": "/images/exercises/pause-pull-up-peak.webp"
+    }
+  },
+  {
+    "id": "pendlay-row",
+    "name": "Pendlay Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "erector spinae",
+      "posterior deltoid"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A strict barbell row performed from a dead stop on the floor between reps, torso parallel to the ground. Popularized by coach Glenn Pendlay.",
+    "steps": [
+      "Load a barbell and set it on the floor.",
+      "Hinge at the hips until your torso is parallel to the ground, knees slightly bent.",
+      "Grip the bar slightly wider than shoulder-width with an overhand grip.",
+      "Explosively pull the bar to your lower chest.",
+      "Lower the bar back to the floor under control and pause before the next rep.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Dead-stop each rep on the floor — no touch-and-go.",
+      "Keep your torso locked at roughly 90 degrees; do not use body english.",
+      "Drive the elbows up and back, not out to the sides."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/pendlay-row-start.webp",
+      "peak": "/images/exercises/pendlay-row-peak.webp"
+    }
+  },
+  {
+    "id": "pilates-roll-down",
+    "name": "Pilates Roll Down",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "hamstrings",
+      "rectus abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A standing articulation of the spine: the head leads a vertebra-by-vertebra roll towards the floor and back up, mobilising the whole back while the legs stay steady.",
+    "steps": [
+      "Stand tall with the feet hip-width apart and the arms hanging at the sides.",
+      "Drop the chin to the chest and start rolling down one vertebra at a time.",
+      "Let the arms and head hang heavy once the spine is fully rolled down.",
+      "Roll back up the same way, stacking the vertebrae one by one, head last.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "formCues": [
+      "Keep the knees soft so the movement comes from the spine, not the hamstrings.",
+      "Move slowly enough to feel each segment; speed defeats the purpose.",
+      "Keep the weight in the middle of the feet as you roll down."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "start": "/images/exercises/pilates-roll-down-start.webp",
+      "peak": "/images/exercises/pilates-roll-down-peak.webp"
+    }
+  },
+  {
+    "id": "pilates-saw",
+    "name": "Pilates Saw",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "adductors",
+      "hamstrings"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A seated twist and reach: sitting tall with the legs wide, the torso rotates and then folds over the opposite leg so the reaching hand passes the little toe like a saw.",
+    "steps": [
+      "Sit tall with the legs straight and slightly wider than the hips, arms out to the sides.",
+      "Rotate the torso to one side, keeping both sit bones on the floor.",
+      "Fold forward over that leg and reach the opposite hand past the little toe.",
+      "Roll back up through the spine and return to the centre.",
+      "Repeat to the other side and continue alternating."
+    ],
+    "formCues": [
+      "Anchor both sit bones; lifting one of them turns the twist into a lean.",
+      "Rotate first, then fold - the order is what makes the exercise work.",
+      "Sit on a folded blanket if the pelvis cannot stay upright."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "start": "/images/exercises/pilates-saw-start.webp",
+      "peak": "/images/exercises/pilates-saw-peak.webp"
+    }
+  },
+  {
+    "id": "pilates-spine-stretch-forward",
+    "name": "Pilates Spine Stretch Forward",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "hamstrings",
+      "transverse abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A seated articulation: sitting tall with the legs apart, the spine curls forward segment by segment over the legs and then restacks vertebra by vertebra.",
+    "steps": [
+      "Sit tall with the legs straight and slightly wider than the hips, feet flexed.",
+      "Reach the arms forward at shoulder height.",
+      "Drop the chin and curl the spine forward one vertebra at a time, reaching past the toes.",
+      "Restack the spine from the base upwards until you are sitting tall again.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "formCues": [
+      "Keep the pelvis upright: the curl comes from the spine, not from tipping the hips.",
+      "Press the heels away throughout so the legs stay active.",
+      "Sit on a folded blanket if sitting upright already rounds the lower back."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "start": "/images/exercises/pilates-spine-stretch-forward-start.webp",
+      "peak": "/images/exercises/pilates-spine-stretch-forward-peak.webp"
+    }
+  },
+  {
+    "id": "plate-pullover",
+    "name": "Plate Pullover",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "serratus anterior",
+      "triceps brachii"
+    ],
+    "equipment": "plates",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A pullover holding a weight plate, working the lats, chest, and serratus.",
+    "steps": [
+      "Lie flat on a bench holding a plate with both hands.",
+      "Press the plate over the chest with arms nearly straight.",
+      "Lower the plate back in an arc behind the head until you feel a stretch.",
+      "Pull the plate back over the chest along the same arc.",
+      "Repeat for the prescribed reps."
+    ],
+    "formCues": [
+      "Keep the elbows soft but locked at the same angle.",
+      "Stop at the bottom of your clean range — no excessive shoulder stretch.",
+      "Plant the feet firmly for stability."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day",
+      "push_day",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/plate-pullover-start.webp",
+      "peak": "/images/exercises/plate-pullover-peak.webp"
+    }
+  },
+  {
+    "id": "plate-loaded-shrug",
+    "name": "Plate-Loaded Shrug",
+    "bodyPart": "back",
+    "target": "trapezius",
+    "secondaryMuscles": [
+      "forearm flexors"
+    ],
+    "equipment": "shrug machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A standing shrug on a plate-loaded machine, lifting handles that hang at your sides so the traps work without a bar in front of or behind the legs.",
+    "steps": [
+      "Load the plate horns evenly and stand on the machine platform, facing away from the frame.",
+      "Take a handle in each hand with your arms hanging straight down at your sides and your shoulders relaxed.",
+      "Stand tall with your chest up, your chin level and your knees soft.",
+      "Shrug your shoulders straight up toward your ears as high as they will go, and hold for a moment at the top.",
+      "Lower under control until your shoulders are fully down, and repeat for the desired number of repetitions."
+    ],
+    "formCues": [
+      "Shrug straight up. Rolling the shoulders adds travel but no extra trap work, and it takes the shoulder joint through a loaded circle for nothing.",
+      "Keep the arms straight and passive. Bending the elbows turns the movement into a short upright row and takes the load off the traps.",
+      "The handles hanging at your sides are what this machine is for -- there is no bar to clear your thighs, so you can stand upright and use a full range without shortening the top."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/plate-loaded-shrug-start.webp",
+      "peak": "/images/exercises/plate-loaded-shrug-peak.webp"
+    }
+  },
+  {
+    "id": "plow-pose",
+    "name": "Plow Pose",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "trapezius"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "An inversion in which the legs pass overhead until the toes reach the floor behind the head, lengthening the whole back of the body.",
+    "steps": [
+      "Lie on your back with the arms alongside the body, palms down.",
+      "Lift both legs overhead and support the lower back with the hands.",
+      "Lower the toes towards the floor behind the head, keeping the legs as straight as comfort allows.",
+      "Hold the position for the prescribed time, breathing steadily and keeping the head still.",
+      "Roll down one vertebra at a time with the hands supporting the back."
+    ],
+    "formCues": [
+      "Never turn the head while you are in the pose; the neck is loaded and must stay neutral.",
+      "Rest the toes on a chair or a stack of cushions if the floor is out of reach.",
+      "Skip this pose entirely if you have any neck complaints."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/plow-pose-main.webp"
+    }
+  },
+  {
+    "id": "pull-up",
+    "name": "Pull-Up",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid",
+      "rhomboids"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A bodyweight compound pull targeting the lats and biceps.",
+    "steps": [
+      "Hang from a bar with an overhand grip, slightly wider than shoulder-width.",
+      "Pull yourself up until your chin is over the bar.",
+      "Lower yourself under control to a dead hang.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Avoid swinging or kipping.",
+      "Engage your lats by pulling your elbows down."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "pull_day",
+      "calisthenics",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/pull-up-start.webp",
+      "peak": "/images/exercises/pull-up-peak.webp"
+    }
+  },
+  {
+    "id": "rack-pull",
+    "name": "Rack Pull",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "forearm flexors",
+      "forearms",
+      "latissimus dorsi"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A partial-range deadlift variation performed from pins set at knee height, emphasizing the upper back, traps, and lockout strength with heavier-than-deadlift loads.",
+    "steps": [
+      "Set the safety pins in a power rack at knee height and place a loaded barbell on them.",
+      "Stand with feet hip-width apart and grip the bar just outside your legs.",
+      "Brace your core, retract your shoulder blades, and drive through your legs to lift the bar.",
+      "Lock out your hips and knees fully at the top.",
+      "Return the bar to the pins under control and reset before the next rep."
+    ],
+    "formCues": [
+      "Use a hip-hinge pattern — keep the bar close to your body throughout.",
+      "Rack pulls allow loads well above your full deadlift max to overload the lockout.",
+      "Focus on upper back tightness to prevent rounding at heavy weights."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "pull_day",
+      "back_focus"
+    ],
+    "images": {
+      "start": "/images/exercises/rack-pull-start.webp",
+      "peak": "/images/exercises/rack-pull-peak.webp"
+    }
+  },
+  {
+    "id": "renegade-row",
+    "name": "Renegade Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "obliques",
+      "rectus abdominis"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A plank-based rowing exercise in which a dumbbell in each hand is rowed alternately toward the hip while the other hand stays planted. It trains the back and arms while the trunk resists rotation.",
+    "steps": [
+      "Start in a high plank with a hand on each of two dumbbells, shoulder-width apart, and the feet set wide for stability.",
+      "Brace the trunk so the body forms a straight line from head to heels.",
+      "Row one dumbbell up toward the hip, driving the elbow back along the ribs.",
+      "Keep the hips square to the floor and do not let the body twist.",
+      "Lower the dumbbell to the floor under control.",
+      "Repeat on the other side and keep alternating."
+    ],
+    "formCues": [
+      "Use hexagonal dumbbells so they do not roll, and start light.",
+      "Set the feet wider to make it easier to keep the hips level.",
+      "Do not shrug or twist; pause briefly at the top of each row to prove control."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/renegade-row-start.webp",
+      "peak": "/images/exercises/renegade-row-peak.webp"
+    }
+  },
+  {
+    "id": "reverse-grip-bent-over-row",
+    "name": "Reverse Grip Bent Over Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "erector spinae",
+      "trapezius"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A barbell row performed with an underhand grip, shifting emphasis toward the lower lats and biceps.",
+    "steps": [
+      "Stand with feet shoulder-width apart and grip a barbell underhand.",
+      "Hinge forward at the hips with a slight knee bend.",
+      "Let the bar hang with your arms extended.",
+      "Pull the bar to your lower abdomen by driving your elbows back.",
+      "Squeeze your back at the top.",
+      "Lower the bar with control.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your back flat and your core braced throughout.",
+      "Maintain a fixed torso angle instead of heaving upright as you pull.",
+      "Keep the bar close to your legs throughout the movement."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/reverse-grip-bent-over-row-start.webp",
+      "peak": "/images/exercises/reverse-grip-bent-over-row-peak.webp"
+    }
+  },
+  {
+    "id": "reverse-grip-lat-pulldown",
+    "name": "Reverse Grip Lat Pulldown",
+    "bodyPart": "back",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "posterior deltoid",
+      "rhomboids"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A lat pulldown variation using an underhand grip that increases biceps involvement.",
+    "steps": [
+      "Attach a straight bar to a lat pulldown machine.",
+      "Grip the bar with an underhand grip, shoulder-width apart.",
+      "Sit and secure your thighs under the pad.",
+      "Pull the bar down to your upper chest.",
+      "Squeeze your lats and biceps at the bottom.",
+      "Return the bar to the starting position with control.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your chest up and avoid leaning back excessively.",
+      "Pull with your elbows, not just your hands.",
+      "Squeeze your lats at the bottom of the movement."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/reverse-grip-lat-pulldown-start.webp",
+      "peak": "/images/exercises/reverse-grip-lat-pulldown-peak.webp"
+    }
+  },
+  {
+    "id": "ring-dead-hang",
+    "name": "Ring Dead Hang",
+    "bodyPart": "back",
+    "target": "forearm flexors",
+    "secondaryMuscles": [
+      "latissimus dorsi",
+      "rectus abdominis",
+      "trapezius"
+    ],
+    "equipment": "rings",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 4.5,
+    "shortDescription": "A passive hang from gymnastic rings. The free-rotating grip recruits more stabilisers in the hands, forearms, and shoulder girdle than a fixed bar.",
+    "steps": [
+      "Grip a pair of gymnastic rings with a neutral grip, palms facing each other.",
+      "Hang with your arms fully extended and feet off the ground.",
+      "Let the rings rotate naturally; do not fight the grip.",
+      "Keep your shoulders engaged (no shrug to the ears) and core lightly braced.",
+      "Hold for the desired duration."
+    ],
+    "formCues": [
+      "Breathe steadily rather than holding your breath.",
+      "Build hold duration gradually as your grip strengthens.",
+      "Step down under control before your grip fails completely."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/ring-dead-hang-main.webp"
+    }
+  },
+  {
+    "id": "ring-face-pull",
+    "name": "Ring Face Pull",
+    "bodyPart": "back",
+    "target": "posterior deltoid",
+    "secondaryMuscles": [
+      "trapezius"
+    ],
+    "equipment": "rings",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A face pull using gymnastic rings for adjustable resistance and improved shoulder health.",
+    "steps": [
+      "Grip the rings and lean back so your body is at an angle.",
+      "Pull the rings toward your face, flaring elbows to the sides.",
+      "Hold briefly, then return.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Adjust your body angle to control difficulty.",
+      "Externally rotate your arms at the top."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "rehabilitation"
+    ],
+    "tags": [
+      "pull_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/ring-face-pull-start.webp",
+      "peak": "/images/exercises/ring-face-pull-peak.webp"
+    }
+  },
+  {
+    "id": "ring-muscle-up",
+    "name": "Ring Muscle-Up",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "biceps brachii",
+      "rhomboids"
+    ],
+    "equipment": "rings",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An advanced calisthenics movement combining a pull-up and a dip on gymnastic rings.",
+    "steps": [
+      "Hang from the rings with a false grip, palms facing each other.",
+      "Pull explosively, driving the chest up to the rings.",
+      "Transition the elbows over the rings as the chest rises.",
+      "Press to full arm extension at the top.",
+      "Lower under control through the transition back to the hang."
+    ],
+    "formCues": [
+      "A false grip is essential for the transition.",
+      "Drive the elbows down hard during the transition.",
+      "Build the strength with negatives and band-assisted reps first."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "power"
+    ],
+    "tags": [
+      "pull_day",
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/ring-muscle-up-start.webp",
+      "peak": "/images/exercises/ring-muscle-up-peak.webp"
+    }
+  },
+  {
+    "id": "ring-row",
+    "name": "Ring Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid",
+      "trapezius"
+    ],
+    "equipment": "rings",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A bodyweight row on gymnastic rings, performed at an angle for back and biceps work.",
+    "steps": [
+      "Set the rings at hip to chest height.",
+      "Grip the rings with palms facing each other, lean back at an angle with arms straight.",
+      "Brace the core and pull the chest toward the rings.",
+      "Squeeze the shoulder blades together at the top.",
+      "Lower under control to a full-arm extension."
+    ],
+    "formCues": [
+      "The lower the body angle, the harder the row.",
+      "Keep the body in a straight line — do not let the hips sag.",
+      "Pull the elbows back, not flared out, for more lat involvement."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "pull_day",
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/ring-row-start.webp",
+      "peak": "/images/exercises/ring-row-peak.webp"
+    }
+  },
+  {
+    "id": "rings-inverted-row",
+    "name": "Rings Inverted Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "forearm flexors",
+      "posterior deltoid",
+      "rectus abdominis"
+    ],
+    "equipment": "rings",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A bodyweight row on gymnastic rings hung low, pulling the chest up to the rings from a straight, inclined body line; more challenging than a standing ring row.",
+    "steps": [
+      "Set the rings just above hip height.",
+      "Lie under the rings and grip them with palms facing each other.",
+      "Walk the feet forward so the body forms a straight line.",
+      "Pull the chest toward the rings, squeezing the shoulder blades.",
+      "Lower under control to a full-arm extension."
+    ],
+    "formCues": [
+      "Keep the body in a straight line — heels through head.",
+      "Squeeze the glutes and core to prevent sagging.",
+      "Elevate the feet on a box for a harder version."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "pull_day",
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/rings-inverted-row-start.webp",
+      "peak": "/images/exercises/rings-inverted-row-peak.webp"
+    }
+  },
+  {
+    "id": "rope-climb",
+    "name": "Rope Climb",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "forearm flexors",
+      "rectus abdominis"
+    ],
+    "equipment": "climbing rope",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A total-body pulling exercise that climbs a vertical rope hand-over-hand, loading the lats, biceps, grip, and core isometrically.",
+    "steps": [
+      "Grip the rope as high as you can with both hands.",
+      "Either wrap the rope around one foot (S-hook or J-hook) or pinch it between both feet.",
+      "Pull with your arms and bring your knees up, then clamp the rope with your feet and stand up on the foot lock.",
+      "Reach higher with one hand, then the other, release the feet, and clamp the rope again higher up.",
+      "Repeat until you reach the top of the rope.",
+      "Descend hand-under-hand with the feet controlling the speed — never slide."
+    ],
+    "formCues": [
+      "Learn the foot lock before attempting longer climbs; it doubles your work capacity.",
+      "Never drop from the top; controlled descent is part of the exercise."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "calisthenics"
+    ],
+    "images": {
+      "main": "/images/exercises/rope-climb-main.webp"
+    }
+  },
+  {
+    "id": "scapular-pull-ups",
+    "name": "Scapular Pull Ups",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "forearm flexors",
+      "rhomboids"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A straight-arm hang exercise lifting the chest by depressing and retracting the shoulder blades, building pull-up strength.",
+    "steps": [
+      "Hang from a pull-up bar with arms fully extended.",
+      "Keep your arms straight throughout the movement.",
+      "Depress and retract your shoulder blades to lift your chest.",
+      "Pause briefly at the top of the movement.",
+      "Return to a fully hanging position.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Think of pulling your shoulder blades down into your back pockets.",
+      "Avoid swinging or kipping to keep the movement strict.",
+      "Focus on small, precise movement quality rather than maximum height."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/scapular-pull-ups-start.webp",
+      "peak": "/images/exercises/scapular-pull-ups-peak.webp"
+    }
+  },
+  {
+    "id": "seated-cable-row",
+    "name": "Seated Cable Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "erector spinae",
+      "posterior deltoid"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A back exercise performed on a cable row machine, pulling a handle toward the torso while seated.",
+    "steps": [
+      "Sit at the cable row station and place your feet on the footrests.",
+      "Grip the handle and sit upright with a slight forward lean.",
+      "Drive your elbows back and pull the handle toward your lower abdomen.",
+      "Squeeze your shoulder blades together at the end of the pull.",
+      "Extend your arms under control back to the starting position.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your torso upright with minimal rocking.",
+      "Drive your elbows straight back, not out to the sides.",
+      "Squeeze your shoulder blades together at the end of the pull."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/seated-cable-row-start.webp",
+      "peak": "/images/exercises/seated-cable-row-peak.webp"
+    }
+  },
+  {
+    "id": "seated-spinal-twist",
+    "name": "Seated Spinal Twist",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "gluteus maximus"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A seated rotation that stretches the obliques, mid-back and glutes by twisting toward a bent knee.",
+    "steps": [
+      "Sit with one leg straight and cross the other foot over it.",
+      "Brace the opposite elbow against the outside of the bent knee.",
+      "Rotate your torso toward the bent knee and look over your shoulder.",
+      "Hold for 20 to 30 seconds, breathing steadily.",
+      "Switch sides and repeat."
+    ],
+    "formCues": [
+      "Sit tall and lengthen your spine before twisting.",
+      "Twist from the mid-back, not the lower back."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/seated-spinal-twist-main.webp"
+    }
+  },
+  {
+    "id": "single-leg-romanian-deadlift",
+    "name": "Single Leg Romanian Deadlift",
+    "bodyPart": "back",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "erector spinae",
+      "gluteus medius"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A single-leg hip hinge with dumbbells, training the hamstrings and glutes while challenging balance and hip stability.",
+    "steps": [
+      "Stand on one leg holding a dumbbell in each hand in front of your thighs.",
+      "Keep a slight bend in the standing knee.",
+      "Hinge at the hip while extending the free leg behind you.",
+      "Lower the dumbbells along your standing leg until you feel a hamstring stretch.",
+      "Drive through the heel to return to upright.",
+      "Complete reps on one side, then switch."
+    ],
+    "formCues": [
+      "Keep your hips square to the floor as you hinge.",
+      "Fix your eyes on a spot ahead to help balance.",
+      "Reach the rear heel straight back rather than letting the leg swing wide."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/single-leg-romanian-deadlift-start.webp",
+      "peak": "/images/exercises/single-leg-romanian-deadlift-peak.webp"
+    }
+  },
+  {
+    "id": "single-arm-chest-supported-dumbbell-row",
+    "name": "Single-Arm Chest-Supported Dumbbell Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A unilateral row performed one arm at a time on a chest-supported incline bench, isolating each side of the back and reducing momentum.",
+    "steps": [
+      "Lie face-down on an incline bench holding a dumbbell in one hand, arm hanging straight down.",
+      "Row the dumbbell up to your side, driving your elbow past your torso.",
+      "Squeeze your shoulder blade at the top, then lower under control.",
+      "Complete all reps on one side before switching arms."
+    ],
+    "formCues": [
+      "Working one side at a time lets you focus on a full contraction without the other arm compensating.",
+      "Keep your chest pressed into the bench throughout to avoid using momentum.",
+      "Match the rep count on both sides to avoid imbalances."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day",
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/single-arm-chest-supported-dumbbell-row-start.webp",
+      "peak": "/images/exercises/single-arm-chest-supported-dumbbell-row-peak.webp"
+    }
+  },
+  {
+    "id": "single-arm-db-row",
+    "name": "Single-Arm Dumbbell Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A unilateral back exercise using a dumbbell for balanced development.",
+    "steps": [
+      "Place one knee and hand on a bench for support.",
+      "Hold a dumbbell in the other hand with arm extended.",
+      "Pull the dumbbell up toward your hip, squeezing your shoulder blade.",
+      "Lower the dumbbell with control.",
+      "Repeat on both sides."
+    ],
+    "formCues": [
+      "Avoid rotating the torso to hoist the weight higher.",
+      "Let your arm extend fully at the bottom for a complete stretch.",
+      "Keep your back flat from head to hips throughout the set."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "pull_day",
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/single-arm-db-row-start.webp",
+      "peak": "/images/exercises/single-arm-db-row-peak.webp"
+    }
+  },
+  {
+    "id": "sled-row",
+    "name": "Sled Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "gluteus maximus",
+      "posterior deltoid",
+      "rhomboids",
+      "trapezius"
+    ],
+    "equipment": "sled",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A loaded carry-and-pull performed by holding a sled's strap handles and rowing it toward you as you walk backwards, training the back through a continuous drag rather than discrete reps.",
+    "steps": [
+      "Load a sled with two straps attached and take one strap handle in each hand.",
+      "Stand facing the sled with the arms extended and the torso leaned back slightly against the load.",
+      "Pull the sled toward you by driving the elbows back, and take a short step backwards as you do.",
+      "Extend the arms again, step back once more, and repeat the pull.",
+      "Continue for distance or time, keeping a steady pull-and-step rhythm."
+    ],
+    "formCues": [
+      "Keep the chest up and the back flat — let the legs carry you backwards rather than rounding over the sled.",
+      "Use a load you can move continuously; the point is a steady drag, not a maximal pull.",
+      "No straps? A rope looped around the sled works the same way."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "pull_day"
+    ],
+    "images": {
+      "start": "/images/exercises/sled-row-start.webp",
+      "peak": "/images/exercises/sled-row-peak.webp"
+    }
+  },
+  {
+    "id": "smith-machine-bent-over-row",
+    "name": "Smith Machine Bent Over Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "erector spinae",
+      "trapezius"
+    ],
+    "equipment": "smith machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A bent-over row in the Smith machine, with a fixed bar path that keeps the pull strict for the lats.",
+    "steps": [
+      "Stand inside a Smith machine with feet shoulder-width apart.",
+      "Grip the bar with an overhand grip slightly wider than shoulders.",
+      "Hinge at the hips until your torso is roughly 45 degrees.",
+      "Pull the bar toward your lower chest by driving your elbows back.",
+      "Squeeze your shoulder blades at the top.",
+      "Lower the bar under control and repeat."
+    ],
+    "formCues": [
+      "Hold your hip hinge steady rather than rising as you fatigue.",
+      "Keep your neck neutral by looking at the floor slightly ahead.",
+      "Brace your core to protect the lower back throughout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/smith-machine-bent-over-row-start.webp",
+      "peak": "/images/exercises/smith-machine-bent-over-row-peak.webp"
+    }
+  },
+  {
+    "id": "smith-machine-reverse-grip-bent-over-row",
+    "name": "Smith Machine Reverse Grip Bent Over Row",
+    "bodyPart": "back",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "erector spinae",
+      "rhomboids",
+      "trapezius"
+    ],
+    "equipment": "smith machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An underhand-grip row performed in the Smith machine, biasing the lower lats and biceps on a guided bar path.",
+    "steps": [
+      "Stand inside a Smith machine and grip the bar with an underhand grip.",
+      "Hinge forward at the hips until your torso is about 45 degrees.",
+      "Keep your back flat and core braced.",
+      "Pull the bar toward your lower abdomen.",
+      "Squeeze your lats and shoulder blades at the top.",
+      "Lower the bar under control and repeat."
+    ],
+    "formCues": [
+      "Keep your wrists straight under the underhand grip.",
+      "Drive your elbows back close to your sides.",
+      "Avoid rising out of the hinge to cheat the bar up."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/smith-machine-reverse-grip-bent-over-row-start.webp",
+      "peak": "/images/exercises/smith-machine-reverse-grip-bent-over-row-peak.webp"
+    }
+  },
+  {
+    "id": "smith-machine-shrug",
+    "name": "Smith Machine Shrug",
+    "bodyPart": "back",
+    "target": "trapezius",
+    "secondaryMuscles": [
+      "forearm flexors"
+    ],
+    "equipment": "smith machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A Smith machine isolation exercise elevating the shoulders to target the trapezius with a fixed bar path.",
+    "steps": [
+      "Stand upright inside a Smith machine with the bar at thigh height.",
+      "Grip the bar slightly wider than shoulder-width with an overhand grip.",
+      "Unrack the bar and let it hang in front of your thighs.",
+      "Shrug your shoulders straight up toward your ears.",
+      "Hold the top for a moment, then lower slowly.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your arms straight so the traps, not the biceps, do the work.",
+      "Lift straight up and down rather than rolling the shoulders.",
+      "Keep your neck neutral and avoid jutting the chin forward."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/smith-machine-shrug-start.webp",
+      "peak": "/images/exercises/smith-machine-shrug-peak.webp"
+    }
+  },
+  {
+    "id": "stiff-leg-deadlift",
+    "name": "Stiff Leg Deadlift",
+    "bodyPart": "back",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "erector spinae",
+      "trapezius"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A hip hinge with nearly straight legs, lowering the bar along the thighs to stretch and load the hamstrings.",
+    "steps": [
+      "Stand with feet hip-width apart and hinge at the hips, legs nearly straight, holding a barbell low in front of your shins with a flat back.",
+      "Keep your legs nearly straight with only a slight knee bend throughout.",
+      "Drive the hips forward and stand upright, the bar travelling along your legs.",
+      "Hinge at the hips again and lower the bar along your legs.",
+      "Go as low as your hamstring flexibility allows with a flat back.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Push your hips back and keep the bar close to your legs.",
+      "Go only as deep as a flat back allows.",
+      "Feel the hamstrings load in the stretch, then drive the hips forward to stand."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/stiff-leg-deadlift-start.webp",
+      "peak": "/images/exercises/stiff-leg-deadlift-peak.webp"
+    }
+  },
+  {
+    "id": "straight-arm-pulldown",
+    "name": "Straight-Arm Pulldown",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "posterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An isolation exercise for the lats using a cable with arms kept straight.",
+    "steps": [
+      "Stand facing a cable machine with a straight bar attached to the high pulley.",
+      "With arms nearly straight, push the bar down in an arc toward your thighs.",
+      "Squeeze your lats at the bottom.",
+      "Slowly return the bar to the starting position.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Maintain a slight elbow bend without turning the movement into a pressdown.",
+      "Hinge slightly at the hips and keep your back flat.",
+      "Avoid using body momentum to swing the bar down."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/straight-arm-pulldown-start.webp",
+      "peak": "/images/exercises/straight-arm-pulldown-peak.webp"
+    }
+  },
+  {
+    "id": "sumo-deadlift",
+    "name": "Sumo Deadlift",
+    "bodyPart": "back",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "erector spinae",
+      "hamstrings"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A deadlift variation with a wide stance that shifts emphasis to the glutes, quads, and inner thighs.",
+    "steps": [
+      "Stand with feet wider than shoulder-width, toes pointed outward.",
+      "Grip the bar between your legs.",
+      "Brace your core and drive through your heels to stand.",
+      "Lower under control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep the bar close to your body.",
+      "Push your knees out in line with your toes."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength",
+      "power"
+    ],
+    "tags": [
+      "powerlifting",
+      "leg_day",
+      "shoulder_safe",
+      "knee_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/sumo-deadlift-start.webp",
+      "peak": "/images/exercises/sumo-deadlift-peak.webp"
+    }
+  },
+  {
+    "id": "superman",
+    "name": "Superman",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 3.5,
+    "shortDescription": "A bodyweight lower-back exercise performed prone, lifting arms and legs simultaneously.",
+    "steps": [
+      "Lie face down with arms extended overhead.",
+      "Simultaneously lift your arms, chest, and legs off the floor.",
+      "Hold briefly at the top.",
+      "Lower under control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Squeeze glutes as you lift.",
+      "Avoid jerking movements."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "rehabilitation"
+    ],
+    "tags": [
+      "core",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/superman-start.webp",
+      "peak": "/images/exercises/superman-peak.webp"
+    }
+  },
+  {
+    "id": "supine-spinal-twist",
+    "name": "Supine Spinal Twist",
+    "bodyPart": "back",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "gluteus maximus"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A lying twist that stretches the lower back, glutes and obliques by dropping a bent knee across the body.",
+    "steps": [
+      "Lie on your back and bend one knee toward your chest.",
+      "Guide that knee across your body toward the floor.",
+      "Stretch your arms out wide and turn your head away.",
+      "Hold for 20 to 30 seconds, breathing steadily.",
+      "Switch sides and repeat."
+    ],
+    "formCues": [
+      "Keep both shoulders on the floor.",
+      "Relax and keep breathing throughout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/supine-spinal-twist-main.webp"
+    }
+  },
+  {
+    "id": "t-bar-row",
+    "name": "T-Bar Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "erector spinae",
+      "trapezius"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A compound row performed straddling a loaded T-bar, building thickness in the lats and rhomboids.",
+    "steps": [
+      "Straddle the loaded T-bar with feet shoulder-width apart.",
+      "Hinge at the hips until your torso is around 45 degrees.",
+      "Grip the handles and keep your back flat.",
+      "Pull the bar up toward your chest by driving your elbows back.",
+      "Squeeze your shoulder blades at the top.",
+      "Lower the bar under control and repeat."
+    ],
+    "formCues": [
+      "Keep your hips fixed and avoid heaving the torso upright.",
+      "Maintain a soft bend in your knees to protect the lower back.",
+      "Let the weight stretch your lats fully at the bottom."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/t-bar-row-start.webp",
+      "peak": "/images/exercises/t-bar-row-peak.webp"
+    }
+  },
+  {
+    "id": "thread-the-needle",
+    "name": "Thread the Needle",
+    "bodyPart": "back",
+    "target": "posterior deltoid",
+    "secondaryMuscles": [
+      "erector spinae",
+      "obliques"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A kneeling rotation: one arm slides under the body and the shoulder and side of the head rest on the floor, rotating the thoracic spine passively.",
+    "steps": [
+      "Start on all fours with the hands under the shoulders and the knees under the hips.",
+      "Slide one arm underneath the body, palm facing up, until the shoulder and the side of the head rest on the mat.",
+      "Keep the hips stacked over the knees and walk the top hand forward or wrap it behind the back.",
+      "Hold the twist for the prescribed time, breathing into the upper back.",
+      "Press the top hand into the floor to come up and repeat on the other side."
+    ],
+    "formCues": [
+      "Keep the hips high over the knees; dropping them turns the rotation into a side bend.",
+      "Rest the head on a block if the shoulder cannot reach the floor comfortably.",
+      "Let the shoulder settle with the breath instead of pushing the twist deeper by force."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/thread-the-needle-main.webp"
+    }
+  },
+  {
+    "id": "thread-the-needle-flow",
+    "name": "Thread the Needle Flow",
+    "bodyPart": "back",
+    "target": "obliques",
+    "secondaryMuscles": [
+      "erector spinae",
+      "posterior deltoid"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "The moving version of thread the needle: from all fours the arm threads under the body and then opens back up towards the ceiling, rotating the thoracic spine through its full range.",
+    "steps": [
+      "Start on all fours with the hands under the shoulders and the knees under the hips.",
+      "Slide one arm under the body until the shoulder approaches the mat.",
+      "Reverse the motion and open that arm up towards the ceiling, following the hand with the eyes.",
+      "Return through the centre and repeat for the desired number of repetitions.",
+      "Change sides and repeat."
+    ],
+    "formCues": [
+      "Keep the hips over the knees so the rotation stays in the upper back.",
+      "Move at an even tempo instead of throwing the arm open.",
+      "Let the head follow the hand rather than leading the movement."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "start": "/images/exercises/thread-the-needle-flow-start.webp",
+      "peak": "/images/exercises/thread-the-needle-flow-peak.webp"
+    }
+  },
+  {
+    "id": "trx-row",
+    "name": "TRX Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid",
+      "trapezius"
+    ],
+    "equipment": "suspension trainer",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "This bodyweight pulling exercise uses a suspension trainer to target your entire back, building strength in the lats, rhomboids, and biceps.",
+    "steps": [
+      "Grasp the handles of a suspension trainer with a neutral grip, palms facing each other.",
+      "Lean back, extending your arms fully, keeping your body straight from head to heels.",
+      "Engage your core and pull your chest towards your hands, squeezing your shoulder blades together.",
+      "Pause briefly at the top, then slowly lower yourself back to the starting position with control.",
+      "Maintain a rigid body throughout the movement, avoiding any sagging in the hips."
+    ],
+    "formCues": [
+      "Adjust your foot position: the closer your feet are to the anchor point, the harder the exercise.",
+      "Keep your elbows close to your body to emphasize the lats, or flare them slightly for more upper back.",
+      "Focus on initiating the pull with your back muscles, not just your arms.",
+      "Control the eccentric (lowering) phase to maximize muscle engagement."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "pull_day",
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/trx-row-start.webp",
+      "peak": "/images/exercises/trx-row-peak.webp"
+    }
+  },
+  {
+    "id": "v-bar-lat-pulldown",
+    "name": "V-Bar Lat Pulldown",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "rhomboids",
+      "trapezius"
+    ],
+    "equipment": "lat pulldown machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A neutral-grip pulldown performed with a narrow V-handle, maximizing lat stretch and allowing a deeper contraction.",
+    "steps": [
+      "Attach a V-bar (double-D handle) to a lat pulldown cable.",
+      "Sit with the thighs secured under the pad and grip the handle, palms facing each other.",
+      "Begin with the arms fully extended overhead.",
+      "Pull the handle down to the sternum by driving the elbows down and slightly back.",
+      "Squeeze the lats at the bottom, then return slowly under control.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "The neutral grip is easier on the shoulders than pronated or supinated grips.",
+      "Imagine pulling your ribs toward your hips — think lats, not arms."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day",
+      "shoulder_safe",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/v-bar-lat-pulldown-start.webp",
+      "peak": "/images/exercises/v-bar-lat-pulldown-peak.webp"
+    }
+  },
+  {
+    "id": "weighted-pull-up",
+    "name": "Weighted Pull-Up",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid",
+      "rhomboids",
+      "trapezius"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A pull-up performed with extra load — most often a plate hung from a dip belt between the legs — to keep the movement in a strength rep range once bodyweight pull-ups are easy.",
+    "steps": [
+      "Attach a plate to a dip belt around your waist so the weight hangs between your legs, or hold the load between your feet.",
+      "Grip the pull-up bar with an overhand grip slightly wider than shoulder-width and hang at full arm extension with your legs together.",
+      "Pull your elbows down and back to drive your chest toward the bar until your chin clears it.",
+      "Lower yourself under control back to the full dead hang, keeping tension on your lats and letting the weight settle before the next rep.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Add weight only once you can do clean bodyweight pull-ups through a full range — small jumps of 2.5–5 kg are enough, since the load stacks on top of your own bodyweight.",
+      "Keep your legs together and your core braced so the hanging plate does not start swinging; a swinging weight turns the rep into a kip.",
+      "Do not cut the bottom short — return to a full dead hang each rep, and stop the set when your chin stops clearing the bar rather than grinding out partials."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/weighted-pull-up-start.webp",
+      "peak": "/images/exercises/weighted-pull-up-peak.webp"
+    }
+  },
+  {
+    "id": "wide-grip-pull-ups",
+    "name": "Wide Grip Pull Ups",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid",
+      "rhomboids",
+      "trapezius"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A pull-up performed with a wide overhand grip, emphasizing the lats and upper-back width.",
+    "steps": [
+      "Grip the pull-up bar with an overhand grip wider than shoulder-width.",
+      "Hang with arms fully extended and core braced.",
+      "Pull your chest toward the bar by driving your elbows down.",
+      "Keep your shoulders pulled back as you rise.",
+      "Lower yourself under control to full extension.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Initiate each rep by depressing your shoulder blades before bending the arms.",
+      "Avoid kipping or swinging your legs for momentum.",
+      "Squeeze the bar firmly and keep your wrists straight."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/wide-grip-pull-ups-start.webp",
+      "peak": "/images/exercises/wide-grip-pull-ups-peak.webp"
+    }
+  },
+  {
+    "id": "wide-grip-seated-cable-row",
+    "name": "Wide Grip Seated Cable Row",
+    "bodyPart": "back",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "posterior deltoid"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A seated rowing variation with a wide grip emphasizing the upper back.",
+    "steps": [
+      "Sit at a cable row station with feet on the platform.",
+      "Grip a wide bar with an overhand grip.",
+      "Pull the bar toward your upper abdomen, squeezing your shoulder blades.",
+      "Extend your arms back to the starting position with control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep your torso upright and avoid rocking back and forth.",
+      "Drive your elbows high and wide to target the upper back.",
+      "Maintain a slight bend in your knees throughout the set."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "pull_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/wide-grip-seated-cable-row-start.webp",
+      "peak": "/images/exercises/wide-grip-seated-cable-row-peak.webp"
+    }
+  }
+]

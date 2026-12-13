@@ -1,0 +1,47 @@
+{
+  "id": "banded-lateral-walk",
+  "name": "Banded Lateral Walk",
+  "bodyPart": "upper legs",
+  "target": "gluteus medius",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "quadriceps"
+  ],
+  "equipment": "loop band",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A side-stepping movement performed with a loop band wrapped above the knees or around the ankles. Constant abduction tension fires the gluteus medius — a staple warm-up and rehab drill for hip stability.",
+  "steps": [
+    "Place a loop band around the legs above the knees (or around the ankles for a harder version).",
+    "Stand in a quarter-squat: feet shoulder-width, hips back, chest up, knees tracking over the toes.",
+    "Step one foot directly out to the side against the band tension.",
+    "Bring the trailing foot in toward the lead — keep tension on the band the entire time, do not let the feet snap together.",
+    "Continue side-stepping in one direction for the prescribed reps or distance, then reverse.",
+    "Stay low throughout; do not pop up between steps."
+  ],
+  "formCues": [
+    "Keep the toes pointing straight forward — do not let the lead foot turn out.",
+    "Hips stay level; do not rock side-to-side as you step.",
+    "If the knees cave inward, the band is too strong — drop to a lighter one."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "rehabilitation",
+    "endurance",
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "warm_up"
+  ],
+  "images": {
+    "start": "/images/exercises/banded-lateral-walk-start.webp",
+    "peak": "/images/exercises/banded-lateral-walk-peak.webp"
+  }
+}

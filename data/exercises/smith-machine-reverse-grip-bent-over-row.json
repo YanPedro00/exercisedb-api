@@ -1,0 +1,47 @@
+{
+  "id": "smith-machine-reverse-grip-bent-over-row",
+  "name": "Smith Machine Reverse Grip Bent Over Row",
+  "bodyPart": "back",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "erector spinae",
+    "rhomboids",
+    "trapezius"
+  ],
+  "equipment": "smith machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An underhand-grip row performed in the Smith machine, biasing the lower lats and biceps on a guided bar path.",
+  "steps": [
+    "Stand inside a Smith machine and grip the bar with an underhand grip.",
+    "Hinge forward at the hips until your torso is about 45 degrees.",
+    "Keep your back flat and core braced.",
+    "Pull the bar toward your lower abdomen.",
+    "Squeeze your lats and shoulder blades at the top.",
+    "Lower the bar under control and repeat."
+  ],
+  "formCues": [
+    "Keep your wrists straight under the underhand grip.",
+    "Drive your elbows back close to your sides.",
+    "Avoid rising out of the hinge to cheat the bar up."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/smith-machine-reverse-grip-bent-over-row-start.webp",
+    "peak": "/images/exercises/smith-machine-reverse-grip-bent-over-row-peak.webp"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "db-reverse-wrist-curl",
+  "name": "Dumbbell Reverse Wrist Curl",
+  "bodyPart": "lower arms",
+  "target": "forearm extensors",
+  "secondaryMuscles": [],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A dumbbell wrist curl with palms down, training the forearm extensors.",
+  "steps": [
+    "Sit on a bench holding a dumbbell in each hand, forearms resting on your thighs, palms down.",
+    "Let both wrists drop, lowering the dumbbells toward the floor.",
+    "Lift the backs of your hands toward the ceiling by extending your wrists.",
+    "Squeeze at the top, then lower under control.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Use a much lighter load than for a regular wrist curl.",
+    "Move only at the wrist.",
+    "Squeeze the back of the forearm at the top."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "grip_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/db-reverse-wrist-curl-start.webp",
+    "peak": "/images/exercises/db-reverse-wrist-curl-peak.webp"
+  }
+}

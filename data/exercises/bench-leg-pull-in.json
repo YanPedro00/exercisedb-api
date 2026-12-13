@@ -1,0 +1,46 @@
+{
+  "id": "bench-leg-pull-in",
+  "name": "Bench Leg Pull-In",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "hip flexors",
+    "obliques"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "dynamic",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A seated core exercise on a flat bench: leaning back with your hands on the bench, you pull the knees toward the chest to train the rectus abdominis.",
+  "steps": [
+    "Sit on a flat bench, grip its edges beside or just behind your hips and lean your torso back slightly.",
+    "Extend your legs out in front of you with your feet off the floor.",
+    "Pull your knees toward your chest, bringing the torso slightly forward to meet them.",
+    "Extend the legs back out under control without letting your feet touch the floor.",
+    "Repeat for the desired number of repetitions."
+  ],
+  "formCues": [
+    "Keep your chest lifted and your back straight; do not round forward.",
+    "Control the eccentric; do not let gravity drop the legs.",
+    "Squeeze the abs at the top of each rep for a stronger contraction."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "endurance"
+  ],
+  "tags": [
+    "core",
+    "calisthenics",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/bench-leg-pull-in-start.webp",
+    "peak": "/images/exercises/bench-leg-pull-in-peak.webp"
+  }
+}

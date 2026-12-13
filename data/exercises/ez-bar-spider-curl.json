@@ -1,0 +1,48 @@
+{
+  "id": "ez-bar-spider-curl",
+  "name": "EZ Bar Spider Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis",
+    "brachioradialis"
+  ],
+  "equipment": "ez bar",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A chest-supported curl over an incline bench with an EZ bar, isolating the biceps with strict form.",
+  "steps": [
+    "Lie chest down on an incline bench holding an EZ bar with underhand grip.",
+    "Let your arms hang straight down from your shoulders.",
+    "Curl the bar up toward your shoulders.",
+    "Squeeze your biceps at the top of the movement.",
+    "Lower the bar back down with control.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Let your arms hang straight down and keep the upper arms fixed.",
+    "Curl with the biceps only — the bench removes any excuse to swing.",
+    "Lower to a full stretch before starting the next rep."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/ez-bar-spider-curl-start.webp",
+    "peak": "/images/exercises/ez-bar-spider-curl-peak.webp"
+  }
+}

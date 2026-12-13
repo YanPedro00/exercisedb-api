@@ -1,0 +1,44 @@
+{
+  "id": "pilates-spine-stretch-forward",
+  "name": "Pilates Spine Stretch Forward",
+  "bodyPart": "back",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "hamstrings",
+    "transverse abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A seated articulation: sitting tall with the legs apart, the spine curls forward segment by segment over the legs and then restacks vertebra by vertebra.",
+  "steps": [
+    "Sit tall with the legs straight and slightly wider than the hips, feet flexed.",
+    "Reach the arms forward at shoulder height.",
+    "Drop the chin and curl the spine forward one vertebra at a time, reaching past the toes.",
+    "Restack the spine from the base upwards until you are sitting tall again.",
+    "Repeat for the desired number of repetitions."
+  ],
+  "formCues": [
+    "Keep the pelvis upright: the curl comes from the spine, not from tipping the hips.",
+    "Press the heels away throughout so the legs stay active.",
+    "Sit on a folded blanket if sitting upright already rounds the lower back."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "start": "/images/exercises/pilates-spine-stretch-forward-start.webp",
+    "peak": "/images/exercises/pilates-spine-stretch-forward-peak.webp"
+  }
+}

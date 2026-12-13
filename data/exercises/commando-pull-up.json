@@ -1,0 +1,53 @@
+{
+  "id": "commando-pull-up",
+  "name": "Commando Pull-Up",
+  "bodyPart": "back",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis",
+    "brachioradialis",
+    "forearm flexors",
+    "obliques",
+    "rhomboids",
+    "trapezius"
+  ],
+  "equipment": "pull up bar",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A pull-up variation done with a staggered grip: the hands sit one in front of the other on the bar and the body is turned sideways, so the head passes beside the bar on each repetition. It demands more from the lats, arms and trunk than a standard pull-up.",
+  "steps": [
+    "Grip the bar with the hands one in front of the other, palms facing each other, and hang with the arms straight and the body turned sideways.",
+    "Brace the trunk and pull the shoulder blades down to start the movement.",
+    "Pull yourself up, driving the elbows down, until your head clears the bar on one side of it.",
+    "Pause briefly at the top with the chest close to the bar.",
+    "Lower under control to a full hang.",
+    "Take the head to the other side of the bar on the next repetition, or swap the hand positions each set."
+  ],
+  "formCues": [
+    "Keep the legs and trunk still; swinging turns the pull into a kip.",
+    "Alternate the sides evenly so both arms and lats do the same work.",
+    "Start with a few repetitions per set: the staggered grip is harder than a regular pull-up."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "hypertrophy"
+  ],
+  "tags": [
+    "pull_day",
+    "calisthenics",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/commando-pull-up-start.webp",
+    "peak": "/images/exercises/commando-pull-up-peak.webp"
+  }
+}

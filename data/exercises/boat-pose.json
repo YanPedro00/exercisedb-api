@@ -1,0 +1,44 @@
+{
+  "id": "boat-pose",
+  "name": "Boat Pose",
+  "bodyPart": "core",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "erector spinae",
+    "quadriceps"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A seated balance on the sit bones with the legs lifted and the chest tall, holding a V shape that loads the hip flexors and the whole front of the trunk.",
+  "steps": [
+    "Sit on the floor with the knees bent and the feet flat, hands resting behind the thighs.",
+    "Lean back until you balance just behind the sit bones and lift the chest so the spine stays long.",
+    "Lift the shins until they are parallel to the floor, then straighten the legs as far as the back stays flat.",
+    "Reach the arms forward beside the legs and hold the position for the prescribed time.",
+    "Lower the feet under control to finish."
+  ],
+  "formCues": [
+    "Keep the chest lifted; the moment the back rounds, bend the knees again.",
+    "Hold behind the thighs if the hamstrings limit you more than the core does.",
+    "Breathe steadily instead of bracing against a held breath."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "calisthenics"
+  ],
+  "images": {
+    "main": "/images/exercises/boat-pose-main.webp"
+  }
+}

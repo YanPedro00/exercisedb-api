@@ -1,0 +1,46 @@
+{
+  "id": "chest-supported-dumbbell-shrug",
+  "name": "Chest Supported Dumbbell Shrug",
+  "bodyPart": "back",
+  "target": "trapezius",
+  "secondaryMuscles": [
+    "posterior deltoid",
+    "rhomboids"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A shrug performed face-down on an incline bench, the chest support isolating the traps and removing momentum.",
+  "steps": [
+    "Set an incline bench to about 30 degrees.",
+    "Lie face down on the bench holding dumbbells at arm's length.",
+    "Shrug your shoulders up and back toward your ears.",
+    "Squeeze your upper traps at the top.",
+    "Lower under control and repeat."
+  ],
+  "formCues": [
+    "Shrug up and back toward your ears rather than straight up.",
+    "Keep your chest pinned to the pad so you cannot use body english.",
+    "Pause and squeeze at the top before lowering under control."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/chest-supported-dumbbell-shrug-start.webp",
+    "peak": "/images/exercises/chest-supported-dumbbell-shrug-peak.webp"
+  }
+}

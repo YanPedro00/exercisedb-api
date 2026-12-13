@@ -1,0 +1,46 @@
+{
+  "id": "assisted-dips",
+  "name": "Machine Assisted Dips",
+  "bodyPart": "upper arms",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "rhomboids"
+  ],
+  "equipment": "dip machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A beginner-friendly dip performed on an assisted machine that offsets body weight, training the chest and triceps.",
+  "steps": [
+    "Step onto the assisted dip machine with knees on the pad.",
+    "Grip the parallel bars and support your weight with straight arms.",
+    "Lower your body by bending your elbows until shoulders are below elbows.",
+    "Press back up to the start position.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your elbows tracking back rather than flaring out wide.",
+    "Stop the descent if you feel pinching in the shoulders.",
+    "Reduce the assistance gradually as pressing strength improves."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/assisted-dips-start.webp",
+    "peak": "/images/exercises/assisted-dips-peak.webp"
+  }
+}

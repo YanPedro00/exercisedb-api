@@ -1,0 +1,43 @@
+{
+  "id": "mountain-pose",
+  "name": "Mountain Pose",
+  "bodyPart": "full body",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "gastrocnemius",
+    "quadriceps"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 2,
+  "shortDescription": "The basic standing posture: feet grounded, legs active, spine tall and shoulders relaxed. It is the reference alignment every other standing pose is measured against.",
+  "steps": [
+    "Stand with the feet hip-width apart and spread the weight evenly across both feet.",
+    "Engage the thighs lightly and let the tailbone drop so the pelvis is neutral.",
+    "Stack the ribs over the pelvis and the head over the ribs, arms relaxed by the sides.",
+    "Hold the posture for the prescribed time, breathing evenly.",
+    "Notice where the weight sits and rebalance it towards the middle of each foot."
+  ],
+  "formCues": [
+    "Lift and spread the toes once, then set them down; it resets the arch of the foot.",
+    "Keep the knees soft rather than locked back.",
+    "Let the shoulders roll back and down without pinning the shoulder blades together."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/mountain-pose-main.webp"
+  }
+}

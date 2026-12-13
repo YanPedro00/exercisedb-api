@@ -1,0 +1,43 @@
+{
+  "id": "plyo-push-up",
+  "name": "Plyo Push-Up",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "plyometrics",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 7,
+  "shortDescription": "An explosive push-up where the hands leave the floor at the top, training upper-body power.",
+  "steps": [
+    "Set up in a standard push-up position with hands shoulder-width.",
+    "Lower yourself with control until the chest nearly touches the floor.",
+    "Drive up explosively so the hands leave the floor.",
+    "Land softly with the elbows slightly bent.",
+    "Repeat without pausing for the prescribed reps."
+  ],
+  "formCues": [
+    "Keep the body in a straight line — no piking or sagging.",
+    "Land softly with bent elbows to absorb impact.",
+    "Drop to knees if you cannot clear the floor cleanly."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power"
+  ],
+  "tags": [
+    "push_day",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/plyo-push-up-start.webp",
+    "peak": "/images/exercises/plyo-push-up-peak.webp"
+  }
+}

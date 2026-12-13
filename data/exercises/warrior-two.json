@@ -1,0 +1,43 @@
+{
+  "id": "warrior-two",
+  "name": "Warrior II",
+  "bodyPart": "upper legs",
+  "target": "gluteus medius",
+  "secondaryMuscles": [
+    "adductors",
+    "lateral deltoid"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A wide-stance pose with the front knee bent, the hips open to the side and the arms extended in line with the shoulders.",
+  "steps": [
+    "Stand wide with the front foot turned out ninety degrees and the back foot slightly in.",
+    "Bend the front knee until it stacks over the ankle and tracks towards the middle toes.",
+    "Open the hips and chest to the side and extend the arms parallel to the floor.",
+    "Hold the position for the prescribed time, gazing over the front hand.",
+    "Straighten the front leg and repeat on the other side."
+  ],
+  "formCues": [
+    "Keep the front knee from drifting inwards; press it towards the little-toe side.",
+    "Stack the shoulders over the hips rather than leaning towards the front leg.",
+    "Shorten the stance if the front thigh cannot get close to parallel."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "calisthenics"
+  ],
+  "images": {
+    "main": "/images/exercises/warrior-two-main.webp"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "cable-upright-row",
+  "name": "Cable Upright Row",
+  "bodyPart": "shoulders",
+  "target": "lateral deltoid",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "biceps brachii"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An upright row performed with a cable for constant tension on the lateral deltoids and traps.",
+  "steps": [
+    "Stand in front of a cable machine and grip a straight bar or rope at thigh height.",
+    "Pull the bar up toward your chin, leading with your elbows.",
+    "Lower under control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep elbows higher than your wrists.",
+    "Avoid shrugging excessively."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/cable-upright-row-start.webp",
+    "peak": "/images/exercises/cable-upright-row-peak.webp"
+  }
+}

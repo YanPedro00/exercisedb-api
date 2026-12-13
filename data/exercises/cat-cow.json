@@ -1,0 +1,43 @@
+{
+  "id": "cat-cow",
+  "name": "Cat-Cow",
+  "bodyPart": "back",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "transverse abdominis",
+    "trapezius"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A kneeling flow that alternates between rounding the spine towards the ceiling and letting it sag while the chest opens, moving every segment of the back through its range.",
+  "steps": [
+    "Start on all fours with the hands under the shoulders and the knees under the hips.",
+    "Exhale and round the spine towards the ceiling, tucking the tailbone and letting the head drop.",
+    "Inhale and reverse it: let the belly sink, lift the chest and tailbone, and look slightly forward.",
+    "Move between the two shapes slowly, one breath per position.",
+    "Finish in a neutral spine and sit back onto the heels."
+  ],
+  "formCues": [
+    "Let the breath set the tempo rather than rushing between the two positions.",
+    "Keep the hands pressing evenly so the shoulders do not collapse towards the floor.",
+    "Move the whole spine, including the neck, instead of hinging only at the lower back."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/cat-cow-main.webp"
+  }
+}

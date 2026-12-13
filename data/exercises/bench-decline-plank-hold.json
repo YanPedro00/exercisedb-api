@@ -1,0 +1,50 @@
+{
+  "id": "bench-decline-plank-hold",
+  "name": "Bench Decline Plank Hold",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "obliques",
+    "serratus anterior"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A plank with your hands on the floor and your feet on a bench behind you, so that your body slopes downward toward your hands. The raised feet shift more of your weight onto the shoulders and make the abdominal muscles work harder than in a normal plank.",
+  "steps": [
+    "Place a bench behind you and put the tops of your feet on it, then put your hands on the floor under your shoulders with your arms straight.",
+    "Walk your hands to a position where your body is in one straight line from your head to your heels.",
+    "Squeeze your glutes, brace your abs and push the floor away so that your shoulders do not sink between your shoulder blades.",
+    "Keep your neck in line with your spine and look at the floor between your hands.",
+    "Hold the position for the planned time, breathing slowly.",
+    "Lower your knees to the floor and rest."
+  ],
+  "formCues": [
+    "Do not let the hips sag or rise above the line; stop the set when the line breaks.",
+    "Keep your hands directly under your shoulders so that the weight is carried by the skeleton, not by sore wrists.",
+    "Use a lower step if the bench is too high to keep a straight line."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "calisthenics",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "main": "/images/exercises/bench-decline-plank-hold-main.webp"
+  }
+}

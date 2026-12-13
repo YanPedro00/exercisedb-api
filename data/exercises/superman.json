@@ -1,0 +1,46 @@
+{
+  "id": "superman",
+  "name": "Superman",
+  "bodyPart": "back",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A bodyweight lower-back exercise performed prone, lifting arms and legs simultaneously.",
+  "steps": [
+    "Lie face down with arms extended overhead.",
+    "Simultaneously lift your arms, chest, and legs off the floor.",
+    "Hold briefly at the top.",
+    "Lower under control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Squeeze glutes as you lift.",
+    "Avoid jerking movements."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "rehabilitation"
+  ],
+  "tags": [
+    "core",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/superman-start.webp",
+    "peak": "/images/exercises/superman-peak.webp"
+  }
+}

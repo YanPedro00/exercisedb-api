@@ -1,0 +1,49 @@
+{
+  "id": "one-arm-kettlebell-row",
+  "name": "One Arm Kettlebell Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "posterior deltoid",
+    "trapezius"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A unilateral rowing exercise with bench support, building the lats and mid-back one side at a time.",
+  "steps": [
+    "Place one hand and knee on a bench for support.",
+    "Hold a kettlebell in the opposite hand with your arm extended.",
+    "Pull the kettlebell toward your hip by driving your elbow back.",
+    "Squeeze your back at the top of the movement.",
+    "Lower the kettlebell with control.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Keep your torso square to the floor throughout the set.",
+    "Pull with your back muscles rather than just your arm.",
+    "Keep your neck neutral, eyes on the floor just ahead."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/one-arm-kettlebell-row-start.webp",
+    "peak": "/images/exercises/one-arm-kettlebell-row-peak.webp"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "chest-supported-smith-machine-row",
+  "name": "Chest-Supported Smith Machine Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "posterior deltoid"
+  ],
+  "equipment": "smith machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A row performed against an inclined pad inside the Smith machine, where the chest support removes the lower back from the movement and the guided bar keeps the pull in one line.",
+  "steps": [
+    "Set an incline bench inside the Smith machine facing the bar, and set the bar low enough that your arms hang straight when you lean on the pad.",
+    "Stand astride the bench with your feet planted and your chest resting against the top of the pad.",
+    "Take an overhand grip a little wider than shoulder-width and unhook the bar with your arms extended.",
+    "Pull the bar up to your lower chest, leading with your elbows and squeezing the shoulder blades together at the top.",
+    "Lower the bar under control until your arms are straight again, and repeat for the desired number of repetitions."
+  ],
+  "formCues": [
+    "Keep your chest on the pad for every repetition. The moment you push off it to move the weight you have turned this back into a bent-over row and given up the reason for the setup.",
+    "Lead with the elbows and stop when they pass your torso. Pulling further only rolls the shoulders forward and the fixed bar path leaves nowhere for them to go.",
+    "Because your lower back is doing nothing here, this is the row to use on a day when a bent-over row is not an option -- match the weight to what your back can pull, not to what your legs could brace."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "pull_day",
+    "lower_back_safe",
+    "knee_safe",
+    "no_axial_load",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/chest-supported-smith-machine-row-start.webp",
+    "peak": "/images/exercises/chest-supported-smith-machine-row-peak.webp"
+  }
+}

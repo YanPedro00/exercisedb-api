@@ -1,0 +1,48 @@
+{
+  "id": "seated-dumbbell-curl",
+  "name": "Seated Dumbbell Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis",
+    "brachioradialis"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A seated bicep curl with dumbbells, the upright seated position removing body momentum for stricter form.",
+  "steps": [
+    "Sit on a bench with a dumbbell in each hand.",
+    "Let your arms hang at your sides with palms facing forward.",
+    "Curl both dumbbells toward your shoulders by flexing your biceps.",
+    "Squeeze at the top of the movement.",
+    "Lower the dumbbells with control.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your elbows pinned at your sides throughout.",
+    "Avoid leaning back to help lift the weight.",
+    "Straighten your arms fully at the bottom of each rep."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/seated-dumbbell-curl-start.webp",
+    "peak": "/images/exercises/seated-dumbbell-curl-peak.webp"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "neck-side-stretch",
+  "name": "Neck Side Stretch",
+  "bodyPart": "back",
+  "target": "trapezius",
+  "secondaryMuscles": [],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A gentle stretch that lengthens the upper trapezius and side of the neck by tilting the ear toward the shoulder.",
+  "steps": [
+    "Sit or stand tall with your shoulders relaxed.",
+    "Tilt your head so one ear drops toward that shoulder.",
+    "Rest that hand lightly over your head for gentle weight.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Let the weight of your hand do the work — do not pull hard.",
+    "Keep the opposite shoulder pressed down."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/neck-side-stretch-main.webp"
+  }
+}

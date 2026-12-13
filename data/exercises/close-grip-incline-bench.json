@@ -1,0 +1,46 @@
+{
+  "id": "close-grip-incline-bench",
+  "name": "Close-Grip Incline Bench Press",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "pectoralis major"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An incline bench press with a close grip targeting the triceps and upper chest.",
+  "steps": [
+    "Set bench to an incline. Grip the barbell with hands shoulder-width or closer.",
+    "Lower the bar to your upper chest.",
+    "Press back up.",
+    "Repeat."
+  ],
+  "formCues": [
+    "The incline increases the stretch on the long head of the triceps.",
+    "Tuck elbows to keep the focus on triceps."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/close-grip-incline-bench-start.webp",
+    "peak": "/images/exercises/close-grip-incline-bench-peak.webp"
+  }
+}

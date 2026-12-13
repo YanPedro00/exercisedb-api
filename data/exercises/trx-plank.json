@@ -1,0 +1,47 @@
+{
+  "id": "trx-plank",
+  "name": "TRX Plank",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "obliques"
+  ],
+  "equipment": "suspension trainer",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A plank variation with feet suspended in TRX straps, increasing instability and core demand.",
+  "steps": [
+    "Place both feet in the TRX foot cradles.",
+    "Assume a forearm or high plank position on the floor.",
+    "Keep your body in a straight line from head to heels.",
+    "Brace your core and squeeze your glutes.",
+    "Hold the position for the desired time.",
+    "Lower your knees to exit safely."
+  ],
+  "formCues": [
+    "Do not let your hips sag toward the floor or pike upward.",
+    "Stack your shoulders directly over your elbows or hands.",
+    "Minimize strap sway by pressing your feet gently into the cradles."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "knee_safe",
+    "no_axial_load",
+    "shoulder_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/trx-plank-main.webp"
+  }
+}

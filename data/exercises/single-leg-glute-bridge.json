@@ -1,0 +1,44 @@
+{
+  "id": "single-leg-glute-bridge",
+  "name": "Single Leg Glute Bridge",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A unilateral glute bridge that loads one glute at a time and helps even out side-to-side imbalances.",
+  "steps": [
+    "Lie on your back with one knee bent, foot flat, the other leg extended straight.",
+    "Brace the core and squeeze the glute on the working side.",
+    "Drive the hips up by pressing through the working heel.",
+    "Pause at the top with the body in a straight line from shoulders to knee.",
+    "Lower under control. Complete reps per side, then switch."
+  ],
+  "formCues": [
+    "Keep the extended leg in line with the working thigh.",
+    "Squeeze the glute hard at the top — do not push with the lower back.",
+    "Slow the lowering phase for more stimulus."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "glute_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/single-leg-glute-bridge-start.webp",
+    "peak": "/images/exercises/single-leg-glute-bridge-peak.webp"
+  }
+}

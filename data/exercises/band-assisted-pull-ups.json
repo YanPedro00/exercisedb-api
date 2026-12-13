@@ -1,0 +1,49 @@
+{
+  "id": "band-assisted-pull-ups",
+  "name": "Band Assisted Pull Ups",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "forearm flexors",
+    "posterior deltoid",
+    "rhomboids"
+  ],
+  "equipment": "resistance band",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A pull-up variation using a resistance band for assistance, reducing the load to build toward unassisted reps.",
+  "steps": [
+    "Loop a resistance band over the pull-up bar and step one foot into it.",
+    "Grip the bar with palms facing away, shoulder-width apart.",
+    "Pull your chest toward the bar by driving your elbows down.",
+    "Lower yourself under control to a full hang.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Avoid letting the band's recoil bounce you out of the bottom.",
+    "Keep the banded foot steady so the band cannot slip off.",
+    "Progress to thinner bands as your pulling strength increases."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/band-assisted-pull-ups-start.webp",
+    "peak": "/images/exercises/band-assisted-pull-ups-peak.webp"
+  }
+}

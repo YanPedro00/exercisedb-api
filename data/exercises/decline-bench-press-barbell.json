@@ -1,0 +1,47 @@
+{
+  "id": "decline-bench-press-barbell",
+  "name": "Decline Barbell Bench Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A barbell compound press on a decline bench emphasizing the lower chest.",
+  "steps": [
+    "Set the bench to a decline angle. Lie down and secure your feet.",
+    "Grip the bar slightly wider than shoulder-width.",
+    "Lower the bar to your lower chest, then press back up.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Control the descent.",
+    "Keep elbows at about 45 degrees to the torso."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/decline-bench-press-barbell-start.webp",
+    "peak": "/images/exercises/decline-bench-press-barbell-peak.webp"
+  }
+}

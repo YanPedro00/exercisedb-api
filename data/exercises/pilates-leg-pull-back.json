@@ -1,0 +1,46 @@
+{
+  "id": "pilates-leg-pull-back",
+  "name": "Pilates Leg Pull Back",
+  "bodyPart": "core",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "hamstrings",
+    "posterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A reverse plank with alternating leg lifts: the hips stay high while one leg at a time is raised, so the glutes and the back of the trunk work against the shifting support.",
+  "steps": [
+    "Sit with the legs straight and the hands on the floor behind the hips, fingers pointing forward.",
+    "Press into the hands and heels and lift the hips into a reverse plank.",
+    "Keeping the hips level and high, lift one straight leg as far as the pelvis stays still.",
+    "Lower the leg under control and repeat with the other one.",
+    "Finish the set and lower the hips to the floor."
+  ],
+  "formCues": [
+    "Stop the leg lift where the hips start to drop; height is not the point.",
+    "Keep the chest open and the shoulders away from the ears.",
+    "Bend the knees slightly if the straight-leg version pulls at the hamstrings."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/pilates-leg-pull-back-start.webp",
+    "peak": "/images/exercises/pilates-leg-pull-back-peak.webp"
+  }
+}

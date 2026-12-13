@@ -1,0 +1,46 @@
+{
+  "id": "bent-arm-ez-bar-pullover",
+  "name": "Bent-Arm EZ-Bar Pullover",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "posterior deltoid",
+    "serratus anterior",
+    "triceps brachii"
+  ],
+  "equipment": "ez bar",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A bent-arm pullover on a flat bench using an EZ-bar — wrist-friendlier than the straight barbell version while keeping the deep lat and pec stretch.",
+  "steps": [
+    "Lie on a flat bench holding an EZ-bar with a narrow overhand grip on the inner bends.",
+    "Start with the bar above your chest, elbows bent to roughly 90 degrees.",
+    "Keep the elbow angle fixed and lower the bar back in an arc overhead until a deep stretch is felt in the lats and pecs.",
+    "Pull the bar back over the chest along the same arc, without straightening the elbows.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "The elbow angle stays fixed — only the shoulder moves.",
+    "Bent elbows shorten the lever, so you can usually handle a little more weight than in a straight-arm pullover.",
+    "If the lower back arches, plant the feet more firmly and brace the abs."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "pull_day",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/bent-arm-ez-bar-pullover-start.webp",
+    "peak": "/images/exercises/bent-arm-ez-bar-pullover-peak.webp"
+  }
+}

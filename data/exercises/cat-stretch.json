@@ -1,0 +1,41 @@
+{
+  "id": "cat-stretch",
+  "name": "Cat Stretch",
+  "bodyPart": "back",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "rhomboids",
+    "trapezius"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A kneeling stretch that rounds the spine upward to lengthen the back muscles.",
+  "steps": [
+    "Start on all fours, hands under shoulders and knees under hips.",
+    "Round your spine up toward the ceiling.",
+    "Tuck your chin toward your chest.",
+    "Hold for 20 to 30 seconds, breathing steadily."
+  ],
+  "formCues": [
+    "Push the floor away with your hands to spread the shoulder blades.",
+    "Relax and keep breathing throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/cat-stretch-main.webp"
+  }
+}

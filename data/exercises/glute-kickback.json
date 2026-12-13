@@ -1,0 +1,45 @@
+{
+  "id": "glute-kickback",
+  "name": "Glute Kickback",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A bodyweight glute isolation exercise performed on all fours to develop gluteus maximus strength and shape.",
+  "steps": [
+    "Begin on all fours with hands under shoulders and knees under hips.",
+    "Keeping the knee bent at 90 degrees, drive one heel toward the ceiling.",
+    "Squeeze the glute at the top of the movement.",
+    "Lower the leg back to the starting position with control.",
+    "Complete all reps, then switch sides."
+  ],
+  "formCues": [
+    "Keep your hips square to the floor — avoid rotating.",
+    "Focus on squeezing the glute, not just lifting the leg.",
+    "Add a resistance band or cable for progressive overload."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "glute_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/glute-kickback-start.webp",
+    "peak": "/images/exercises/glute-kickback-peak.webp"
+  }
+}

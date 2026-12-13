@@ -1,0 +1,43 @@
+{
+  "id": "warrior-three",
+  "name": "Warrior III",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "gluteus medius"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A single-leg balance with the torso and the lifted leg parallel to the floor, forming one long line from the fingertips to the raised heel.",
+  "steps": [
+    "Stand on one leg with the knee soft and the hips level.",
+    "Hinge forward from the hips as the other leg lifts behind you.",
+    "Continue until the torso and the lifted leg are roughly parallel to the floor.",
+    "Reach the arms forward, back along the body or out to the sides, and hold for the prescribed time.",
+    "Lower the leg and repeat on the other side."
+  ],
+  "formCues": [
+    "Keep the lifted hip from opening upwards; both hip points face the floor.",
+    "Flex the lifted foot and press the heel back to keep the leg active.",
+    "Rest the hands on blocks or a wall while you are building the balance."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "calisthenics"
+  ],
+  "images": {
+    "main": "/images/exercises/warrior-three-main.webp"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "incline-bench-press",
+  "name": "Incline Barbell Bench Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A barbell pressing movement on an incline bench targeting the upper chest.",
+  "steps": [
+    "Lie on an incline bench set to 30-45 degrees.",
+    "Grip the bar slightly wider than shoulder-width and unrack.",
+    "Lower the bar to your upper chest.",
+    "Press the bar back up to full extension.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your shoulder blades pinched together against the bench.",
+    "Lower the bar without bouncing it off your chest.",
+    "Keep your feet planted and your glutes on the bench."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/incline-bench-press-start.webp",
+    "peak": "/images/exercises/incline-bench-press-peak.webp"
+  }
+}

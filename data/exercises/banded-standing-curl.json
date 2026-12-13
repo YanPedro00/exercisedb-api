@@ -1,0 +1,43 @@
+{
+  "id": "banded-standing-curl",
+  "name": "Banded Standing Leg Curl",
+  "bodyPart": "upper legs",
+  "target": "hamstrings",
+  "secondaryMuscles": [
+    "gastrocnemius"
+  ],
+  "equipment": "loop band",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing hamstring curl using a loop band anchored around the ankle, useful for travel or as a low-load hamstring finisher.",
+  "steps": [
+    "Loop a resistance band around one ankle and anchor the other end under your standing foot or a fixed point in front of you.",
+    "Stand tall, holding onto something for balance if needed, with a slight bend in the standing knee.",
+    "Curl the banded heel up and back toward your glute, keeping the thigh still.",
+    "Squeeze the hamstring at the top, then lower under control to a full stretch.",
+    "Complete all reps on one side, then switch legs."
+  ],
+  "formCues": [
+    "Keep the thigh stationary — only the lower leg should move.",
+    "Avoid swinging the hips to generate momentum.",
+    "Use a lighter band if you can't control the descent."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "pull_day"
+  ],
+  "images": {
+    "start": "/images/exercises/banded-standing-curl-start.webp",
+    "peak": "/images/exercises/banded-standing-curl-peak.webp"
+  }
+}

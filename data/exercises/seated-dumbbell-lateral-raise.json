@@ -1,0 +1,48 @@
+{
+  "id": "seated-dumbbell-lateral-raise",
+  "name": "Seated Dumbbell Lateral Raise",
+  "bodyPart": "shoulders",
+  "target": "lateral deltoid",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "trapezius"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A seated isolation exercise raising dumbbells out to the sides, targeting the side deltoids without leg drive.",
+  "steps": [
+    "Sit on a bench with a dumbbell in each hand at your sides.",
+    "Keep your back upright and core braced.",
+    "Raise both dumbbells out to the sides until they reach shoulder height.",
+    "Keep a slight bend in your elbows.",
+    "Lower the dumbbells with control.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Use a light weight to keep the raise strict.",
+    "Lead with your elbows rather than your hands.",
+    "Raise to shoulder height and lower with control."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/seated-dumbbell-lateral-raise-start.webp",
+    "peak": "/images/exercises/seated-dumbbell-lateral-raise-peak.webp"
+  }
+}

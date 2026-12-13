@@ -1,0 +1,47 @@
+{
+  "id": "decline-bench-press",
+  "name": "Decline Bench Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A compound chest press on a decline bench with a dumbbell in each hand, targeting the lower pectorals.",
+  "steps": [
+    "Set the bench to a decline angle. Lie down and secure your feet.",
+    "Hold a dumbbell in each hand above your chest, then lower them to the sides of your lower chest.",
+    "Press the dumbbells back up to the start.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your back flat on the bench.",
+    "Use a spotter when working with heavier loads."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/decline-bench-press-start.webp",
+    "peak": "/images/exercises/decline-bench-press-peak.webp"
+  }
+}

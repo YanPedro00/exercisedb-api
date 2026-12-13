@@ -1,0 +1,41 @@
+{
+  "id": "banded-figure-4-stretch",
+  "name": "Banded Figure-4 Stretch",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gluteus medius"
+  ],
+  "equipment": "resistance band",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A lying glute stretch in a figure-4 position, using a band to draw both legs toward the chest.",
+  "steps": [
+    "Lie on your back and cross one ankle over the opposite thigh.",
+    "Loop a band around the supporting thigh.",
+    "Pull both legs toward your chest with the band.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Keep your head and shoulders relaxed on the floor.",
+    "Let the crossed knee fall open."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/banded-figure-4-stretch-main.webp"
+  }
+}

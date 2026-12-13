@@ -1,0 +1,50 @@
+{
+  "id": "step-ups",
+  "name": "Step Ups",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gastrocnemius",
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A lower-body exercise stepping onto a bench, building strength in the quads and glutes.",
+  "steps": [
+    "Stand facing a sturdy box or bench.",
+    "Place one foot fully on the box surface.",
+    "Drive through that heel to lift your body onto the box.",
+    "Bring your trailing foot up to stand fully on the box.",
+    "Step back down leading with the same foot.",
+    "Alternate legs or complete all reps on one side before switching."
+  ],
+  "formCues": [
+    "Push through the lead heel rather than springing off the back leg.",
+    "Keep your torso upright and avoid leaning forward excessively.",
+    "Control the descent instead of dropping off the box."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load",
+    "knee_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/step-ups-start.webp",
+    "peak": "/images/exercises/step-ups-peak.webp"
+  }
+}

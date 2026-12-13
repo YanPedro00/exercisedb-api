@@ -1,0 +1,48 @@
+{
+  "id": "double-kettlebell-clean-and-press",
+  "name": "Double Kettlebell Clean and Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "quadriceps",
+    "rectus abdominis",
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "A full-body power exercise that cleans two kettlebells from the floor to the racked position at the shoulders and then presses both overhead to lockout in one continuous sequence.",
+  "steps": [
+    "Stand with two kettlebells on the floor between your feet, feet about hip-width apart, and hinge at the hips to grip one handle in each hand.",
+    "Drive through your legs and extend your hips explosively to pull both kettlebells up, then rotate your elbows under and catch the bells in the racked position at the front of your shoulders.",
+    "Brace your core and press both kettlebells overhead until your arms are fully locked out.",
+    "Lower the kettlebells back to the racked position, then down to the floor under control.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep the kettlebells close to your body during the clean and punch your hands around and through the handles as you catch them, so the bells settle on your forearms instead of banging into them.",
+    "Use a slight dip-drive from the legs and hips to start the press, then finish with the shoulders — keep your core tight so you do not lean back under the load.",
+    "At lockout keep your wrists straight and the kettlebells stacked over your elbows and shoulders, with your head returning to a neutral position between the bells."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "strength",
+    "hypertrophy"
+  ],
+  "tags": [
+    "push_day"
+  ],
+  "images": {
+    "start": "/images/exercises/double-kettlebell-clean-and-press-start.webp",
+    "peak": "/images/exercises/double-kettlebell-clean-and-press-peak.webp"
+  }
+}

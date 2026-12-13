@@ -1,0 +1,46 @@
+{
+  "id": "bear-crawl",
+  "name": "Bear Crawl",
+  "bodyPart": "full body",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "obliques",
+    "quadriceps",
+    "triceps brachii"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A quadruped bodyweight crawl on hands and toes with the knees hovering just off the floor, building shoulder stability and core control as you travel forward.",
+  "steps": [
+    "Start on all fours with your hands under your shoulders and knees under your hips.",
+    "Tuck your toes and lift your knees a few centimeters off the floor.",
+    "Keeping your back flat and hips low, step your right hand and left foot forward together.",
+    "Then move your left hand and right foot, crawling forward in a controlled rhythm.",
+    "Keep your core braced and your hips from swaying side to side."
+  ],
+  "formCues": [
+    "Move opposite hand and foot together, like an exaggerated crawl.",
+    "Keep your knees low and hips level — do not let them pop up or rock."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance"
+  ],
+  "tags": [
+    "full_body",
+    "conditioning",
+    "core",
+    "bodyweight"
+  ],
+  "images": {
+    "start": "/images/exercises/bear-crawl-start.webp",
+    "peak": "/images/exercises/bear-crawl-peak.webp"
+  }
+}

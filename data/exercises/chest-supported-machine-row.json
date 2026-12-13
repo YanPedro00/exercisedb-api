@@ -1,0 +1,50 @@
+{
+  "id": "chest-supported-machine-row",
+  "name": "Chest-Supported Machine Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "posterior deltoid",
+    "trapezius"
+  ],
+  "equipment": "seated row machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A seated rowing machine exercise with a chest pad that supports the torso, so the lats and the muscles between the shoulder blades do the pulling and the lower back stays out of it. You pull the handles back by driving the elbows behind you, then let them return forward with control.",
+  "steps": [
+    "Adjust the seat so the handles sit at lower-chest height, then sit with your chest against the pad and your feet planted.",
+    "Reach forward and take the handles with your arms extended and your shoulders relaxed.",
+    "Brace your trunk, then pull the handles back by driving your elbows behind you.",
+    "Squeeze your shoulder blades together at the end of the pull without lifting your chest off the pad.",
+    "Pause briefly, then extend your arms to return the handles forward under control.",
+    "Repeat for the planned repetitions, keeping your chest on the pad throughout."
+  ],
+  "formCues": [
+    "Pull with the elbows rather than the hands, so the lats and mid-back lead and the biceps assist.",
+    "Keep the chest on the pad and the shoulders down; shrugging or leaning back turns the row into an upper trapezius pull.",
+    "Let the shoulder blades spread forward at the start of each repetition to get a full stretch before the next pull."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "pull_day",
+    "lower_back_safe",
+    "knee_safe",
+    "no_axial_load",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/chest-supported-machine-row-start.webp",
+    "peak": "/images/exercises/chest-supported-machine-row-peak.webp"
+  }
+}

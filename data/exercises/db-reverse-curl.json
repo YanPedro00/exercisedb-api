@@ -1,0 +1,44 @@
+{
+  "id": "db-reverse-curl",
+  "name": "Dumbbell Reverse Curl",
+  "bodyPart": "upper arms",
+  "target": "brachialis",
+  "secondaryMuscles": [
+    "biceps brachii"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A curl variation with a pronated grip targeting the brachialis and forearm extensors.",
+  "steps": [
+    "Hold dumbbells with an overhand grip at your sides.",
+    "Curl them up to shoulder height.",
+    "Lower under control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep wrists neutral throughout.",
+    "Controlled movement is key."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/db-reverse-curl-start.webp",
+    "peak": "/images/exercises/db-reverse-curl-peak.webp"
+  }
+}

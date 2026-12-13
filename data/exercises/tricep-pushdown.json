@@ -1,0 +1,43 @@
+{
+  "id": "tricep-pushdown",
+  "name": "Cable Tricep Pushdown",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [],
+  "equipment": "cable",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An isolation exercise targeting the triceps using a cable machine.",
+  "steps": [
+    "Stand facing a cable machine with a straight bar attachment.",
+    "Grip the bar and pin your elbows to your sides.",
+    "Push the bar down until your arms are fully extended.",
+    "Slowly return to the starting position.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your torso upright.",
+    "Only your forearms should move."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/tricep-pushdown-start.webp",
+    "peak": "/images/exercises/tricep-pushdown-peak.webp"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "balance-dome-glute-bridge",
+  "name": "Balance Dome Glute Bridge",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "hamstrings",
+    "transverse abdominis"
+  ],
+  "equipment": "bosu ball",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A glute bridge with both feet on a balance dome: lying on your back with your heels or soles on the domed top, you lift your hips until your body is straight from shoulders to knees. The unstable surface makes the glutes and hamstrings work harder to keep the hips level.",
+  "steps": [
+    "Lie on your back on the floor with your knees bent and place both feet on the top of a balance dome with the domed side up.",
+    "Rest your arms flat on the floor beside you with your palms down.",
+    "Brace your trunk and press through your feet to lift your hips off the floor.",
+    "Raise your hips until your body forms a straight line from your shoulders to your knees.",
+    "Squeeze your glutes at the top and keep your hips level while the dome moves under your feet.",
+    "Lower your hips slowly to the floor and repeat for the planned repetitions."
+  ],
+  "formCues": [
+    "Press your whole foot into the dome rather than only the heel, which keeps the surface steadier.",
+    "Do not arch your lower back at the top; finish the lift with your glutes.",
+    "Master the floor glute bridge first and move your feet closer to the dome only when you can keep your hips level."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "hypertrophy"
+  ],
+  "tags": [
+    "glute_focus",
+    "leg_day",
+    "lower_back_safe",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/balance-dome-glute-bridge-start.webp",
+    "peak": "/images/exercises/balance-dome-glute-bridge-peak.webp"
+  }
+}

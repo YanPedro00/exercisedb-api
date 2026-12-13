@@ -1,0 +1,46 @@
+{
+  "id": "kettlebell-single-leg-deadlift",
+  "name": "Kettlebell Single Leg Deadlift",
+  "bodyPart": "back",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "gluteus medius"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A single-leg hip hinge holding a kettlebell, training the hamstrings and glutes while challenging balance.",
+  "steps": [
+    "Hold a kettlebell in one hand and stand on the opposite leg.",
+    "Hinge at the hip and lower the kettlebell toward the floor.",
+    "Extend your free leg straight back for balance.",
+    "Lower until your torso is parallel to the floor.",
+    "Drive through your standing heel to return to standing.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Keep your hips square to the floor as you hinge.",
+    "Keep a soft bend in your standing knee.",
+    "Fix your eyes on one spot to steady your balance."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "shoulder_safe",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-single-leg-deadlift-start.webp",
+    "peak": "/images/exercises/kettlebell-single-leg-deadlift-peak.webp"
+  }
+}

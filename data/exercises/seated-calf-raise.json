@@ -1,0 +1,45 @@
+{
+  "id": "seated-calf-raise",
+  "name": "Seated Calf Raise",
+  "bodyPart": "lower legs",
+  "target": "soleus",
+  "secondaryMuscles": [
+    "gastrocnemius"
+  ],
+  "equipment": "seated calf raise machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A machine calf raise performed seated to specifically target the soleus muscle.",
+  "steps": [
+    "Sit at a calf raise machine with the pads resting on your thighs.",
+    "Lower your heels as far as possible.",
+    "Raise up onto your toes.",
+    "Lower under control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "The bent knee slackens the gastrocnemius, so the soleus does more of the work.",
+    "Use a full range of motion."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/seated-calf-raise-start.webp",
+    "peak": "/images/exercises/seated-calf-raise-peak.webp"
+  }
+}

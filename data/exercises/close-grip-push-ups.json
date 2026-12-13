@@ -1,0 +1,47 @@
+{
+  "id": "close-grip-push-ups",
+  "name": "Close Grip Push Ups",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "serratus anterior"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A push-up variation with hands placed close together to emphasize the triceps.",
+  "steps": [
+    "Assume a push-up position with hands directly under your shoulders.",
+    "Keep your elbows tucked close to your ribs.",
+    "Lower your chest toward the floor.",
+    "Press back up to the starting position.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your elbows tracking backward, not flared out.",
+    "Maintain a rigid plank position throughout.",
+    "Slow the descent for greater triceps activation."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/close-grip-push-ups-start.webp",
+    "peak": "/images/exercises/close-grip-push-ups-peak.webp"
+  }
+}

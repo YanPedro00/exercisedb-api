@@ -1,0 +1,43 @@
+{
+  "id": "puppy-pose",
+  "name": "Puppy Pose",
+  "bodyPart": "shoulders",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "erector spinae",
+    "trapezius"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A kneeling pose halfway between child's pose and downward dog: the hips stay over the knees while the chest melts towards the floor, opening the shoulders and the upper back.",
+  "steps": [
+    "Kneel on all fours with the hips over the knees and the hands under the shoulders.",
+    "Walk the hands forward and lower the chest towards the floor, keeping the hips high.",
+    "Rest the forehead or the chin on the mat and let the armpits soften downwards.",
+    "Hold the position for the prescribed time, breathing into the upper back.",
+    "Walk the hands back and sit onto the heels to come out."
+  ],
+  "formCues": [
+    "Keep the hips stacked over the knees; sitting back turns this into child's pose.",
+    "Press the palms down and lift the elbows off the floor to keep the arms working.",
+    "Rest the forehead on a block if the chest does not reach comfortably."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/puppy-pose-main.webp"
+  }
+}

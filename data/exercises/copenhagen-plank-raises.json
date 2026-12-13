@@ -1,0 +1,51 @@
+{
+  "id": "copenhagen-plank-raises",
+  "name": "Copenhagen Plank Raises",
+  "bodyPart": "core",
+  "target": "adductors",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "quadratus lumborum",
+    "transverse abdominis"
+  ],
+  "equipment": "flat bench",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A dynamic version of the Copenhagen plank: you hold a side plank with the top leg resting on a flat bench and lift the lower leg up to meet it, then lower it again. The inner thigh muscles of both legs and the obliques work together, and the movement is demanding for the adductors.",
+  "steps": [
+    "Lie on your side next to a flat bench and place your top leg on it, with the knee or the inner foot resting on the bench.",
+    "Prop yourself up on the elbow of your lower arm, directly under the shoulder.",
+    "Lift your hips so that your body forms a straight line from your head to your top foot, with the lower leg hanging underneath.",
+    "Raise the lower leg up toward the bench until it nearly touches the top leg, keeping your hips high.",
+    "Lower the lower leg slowly without letting your hips drop, and repeat for the planned repetitions.",
+    "Rest, then switch sides."
+  ],
+  "formCues": [
+    "Start with the top knee on the bench and a short lever; move the foot of the top leg onto the bench only when the raises feel easy.",
+    "Keep your hips high and your body in one line; dropping the hips takes the load off the inner thighs.",
+    "Move slowly and stop if you feel a sharp pull in the groin; the adductors need a gentle build-up."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "core",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "core_focus",
+    "calisthenics",
+    "lower_back_safe",
+    "no_axial_load",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/copenhagen-plank-raises-start.webp",
+    "peak": "/images/exercises/copenhagen-plank-raises-peak.webp"
+  }
+}

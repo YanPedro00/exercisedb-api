@@ -1,0 +1,43 @@
+{
+  "id": "banded-squat",
+  "name": "Banded Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "loop band",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A bodyweight squat with a loop band above the knees to teach knees-out tracking.",
+  "steps": [
+    "Place a loop band just above the knees.",
+    "Stand with feet shoulder-width apart, toes slightly out.",
+    "Push the knees out against the band as you squat down.",
+    "Descend until thighs are parallel or below.",
+    "Drive through the heels to stand back up."
+  ],
+  "formCues": [
+    "Push the knees out against the band the whole rep.",
+    "Keep the chest up and the back flat.",
+    "Do not let the knees collapse inward."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day"
+  ],
+  "images": {
+    "start": "/images/exercises/banded-squat-start.webp",
+    "peak": "/images/exercises/banded-squat-peak.webp"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "skull-crusher",
+  "name": "Skull Crusher",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A lying triceps extension using a barbell to isolate the triceps through a full range of motion.",
+  "steps": [
+    "Lie on a flat bench holding a barbell over your chest with a narrow grip.",
+    "Lower the bar toward your forehead by bending at the elbows.",
+    "Extend your arms back to the start.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep upper arms vertical throughout.",
+    "Lower slowly to protect the elbows."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/skull-crusher-start.webp",
+    "peak": "/images/exercises/skull-crusher-peak.webp"
+  }
+}

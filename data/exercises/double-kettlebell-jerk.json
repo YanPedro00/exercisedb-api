@@ -1,0 +1,42 @@
+{
+  "id": "double-kettlebell-jerk",
+  "name": "Double Kettlebell Jerk",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "An overhead lift using a double dip-drive to launch two kettlebells from the rack to lockout, the hallmark lift of kettlebell sport.",
+  "steps": [
+    "Start with two kettlebells racked on the shoulders, elbows resting on the hips.",
+    "Perform a short dip at the knees, then explosively extend the legs to drive the kettlebells up.",
+    "As the bells rise, perform a second dip under them by bending the knees again.",
+    "Catch the kettlebells overhead with arms locked out, then stand fully upright.",
+    "Lower them back to the rack under control and repeat."
+  ],
+  "formCues": [
+    "The jerk is two dips, not one — the second dip is what lets you lock out with light arms.",
+    "Breathe on every rep, exhaling on each dip and drive, instead of holding your breath through the set."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "strength"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/double-kettlebell-jerk-start.webp",
+    "peak": "/images/exercises/double-kettlebell-jerk-peak.webp"
+  }
+}

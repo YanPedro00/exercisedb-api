@@ -1,0 +1,44 @@
+{
+  "id": "medicine-ball-slam",
+  "name": "Medicine Ball Slam",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "latissimus dorsi",
+    "obliques"
+  ],
+  "equipment": "slam ball",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An explosive full-body exercise where a soft slam ball is lifted overhead and driven into the floor with maximum force.",
+  "steps": [
+    "Stand with feet shoulder-width apart, holding a slam ball in front of your hips.",
+    "Lift the ball overhead by extending the hips and reaching tall.",
+    "Forcefully slam the ball into the floor between your feet, crunching through the core.",
+    "Catch the ball on the bounce or pick it up from the floor.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "Use a dead-bounce slam ball, not a traditional medicine ball — regular balls will bounce back into your face.",
+    "Finish with the whole body — it is a full swing, not just an arm throw."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "endurance"
+  ],
+  "tags": [
+    "core"
+  ],
+  "images": {
+    "start": "/images/exercises/medicine-ball-slam-start.webp",
+    "peak": "/images/exercises/medicine-ball-slam-peak.webp"
+  }
+}

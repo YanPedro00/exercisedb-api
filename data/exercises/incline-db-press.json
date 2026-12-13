@@ -1,0 +1,48 @@
+{
+  "id": "incline-db-press",
+  "name": "Incline Dumbbell Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An incline pressing movement emphasizing the upper chest.",
+  "steps": [
+    "Set bench to 30-degree incline and sit back with dumbbells at shoulder level.",
+    "Press dumbbells up and together until arms are fully extended.",
+    "Lower dumbbells back to shoulder level with control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your wrists stacked directly over your elbows.",
+    "Press up without banging the dumbbells together at the top.",
+    "Keep your shoulder blades pulled back against the bench."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/incline-db-press-start.webp",
+    "peak": "/images/exercises/incline-db-press-peak.webp"
+  }
+}

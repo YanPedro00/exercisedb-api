@@ -1,0 +1,45 @@
+{
+  "id": "banded-sumo-walk",
+  "name": "Banded Sumo Walk",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "quadriceps"
+  ],
+  "equipment": "loop band",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A wide-stance lateral walk with a loop band around the lower legs, targeting the glute medius and maximus.",
+  "steps": [
+    "Place a loop band around your lower legs, just above the ankles.",
+    "Drop into a quarter squat with feet wider than shoulder-width.",
+    "Step sideways in a wide stance, keeping tension on the band.",
+    "Bring the trailing foot in only partway so the band stays taut, and keep stepping for the prescribed distance before leading with the other leg.",
+    "Stay low throughout — do not stand up between steps."
+  ],
+  "formCues": [
+    "Keep tension on the band the entire set.",
+    "Stay in a quarter-squat — do not stand tall between steps.",
+    "Take small, controlled steps with toes pointed slightly out."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "endurance"
+  ],
+  "tags": [
+    "leg_day",
+    "glute_focus",
+    "warm_up"
+  ],
+  "images": {
+    "start": "/images/exercises/banded-sumo-walk-start.webp",
+    "peak": "/images/exercises/banded-sumo-walk-peak.webp"
+  }
+}

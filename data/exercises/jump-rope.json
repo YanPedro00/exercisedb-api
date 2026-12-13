@@ -1,0 +1,44 @@
+{
+  "id": "jump-rope",
+  "name": "Jump Rope",
+  "bodyPart": "full body",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "forearm flexors",
+    "quadriceps"
+  ],
+  "equipment": "jump rope",
+  "difficulty": "beginner",
+  "category": "cardio",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 11.8,
+  "shortDescription": "A classic cardio drill that trains calves, ankles, and timing with a rope and rhythmic hops.",
+  "steps": [
+    "Hold a jump rope handle in each hand with the rope behind you.",
+    "Swing the rope overhead and forward in a smooth arc.",
+    "Hop just high enough for the rope to pass under your feet.",
+    "Land softly on the balls of the feet, knees slightly bent.",
+    "Keep a steady rhythm for the prescribed interval."
+  ],
+  "formCues": [
+    "Use the wrists to spin the rope, not the shoulders.",
+    "Hop low — only an inch or two off the floor.",
+    "Stay tall with elbows close to the sides."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance"
+  ],
+  "tags": [
+    "full_body",
+    "warm_up",
+    "conditioning"
+  ],
+  "images": {
+    "main": "/images/exercises/jump-rope-main.webp"
+  }
+}

@@ -1,0 +1,4242 @@
+[
+  {
+    "id": "ab-wheel-rollout",
+    "name": "Ab Wheel Rollout",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "latissimus dorsi",
+      "obliques",
+      "serratus anterior"
+    ],
+    "equipment": "ab wheel",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A core exercise rolling a wheel forward and back, training anti-extension of the spine.",
+    "steps": [
+      "Kneel on the floor and grip the ab wheel handles shoulder-width.",
+      "Brace the core hard so the lower back stays neutral.",
+      "Roll the wheel slowly forward, extending the body as far as you can control.",
+      "Stop before the hips sag or the back arches.",
+      "Pull the wheel back to the knees by contracting the abs."
+    ],
+    "formCues": [
+      "Brace the core before each rep — do not let the lower back arch.",
+      "Build range gradually, stopping short of any hip sag.",
+      "Drop to a wall stop if you cannot control the bottom."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "core_focus"
+    ],
+    "images": {
+      "start": "/images/exercises/ab-wheel-rollout-start.webp",
+      "peak": "/images/exercises/ab-wheel-rollout-peak.webp"
+    }
+  },
+  {
+    "id": "balance-dome-crunch",
+    "name": "Balance Dome Crunch",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "obliques",
+      "transverse abdominis"
+    ],
+    "equipment": "bosu ball",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A crunch done lying with your lower back on the domed side of a balance dome. The dome lets you start the curl from a slightly extended position, which lengthens the abdominals, and its instability makes the trunk work to keep you steady.",
+    "steps": [
+      "Place the balance dome on the floor with the domed side up and sit on it, then lie back so your lower back rests on the dome.",
+      "Bend your knees and place your feet flat on the floor, about hip-width apart.",
+      "Put your hands behind your head with your elbows wide, without pulling on your neck.",
+      "Curl your shoulders and upper back up toward your hips by shortening the distance between your ribs and your pelvis.",
+      "Pause briefly at the top and keep your lower back on the dome.",
+      "Lower back slowly to the start and repeat for the planned repetitions."
+    ],
+    "formCues": [
+      "Lead with the ribcage rather than the head; your hands only support your head.",
+      "Do not let the dome roll away; keep your feet planted and your hips still.",
+      "Start with a small range and extend further back over the dome as your control improves."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "core",
+      "hypertrophy"
+    ],
+    "tags": [
+      "core",
+      "core_focus",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/balance-dome-crunch-start.webp",
+      "peak": "/images/exercises/balance-dome-crunch-peak.webp"
+    }
+  },
+  {
+    "id": "balance-dome-plank",
+    "name": "Balance Dome Plank",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "obliques",
+      "serratus anterior"
+    ],
+    "equipment": "bosu ball",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A forearm plank with the elbows on a balance dome. The unstable surface makes the shoulders and the whole trunk work harder to keep the body in a straight line from head to heels.",
+    "steps": [
+      "Place the balance dome on a flat floor with the domed side up and kneel behind it.",
+      "Put your forearms on the dome with your elbows under your shoulders.",
+      "Step your feet back into a plank with your body in a straight line from head to heels.",
+      "Squeeze your glutes and brace your abdominals, keeping your neck long.",
+      "Hold the position for the planned time while the dome moves under you.",
+      "Lower your knees to the floor to finish."
+    ],
+    "formCues": [
+      "Do not let your hips sag or pike up; a straight line from head to heels is the target.",
+      "Press your forearms into the dome and keep your shoulders away from your ears.",
+      "Make it easier by widening your feet, or harder by bringing them closer together."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics",
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load",
+      "shoulder_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/balance-dome-plank-main.webp"
+    }
+  },
+  {
+    "id": "ball-pike",
+    "name": "Ball Pike",
+    "bodyPart": "core",
+    "target": "obliques",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "hip flexors",
+      "serratus anterior"
+    ],
+    "equipment": "stability ball",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An advanced core exercise where the hips pike up while the feet roll a stability ball toward the chest.",
+    "steps": [
+      "Place the shins on a stability ball and hands on the floor in a high plank.",
+      "Brace the core and keep the legs straight.",
+      "Pike the hips up, rolling the ball toward the chest as the body forms an inverted V.",
+      "Pause briefly at the top.",
+      "Roll the ball back out to the starting plank."
+    ],
+    "formCues": [
+      "Keep the legs straight throughout — no knee bend.",
+      "Move at the hips, not the lower back.",
+      "Build up with knee tucks first if the pike is too hard."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "core_focus"
+    ],
+    "images": {
+      "start": "/images/exercises/ball-pike-start.webp",
+      "peak": "/images/exercises/ball-pike-peak.webp"
+    }
+  },
+  {
+    "id": "banded-pallof-press",
+    "name": "Banded Pallof Press",
+    "bodyPart": "core",
+    "target": "obliques",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "erector spinae",
+      "gluteus medius",
+      "rectus abdominis"
+    ],
+    "equipment": "resistance band",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An anti-rotation core exercise with a resistance band anchored beside you at chest height. You hold the band at your chest, press your hands straight out in front of you and resist the pull of the band that tries to turn your trunk, then bring your hands back. The abdominal muscles and obliques work to keep your body still.",
+    "steps": [
+      "Anchor a resistance band at chest height and stand sideways to it with your feet shoulder-width apart, holding the band with both hands at the centre of your chest.",
+      "Step away from the anchor until the band is under tension, with your knees slightly bent and your hips and shoulders facing forward.",
+      "Press your hands straight out in front of your chest until your arms are fully extended, without letting your trunk turn toward the anchor.",
+      "Hold for a moment with your body completely still.",
+      "Bring your hands back to your chest under control.",
+      "Complete the planned repetitions, then turn around and repeat on the other side."
+    ],
+    "formCues": [
+      "The work is in keeping your torso still, not in the press itself; use a lighter band if your hips or shoulders twist.",
+      "Stand tall with your ribs down and your glutes lightly squeezed.",
+      "Step further from the anchor or use a thicker band to make it harder."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "core",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "core_focus",
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/banded-pallof-press-start.webp",
+      "peak": "/images/exercises/banded-pallof-press-peak.webp"
+    }
+  },
+  {
+    "id": "barbell-ab-rollout",
+    "name": "Barbell Ab Rollout",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "latissimus dorsi",
+      "obliques",
+      "transverse abdominis"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A kneeling ab rollout using a loaded barbell with plates, giving smoother rolling and adjustable load compared to an ab wheel.",
+    "steps": [
+      "Load plates of equal size on both ends of a barbell and place it on the floor.",
+      "Kneel behind the bar and grip it shoulder-width, arms extended.",
+      "Brace the core hard, then roll the bar forward away from your body.",
+      "Go as far as you can keep a neutral spine — stop before the hips sag.",
+      "Pull the bar back to the starting position by contracting the abs and lats.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "Start with small plates for a limited range; graduate to 45s for full rollouts.",
+      "The moment the lower back arches or drops, stop — you've exceeded your range."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/barbell-ab-rollout-start.webp",
+      "peak": "/images/exercises/barbell-ab-rollout-peak.webp"
+    }
+  },
+  {
+    "id": "barbell-zercher-hold",
+    "name": "Barbell Zercher Hold",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "erector spinae",
+      "obliques",
+      "quadriceps"
+    ],
+    "equipment": "barbell",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A standing hold with a barbell cradled in the crooks of your elbows against your abdomen. The abs and the trunk stabilizers resist the pull of the bar, while the biceps and the upper back keep it close to your body.",
+    "steps": [
+      "Set a barbell on a rack at about the height of your lower ribs and place the crooks of your elbows under the bar.",
+      "Fold your arms and clasp your hands together in front of your chest to lock the bar against your body.",
+      "Lift the bar off the rack and step back, standing with your feet about shoulder-width apart.",
+      "Stand tall, brace your abs and keep your ribs down, so that the bar rests against your abdomen without pulling you forward.",
+      "Hold the position for the planned time, breathing slowly and keeping your elbows pressed together.",
+      "Return the bar to the rack, or lower it to the floor with control."
+    ],
+    "formCues": [
+      "Wrap a towel or a barbell pad around the bar, since it presses into the elbows and the abdomen.",
+      "Keep the bar close to your body and do not lean back to carry it; if you do, the weight is too heavy.",
+      "Start with a bar a little lighter than your Zercher squat load, since the bar rests on your arms for the whole hold."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "core",
+      "knee_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/barbell-zercher-hold-main.webp"
+    }
+  },
+  {
+    "id": "bear-plank-hold",
+    "name": "Bear Plank Hold",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "obliques",
+      "quadriceps",
+      "serratus anterior"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A static core hold on hands and knees in which the knees hover just above the floor while the back stays flat. It trains the abdominals and shoulders to stabilise the trunk and is a stepping stone to the full plank.",
+    "steps": [
+      "Start on hands and knees with the hands under the shoulders and the knees under the hips.",
+      "Tuck the toes under and brace the abdominals so the back is flat.",
+      "Press into the hands and lift the knees a couple of inches off the floor.",
+      "Hold the position with the hips level and the head in line with the spine.",
+      "Breathe steadily, then lower the knees to rest."
+    ],
+    "formCues": [
+      "Keep the knees close to the floor; lifting them higher turns the hold into a pike.",
+      "Spread the fingers and push the floor away so the shoulders do not collapse.",
+      "Keep the neck long and look at the floor slightly ahead of the hands."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics",
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load",
+      "shoulder_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/bear-plank-hold-main.webp"
+    }
+  },
+  {
+    "id": "bench-decline-plank-hold",
+    "name": "Bench Decline Plank Hold",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "obliques",
+      "serratus anterior"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A plank with your hands on the floor and your feet on a bench behind you, so that your body slopes downward toward your hands. The raised feet shift more of your weight onto the shoulders and make the abdominal muscles work harder than in a normal plank.",
+    "steps": [
+      "Place a bench behind you and put the tops of your feet on it, then put your hands on the floor under your shoulders with your arms straight.",
+      "Walk your hands to a position where your body is in one straight line from your head to your heels.",
+      "Squeeze your glutes, brace your abs and push the floor away so that your shoulders do not sink between your shoulder blades.",
+      "Keep your neck in line with your spine and look at the floor between your hands.",
+      "Hold the position for the planned time, breathing slowly.",
+      "Lower your knees to the floor and rest."
+    ],
+    "formCues": [
+      "Do not let the hips sag or rise above the line; stop the set when the line breaks.",
+      "Keep your hands directly under your shoulders so that the weight is carried by the skeleton, not by sore wrists.",
+      "Use a lower step if the bench is too high to keep a straight line."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "main": "/images/exercises/bench-decline-plank-hold-main.webp"
+    }
+  },
+  {
+    "id": "bench-hollow-hold",
+    "name": "Bench Hollow Hold",
+    "bodyPart": "core",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "obliques",
+      "quadriceps",
+      "transverse abdominis"
+    ],
+    "equipment": "flat bench",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A static core hold performed lying on a flat bench: the arms reach overhead and the shoulders and straight legs are lifted into a shallow hollow shape while the lower back stays pressed into the bench.",
+    "steps": [
+      "Lie on your back on a flat bench with the glutes and lower back on the pad and the legs extended.",
+      "Reach the arms overhead beside the ears.",
+      "Brace the abdominals and press the lower back into the bench.",
+      "Lift the shoulders and the straight legs a few inches to form a shallow hollow.",
+      "Hold the position while breathing steadily, then lower to rest."
+    ],
+    "formCues": [
+      "If the lower back arches off the pad, raise the legs higher or bend the knees slightly.",
+      "Keep the ribs pulled down and the neck relaxed.",
+      "Hold only as long as you can keep the lower back flat."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "core_focus",
+      "calisthenics",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "requires_bench"
+    ],
+    "images": {
+      "main": "/images/exercises/bench-hollow-hold-main.webp"
+    }
+  },
+  {
+    "id": "bench-leg-pull-in",
+    "name": "Bench Leg Pull-In",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "hip flexors",
+      "obliques"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "dynamic",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 3.5,
+    "shortDescription": "A seated core exercise on a flat bench: leaning back with your hands on the bench, you pull the knees toward the chest to train the rectus abdominis.",
+    "steps": [
+      "Sit on a flat bench, grip its edges beside or just behind your hips and lean your torso back slightly.",
+      "Extend your legs out in front of you with your feet off the floor.",
+      "Pull your knees toward your chest, bringing the torso slightly forward to meet them.",
+      "Extend the legs back out under control without letting your feet touch the floor.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "formCues": [
+      "Keep your chest lifted and your back straight; do not round forward.",
+      "Control the eccentric; do not let gravity drop the legs.",
+      "Squeeze the abs at the top of each rep for a stronger contraction."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "endurance"
+    ],
+    "tags": [
+      "core",
+      "calisthenics",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/bench-leg-pull-in-start.webp",
+      "peak": "/images/exercises/bench-leg-pull-in-peak.webp"
+    }
+  },
+  {
+    "id": "bent-knee-copenhagen-raises",
+    "name": "Bent-Knee Copenhagen Raises",
+    "bodyPart": "core",
+    "target": "adductors",
+    "secondaryMuscles": [
+      "gluteus medius",
+      "quadratus lumborum",
+      "transverse abdominis"
+    ],
+    "equipment": "flat bench",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A shorter-lever version of the Copenhagen plank raise. In a side plank with your top leg on a flat bench, you bend the knee of your lower leg and lift it up toward the bench, then lower it again. The inner thigh muscles and the obliques work as in the straight-leg version, with less load on the lower leg.",
+    "steps": [
+      "Lie on your side next to a flat bench and place the inside of your top leg or foot on it, with the top knee slightly bent or straight.",
+      "Prop yourself up on the elbow of your lower arm, directly under your shoulder.",
+      "Lift your hips so that your body forms a straight line from your head to your top leg, and bend the knee of your lower leg under you.",
+      "Raise the bent lower knee up toward the bench, keeping your hips high.",
+      "Lower the knee slowly without letting your hips drop, and repeat for the planned repetitions.",
+      "Rest, then switch sides."
+    ],
+    "formCues": [
+      "Use this version to build up to the straight-leg Copenhagen raise; the bent knee shortens the lever and lowers the load.",
+      "Keep your hips high and your body in one line; dropping the hips takes the load off the inner thighs.",
+      "Move slowly and stop if you feel a sharp pull in the groin; the adductors need a gentle build-up."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "core",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "core_focus",
+      "calisthenics",
+      "lower_back_safe",
+      "no_axial_load",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/bent-knee-copenhagen-raises-start.webp",
+      "peak": "/images/exercises/bent-knee-copenhagen-raises-peak.webp"
+    }
+  },
+  {
+    "id": "bicycle-crunch",
+    "name": "Bicycle Crunch",
+    "bodyPart": "core",
+    "target": "obliques",
+    "secondaryMuscles": [
+      "hip flexors"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A dynamic crunch variation targeting both the rectus abdominis and obliques.",
+    "steps": [
+      "Lie on your back with hands behind your head and legs raised.",
+      "Bring one knee toward your chest while rotating your torso to meet it with the opposite elbow.",
+      "Extend that leg while bringing the other knee in.",
+      "Continue alternating in a pedaling motion.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Avoid pulling on your neck with your hands.",
+      "Lead the rotation with your shoulder, not your elbow.",
+      "Move slowly and deliberately rather than racing through reps."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "core",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/bicycle-crunch-start.webp",
+      "peak": "/images/exercises/bicycle-crunch-peak.webp"
+    }
+  },
+  {
+    "id": "bird-dog-hold",
+    "name": "Bird Dog Hold",
+    "bodyPart": "core",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "obliques",
+      "posterior deltoid"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 3.5,
+    "shortDescription": "A static core hold balancing on all fours with one arm and the opposite leg extended, training spinal stability.",
+    "steps": [
+      "Start on all fours with hands under shoulders and knees under hips.",
+      "Extend one arm forward and the opposite leg back.",
+      "Keep your core tight and body level.",
+      "Hold the position without rotating your torso.",
+      "Hold for time. Complete on one side, then switch."
+    ],
+    "formCues": [
+      "Reach long through your fingertips and heel in opposite directions.",
+      "Push the floor away with your supporting hand to stay stable.",
+      "Breathe steadily instead of holding your breath."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load",
+      "shoulder_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/bird-dog-hold-main.webp"
+    }
+  },
+  {
+    "id": "bird-dog",
+    "name": "Bird-Dog",
+    "bodyPart": "core",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "gluteus maximus"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A core stability exercise extending opposite arm and leg to challenge the erector spinae and deep core.",
+    "steps": [
+      "Start on all fours with a neutral spine.",
+      "Extend your right arm forward and left leg back simultaneously.",
+      "Hold for a moment, then return.",
+      "Repeat on the other side.",
+      "Alternate."
+    ],
+    "formCues": [
+      "Move slowly and with control.",
+      "Keep hips level throughout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "rehabilitation"
+    ],
+    "tags": [
+      "core",
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/bird-dog-start.webp",
+      "peak": "/images/exercises/bird-dog-peak.webp"
+    }
+  },
+  {
+    "id": "boat-pose",
+    "name": "Boat Pose",
+    "bodyPart": "core",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "erector spinae",
+      "quadriceps"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A seated balance on the sit bones with the legs lifted and the chest tall, holding a V shape that loads the hip flexors and the whole front of the trunk.",
+    "steps": [
+      "Sit on the floor with the knees bent and the feet flat, hands resting behind the thighs.",
+      "Lean back until you balance just behind the sit bones and lift the chest so the spine stays long.",
+      "Lift the shins until they are parallel to the floor, then straighten the legs as far as the back stays flat.",
+      "Reach the arms forward beside the legs and hold the position for the prescribed time.",
+      "Lower the feet under control to finish."
+    ],
+    "formCues": [
+      "Keep the chest lifted; the moment the back rounds, bend the knees again.",
+      "Hold behind the thighs if the hamstrings limit you more than the core does.",
+      "Breathe steadily instead of bracing against a held breath."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics"
+    ],
+    "images": {
+      "main": "/images/exercises/boat-pose-main.webp"
+    }
+  },
+  {
+    "id": "cable-crunch",
+    "name": "Cable Crunch",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "obliques",
+      "transverse abdominis"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A kneeling abdominal exercise flexing the spine against cable resistance, allowing progressive loading of the rectus abdominis.",
+    "steps": [
+      "Kneel in front of a cable machine with a rope attachment at the top.",
+      "Hold the rope near your forehead with elbows bent.",
+      "Crunch down by flexing your spine and bringing your elbows to your thighs.",
+      "Squeeze your abs hard at the bottom.",
+      "Return to the start position and repeat."
+    ],
+    "formCues": [
+      "Avoid pulling the rope down with your arms.",
+      "Keep your hips fixed so movement comes from the spine.",
+      "Exhale fully as you crunch down."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "lower_back_safe",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/cable-crunch-start.webp",
+      "peak": "/images/exercises/cable-crunch-peak.webp"
+    }
+  },
+  {
+    "id": "cable-pallof-press",
+    "name": "Cable Pallof Press",
+    "bodyPart": "core",
+    "target": "obliques",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "erector spinae",
+      "gluteus medius",
+      "rectus abdominis"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 3.5,
+    "shortDescription": "An anti-rotation core exercise in which a cable pulls you sideways while you press a handle straight out from your chest and refuse to let your torso turn.",
+    "steps": [
+      "Set a cable at chest height and take the handle in both hands, standing side-on to the machine.",
+      "Step away until there is real tension on the cable, with your feet about shoulder-width apart and knees softly bent.",
+      "Bring the handle to the centre of your chest and brace your trunk and glutes.",
+      "Press the handle straight out in front of you until your arms are extended, resisting the pull that wants to rotate you toward the machine.",
+      "Hold the extended position for a moment, then bring the handle back to your chest under control.",
+      "Complete the desired reps, then turn around and repeat facing the other way."
+    ],
+    "formCues": [
+      "Nothing should rotate. If your shoulders turn toward the cable as you press, reduce the weight — the point is the rotation that does not happen.",
+      "The further you step from the machine, the longer the lever and the harder it gets, so you can change difficulty without touching the weight stack.",
+      "Keep your arms level with your chest and your shoulders down; letting the handle drift up turns it into a front raise."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "core",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "core_focus",
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/cable-pallof-press-start.webp",
+      "peak": "/images/exercises/cable-pallof-press-peak.webp"
+    }
+  },
+  {
+    "id": "camel-pose",
+    "name": "Camel Pose",
+    "bodyPart": "core",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "pectoralis major",
+      "quadriceps"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A kneeling backbend that opens the front of the hips, the abdomen and the chest while the hands support the position on the heels or the lower back.",
+    "steps": [
+      "Kneel with the knees hip-width apart and the hips stacked over the knees.",
+      "Place the hands on the back of the pelvis with the fingers pointing down and lift the chest.",
+      "Press the hips forward and arch back, reaching for the heels if the position stays comfortable.",
+      "Hold the pose for the prescribed time, keeping the neck in line with the spine.",
+      "Bring the hands back to the pelvis and come up chest-first."
+    ],
+    "formCues": [
+      "Keep the hips over the knees; letting them travel back turns the pose into a collapse.",
+      "Tuck the toes under and rest the hands on raised heels if the full reach is too deep.",
+      "Come out slowly: lifting the head first is what usually makes people dizzy."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/camel-pose-main.webp"
+    }
+  },
+  {
+    "id": "captains-chair-knee-raise",
+    "name": "Captain's Chair Knee Raise",
+    "bodyPart": "core",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "obliques",
+      "transverse abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A bodyweight core exercise performed on a captain's chair that targets the lower abs and hip flexors.",
+    "steps": [
+      "Position yourself in the captain's chair with your back flat against the pad and forearms on the armrests.",
+      "Let your legs hang straight down.",
+      "Engage your core and raise your knees toward your chest.",
+      "Hold briefly at the top, then lower slowly to the starting position.",
+      "Repeat for the desired reps."
+    ],
+    "formCues": [
+      "Avoid swinging the legs for momentum.",
+      "Exhale as you raise your knees.",
+      "Keep your back pressed against the pad throughout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "core_focus"
+    ],
+    "images": {
+      "start": "/images/exercises/captains-chair-knee-raise-start.webp",
+      "peak": "/images/exercises/captains-chair-knee-raise-peak.webp"
+    }
+  },
+  {
+    "id": "captains-chair-leg-raise",
+    "name": "Captain's Chair Leg Raise",
+    "bodyPart": "core",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "obliques",
+      "transverse abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A bodyweight core exercise on a captain's chair that targets the lower abs and hip flexors with straight legs for greater difficulty.",
+    "steps": [
+      "Position yourself in the captain's chair with your back flat against the pad and forearms on the armrests.",
+      "Let your legs hang straight down.",
+      "Keeping your legs straight, raise them until parallel with the floor or higher.",
+      "Hold briefly at the top, then lower slowly.",
+      "Repeat for the desired reps."
+    ],
+    "formCues": [
+      "Keep your legs as straight as possible throughout.",
+      "Avoid swinging — control the movement with your core.",
+      "For less difficulty, bend the knees slightly."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "core_focus"
+    ],
+    "images": {
+      "start": "/images/exercises/captains-chair-leg-raise-start.webp",
+      "peak": "/images/exercises/captains-chair-leg-raise-peak.webp"
+    }
+  },
+  {
+    "id": "cobra-stretch",
+    "name": "Cobra Stretch",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "hip flexors",
+      "transverse abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A prone backbend that stretches the abdominals and front of the torso by lifting the chest.",
+    "steps": [
+      "Lie face down with your hands under your shoulders.",
+      "Press through your hands to lift your chest off the floor.",
+      "Keep your hips and legs on the floor, shoulders relaxed.",
+      "Hold for 20 to 30 seconds, breathing steadily."
+    ],
+    "formCues": [
+      "Keep your elbows slightly bent — do not force full extension.",
+      "Draw your shoulders down away from your ears."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/cobra-stretch-main.webp"
+    }
+  },
+  {
+    "id": "cocoons",
+    "name": "Cocoons",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "hip flexors",
+      "obliques"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A dynamic ab exercise combining a knee tuck and an upper-body crunch from a full-body extended position.",
+    "steps": [
+      "Lie face-up on the floor with arms extended overhead and legs extended, hovering slightly off the floor.",
+      "Simultaneously tuck the knees toward the chest and sweep the arms forward into a crunch.",
+      "Try to touch the hands to the shins at the top.",
+      "Reverse the motion smoothly, re-extending arms and legs back to the hover.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "Feet and hands never touch the floor between reps — that's the whole drill.",
+      "Exhale sharply at the top of the tuck."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "endurance"
+    ],
+    "tags": [
+      "core",
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/cocoons-start.webp",
+      "peak": "/images/exercises/cocoons-peak.webp"
+    }
+  },
+  {
+    "id": "copenhagen-plank",
+    "name": "Copenhagen Plank",
+    "bodyPart": "core",
+    "target": "adductors",
+    "secondaryMuscles": [
+      "gluteus medius",
+      "quadratus lumborum",
+      "transverse abdominis"
+    ],
+    "equipment": "flat bench",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A demanding side plank in which the top leg rests on a flat bench and the lower leg is held off the floor. The inner thigh muscles of the top leg and the obliques hold the body in a straight line, which makes it a classic exercise for the adductors and the trunk.",
+    "steps": [
+      "Lie on your side next to a flat bench and place your top leg on it, with the inside of the foot or the lower part of the leg resting on the bench.",
+      "Prop yourself up on the elbow of your lower arm, directly under your shoulder.",
+      "Lift your hips so that your body forms a straight line from your head to your top foot, and let the lower leg hang or lift it toward the bench.",
+      "Keep your hips high and your trunk steady, and breathe evenly.",
+      "Hold for the planned time, then lower your hips back to the floor.",
+      "Rest, then switch sides."
+    ],
+    "formCues": [
+      "Start with the top knee on the bench and a short lever; move the foot of the top leg onto the bench only when the hold feels easy.",
+      "Press your forearm into the floor and keep your shoulder away from your ear.",
+      "Stop if you feel a sharp pull in the groin; the adductors need a gentle build-up."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "core",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "core_focus",
+      "calisthenics",
+      "lower_back_safe",
+      "no_axial_load",
+      "requires_bench"
+    ],
+    "images": {
+      "main": "/images/exercises/copenhagen-plank-main.webp"
+    }
+  },
+  {
+    "id": "copenhagen-plank-raises",
+    "name": "Copenhagen Plank Raises",
+    "bodyPart": "core",
+    "target": "adductors",
+    "secondaryMuscles": [
+      "gluteus medius",
+      "quadratus lumborum",
+      "transverse abdominis"
+    ],
+    "equipment": "flat bench",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A dynamic version of the Copenhagen plank: you hold a side plank with the top leg resting on a flat bench and lift the lower leg up to meet it, then lower it again. The inner thigh muscles of both legs and the obliques work together, and the movement is demanding for the adductors.",
+    "steps": [
+      "Lie on your side next to a flat bench and place your top leg on it, with the knee or the inner foot resting on the bench.",
+      "Prop yourself up on the elbow of your lower arm, directly under the shoulder.",
+      "Lift your hips so that your body forms a straight line from your head to your top foot, with the lower leg hanging underneath.",
+      "Raise the lower leg up toward the bench until it nearly touches the top leg, keeping your hips high.",
+      "Lower the lower leg slowly without letting your hips drop, and repeat for the planned repetitions.",
+      "Rest, then switch sides."
+    ],
+    "formCues": [
+      "Start with the top knee on the bench and a short lever; move the foot of the top leg onto the bench only when the raises feel easy.",
+      "Keep your hips high and your body in one line; dropping the hips takes the load off the inner thighs.",
+      "Move slowly and stop if you feel a sharp pull in the groin; the adductors need a gentle build-up."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "core",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "core_focus",
+      "calisthenics",
+      "lower_back_safe",
+      "no_axial_load",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/copenhagen-plank-raises-start.webp",
+      "peak": "/images/exercises/copenhagen-plank-raises-peak.webp"
+    }
+  },
+  {
+    "id": "cross-body-crunch",
+    "name": "Cross-Body Crunch",
+    "bodyPart": "core",
+    "target": "obliques",
+    "secondaryMuscles": [
+      "rectus abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "dynamic",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 3.5,
+    "shortDescription": "A floor oblique crunch that draws the opposite elbow and knee toward each other, hitting the obliques and rectus together.",
+    "steps": [
+      "Lie face-up on the floor with knees bent and hands lightly behind the ears.",
+      "Crunch up and rotate, bringing the right elbow toward the left knee as the knee draws up.",
+      "Return to the starting position under control.",
+      "Repeat on the other side, alternating every rep."
+    ],
+    "formCues": [
+      "Twist from the ribcage, not the arms; the elbows follow the shoulders.",
+      "Lower back stays on the floor throughout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "endurance"
+    ],
+    "tags": [
+      "core",
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/cross-body-crunch-start.webp",
+      "peak": "/images/exercises/cross-body-crunch-peak.webp"
+    }
+  },
+  {
+    "id": "crunches",
+    "name": "Crunches",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "obliques"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 3.5,
+    "shortDescription": "A basic abdominal exercise focusing on the rectus abdominis.",
+    "steps": [
+      "Lie on your back with knees bent and hands behind your head.",
+      "Curl your upper body toward your knees, lifting your shoulder blades off the floor.",
+      "Squeeze your abs at the top.",
+      "Lower with control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Avoid pulling on your neck with your hands.",
+      "Exhale as you curl up and inhale on the way down.",
+      "Keep your lower back pressed into the floor throughout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "core",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/crunches-start.webp",
+      "peak": "/images/exercises/crunches-peak.webp"
+    }
+  },
+  {
+    "id": "dead-bug",
+    "name": "Dead Bug",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "hip flexors"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A supine core exercise coordinating opposite limb extension to train deep core stability.",
+    "steps": [
+      "Lie on your back with arms extended toward the ceiling and knees at 90 degrees.",
+      "Lower your right arm and left leg toward the floor while keeping the lower back pressed down.",
+      "Return to start.",
+      "Repeat on the other side.",
+      "Alternate."
+    ],
+    "formCues": [
+      "Press your lower back into the floor at all times.",
+      "Move slowly."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "rehabilitation"
+    ],
+    "tags": [
+      "core",
+      "lower_back_safe",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/dead-bug-start.webp",
+      "peak": "/images/exercises/dead-bug-peak.webp"
+    }
+  },
+  {
+    "id": "dead-bug-hold",
+    "name": "Dead Bug Hold",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "hip flexors"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "The extended position of the dead bug held for time: lying on the back with one arm overhead and the opposite leg straightened just above the floor, keeping the lower back flat against the ground.",
+    "steps": [
+      "Lie on your back with the arms pointing at the ceiling and the hips and knees bent to 90 degrees.",
+      "Press the lower back into the floor and keep it there for the whole set.",
+      "Extend one arm overhead and straighten the opposite leg until both hover just above the floor.",
+      "Hold that extended position for the prescribed time without letting the ribs flare or the back arch.",
+      "Return to the start and repeat with the other arm and leg."
+    ],
+    "formCues": [
+      "If the lower back lifts off the floor, keep the leg higher rather than reaching for the ground.",
+      "Breathe out slowly during the hold; holding your breath is what usually breaks the brace.",
+      "Keep the extended arm beside the ear, not out to the side."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "rehabilitation"
+    ],
+    "tags": [
+      "core",
+      "lower_back_safe",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "main": "/images/exercises/dead-bug-hold-main.webp"
+    }
+  },
+  {
+    "id": "decline-crunch",
+    "name": "Decline Crunch",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "hip flexors",
+      "obliques"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 3.5,
+    "shortDescription": "A crunch performed on a decline bench, increasing the range of motion and resistance on the abs.",
+    "steps": [
+      "Secure your feet at the top of a decline bench.",
+      "Lie back with hands crossed on your chest or behind your head.",
+      "Crunch up by flexing your spine toward your knees.",
+      "Squeeze your abs at the top.",
+      "Lower under control and repeat."
+    ],
+    "formCues": [
+      "Curl your spine up rather than pulling on your neck.",
+      "Exhale as you crunch and squeeze the abs at the top.",
+      "Lower slowly instead of dropping back to the bench."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/decline-crunch-start.webp",
+      "peak": "/images/exercises/decline-crunch-peak.webp"
+    }
+  },
+  {
+    "id": "downward-dog-knee-tuck",
+    "name": "Downward Dog Knee Tuck",
+    "bodyPart": "core",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "serratus anterior",
+      "transverse abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A moving core drill held in downward dog: the hips stay high while one knee is drawn in under the chest and sent back to the start, alternating sides. The shoulders support the whole set, so the trunk works without the low-hip position of a plank.",
+    "steps": [
+      "Set up in downward dog with the hands shoulder-width apart and the hips high.",
+      "Press the floor away and brace the trunk so the lower back stays long.",
+      "Draw one knee in towards the chest, rounding the upper back slightly as it comes in.",
+      "Extend the leg back to the starting position under control.",
+      "Repeat with the other leg and keep alternating for the desired number of repetitions."
+    ],
+    "formCues": [
+      "Keep the hips high; letting them drop turns this into a mountain climber.",
+      "Draw the knee in with the abdominals rather than by hopping off the standing foot.",
+      "Push the shoulders away from the ears so the upper body does not sink between the arms."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/downward-dog-knee-tuck-start.webp",
+      "peak": "/images/exercises/downward-dog-knee-tuck-peak.webp"
+    }
+  },
+  {
+    "id": "downward-dog-to-knee-drive",
+    "name": "Downward Dog to Knee Drive",
+    "bodyPart": "core",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "gluteus maximus",
+      "serratus anterior"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "From three-legged dog the lifted leg folds forward so the knee travels towards the elbow or the nose, then extends back up. The shoulders hold the position while the trunk does the folding, one side at a time.",
+    "steps": [
+      "Set up in downward dog and lift one leg behind you into three-legged dog.",
+      "Press both hands down and shift the weight slightly forward.",
+      "Round the upper back and drive that knee forward towards the elbow or the nose.",
+      "Extend the leg back up to three-legged dog under control.",
+      "Finish the repetitions on that side and repeat on the other."
+    ],
+    "formCues": [
+      "Let the upper back round as the knee comes in; a flat back stops the knee short.",
+      "Keep the shoulders over the wrists as you shift forward rather than collapsing past them.",
+      "Lift the leg only as high as the hips stay level on the way back out."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/downward-dog-to-knee-drive-start.webp",
+      "peak": "/images/exercises/downward-dog-to-knee-drive-peak.webp"
+    }
+  },
+  {
+    "id": "dragon-flag",
+    "name": "Dragon Flag",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "erector spinae",
+      "hip flexors",
+      "obliques",
+      "transverse abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A demanding core hold performed on a bench: gripping behind your head, you raise your entire body into a rigid straight line supported only by your upper back.",
+    "steps": [
+      "Lie on a bench and grip it firmly behind your head.",
+      "Raise your body up so only your upper back stays on the bench.",
+      "Keep your body rigid in a straight line.",
+      "Lower your body under control until nearly horizontal.",
+      "Raise back up and repeat."
+    ],
+    "formCues": [
+      "Keep your body rigid from shoulders to toes and move only at the shoulders.",
+      "Lower as slowly as you can — the eccentric is the exercise.",
+      "Start with tucked or single-leg progressions before the full flag."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/dragon-flag-start.webp",
+      "peak": "/images/exercises/dragon-flag-peak.webp"
+    }
+  },
+  {
+    "id": "dumbbell-side-bend",
+    "name": "Dumbbell Side Bend",
+    "bodyPart": "core",
+    "target": "obliques",
+    "secondaryMuscles": [
+      "erector spinae",
+      "quadratus lumborum",
+      "transverse abdominis"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A standing oblique isolation exercise using a dumbbell to develop lateral core strength and stability.",
+    "steps": [
+      "Stand upright holding a dumbbell in one hand at your side.",
+      "Keep the opposite hand on your hip or behind your head.",
+      "Bend laterally toward the dumbbell side, lowering it along your thigh.",
+      "Return to upright, then bend to the opposite side using only your obliques.",
+      "Complete all reps per side."
+    ],
+    "formCues": [
+      "Avoid leaning forward or backward — move strictly sideways.",
+      "Use a controlled tempo in both directions.",
+      "Keep the weight close to your leg throughout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "core_focus"
+    ],
+    "images": {
+      "start": "/images/exercises/dumbbell-side-bend-start.webp",
+      "peak": "/images/exercises/dumbbell-side-bend-peak.webp"
+    }
+  },
+  {
+    "id": "flutter-kicks",
+    "name": "Flutter Kicks",
+    "bodyPart": "core",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "transverse abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A supine core drill alternating small up-and-down leg kicks while the lower back stays pressed to the floor.",
+    "steps": [
+      "Lie flat on your back with your legs extended.",
+      "Place your hands under your glutes for support.",
+      "Lift both legs a few inches off the floor.",
+      "Alternate kicking your legs up and down in a small range.",
+      "Keep your core braced and lower back pressed down.",
+      "Continue for the desired duration or reps."
+    ],
+    "formCues": [
+      "Press your lower back into the floor for the whole set.",
+      "Keep the kicks small and steady rather than big and wild.",
+      "Raise your legs higher if you feel your lower back arching."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/flutter-kicks-start.webp",
+      "peak": "/images/exercises/flutter-kicks-peak.webp"
+    }
+  },
+  {
+    "id": "half-moon-pose",
+    "name": "Half Moon Pose",
+    "bodyPart": "core",
+    "target": "gluteus medius",
+    "secondaryMuscles": [
+      "erector spinae",
+      "quadriceps"
+    ],
+    "equipment": "",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A standing side balance on one leg and one hand, with the top leg lifted to hip height and the chest turned open towards the ceiling.",
+    "steps": [
+      "From a wide standing stance, bend the front knee and place the bottom hand on the floor or a block ahead of the front foot.",
+      "Shift the weight forward and lift the back leg until it is parallel to the floor.",
+      "Straighten the standing leg and stack the top hip over the bottom one, reaching the top arm to the ceiling.",
+      "Hold the balance for the prescribed time with the lifted foot flexed.",
+      "Lower the back foot down and repeat on the other side."
+    ],
+    "formCues": [
+      "Use a block under the bottom hand; reaching the floor is not the point of the pose.",
+      "Press the lifted heel towards the wall behind you to keep the leg switched on.",
+      "Look at the floor instead of up if the balance keeps breaking."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics"
+    ],
+    "images": {
+      "main": "/images/exercises/half-moon-pose-main.webp"
+    }
+  },
+  {
+    "id": "hanging-knee-raise",
+    "name": "Hanging Knee Raise",
+    "bodyPart": "core",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "forearm flexors",
+      "obliques"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A hanging core exercise on a pull-up bar that targets the lower abs and hip flexors with bent knees.",
+    "steps": [
+      "Hang from a pull-up bar with an overhand grip, arms fully extended.",
+      "Engage your core and raise your knees toward your chest.",
+      "Hold briefly at the top.",
+      "Lower your legs slowly back to the starting position.",
+      "Repeat for the desired reps."
+    ],
+    "formCues": [
+      "Avoid swinging — initiate the movement from your core.",
+      "Exhale as you raise your knees.",
+      "Progress to straight-leg raises when this feels easy."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "core_focus"
+    ],
+    "images": {
+      "start": "/images/exercises/hanging-knee-raise-start.webp",
+      "peak": "/images/exercises/hanging-knee-raise-peak.webp"
+    }
+  },
+  {
+    "id": "hanging-l-sit",
+    "name": "Hanging L-Sit",
+    "bodyPart": "core",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "forearm flexors",
+      "latissimus dorsi",
+      "quadriceps",
+      "transverse abdominis"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A static core hold hanging from a bar with the legs extended straight in front of the body at hip height, forming an L shape. It demands strong abdominals, hip flexors and grip.",
+    "steps": [
+      "Hang from a pull-up bar with an overhand grip, arms straight and the shoulders pulled down.",
+      "Brace the abdominals and lift the straight legs until they are parallel to the floor.",
+      "Keep the knees locked and the toes pointed, with the legs together.",
+      "Hold the position without swinging, breathing steadily.",
+      "Lower the legs under control to a dead hang."
+    ],
+    "formCues": [
+      "If the legs drop below parallel, bend the knees (a tuck hold) and build up from there.",
+      "Keep the shoulders active; do not hang passively from the joints.",
+      "Squeeze the legs together and point the toes to keep the line tight."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength"
+    ],
+    "tags": [
+      "core_focus",
+      "calisthenics",
+      "grip_focus",
+      "knee_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "main": "/images/exercises/hanging-l-sit-main.webp"
+    }
+  },
+  {
+    "id": "hanging-leg-raise",
+    "name": "Hanging Leg Raise",
+    "bodyPart": "core",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "obliques"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An advanced core exercise performed hanging from a bar.",
+    "steps": [
+      "Hang from a pull-up bar with an overhand grip.",
+      "Raise your legs in front of you until they are parallel to the floor.",
+      "Hold briefly, then lower with control.",
+      "Avoid swinging.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Curl your pelvis up at the top to fully engage your abs.",
+      "Keep your shoulders engaged rather than hanging passively.",
+      "Bend your knees to make the movement easier if needed."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "lower_back_safe",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/hanging-leg-raise-start.webp",
+      "peak": "/images/exercises/hanging-leg-raise-peak.webp"
+    }
+  },
+  {
+    "id": "hanging-pike",
+    "name": "Hanging Pike",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "forearm flexors",
+      "hip flexors",
+      "latissimus dorsi"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 4.5,
+    "shortDescription": "A strict hanging leg raise taken to the bar — legs stay straight and the feet rise all the way to the hands.",
+    "steps": [
+      "Hang from a pull-up bar with a shoulder-width overhand grip.",
+      "Engage the lats and brace the core to create a hollow body.",
+      "Keeping the legs perfectly straight, lift them in a smooth arc up to the bar.",
+      "Aim to touch the toes to the bar between the hands.",
+      "Lower the legs slowly back to the hanging position and repeat."
+    ],
+    "formCues": [
+      "No swinging — every rep starts from a dead hang with a braced trunk.",
+      "If full range is too hard, raise only to horizontal and build up."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/hanging-pike-start.webp",
+      "peak": "/images/exercises/hanging-pike-peak.webp"
+    }
+  },
+  {
+    "id": "hanging-tuck-hold",
+    "name": "Hanging Tuck Hold",
+    "bodyPart": "core",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "forearm flexors",
+      "latissimus dorsi",
+      "obliques",
+      "transverse abdominis"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A static core hold hanging from a bar with the knees pulled up toward the chest. It trains the abdominals and hip flexors and is a step toward the hanging L-sit.",
+    "steps": [
+      "Hang from a pull-up bar with an overhand grip and the arms straight.",
+      "Brace the abdominals and pull the knees up toward the chest, rounding the lower back slightly.",
+      "Keep the knees together and the thighs at or above hip height.",
+      "Hold the tucked position without swinging and breathe steadily.",
+      "Lower the legs under control to a full hang."
+    ],
+    "formCues": [
+      "Curl the pelvis up rather than just lifting the knees; the abdominals should do the work.",
+      "Keep the shoulders pulled away from the ears.",
+      "End the set when the knees start to drop or the body starts to swing."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "core_focus",
+      "calisthenics",
+      "grip_focus",
+      "knee_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "main": "/images/exercises/hanging-tuck-hold-main.webp"
+    }
+  },
+  {
+    "id": "heel-touches",
+    "name": "Heel Touches",
+    "bodyPart": "core",
+    "target": "obliques",
+    "secondaryMuscles": [],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A lying core exercise in which you crunch slightly to one side and reach the hand toward the heel, then alternate sides. It trains the obliques and the upper abdominals with the lower back kept on the floor.",
+    "steps": [
+      "Lie on your back with the knees bent and the feet flat on the floor, about hip-width apart.",
+      "Lift the head and shoulders slightly off the floor and reach the arms down along your sides.",
+      "Crunch to one side and reach that hand toward the heel on the same side.",
+      "Return to the center and reach toward the opposite heel.",
+      "Keep alternating sides in a smooth rhythm while the lower back stays on the floor.",
+      "Continue for the desired number of repetitions."
+    ],
+    "formCues": [
+      "Keep the neck long and the chin off the chest; lead with the ribcage, not the head.",
+      "Keep each reach small and controlled; the shoulder blades only just clear the floor.",
+      "Keep the feet planted and the lower back pressed into the floor throughout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "core_focus",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/heel-touches-start.webp",
+      "peak": "/images/exercises/heel-touches-peak.webp"
+    }
+  },
+  {
+    "id": "high-plank",
+    "name": "High Plank",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "erector spinae",
+      "obliques"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A plank variation with arms fully extended in a push-up position.",
+    "steps": [
+      "Start in a push-up position with arms fully extended.",
+      "Keep your body in a straight line from head to heels.",
+      "Brace your core and hold the position.",
+      "Breathe steadily throughout."
+    ],
+    "formCues": [
+      "Stack your shoulders directly above your wrists.",
+      "Squeeze your glutes to keep your hips from sagging.",
+      "Push the floor away to avoid sinking between your shoulder blades."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics",
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load",
+      "shoulder_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/high-plank-main.webp"
+    }
+  },
+  {
+    "id": "hollow-body-hold",
+    "name": "Hollow Body Hold",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "hip flexors",
+      "obliques",
+      "transverse abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "An isometric core hold borrowed from gymnastics, training total-body tension with the spine in a slight C-shape.",
+    "steps": [
+      "Lie on your back with arms extended overhead and legs straight.",
+      "Press the lower back firmly into the floor.",
+      "Lift the shoulders, head, and legs slightly off the floor.",
+      "Hold the position with arms and legs extended, body in a shallow banana shape.",
+      "Hold for the prescribed time."
+    ],
+    "formCues": [
+      "Keep the lower back glued to the floor — if it lifts, raise the legs higher.",
+      "Tuck the chin slightly to engage the upper abs.",
+      "Bend the knees to scale if the position breaks."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength"
+    ],
+    "tags": [
+      "core_focus",
+      "calisthenics"
+    ],
+    "images": {
+      "main": "/images/exercises/hollow-body-hold-main.webp"
+    }
+  },
+  {
+    "id": "human-flag",
+    "name": "Human Flag",
+    "bodyPart": "core",
+    "target": "latissimus dorsi",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "gluteus maximus",
+      "pectoralis major",
+      "rectus abdominis",
+      "triceps brachii"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An advanced calisthenics isometric hold with the body horizontal on a vertical pole, parallel to the ground.",
+    "steps": [
+      "Stand close to a sturdy vertical pole.",
+      "Grip the pole high with the top hand (overhand) and lower with the bottom hand (underhand).",
+      "Kick the legs up and out while pressing the bottom arm hard against the pole.",
+      "Extend the body horizontally so it forms a straight line parallel to the ground.",
+      "Hold the position with the body rigid for the target time.",
+      "Lower under control."
+    ],
+    "formCues": [
+      "Build up to the full flag with tucked and straddle progressions first.",
+      "The bottom arm pushes; the top arm pulls — they balance the lever.",
+      "Engage the lats, obliques, and glutes hard to stay rigid."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "hypertrophy"
+    ],
+    "tags": [
+      "calisthenics",
+      "core",
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "main": "/images/exercises/human-flag-main.webp"
+    }
+  },
+  {
+    "id": "incline-plank-hold",
+    "name": "Incline Plank Hold",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "obliques",
+      "serratus anterior"
+    ],
+    "equipment": "flat bench",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An easier version of the plank: with your forearms resting on a flat bench and your feet on the floor, you hold your body in a straight line from head to heels. The raised hands reduce the load on the shoulders and make it a good starting point for the full plank.",
+    "steps": [
+      "Place your forearms on a flat bench, with your elbows directly under your shoulders.",
+      "Step your feet back until your body forms a straight line from head to heels.",
+      "Squeeze your glutes and pull your belly button toward your spine to keep your hips level.",
+      "Keep your neck long and look at a point on the bench slightly ahead of your hands.",
+      "Hold the position for the planned time while breathing steadily.",
+      "Step your feet in to finish."
+    ],
+    "formCues": [
+      "Do not let your hips sag toward the bench or pike up; your body should stay in one straight line.",
+      "Press your forearms into the bench and push the bench away to keep your shoulder blades wide.",
+      "Step your feet further back to make it harder, or closer to make it easier; make sure the bench cannot slide."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics",
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "main": "/images/exercises/incline-plank-hold-main.webp"
+    }
+  },
+  {
+    "id": "jackknife-sit-up",
+    "name": "Jackknife Sit-Up",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "hip flexors",
+      "obliques"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A full-body crunch performed lying on the floor, lifting both legs and torso simultaneously to touch hands to feet.",
+    "steps": [
+      "Lie face-up on the floor with arms extended overhead and legs extended straight.",
+      "Simultaneously lift the torso and the straight legs off the floor.",
+      "Reach the hands up toward the feet as the feet rise — meet above the hips.",
+      "Lower the torso and legs back to the floor under control.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "Arms and legs move at the same speed — avoid a kick-first cheat.",
+      "If the lower back arches on the return, slow down and don't fully touch the floor."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "endurance"
+    ],
+    "tags": [
+      "core",
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/jackknife-sit-up-start.webp",
+      "peak": "/images/exercises/jackknife-sit-up-peak.webp"
+    }
+  },
+  {
+    "id": "kettlebell-russian-twist",
+    "name": "Kettlebell Russian Twist",
+    "bodyPart": "core",
+    "target": "obliques",
+    "secondaryMuscles": [
+      "hip flexors",
+      "rectus abdominis"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A seated rotational core exercise twisting a kettlebell from side to side with the feet lifted.",
+    "steps": [
+      "Sit on the floor with your knees bent and feet lifted off the ground.",
+      "Hold a kettlebell with both hands in front of your chest.",
+      "Lean back slightly to engage your core.",
+      "Rotate your torso to one side, bringing the kettlebell next to your hip.",
+      "Rotate to the opposite side in a controlled motion.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Rotate your whole torso, not just your arms.",
+      "Keep your spine tall instead of slumping as you twist.",
+      "Keep your legs still as your torso moves side to side."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/kettlebell-russian-twist-start.webp",
+      "peak": "/images/exercises/kettlebell-russian-twist-peak.webp"
+    }
+  },
+  {
+    "id": "lying-leg-raise",
+    "name": "Lying Leg Raise",
+    "bodyPart": "core",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "obliques",
+      "transverse abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A floor-based core exercise that targets the lower abs and hip flexors by raising straight legs from a supine position.",
+    "steps": [
+      "Lie flat on your back with legs straight and hands under your lower back or gripping a stable surface behind your head.",
+      "Keeping your legs together and core braced, raise them to vertical (or as high as flexibility allows).",
+      "Pause briefly at the top.",
+      "Lower your legs slowly toward the floor without letting them touch.",
+      "Repeat for the desired reps."
+    ],
+    "formCues": [
+      "Press your lower back into the floor throughout to protect the lumbar spine.",
+      "Avoid swinging — control the descent to maximize tension.",
+      "Bend the knees slightly if hamstring flexibility is a limiting factor."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "core_focus"
+    ],
+    "images": {
+      "start": "/images/exercises/lying-leg-raise-start.webp",
+      "peak": "/images/exercises/lying-leg-raise-peak.webp"
+    }
+  },
+  {
+    "id": "machine-seated-crunch",
+    "name": "Machine Seated Crunch",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "obliques",
+      "transverse abdominis"
+    ],
+    "equipment": "ab crunch machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An abdominal isolation exercise performed on a seated machine that flexes the spine against resistance.",
+    "steps": [
+      "Sit in the abdominal crunch machine and grip the handles.",
+      "Position the chest pad against your upper body.",
+      "Contract your abs to crunch your torso forward and down.",
+      "Squeeze at the bottom of the movement.",
+      "Return to the starting position with control.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Initiate the movement with your abs, not your arms.",
+      "Exhale as you crunch forward.",
+      "Avoid using momentum by rocking your body."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "lower_back_safe",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/machine-seated-crunch-start.webp",
+      "peak": "/images/exercises/machine-seated-crunch-peak.webp"
+    }
+  },
+  {
+    "id": "medicine-ball-side-throw",
+    "name": "Medicine Ball Side Throw",
+    "bodyPart": "core",
+    "target": "obliques",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "gluteus maximus",
+      "pectoralis major",
+      "rectus abdominis"
+    ],
+    "equipment": "medicine ball",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A rotational power exercise: standing side-on with a medicine ball held at your hip, you turn your hips and torso and throw the ball out to the side with both hands. The obliques and the rest of the trunk turn the body, and the hips start the rotation.",
+    "steps": [
+      "Stand with your feet a little wider than shoulder-width, holding a medicine ball with both hands in front of your torso.",
+      "Turn your torso and the ball toward your back hip, bending your knees slightly and keeping your chest up.",
+      "Start the throw by turning your back hip forward and pivoting on the ball of your back foot.",
+      "Let your torso and arms follow, throwing the ball out to the side with both hands.",
+      "Finish facing the direction of the throw with your arms extended.",
+      "Retrieve the ball, reset, and repeat for the planned repetitions, then switch sides."
+    ],
+    "formCues": [
+      "Start the throw from the hips, not the arms; the trunk and arms should follow the hip turn.",
+      "Throw explosively, but keep your back neutral as you rotate rather than bending sideways.",
+      "Use a ball light enough to throw fast; a heavy ball slows the rotation and turns it into a push."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "core"
+    ],
+    "tags": [
+      "core",
+      "core_focus",
+      "ballistic"
+    ],
+    "images": {
+      "start": "/images/exercises/medicine-ball-side-throw-start.webp",
+      "peak": "/images/exercises/medicine-ball-side-throw-peak.webp"
+    }
+  },
+  {
+    "id": "medicine-ball-slam",
+    "name": "Medicine Ball Slam",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "latissimus dorsi",
+      "obliques"
+    ],
+    "equipment": "slam ball",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An explosive full-body exercise where a soft slam ball is lifted overhead and driven into the floor with maximum force.",
+    "steps": [
+      "Stand with feet shoulder-width apart, holding a slam ball in front of your hips.",
+      "Lift the ball overhead by extending the hips and reaching tall.",
+      "Forcefully slam the ball into the floor between your feet, crunching through the core.",
+      "Catch the ball on the bounce or pick it up from the floor.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "Use a dead-bounce slam ball, not a traditional medicine ball — regular balls will bounce back into your face.",
+      "Finish with the whole body — it is a full swing, not just an arm throw."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "power",
+      "endurance"
+    ],
+    "tags": [
+      "core"
+    ],
+    "images": {
+      "start": "/images/exercises/medicine-ball-slam-start.webp",
+      "peak": "/images/exercises/medicine-ball-slam-peak.webp"
+    }
+  },
+  {
+    "id": "mountain-climbers",
+    "name": "Mountain Climbers",
+    "bodyPart": "core",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "obliques",
+      "quadriceps"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "cardio",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 8,
+    "shortDescription": "A dynamic bodyweight exercise combining core work with cardio.",
+    "steps": [
+      "Start in a high plank position.",
+      "Drive one knee toward your chest.",
+      "Quickly switch legs, driving the other knee forward.",
+      "Continue alternating at a brisk pace.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep your hips level and low rather than piking upward.",
+      "Keep your shoulders stacked directly over your wrists.",
+      "Maintain a steady breathing rhythm as the pace increases."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance"
+    ],
+    "tags": [
+      "core",
+      "cardio",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "knee_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/mountain-climbers-start.webp",
+      "peak": "/images/exercises/mountain-climbers-peak.webp"
+    }
+  },
+  {
+    "id": "pilates-leg-pull-back",
+    "name": "Pilates Leg Pull Back",
+    "bodyPart": "core",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "hamstrings",
+      "posterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A reverse plank with alternating leg lifts: the hips stay high while one leg at a time is raised, so the glutes and the back of the trunk work against the shifting support.",
+    "steps": [
+      "Sit with the legs straight and the hands on the floor behind the hips, fingers pointing forward.",
+      "Press into the hands and heels and lift the hips into a reverse plank.",
+      "Keeping the hips level and high, lift one straight leg as far as the pelvis stays still.",
+      "Lower the leg under control and repeat with the other one.",
+      "Finish the set and lower the hips to the floor."
+    ],
+    "formCues": [
+      "Stop the leg lift where the hips start to drop; height is not the point.",
+      "Keep the chest open and the shoulders away from the ears.",
+      "Bend the knees slightly if the straight-leg version pulls at the hamstrings."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/pilates-leg-pull-back-start.webp",
+      "peak": "/images/exercises/pilates-leg-pull-back-peak.webp"
+    }
+  },
+  {
+    "id": "pilates-leg-pull-front",
+    "name": "Pilates Leg Pull Front",
+    "bodyPart": "core",
+    "target": "gluteus maximus",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "erector spinae",
+      "transverse abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A high plank with alternating leg lifts: the shoulders stay stacked over the wrists while one leg at a time lifts, adding an anti-rotation demand to the plank.",
+    "steps": [
+      "Set up in a high plank with the hands under the shoulders and the body in one line.",
+      "Brace the trunk and squeeze the glutes so the hips cannot rotate.",
+      "Lift one straight leg a few centimetres above hip height without letting the pelvis tilt.",
+      "Lower it under control and repeat with the other leg.",
+      "Keep alternating for the desired number of repetitions."
+    ],
+    "formCues": [
+      "Lift the leg from the glute rather than by arching the lower back.",
+      "Keep the weight even in both hands; the tendency is to lean away from the lifted side.",
+      "Reduce the lift height until the hips stay perfectly level."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/pilates-leg-pull-front-start.webp",
+      "peak": "/images/exercises/pilates-leg-pull-front-peak.webp"
+    }
+  },
+  {
+    "id": "pilates-roll-over",
+    "name": "Pilates Roll Over",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "erector spinae",
+      "hip flexors"
+    ],
+    "equipment": "",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A controlled inversion from the mat: with the arms pressing down, the straight legs travel overhead until the toes reach towards the floor, then the spine rolls back down one segment at a time.",
+    "steps": [
+      "Lie on your back with the legs straight and the arms pressed into the mat beside you.",
+      "Lift both legs to vertical without letting the lower back arch.",
+      "Press the arms down and take the legs overhead until they are parallel to the floor behind you.",
+      "Open the legs slightly, flex the feet, and roll the spine down one vertebra at a time.",
+      "Return the legs to vertical and repeat for the desired number of repetitions."
+    ],
+    "formCues": [
+      "Drive the movement with the abdominals, not by throwing the legs.",
+      "Keep the weight off the neck: the roll stops at the shoulder blades.",
+      "Skip this exercise if you have neck complaints, and build it up with smaller curls first."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/pilates-roll-over-start.webp",
+      "peak": "/images/exercises/pilates-roll-over-peak.webp"
+    }
+  },
+  {
+    "id": "pilates-side-bend",
+    "name": "Pilates Side Bend",
+    "bodyPart": "core",
+    "target": "gluteus medius",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "transverse abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A lateral trunk exercise from a side-supported position: the hips lift and the top arm reaches overhead, bending the body sideways over the supporting arm.",
+    "steps": [
+      "Sit on one hip with the legs bent to the side and the supporting hand on the floor under the shoulder.",
+      "Press into the hand and the lower leg to lift the hips off the floor.",
+      "Reach the top arm overhead so the body forms a long arc from the hand to the feet.",
+      "Lower the hips under control back towards the mat.",
+      "Complete the repetitions and change sides."
+    ],
+    "formCues": [
+      "Push the floor away so the supporting shoulder stays stacked and stable.",
+      "Reach the top arm long rather than collapsing sideways.",
+      "Keep the movement smooth; the lift and the lower take the same time."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/pilates-side-bend-start.webp",
+      "peak": "/images/exercises/pilates-side-bend-peak.webp"
+    }
+  },
+  {
+    "id": "pilates-spine-twist",
+    "name": "Pilates Spine Twist",
+    "bodyPart": "core",
+    "target": "obliques",
+    "secondaryMuscles": [
+      "erector spinae",
+      "transverse abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A seated rotation with the legs together and the arms wide: the trunk turns to each side in a controlled pulse while the pelvis and legs stay completely still.",
+    "steps": [
+      "Sit tall with the legs straight and together, feet flexed, arms out to the sides at shoulder height.",
+      "Grow tall through the spine and press both sit bones into the floor.",
+      "Rotate the trunk to one side as far as the hips stay square, then return to the centre.",
+      "Rotate to the other side in the same way.",
+      "Keep alternating for the desired number of repetitions."
+    ],
+    "formCues": [
+      "The legs are the anchor: if one foot slides forward, the pelvis has moved.",
+      "Lengthen upwards before each rotation instead of sinking into it.",
+      "Turn the head with the trunk rather than leading with it."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "start": "/images/exercises/pilates-spine-twist-start.webp",
+      "peak": "/images/exercises/pilates-spine-twist-peak.webp"
+    }
+  },
+  {
+    "id": "plank",
+    "name": "Plank",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "erector spinae"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 3.5,
+    "shortDescription": "An isometric core exercise that strengthens the entire midsection.",
+    "steps": [
+      "Place your forearms on the floor with elbows under your shoulders.",
+      "Extend your legs back and rise onto your toes.",
+      "Keep your body in a straight line from head to heels.",
+      "Brace your core and squeeze your glutes.",
+      "Hold the position for the desired duration.",
+      "Lower your knees to exit the hold."
+    ],
+    "formCues": [
+      "Do not let your hips sag or pike up.",
+      "Squeeze your glutes and quads."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics",
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load",
+      "shoulder_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/plank-main.webp"
+    }
+  },
+  {
+    "id": "plank-knee-tuck",
+    "name": "Plank Knee Tuck",
+    "bodyPart": "core",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "obliques",
+      "serratus anterior",
+      "transverse abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A moving core drill performed from a high plank: the body holds its straight line while one knee is drawn in under the chest and sent back, alternating sides. Slower and more controlled than a mountain climber, it trains the abdominals and hip flexors while the shoulders and trunk stay braced.",
+    "steps": [
+      "Set up in a high plank with the hands under the shoulders and the body in a straight line from head to heels.",
+      "Press the floor away and brace the trunk so the hips neither sag nor pike.",
+      "Draw one knee in towards the chest without letting the hips rise.",
+      "Extend the leg back to the starting position under control.",
+      "Repeat with the other leg and keep alternating for the desired number of repetitions."
+    ],
+    "formCues": [
+      "Keep the hips level with the shoulders; letting them lift turns this into a pike.",
+      "Pull the knee in with the abdominals rather than by hopping off the supporting foot.",
+      "Keep the shoulders stacked over the wrists and push the floor away so the upper body does not sink."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics",
+      "knee_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/plank-knee-tuck-start.webp",
+      "peak": "/images/exercises/plank-knee-tuck-peak.webp"
+    }
+  },
+  {
+    "id": "reverse-crunches",
+    "name": "Reverse Crunches",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "hip flexors",
+      "obliques",
+      "transverse abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 3.5,
+    "shortDescription": "An abdominal exercise curling the hips off the floor to emphasize the lower portion of the abs.",
+    "steps": [
+      "Lie on your back with your arms at your sides.",
+      "Raise your legs with knees bent to 90 degrees.",
+      "Curl your hips off the floor by contracting your lower abs.",
+      "Bring your knees toward your chest.",
+      "Lower your hips with control.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Curl your pelvis rather than swinging your legs for momentum.",
+      "Exhale as your hips lift to deepen the abdominal contraction.",
+      "Press your arms into the floor for added stability."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "lower_back_safe",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/reverse-crunches-start.webp",
+      "peak": "/images/exercises/reverse-crunches-peak.webp"
+    }
+  },
+  {
+    "id": "reverse-plank",
+    "name": "Reverse Plank",
+    "bodyPart": "core",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "hamstrings",
+      "posterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "An isometric hold with the body facing upward, training the glutes, spinal erectors, and shoulder stability.",
+    "steps": [
+      "Sit on the floor with your legs extended in front of you.",
+      "Place your hands behind you with fingers pointing toward your feet.",
+      "Lift your hips off the floor to form a straight line from head to heels.",
+      "Squeeze your glutes and brace your core.",
+      "Hold the position for the desired duration.",
+      "Lower your hips with control to exit."
+    ],
+    "formCues": [
+      "Don't let your hips sag as the hold progresses.",
+      "Keep your gaze up to maintain a neutral neck.",
+      "Press evenly through your palms to reduce wrist strain."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/reverse-plank-main.webp"
+    }
+  },
+  {
+    "id": "reverse-tabletop-hold",
+    "name": "Reverse Tabletop Hold",
+    "bodyPart": "core",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "hamstrings",
+      "posterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A static reverse tabletop: knees bent, hands under the shoulders behind the body, hips lifted level with the knees and held, so the glutes and the whole back of the trunk work isometrically.",
+    "steps": [
+      "Sit with the knees bent, the feet flat and the hands on the floor behind you, fingers pointing towards the heels.",
+      "Press into the hands and feet and lift the hips until the trunk is level with the knees.",
+      "Open the chest, draw the shoulders away from the ears and look straight ahead.",
+      "Hold the position for the prescribed time with the hips high.",
+      "Lower the hips under control to finish."
+    ],
+    "formCues": [
+      "Push the floor away rather than hanging on the shoulders.",
+      "Keep the knees stacked over the ankles and pointing straight ahead.",
+      "Let the head follow the line of the spine instead of dropping it back."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics"
+    ],
+    "images": {
+      "main": "/images/exercises/reverse-tabletop-hold-main.webp"
+    }
+  },
+  {
+    "id": "revolved-chair-pose",
+    "name": "Revolved Chair Pose",
+    "bodyPart": "core",
+    "target": "obliques",
+    "secondaryMuscles": [
+      "erector spinae",
+      "gluteus maximus"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "Chair pose with a closed twist: the hips stay level and low while the chest rotates and one elbow hooks outside the opposite thigh.",
+    "steps": [
+      "Set up in chair pose with the knees bent, the hips back and the palms together at the chest.",
+      "Keep the knees level with each other so the hips do not open into the twist.",
+      "Rotate the chest to one side and hook the opposite elbow outside that thigh.",
+      "Press the palms together and hold for the prescribed time, lengthening the spine on each inhale.",
+      "Come back to centre and repeat on the other side."
+    ],
+    "formCues": [
+      "Line the knees up before you twist; a knee sliding forward fakes most of the rotation.",
+      "Rotate from the mid-back rather than pulling with the arm against the leg.",
+      "Keep the weight in the heels so the position stays a squat, not a lean."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics"
+    ],
+    "images": {
+      "main": "/images/exercises/revolved-chair-pose-main.webp"
+    }
+  },
+  {
+    "id": "revolved-crescent-lunge",
+    "name": "Revolved Crescent Lunge",
+    "bodyPart": "core",
+    "target": "obliques",
+    "secondaryMuscles": [
+      "erector spinae",
+      "hip flexors"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A high lunge with a closed twist: the back heel stays lifted, the hips face forward and the chest rotates over the front thigh.",
+    "steps": [
+      "Step into a high lunge with the front knee over the ankle and the back heel lifted.",
+      "Bring the palms together at the chest and square both hips towards the front of the mat.",
+      "Rotate the chest towards the front leg and hook the opposite elbow outside the thigh.",
+      "Hold the twist for the prescribed time, pressing the back heel towards the wall behind you.",
+      "Unwind and repeat on the other side."
+    ],
+    "formCues": [
+      "Keep the back leg straight and long; it is what stops the twist collapsing into the hips.",
+      "Drop the back knee to the floor for an easier version with the same rotation.",
+      "Lengthen the spine first, then rotate — twisting a rounded back gets you nowhere."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics"
+    ],
+    "images": {
+      "main": "/images/exercises/revolved-crescent-lunge-main.webp"
+    }
+  },
+  {
+    "id": "ring-l-sit",
+    "name": "Ring L-Sit",
+    "bodyPart": "core",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "latissimus dorsi",
+      "quadriceps",
+      "triceps brachii"
+    ],
+    "equipment": "rings",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A static L-sit performed in the support position on gymnastic rings: the arms are locked, the body is held off the floor and the legs reach straight forward. The unstable rings make it a demanding test of core, shoulder and arm strength.",
+    "steps": [
+      "Set the rings at about hip height and grip them with the arms straight beside the body.",
+      "Press down on the rings and lift the body into the support position, with the shoulders pushed down and away from the ears.",
+      "Turn the rings out slightly, brace the abdominals and raise the straight legs until they are parallel to the floor.",
+      "Hold the position, keeping the rings steady and the knees locked.",
+      "Lower the legs, then the body, under control."
+    ],
+    "formCues": [
+      "Keep the arms locked and the shoulders pushed down; do not sag between the rings.",
+      "Build up from tucked holds, and from parallettes or a dip station, before moving to rings.",
+      "Point the toes and squeeze the legs together."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength"
+    ],
+    "tags": [
+      "core_focus",
+      "calisthenics",
+      "knee_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "main": "/images/exercises/ring-l-sit-main.webp"
+    }
+  },
+  {
+    "id": "ring-plank",
+    "name": "Ring Plank",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "obliques",
+      "pectoralis major",
+      "serratus anterior"
+    ],
+    "equipment": "rings",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A plank held with the hands in gymnastic rings and the feet on the floor. The rings move freely, so the shoulders and trunk have to work harder to keep the body in a straight line.",
+    "steps": [
+      "Set the rings at about knee height and take hold of them with the arms straight under the shoulders.",
+      "Step the feet back into a plank, with the body in a straight line from head to heels.",
+      "Brace the abdominals and glutes and press the rings down and slightly out to keep them steady.",
+      "Hold the position without letting the hips sag or the rings drift apart.",
+      "Step the feet in and stand up to finish."
+    ],
+    "formCues": [
+      "Keep the rings directly under the shoulders; if they swing, place the feet wider.",
+      "Push the floor away through the rings so the shoulder blades stay wide.",
+      "Raise the rings to make the hold easier and lower them to make it harder."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "core",
+      "calisthenics",
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "main": "/images/exercises/ring-plank-main.webp"
+    }
+  },
+  {
+    "id": "russian-twist",
+    "name": "Russian Twist",
+    "bodyPart": "core",
+    "target": "obliques",
+    "secondaryMuscles": [
+      "hip flexors"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 3.5,
+    "shortDescription": "A rotational core exercise targeting the obliques.",
+    "steps": [
+      "Sit on the floor with knees bent, lean back slightly.",
+      "Hold your hands together or hold a weight at chest level.",
+      "Rotate your torso to one side, then the other.",
+      "Keep your core braced throughout.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Rotate from the torso rather than just swinging the arms.",
+      "Keep your chest lifted and your spine long as you twist.",
+      "Move at a controlled tempo instead of racing through reps."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "core",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/russian-twist-start.webp",
+      "peak": "/images/exercises/russian-twist-peak.webp"
+    }
+  },
+  {
+    "id": "scissor-kicks",
+    "name": "Scissor Kicks",
+    "bodyPart": "core",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "obliques",
+      "transverse abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A core exercise performed lying on the back, alternating straight-leg crosses to target the lower abdominals and hip flexors.",
+    "steps": [
+      "Lie flat on your back with your hands under your glutes.",
+      "Lift both legs a few inches off the floor.",
+      "Alternate crossing one leg over the other in a scissor motion.",
+      "Keep your lower back pressed into the floor.",
+      "Maintain a steady rhythm throughout.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Press your lower back into the floor throughout.",
+      "Keep your legs straight and close to the ground.",
+      "Move with control rather than speed."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/scissor-kicks-start.webp",
+      "peak": "/images/exercises/scissor-kicks-peak.webp"
+    }
+  },
+  {
+    "id": "side-plank",
+    "name": "Side Plank",
+    "bodyPart": "core",
+    "target": "obliques",
+    "secondaryMuscles": [
+      "gluteus medius",
+      "rectus abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 3.5,
+    "shortDescription": "A lateral plank variation targeting the obliques and lateral core.",
+    "steps": [
+      "Lie on your side with your forearm on the floor, elbow under your shoulder.",
+      "Lift your hips off the floor, forming a straight line from head to feet.",
+      "Hold the position, keeping your core tight.",
+      "Breathe steadily.",
+      "Repeat on both sides."
+    ],
+    "formCues": [
+      "Don't let your top shoulder roll forward during the hold.",
+      "Push the floor away through the forearm rather than sinking into the shoulder.",
+      "Keep your head in line with your spine."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics",
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load",
+      "shoulder_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/side-plank-main.webp"
+    }
+  },
+  {
+    "id": "side-plank-leg-lift-hold",
+    "name": "Side Plank Leg Lift Hold",
+    "bodyPart": "core",
+    "target": "gluteus medius",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "rectus abdominis",
+      "transverse abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A side plank held with the top leg raised: the hips stay lifted and square while the top leg is abducted, adding a glute medius demand to the lateral trunk hold.",
+    "steps": [
+      "Set up in a side plank on the forearm with the elbow under the shoulder and the feet stacked.",
+      "Lift the hips until the body forms a straight line from the ankles to the head.",
+      "Raise the top leg to roughly hip height, keeping the toes pointing forward.",
+      "Hold the position for the prescribed time, keeping the hips high and the supporting shoulder stacked over the elbow.",
+      "Lower the leg and the hips under control and repeat on the other side."
+    ],
+    "formCues": [
+      "Push the supporting shoulder away from the ear so the chest does not collapse towards the floor.",
+      "Stop the set when the hips start to drop, not when the leg gets tired.",
+      "Bend the bottom knee to the floor for an easier version that keeps the leg lift intact."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength",
+      "hypertrophy"
+    ],
+    "tags": [
+      "core",
+      "calisthenics",
+      "glute_focus",
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "main": "/images/exercises/side-plank-leg-lift-hold-main.webp"
+    }
+  },
+  {
+    "id": "side-plank-leg-lift",
+    "name": "Side Plank with Leg Lift",
+    "bodyPart": "core",
+    "target": "gluteus medius",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "rectus abdominis",
+      "transverse abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A side plank with the top leg raising up, combining lateral core work with hip abduction.",
+    "steps": [
+      "Lie on your side with the forearm on the floor, elbow under the shoulder.",
+      "Stack the feet and lift the hips into a side plank.",
+      "From this stable side plank, raise the top leg straight up toward the ceiling.",
+      "Lower the leg back down with control without dropping the hips.",
+      "Complete reps on one side, then switch."
+    ],
+    "formCues": [
+      "Keep the hips lifted the entire set — do not let them sag.",
+      "Lead the leg lift with the heel, not the toes.",
+      "Keep the body in one straight line from head to bottom foot."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength",
+      "hypertrophy"
+    ],
+    "tags": [
+      "core",
+      "calisthenics",
+      "glute_focus",
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/side-plank-leg-lift-start.webp",
+      "peak": "/images/exercises/side-plank-leg-lift-peak.webp"
+    }
+  },
+  {
+    "id": "single-arm-plank",
+    "name": "Single-Arm Plank",
+    "bodyPart": "core",
+    "target": "obliques",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "gluteus medius",
+      "serratus anterior"
+    ],
+    "equipment": "",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A harder plank in which one hand leaves the floor so you hold the position on a single arm. With one support gone, the trunk has to resist twisting, which works the obliques and deep abdominals far more than a standard plank.",
+    "steps": [
+      "Set up in a high plank with your hands under your shoulders and your feet a little wider than hip-width.",
+      "Brace your trunk and squeeze your glutes to keep your body in one straight line.",
+      "Shift your weight onto one arm and lift the other hand off the floor, resting it on your hip or behind your back.",
+      "Keep your hips and shoulders level and square to the floor.",
+      "Hold for the planned time, then replace the hand and rest.",
+      "Repeat on the other arm."
+    ],
+    "formCues": [
+      "Place your feet wider than usual to give yourself a more stable base.",
+      "Stop the hips from twisting toward the lifted arm; the body should stay as flat as in a normal plank.",
+      "Progress by shortening the lift time first, then lengthen it as the trunk gets stronger."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics",
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "main": "/images/exercises/single-arm-plank-main.webp"
+    }
+  },
+  {
+    "id": "sit-ups",
+    "name": "Sit-Ups",
+    "bodyPart": "core",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "obliques"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A classic abdominal exercise with a full range of motion.",
+    "steps": [
+      "Lie on your back with knees bent and feet anchored.",
+      "Cross your arms over your chest or place hands behind your head.",
+      "Sit all the way up until your torso is upright.",
+      "Lower back down with control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Avoid pulling on your neck when your hands are behind your head.",
+      "Roll up through the spine rather than jerking with momentum.",
+      "Exhale on the way up to reinforce the abdominal contraction."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "endurance"
+    ],
+    "tags": [
+      "core",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/sit-ups-start.webp",
+      "peak": "/images/exercises/sit-ups-peak.webp"
+    }
+  },
+  {
+    "id": "six-inch-hold",
+    "name": "Six Inch Hold",
+    "bodyPart": "core",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "obliques",
+      "quadriceps",
+      "transverse abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A static core hold lying on the back with the head, shoulders and straight legs lifted about six inches off the floor. It trains the lower abdominals and hip flexors.",
+    "steps": [
+      "Lie on your back with the legs straight and the arms resting along your sides.",
+      "Press the lower back into the floor and brace the abdominals.",
+      "Lift the head, shoulders and straight legs about six inches off the floor.",
+      "Hold the position while breathing steadily.",
+      "Lower slowly to rest."
+    ],
+    "formCues": [
+      "Keep the lower back flat; if it arches, raise the legs a little higher or bend the knees.",
+      "Keep the neck relaxed and the chin slightly tucked.",
+      "Build up with short holds and rest in between."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "core_focus",
+      "calisthenics",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "main": "/images/exercises/six-inch-hold-main.webp"
+    }
+  },
+  {
+    "id": "sphinx-pose",
+    "name": "Sphinx Pose",
+    "bodyPart": "core",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "hip flexors",
+      "pectoralis major"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A gentle prone backbend on the forearms: the elbows stay under the shoulders and the chest lifts, so the lower back extends without any strain from the arms.",
+    "steps": [
+      "Lie face down and place the forearms on the floor with the elbows directly under the shoulders.",
+      "Press the forearms and the tops of the feet down and lift the chest.",
+      "Draw the shoulders away from the ears and lengthen the back of the neck.",
+      "Hold the position for the prescribed time, breathing into the front of the chest.",
+      "Lower the chest to the floor and rest."
+    ],
+    "formCues": [
+      "Slide the elbows slightly forward for a gentler bend, back for a deeper one.",
+      "Keep the glutes soft so the lower back does not clench.",
+      "Stop where the position feels like a stretch, not like a pinch."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/sphinx-pose-main.webp"
+    }
+  },
+  {
+    "id": "stability-ball-knee-tuck",
+    "name": "Stability Ball Knee Tuck",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "hip flexors",
+      "obliques",
+      "serratus anterior"
+    ],
+    "equipment": "stability ball",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A plank-position knee tuck with the feet on a stability ball, rolling the ball in under the hips to load the abs dynamically.",
+    "steps": [
+      "Start in a high plank with both shins or the tops of the feet on top of a stability ball.",
+      "Hands are under the shoulders, body in a straight line.",
+      "Brace the core and pull the ball toward the chest by tucking the knees in.",
+      "Roll it back out by extending the legs fully back to the plank position.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "Hips do not pike up; keep a level trunk throughout the roll-in.",
+      "Shoulders stay over the wrists — don't let them drift forward."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "core"
+    ],
+    "images": {
+      "start": "/images/exercises/stability-ball-knee-tuck-start.webp",
+      "peak": "/images/exercises/stability-ball-knee-tuck-peak.webp"
+    }
+  },
+  {
+    "id": "standing-side-bend",
+    "name": "Standing Side Bend",
+    "bodyPart": "core",
+    "target": "obliques",
+    "secondaryMuscles": [
+      "latissimus dorsi",
+      "quadratus lumborum"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A standing stretch that lengthens the obliques and lats by reaching overhead and bending to one side.",
+    "steps": [
+      "Stand with feet hip-width and reach both arms overhead.",
+      "Clasp your hands and lengthen up tall.",
+      "Bend smoothly to one side in a long curve.",
+      "Hold for 20 to 30 seconds, breathing steadily.",
+      "Switch sides and repeat."
+    ],
+    "formCues": [
+      "Keep both feet planted and hips steady.",
+      "Reach up and over rather than just leaning down."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/standing-side-bend-main.webp"
+    }
+  },
+  {
+    "id": "standing-side-bend-flow",
+    "name": "Standing Side Bend Flow",
+    "bodyPart": "core",
+    "target": "obliques",
+    "secondaryMuscles": [
+      "latissimus dorsi",
+      "quadratus lumborum"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A standing lateral flow: the arms reach overhead and the trunk bends from side to side in a controlled rhythm, lengthening the side body without holding either end position.",
+    "steps": [
+      "Stand with the feet hip-width apart and reach both arms overhead.",
+      "Bend the trunk to one side, keeping both feet planted and the hips level.",
+      "Return through the centre with the ribs stacked over the pelvis.",
+      "Bend to the other side in the same way.",
+      "Keep alternating for the desired number of repetitions."
+    ],
+    "formCues": [
+      "Bend sideways only: letting the chest rotate turns it into a twist.",
+      "Keep both heels down so the movement stays in the trunk.",
+      "Move with the breath rather than bouncing at the end of the range."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "start": "/images/exercises/standing-side-bend-flow-start.webp",
+      "peak": "/images/exercises/standing-side-bend-flow-peak.webp"
+    }
+  },
+  {
+    "id": "suitcase-carry",
+    "name": "Suitcase Carry",
+    "bodyPart": "core",
+    "target": "forearm flexors",
+    "secondaryMuscles": [
+      "erector spinae",
+      "gluteus medius",
+      "quadriceps",
+      "trapezius"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5.5,
+    "shortDescription": "A loaded walk with the weight in one hand only, so the trunk has to resist bending toward the load for the whole distance — the unilateral counterpart to the farmer's walk.",
+    "steps": [
+      "Stand beside a single kettlebell or dumbbell with your feet under your hips.",
+      "Hinge at the hips, take the handle in one hand and stand up with the weight hanging at your side.",
+      "Pull that shoulder down and back, and brace as if you were about to be pushed sideways.",
+      "Walk forward with normal, even strides, keeping your torso upright and square rather than leaning away from the weight.",
+      "Keep the free arm relaxed at your side instead of sticking it out as a counterweight.",
+      "Carry for the desired distance or time, set the weight down under control, then repeat on the other side."
+    ],
+    "formCues": [
+      "Do the same distance on both sides. The whole value is in the asymmetry, and it only works if you load both directions equally.",
+      "If you find yourself tipping toward the weight or hiking the opposite hip, the weight is too heavy — this is a posture drill first.",
+      "Grip usually gives out before the trunk does. That is a legitimate training effect, but if it is always the limit, use straps for the heavier sets."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "core",
+      "core_focus",
+      "grip_focus",
+      "full_body"
+    ],
+    "images": {
+      "main": "/images/exercises/suitcase-carry-main.webp"
+    }
+  },
+  {
+    "id": "supine-windshield-wipers",
+    "name": "Supine Windshield Wipers",
+    "bodyPart": "core",
+    "target": "obliques",
+    "secondaryMuscles": [
+      "hip flexors",
+      "transverse abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A lying rotation drill: with the knees bent or the legs raised, both legs swing from side to side like wipers while the shoulders stay pinned to the floor.",
+    "steps": [
+      "Lie on your back with the arms out to the sides and the knees bent over the hips.",
+      "Brace the trunk so the lower back does not lift off the floor.",
+      "Lower both legs together towards one side as far as the shoulders stay down.",
+      "Bring them back through the centre and lower to the other side.",
+      "Keep alternating for the desired number of repetitions."
+    ],
+    "formCues": [
+      "Both shoulders stay on the floor; the range is defined by them, not by the legs.",
+      "Keep the knees together so the pelvis moves as one unit.",
+      "Straighten the legs for a much harder version once the control is there."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/supine-windshield-wipers-start.webp",
+      "peak": "/images/exercises/supine-windshield-wipers-peak.webp"
+    }
+  },
+  {
+    "id": "supported-shoulderstand",
+    "name": "Supported Shoulderstand",
+    "bodyPart": "core",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "trapezius"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "An inversion resting on the shoulders and upper arms with the hands supporting the back, the body stacked vertically over the shoulders.",
+    "steps": [
+      "Lie on your back, ideally with a folded blanket under the shoulders and the head off it.",
+      "Lift the legs overhead and support the lower back with both hands, elbows shoulder-width apart.",
+      "Walk the hands up the back and stack the hips over the shoulders until the body is vertical.",
+      "Hold the position for the prescribed time, keeping the head and neck completely still.",
+      "Lower the legs overhead and roll down slowly with the hands supporting the back."
+    ],
+    "formCues": [
+      "Keep the weight on the shoulders and upper arms, never on the neck.",
+      "Do not turn the head while inverted.",
+      "Build up with legs-up-the-wall and plow pose before holding this one for long."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "core",
+      "calisthenics"
+    ],
+    "images": {
+      "main": "/images/exercises/supported-shoulderstand-main.webp"
+    }
+  },
+  {
+    "id": "thoracic-bridge",
+    "name": "Thoracic Bridge",
+    "bodyPart": "core",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "posterior deltoid",
+      "triceps brachii"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A mobility hold that lifts the hips from a seated, hands-behind position into a reverse tabletop and opens the chest, extending the thoracic spine while the glutes and shoulders hold the bridge.",
+    "steps": [
+      "Sit on the floor with knees bent and hands behind you, fingers pointing back.",
+      "Press through your hands and feet to lift your hips off the floor.",
+      "Continue pressing until your chest opens and your arms are extended.",
+      "Drop your head back and hold the position.",
+      "Breathe steadily while maintaining the bridge.",
+      "Lower back down under control."
+    ],
+    "formCues": [
+      "Drive the hips high and squeeze the glutes to protect the lower back.",
+      "Keep the feet flat and the weight even between hands and feet."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/thoracic-bridge-main.webp"
+    }
+  },
+  {
+    "id": "toes-to-bar",
+    "name": "Toes to Bar",
+    "bodyPart": "core",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "forearm flexors",
+      "latissimus dorsi",
+      "obliques"
+    ],
+    "equipment": "pull up bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "pull",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An advanced hanging core exercise on a pull-up bar requiring hip flexion strength and lat engagement to touch the toes to the bar.",
+    "steps": [
+      "Hang from a pull-up bar with an overhand grip, arms fully extended and body still.",
+      "Engage your lats and core to prevent swinging.",
+      "Raise your legs with straight knees, reaching your toes up toward the bar.",
+      "Touch the bar with your toes, then lower your legs under control.",
+      "Repeat for the desired reps."
+    ],
+    "formCues": [
+      "Initiate the movement from your core, not by kicking with momentum.",
+      "Exhale forcefully as you raise your legs to increase intra-abdominal pressure.",
+      "If you cannot reach the bar yet, build up with hanging leg raises first; they are the easier step towards it."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "core_focus",
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/toes-to-bar-start.webp",
+      "peak": "/images/exercises/toes-to-bar-peak.webp"
+    }
+  },
+  {
+    "id": "torso-twists",
+    "name": "Torso Twists",
+    "bodyPart": "core",
+    "target": "obliques",
+    "secondaryMuscles": [
+      "erector spinae"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 3.5,
+    "shortDescription": "A standing rotational warm-up that turns the rib cage from side to side while the pelvis stays comparatively stable, mobilising the thoracic spine and trunk.",
+    "steps": [
+      "Stand with the feet about shoulder-width apart and the knees softly bent.",
+      "Brace lightly and hold the hands together in front of the chest.",
+      "Rotate the rib cage to one side without shifting the feet.",
+      "Return through centre and rotate to the other side.",
+      "Continue alternating smoothly through a comfortable range."
+    ],
+    "formCues": [
+      "Turn from the upper back rather than wrenching the lower spine.",
+      "Keep the hips mostly forward and distribute the weight evenly between the feet.",
+      "Use a controlled rhythm; this is mobility work, not a ballistic swing."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "warm_up",
+      "core",
+      "bodyweight"
+    ],
+    "images": {
+      "main": "/images/exercises/torso-twists-main.webp"
+    }
+  },
+  {
+    "id": "trx-plank",
+    "name": "TRX Plank",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "obliques"
+    ],
+    "equipment": "suspension trainer",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A plank variation with feet suspended in TRX straps, increasing instability and core demand.",
+    "steps": [
+      "Place both feet in the TRX foot cradles.",
+      "Assume a forearm or high plank position on the floor.",
+      "Keep your body in a straight line from head to heels.",
+      "Brace your core and squeeze your glutes.",
+      "Hold the position for the desired time.",
+      "Lower your knees to exit safely."
+    ],
+    "formCues": [
+      "Do not let your hips sag toward the floor or pike upward.",
+      "Stack your shoulders directly over your elbows or hands.",
+      "Minimize strap sway by pressing your feet gently into the cradles."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load",
+      "shoulder_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/trx-plank-main.webp"
+    }
+  },
+  {
+    "id": "trx-side-plank",
+    "name": "TRX Side Plank",
+    "bodyPart": "core",
+    "target": "obliques",
+    "secondaryMuscles": [
+      "gluteus medius",
+      "lateral deltoid"
+    ],
+    "equipment": "suspension trainer",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A side plank with both feet suspended in TRX cradles, intensifying the demand on the obliques.",
+    "steps": [
+      "Place both feet in the TRX foot cradles and lie on your side.",
+      "Prop up on your bottom forearm with your elbow under your shoulder.",
+      "Lift your hips so your body forms a straight line.",
+      "Stack your top foot over the bottom foot.",
+      "Hold the position while breathing steadily.",
+      "Lower and switch sides after the set."
+    ],
+    "formCues": [
+      "Brace your obliques before lifting your hips off the floor.",
+      "Do not let your hips drop toward the floor.",
+      "Press the forearm into the floor to keep the shoulder active."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "lower_back_safe",
+      "knee_safe",
+      "no_axial_load",
+      "shoulder_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/trx-side-plank-main.webp"
+    }
+  },
+  {
+    "id": "upward-dog",
+    "name": "Upward-Facing Dog",
+    "bodyPart": "core",
+    "target": "erector spinae",
+    "secondaryMuscles": [
+      "gluteus maximus",
+      "pectoralis major"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A prone backbend on straight arms with the thighs lifted off the floor, so the arms and back extensors hold the chest open and the spine long.",
+    "steps": [
+      "Lie face down with the hands beside the lower ribs and the tops of the feet on the floor.",
+      "Press the hands down and straighten the arms, lifting the chest and then the thighs off the mat.",
+      "Draw the shoulders back and down and keep the neck long.",
+      "Hold the position for the prescribed time with only the hands and the tops of the feet on the floor.",
+      "Bend the arms and lower down under control."
+    ],
+    "formCues": [
+      "Keep the shoulders over the wrists rather than behind them.",
+      "Press the tops of the feet down; that is what lifts the thighs.",
+      "If the thighs cannot lift, stay in cobra instead of forcing the position."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/upward-dog-main.webp"
+    }
+  },
+  {
+    "id": "v-ups",
+    "name": "V Ups",
+    "bodyPart": "core",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "obliques",
+      "transverse abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A dynamic core exercise raising the legs and torso together into a V shape, training the abs and hip flexors.",
+    "steps": [
+      "Lie flat on your back with arms extended overhead and legs straight.",
+      "Simultaneously raise your legs and upper body toward each other.",
+      "Reach your hands toward your feet at the top, forming a V shape.",
+      "Keep your legs straight throughout the movement.",
+      "Lower both ends under control back to the floor.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your legs straight as you lift them.",
+      "Reach your hands toward your feet at the top.",
+      "Lower both ends under control rather than dropping flat."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/v-ups-start.webp",
+      "peak": "/images/exercises/v-ups-peak.webp"
+    }
+  },
+  {
+    "id": "v-sit",
+    "name": "V-Sit",
+    "bodyPart": "core",
+    "target": "hip flexors",
+    "secondaryMuscles": [
+      "obliques",
+      "quadriceps"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A static core hold balancing on the sit bones with the legs and torso lifted into a V, challenging the abdominals and hip flexors.",
+    "steps": [
+      "Sit on the floor with your legs extended in front of you.",
+      "Lean back slightly and lift your legs off the floor.",
+      "Reach your arms forward so your body forms a V shape.",
+      "Balance on your sit bones with core tight.",
+      "Hold the position while breathing steadily.",
+      "Lower your legs and torso to exit."
+    ],
+    "formCues": [
+      "Keep your chest lifted and spine long rather than rounding the back.",
+      "Bend the knees if you cannot hold straight legs yet."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/v-sit-main.webp"
+    }
+  },
+  {
+    "id": "weighted-wall-crunch",
+    "name": "Weighted Wall Crunch",
+    "bodyPart": "core",
+    "target": "rectus abdominis",
+    "secondaryMuscles": [
+      "obliques"
+    ],
+    "equipment": "plates",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A crunch variation with the legs parked out of the way -- feet braced against a wall or box, or the legs simply held up -- so the hips stay quiet and the abs do the work.",
+    "steps": [
+      "Lie on your back and park your legs so your hips cannot help: brace your feet against a wall or a box, or hold your legs up with the knees bent.",
+      "Hold a weight against your chest with both hands -- a plate, a dumbbell, or a kettlebell all work.",
+      "Crunch up, lifting your shoulder blades off the floor.",
+      "Lower with control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Exhale as you crunch up and inhale on the way down.",
+      "Keep your neck relaxed instead of pulling your head forward.",
+      "Press your lower back into the floor throughout the movement."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "core",
+      "lower_back_safe",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/weighted-wall-crunch-start.webp",
+      "peak": "/images/exercises/weighted-wall-crunch-peak.webp"
+    }
+  }
+]

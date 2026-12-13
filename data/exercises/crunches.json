@@ -1,0 +1,46 @@
+{
+  "id": "crunches",
+  "name": "Crunches",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "obliques"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A basic abdominal exercise focusing on the rectus abdominis.",
+  "steps": [
+    "Lie on your back with knees bent and hands behind your head.",
+    "Curl your upper body toward your knees, lifting your shoulder blades off the floor.",
+    "Squeeze your abs at the top.",
+    "Lower with control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Avoid pulling on your neck with your hands.",
+    "Exhale as you curl up and inhale on the way down.",
+    "Keep your lower back pressed into the floor throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "core",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/crunches-start.webp",
+    "peak": "/images/exercises/crunches-peak.webp"
+  }
+}

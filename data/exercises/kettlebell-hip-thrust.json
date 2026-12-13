@@ -1,0 +1,47 @@
+{
+  "id": "kettlebell-hip-thrust",
+  "name": "Kettlebell Hip Thrust",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "hamstrings",
+    "quadriceps"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "This exercise effectively targets the gluteus maximus and hamstrings, using a kettlebell to add resistance for powerful hip extension and glute development.",
+  "steps": [
+    "Sit on the floor with your upper back against a bench, knees bent, and feet flat.",
+    "Place a kettlebell across your hips, holding it securely with both hands.",
+    "Drive through your heels, lifting your hips off the floor until your body forms a straight line from shoulders to knees.",
+    "Squeeze your glutes forcefully at the top of the movement.",
+    "Slowly lower your hips back down to the starting position with control."
+  ],
+  "formCues": [
+    "Keep your chin tucked towards your chest to maintain a neutral spine.",
+    "Focus on pushing through your heels to maximize glute activation.",
+    "Ensure your knees track in line with your toes throughout the movement.",
+    "Control the eccentric phase, resisting the weight as you lower your hips."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "glute_focus",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-hip-thrust-start.webp",
+    "peak": "/images/exercises/kettlebell-hip-thrust-peak.webp"
+  }
+}

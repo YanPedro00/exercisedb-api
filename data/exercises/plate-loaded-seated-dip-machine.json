@@ -1,0 +1,48 @@
+{
+  "id": "plate-loaded-seated-dip-machine",
+  "name": "Plate-Loaded Seated Dip Machine",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "pectoralis major"
+  ],
+  "equipment": "plate loaded dip machine",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A plate-loaded version of the seated dip machine: you sit with your back against the pad and press two lever arms down by your sides against weight plates loaded on a sleeve behind you. It trains the triceps along the same pressing path as the selectorized dip machine, with the resistance set by the plates you load.",
+  "steps": [
+    "Load the plates evenly on the sleeve and adjust the seat so the handles are at about shoulder height when you are seated.",
+    "Sit upright with your back against the pad and grip the handles at your sides with your elbows bent.",
+    "Keep your shoulders down and your chest up, then press the handles down by straightening your elbows.",
+    "Squeeze your triceps at the bottom, with your arms straight but not locked out hard.",
+    "Let the handles rise back up under control until your elbows are bent to about 90 degrees.",
+    "Repeat for the planned repetitions, then return the lever to its safety stop before you stand up."
+  ],
+  "formCues": [
+    "Start light and add plates gradually; if the handles stop short of full extension the load is too heavy.",
+    "Keep the elbows close to your sides and your back against the pad so the work stays on the triceps.",
+    "Do not let the shoulders roll forward or shrug as the handles rise; stop where the stretch in the chest and shoulders is comfortable."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/plate-loaded-seated-dip-machine-start.webp",
+    "peak": "/images/exercises/plate-loaded-seated-dip-machine-peak.webp"
+  }
+}

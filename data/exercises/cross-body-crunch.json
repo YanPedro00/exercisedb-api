@@ -1,0 +1,42 @@
+{
+  "id": "cross-body-crunch",
+  "name": "Cross-Body Crunch",
+  "bodyPart": "core",
+  "target": "obliques",
+  "secondaryMuscles": [
+    "rectus abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "dynamic",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A floor oblique crunch that draws the opposite elbow and knee toward each other, hitting the obliques and rectus together.",
+  "steps": [
+    "Lie face-up on the floor with knees bent and hands lightly behind the ears.",
+    "Crunch up and rotate, bringing the right elbow toward the left knee as the knee draws up.",
+    "Return to the starting position under control.",
+    "Repeat on the other side, alternating every rep."
+  ],
+  "formCues": [
+    "Twist from the ribcage, not the arms; the elbows follow the shoulders.",
+    "Lower back stays on the floor throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "endurance"
+  ],
+  "tags": [
+    "core",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/cross-body-crunch-start.webp",
+    "peak": "/images/exercises/cross-body-crunch-peak.webp"
+  }
+}

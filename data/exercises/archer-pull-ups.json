@@ -1,0 +1,49 @@
+{
+  "id": "archer-pull-ups",
+  "name": "Archer Pull Ups",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "forearm flexors",
+    "posterior deltoid",
+    "rhomboids"
+  ],
+  "equipment": "pull up bar",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A unilateral pull-up shifting the body toward one hand while the other arm stays straight, building single-arm pulling strength.",
+  "steps": [
+    "Grip the bar wider than shoulder width with palms facing away.",
+    "Pull yourself up while shifting your body toward one hand.",
+    "Keep the opposite arm straight as a support.",
+    "Lower yourself under control back to the hang.",
+    "Alternate sides each rep or complete reps on one side first."
+  ],
+  "formCues": [
+    "Keep the straight arm fully extended and use it only as a guide.",
+    "Pull your chin toward the working hand, not straight up.",
+    "Master wide-grip pull-ups before progressing to archers."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/archer-pull-ups-start.webp",
+    "peak": "/images/exercises/archer-pull-ups-peak.webp"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "crescent-lunge",
+  "name": "Crescent Lunge",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "hip flexors"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A split-stance hold with the back heel lifted and the arms overhead, loading the front leg while the back hip stays long.",
+  "steps": [
+    "Step one foot forward into a long stance with the back heel lifted and the toes pointing forward.",
+    "Bend the front knee to about ninety degrees so it stacks over the ankle.",
+    "Draw the back hip forward so both hip points face the front of the mat, then raise the arms overhead.",
+    "Hold the position for the prescribed time with the ribs down and the back leg straight.",
+    "Step the feet together and repeat on the other side."
+  ],
+  "formCues": [
+    "Widen the stance sideways a little if balance is the limiting factor.",
+    "Press the back heel towards the wall behind you to keep the rear leg working.",
+    "Lower the arms to the hips if reaching overhead pulls the lower back into an arch."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "calisthenics"
+  ],
+  "images": {
+    "main": "/images/exercises/crescent-lunge-main.webp"
+  }
+}

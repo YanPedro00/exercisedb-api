@@ -1,0 +1,40 @@
+{
+  "id": "plate-pinch",
+  "name": "Plate Pinch",
+  "bodyPart": "lower arms",
+  "target": "forearm flexors",
+  "secondaryMuscles": [
+    "trapezius"
+  ],
+  "equipment": "plates",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A grip-training staple: pinch a weight plate by its rim and hold it for time, loading the thumb and finger flexors in sustained isometric work.",
+  "steps": [
+    "Stand a weight plate on its edge on the floor.",
+    "Squat down and pinch the plate by its rim between the fingers and thumb of one hand — no handles, just pinch.",
+    "Stand up and hold the plate at the side for time, keeping the arm straight.",
+    "Set it back down under control.",
+    "Repeat on the other hand."
+  ],
+  "formCues": [
+    "Start with a 5 kg / 10 lb plate and build up; pinching two plates together smooth-side out is a harder variation.",
+    "Chalk on the hands makes a huge difference; sweaty pinches fail fast."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/plate-pinch-start.webp",
+    "peak": "/images/exercises/plate-pinch-peak.webp"
+  }
+}

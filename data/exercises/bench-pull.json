@@ -1,0 +1,48 @@
+{
+  "id": "bench-pull",
+  "name": "Bench Pull",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "posterior deltoid",
+    "trapezius"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A rowing exercise performed lying face down on an elevated bench, eliminating body momentum to target the lats and rhomboids.",
+  "steps": [
+    "Lie face down on an elevated bench with arms hanging straight down.",
+    "Grip a barbell or dumbbells below you.",
+    "Row the weight up to the underside of the bench.",
+    "Squeeze your shoulder blades at the top.",
+    "Lower under control and repeat."
+  ],
+  "formCues": [
+    "Keep your chest glued to the bench to prevent cheating.",
+    "Reach a full stretch at the bottom before each pull.",
+    "Drive your elbows up and back rather than curling the weight."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "knee_safe",
+    "no_axial_load",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/bench-pull-start.webp",
+    "peak": "/images/exercises/bench-pull-peak.webp"
+  }
+}

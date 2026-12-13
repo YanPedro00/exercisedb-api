@@ -1,0 +1,47 @@
+{
+  "id": "dumbbell-deadlift",
+  "name": "Dumbbell Deadlift",
+  "bodyPart": "back",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "latissimus dorsi",
+    "quadriceps",
+    "trapezius"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A deadlift variation using a pair of dumbbells, training the glutes, hamstrings, and lower back.",
+  "steps": [
+    "Stand with feet hip-width apart, hinge at the hips with a flat back and hold the dumbbells low, at shin height.",
+    "Brace your core and keep the dumbbells close to your legs.",
+    "Drive through your heels and extend your hips to stand up tall.",
+    "Extend your hips fully at the top without hyperextending your lower back.",
+    "Hinge back down, lowering the dumbbells along your legs to your shins.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Brace your core before each rep to keep your spine stable.",
+    "Balance your weight over midfoot rather than your toes.",
+    "Keep your neck in line with your spine rather than looking up."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "shoulder_safe",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/dumbbell-deadlift-start.webp",
+    "peak": "/images/exercises/dumbbell-deadlift-peak.webp"
+  }
+}

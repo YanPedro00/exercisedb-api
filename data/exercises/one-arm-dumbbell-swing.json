@@ -1,0 +1,48 @@
+{
+  "id": "one-arm-dumbbell-swing",
+  "name": "One-Arm Dumbbell Swing",
+  "bodyPart": "full body",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "forearm flexors",
+    "lateral deltoid"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "This dynamic exercise builds explosive power in the glutes and hamstrings through a powerful hip hinge, engaging the core and shoulders for a full-body workout.",
+  "steps": [
+    "Stand with feet shoulder-width apart, a dumbbell on the floor slightly in front of you.",
+    "Hinge at your hips, keeping a flat back, and grasp the dumbbell with one hand.",
+    "Hike the dumbbell back between your legs, then explosively drive your hips forward.",
+    "Swing the dumbbell up to chest height, keeping your arm relaxed and straight.",
+    "Allow the dumbbell to swing back down, hinging at the hips as it descends.",
+    "Repeat for desired reps per side, maintaining control."
+  ],
+  "formCues": [
+    "Focus on driving with your hips, not pulling with your arm.",
+    "Keep your core braced throughout the movement for stability.",
+    "Maintain a neutral spine; avoid rounding your back.",
+    "Control the eccentric phase as the dumbbell swings down."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "endurance"
+  ],
+  "tags": [
+    "full_body",
+    "ballistic"
+  ],
+  "images": {
+    "start": "/images/exercises/one-arm-dumbbell-swing-start.webp",
+    "peak": "/images/exercises/one-arm-dumbbell-swing-peak.webp"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "kettlebell-overhead-hold",
+  "name": "Kettlebell Overhead Hold",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "obliques",
+    "serratus anterior",
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A one-arm isometric hold with the kettlebell locked out overhead. The shoulder, the upper back and the trunk work together to keep the bell steady over your head, which trains shoulder stability and the finish position of the press.",
+  "steps": [
+    "Clean or press a kettlebell up so that your arm is straight overhead with the bell resting against the back of your forearm.",
+    "Stand with your feet about shoulder-width apart and your free arm relaxed at your side.",
+    "Lock out your elbow and push your hand up toward the ceiling so that your upper arm stays next to your ear.",
+    "Squeeze your glutes and brace your core so that your ribs do not flare and your lower back stays neutral.",
+    "Hold the bell steady over your shoulder for the planned time, breathing slowly.",
+    "Lower the kettlebell back to the rack position with control and switch arms."
+  ],
+  "formCues": [
+    "Keep the wrist straight and the bell over your shoulder joint; if it drifts forward, your shoulder will tire quickly.",
+    "Do not lean away from the bell; stay tall and let your trunk muscles hold you upright.",
+    "Start with a light kettlebell, since holding it overhead for time is a lot harder than pressing it once."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [
+    "shoulder_focus",
+    "shoulder_stability",
+    "knee_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "main": "/images/exercises/kettlebell-overhead-hold-main.webp"
+  }
+}

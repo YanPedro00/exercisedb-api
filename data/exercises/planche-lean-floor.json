@@ -1,0 +1,48 @@
+{
+  "id": "planche-lean-floor",
+  "name": "Planche Lean",
+  "bodyPart": "chest",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "rectus abdominis",
+    "serratus anterior",
+    "triceps brachii"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A floor progression toward the planche: from a high plank position, you lean your shoulders forward past your hands and hold, so that more of your bodyweight loads the shoulders and chest. It builds the straight-arm strength needed for the full planche.",
+  "steps": [
+    "Start in a high plank with your hands on the floor, a little below your hips and turned out slightly.",
+    "Lock your elbows and protract your shoulder blades so your upper back is slightly rounded and strong.",
+    "Lean your body forward until your shoulders are well in front of your hands.",
+    "Keep your whole body in a straight line, with your glutes squeezed and your core braced.",
+    "Hold the lean for the planned time while breathing steadily.",
+    "Shift back to the neutral plank to finish."
+  ],
+  "formCues": [
+    "Keep your arms straight; bending the elbows turns the hold into a push-up.",
+    "Push the floor away so your shoulder blades stay wide rather than sinking between the shoulders.",
+    "Lean only as far as you can keep the hold for several seconds; increase the lean gradually over weeks."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength"
+  ],
+  "tags": [
+    "calisthenics",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_stability"
+  ],
+  "images": {
+    "main": "/images/exercises/planche-lean-floor-main.webp"
+  }
+}

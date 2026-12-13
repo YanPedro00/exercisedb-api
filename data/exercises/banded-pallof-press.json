@@ -1,0 +1,52 @@
+{
+  "id": "banded-pallof-press",
+  "name": "Banded Pallof Press",
+  "bodyPart": "core",
+  "target": "obliques",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "erector spinae",
+    "gluteus medius",
+    "rectus abdominis"
+  ],
+  "equipment": "resistance band",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An anti-rotation core exercise with a resistance band anchored beside you at chest height. You hold the band at your chest, press your hands straight out in front of you and resist the pull of the band that tries to turn your trunk, then bring your hands back. The abdominal muscles and obliques work to keep your body still.",
+  "steps": [
+    "Anchor a resistance band at chest height and stand sideways to it with your feet shoulder-width apart, holding the band with both hands at the centre of your chest.",
+    "Step away from the anchor until the band is under tension, with your knees slightly bent and your hips and shoulders facing forward.",
+    "Press your hands straight out in front of your chest until your arms are fully extended, without letting your trunk turn toward the anchor.",
+    "Hold for a moment with your body completely still.",
+    "Bring your hands back to your chest under control.",
+    "Complete the planned repetitions, then turn around and repeat on the other side."
+  ],
+  "formCues": [
+    "The work is in keeping your torso still, not in the press itself; use a lighter band if your hips or shoulders twist.",
+    "Stand tall with your ribs down and your glutes lightly squeezed.",
+    "Step further from the anchor or use a thicker band to make it harder."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "core",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "core_focus",
+    "lower_back_safe",
+    "knee_safe",
+    "no_axial_load",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/banded-pallof-press-start.webp",
+    "peak": "/images/exercises/banded-pallof-press-peak.webp"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "balance-dome-squat",
+  "name": "Balance Dome Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gastrocnemius",
+    "hamstrings",
+    "soleus"
+  ],
+  "equipment": "bosu ball",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A bodyweight squat done standing on the domed side of a balance dome. The surface moves under your feet, so the quadriceps and glutes lower and lift the body while the ankles and trunk work to keep you balanced.",
+  "steps": [
+    "Place the balance dome on a flat floor with the domed side up and step onto the middle of it with both feet, about hip-width apart.",
+    "Find your balance and reach your arms straight out in front of you.",
+    "Push your hips back and bend your knees, lowering until your thighs are close to parallel with the floor.",
+    "Keep your chest up and your knees in line with your toes.",
+    "Press through your whole foot to stand back up.",
+    "Repeat for the planned repetitions and step off one foot at a time."
+  ],
+  "formCues": [
+    "Do the balance dome stand and squat hold first; the moving squat adds change of position to an unstable surface.",
+    "Keep your weight spread over the whole foot; heels lifting or knees caving inward are signs the surface is too hard for now.",
+    "Hold a wall or a rack with one hand until the movement feels steady."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/balance-dome-squat-start.webp",
+    "peak": "/images/exercises/balance-dome-squat-peak.webp"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "kettlebell-curl",
+  "name": "Kettlebell Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis",
+    "brachioradialis",
+    "forearm flexors"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A biceps curl with one kettlebell held by the handle in both hands. The kettlebell hangs in front of your thighs and you curl it up toward your chest, keeping the elbows close to your sides; sharing the load between two hands makes it an easy way to start training the biceps.",
+  "steps": [
+    "Stand with your feet about shoulder-width apart and hold the kettlebell by its handle with both hands, so it hangs in front of your thighs.",
+    "Keep your elbows close to your sides, your chest tall and your shoulders relaxed.",
+    "Bend your elbows and curl the kettlebell up toward your chest without letting your upper arms swing forward.",
+    "Squeeze your biceps at the top, with the kettlebell close to your chest.",
+    "Lower the kettlebell slowly until your arms are straight again, keeping control of the swing of the bell.",
+    "Repeat for the planned repetitions."
+  ],
+  "formCues": [
+    "Hold the handle firmly with both hands and keep your wrists straight, so the kettlebell does not roll or tilt.",
+    "Do not lean back or swing your hips to lift the kettlebell; if you have to, the weight is too heavy.",
+    "Take about twice as long to lower the kettlebell as to lift it, so the biceps work through the whole descent."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "pull_day",
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-curl-start.webp",
+    "peak": "/images/exercises/kettlebell-curl-peak.webp"
+  }
+}

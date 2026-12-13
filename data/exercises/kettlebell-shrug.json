@@ -1,0 +1,44 @@
+{
+  "id": "kettlebell-shrug",
+  "name": "Kettlebell Shrug",
+  "bodyPart": "back",
+  "target": "trapezius",
+  "secondaryMuscles": [
+    "forearm flexors"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "This isolation exercise targets the upper trapezius muscles by elevating the shoulders, enhancing shoulder stability and neck strength.",
+  "steps": [
+    "Stand tall with feet hip-width apart, holding a kettlebell in each hand with palms facing your body.",
+    "Keep your arms straight and shoulders relaxed.",
+    "Elevate your shoulders straight up towards your ears, squeezing your traps at the top.",
+    "Hold the contraction briefly.",
+    "Slowly lower your shoulders back to the starting position with control.",
+    "Repeat for the desired number of repetitions."
+  ],
+  "formCues": [
+    "Focus on moving only your shoulders, keeping your arms straight throughout the movement.",
+    "Avoid rolling your shoulders; move them straight up and down.",
+    "Maintain a neutral spine and engaged core to prevent lower back strain.",
+    "Use a weight that allows for full range of motion and controlled execution."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "pull_day"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-shrug-start.webp",
+    "peak": "/images/exercises/kettlebell-shrug-peak.webp"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "hex-bar-deadlift",
+  "name": "Hex Bar Deadlift",
+  "bodyPart": "back",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "forearm flexors",
+    "hamstrings",
+    "trapezius"
+  ],
+  "equipment": "trap bar",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A deadlift standing inside a hex (trap) bar, keeping the load centered for a more upright, back-friendly pull.",
+  "steps": [
+    "Stand inside a loaded trap bar with feet shoulder-width apart.",
+    "Hinge at the hips and knees to grip the handles.",
+    "Brace your core and set your back flat.",
+    "Drive through your heels and extend hips and knees to stand up.",
+    "Lock out at the top with shoulders pulled back.",
+    "Lower the bar back to the floor under control."
+  ],
+  "formCues": [
+    "Keep your chest up and back flat as you set your grip.",
+    "Push the floor away rather than yanking the bar with your back.",
+    "Stand fully upright at the top without leaning back."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "shoulder_safe",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/hex-bar-deadlift-start.webp",
+    "peak": "/images/exercises/hex-bar-deadlift-peak.webp"
+  }
+}

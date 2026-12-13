@@ -1,0 +1,47 @@
+{
+  "id": "dumbbell-face-pull",
+  "name": "Dumbbell Face Pull",
+  "bodyPart": "back",
+  "target": "posterior deltoid",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "trapezius"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A rear-delt and upper-back exercise performed by pulling dumbbells toward the face with a wide elbow path.",
+  "steps": [
+    "Stand or sit holding a dumbbell in each hand with arms extended forward.",
+    "Bend your elbows and pull the dumbbells toward your face.",
+    "Flare your elbows out wide to shoulder height.",
+    "Squeeze your rear delts and upper back at the peak.",
+    "Lower the dumbbells back under control.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Lead with your elbows, not your hands.",
+    "Keep your upper arms roughly parallel to the floor.",
+    "Use a lighter weight to prioritize form over load."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/dumbbell-face-pull-start.webp",
+    "peak": "/images/exercises/dumbbell-face-pull-peak.webp"
+  }
+}

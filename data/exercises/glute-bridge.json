@@ -1,0 +1,46 @@
+{
+  "id": "glute-bridge",
+  "name": "Glute Bridge",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A bodyweight glute activation exercise performed lying on the floor.",
+  "steps": [
+    "Lie on your back with knees bent and feet flat on the floor.",
+    "Drive your hips up by squeezing your glutes.",
+    "Hold briefly at the top with hips fully extended.",
+    "Lower your hips back down with control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Push through your heels rather than your toes.",
+    "Avoid arching your lower back at the top.",
+    "Don't let your knees cave inward as you lift."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/glute-bridge-start.webp",
+    "peak": "/images/exercises/glute-bridge-peak.webp"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "smith-machine-bent-over-row",
+  "name": "Smith Machine Bent Over Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "erector spinae",
+    "trapezius"
+  ],
+  "equipment": "smith machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A bent-over row in the Smith machine, with a fixed bar path that keeps the pull strict for the lats.",
+  "steps": [
+    "Stand inside a Smith machine with feet shoulder-width apart.",
+    "Grip the bar with an overhand grip slightly wider than shoulders.",
+    "Hinge at the hips until your torso is roughly 45 degrees.",
+    "Pull the bar toward your lower chest by driving your elbows back.",
+    "Squeeze your shoulder blades at the top.",
+    "Lower the bar under control and repeat."
+  ],
+  "formCues": [
+    "Hold your hip hinge steady rather than rising as you fatigue.",
+    "Keep your neck neutral by looking at the floor slightly ahead.",
+    "Brace your core to protect the lower back throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/smith-machine-bent-over-row-start.webp",
+    "peak": "/images/exercises/smith-machine-bent-over-row-peak.webp"
+  }
+}

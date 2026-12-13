@@ -1,0 +1,46 @@
+{
+  "id": "wide-grip-bench-press",
+  "name": "Wide-Grip Bench Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A bench press variation with a wider-than-shoulder-width grip to maximize chest activation.",
+  "steps": [
+    "Lie on a flat bench. Grip the barbell wider than shoulder-width.",
+    "Lower the bar to mid-chest.",
+    "Press back up to full extension.",
+    "Repeat."
+  ],
+  "formCues": [
+    "A wider grip reduces triceps involvement.",
+    "Avoid excessive wrist bending."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/wide-grip-bench-press-start.webp",
+    "peak": "/images/exercises/wide-grip-bench-press-peak.webp"
+  }
+}

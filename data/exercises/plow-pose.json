@@ -1,0 +1,43 @@
+{
+  "id": "plow-pose",
+  "name": "Plow Pose",
+  "bodyPart": "back",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "trapezius"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "An inversion in which the legs pass overhead until the toes reach the floor behind the head, lengthening the whole back of the body.",
+  "steps": [
+    "Lie on your back with the arms alongside the body, palms down.",
+    "Lift both legs overhead and support the lower back with the hands.",
+    "Lower the toes towards the floor behind the head, keeping the legs as straight as comfort allows.",
+    "Hold the position for the prescribed time, breathing steadily and keeping the head still.",
+    "Roll down one vertebra at a time with the hands supporting the back."
+  ],
+  "formCues": [
+    "Never turn the head while you are in the pose; the neck is loaded and must stay neutral.",
+    "Rest the toes on a chair or a stack of cushions if the floor is out of reach.",
+    "Skip this pose entirely if you have any neck complaints."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/plow-pose-main.webp"
+  }
+}

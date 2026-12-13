@@ -1,0 +1,42 @@
+{
+  "id": "banded-terminal-knee-extension",
+  "name": "Banded Terminal Knee Extension",
+  "bodyPart": "upper legs",
+  "target": "quadriceps",
+  "secondaryMuscles": [],
+  "equipment": "loop band",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An isolation drill that locks out the knee against band resistance, often used for VMO and knee rehab.",
+  "steps": [
+    "Anchor a loop band to a sturdy upright at knee height.",
+    "Step into the loop so the band sits behind one knee.",
+    "Step back so the band pulls the knee into a slight bend.",
+    "Extend the knee fully against the band, contracting the quad.",
+    "Return slowly. Complete reps per side, then switch."
+  ],
+  "formCues": [
+    "Squeeze the quadriceps hard at full extension.",
+    "Keep the foot flat — do not lift the heel.",
+    "Move only at the knee — the hip stays still."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "mobility"
+  ],
+  "tags": [
+    "leg_day",
+    "rehab"
+  ],
+  "images": {
+    "start": "/images/exercises/banded-terminal-knee-extension-start.webp",
+    "peak": "/images/exercises/banded-terminal-knee-extension-peak.webp"
+  }
+}

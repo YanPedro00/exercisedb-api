@@ -1,0 +1,45 @@
+{
+  "id": "barbell-lunge",
+  "name": "Barbell Lunge",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A forward lunge with a barbell across the upper back, training the quads and glutes one leg at a time.",
+  "steps": [
+    "Place a barbell across your upper back and stand tall.",
+    "Step forward with one leg into a long stride.",
+    "Lower your back knee toward the ground until your front thigh is parallel.",
+    "Drive through your front heel to return to standing.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Take a stride long enough that your front knee stays over your ankle.",
+    "Keep your torso upright and core braced under the bar.",
+    "Push the floor away through the front heel, not the toes."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/barbell-lunge-start.webp",
+    "peak": "/images/exercises/barbell-lunge-peak.webp"
+  }
+}

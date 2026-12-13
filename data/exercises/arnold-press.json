@@ -1,0 +1,47 @@
+{
+  "id": "arnold-press",
+  "name": "Arnold Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "serratus anterior",
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An overhead press variation rotating the palms from facing the body to facing forward, working the front and side deltoids.",
+  "steps": [
+    "Hold a pair of dumbbells at shoulder height with palms facing you.",
+    "Press the dumbbells overhead while rotating your palms to face forward.",
+    "Fully extend your arms at the top without locking the elbows.",
+    "Reverse the motion and rotate back to the start.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Time the palm rotation evenly throughout the press, not all at once.",
+    "Avoid arching your lower back as the weight goes overhead.",
+    "Use a lighter load than a standard press to control the rotation."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/arnold-press-start.webp",
+    "peak": "/images/exercises/arnold-press-peak.webp"
+  }
+}

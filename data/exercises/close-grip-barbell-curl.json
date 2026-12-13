@@ -1,0 +1,43 @@
+{
+  "id": "close-grip-barbell-curl",
+  "name": "Close-Grip Barbell Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis",
+    "brachioradialis"
+  ],
+  "equipment": "barbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing barbell curl with a narrow grip, biasing the long head of the biceps and the brachialis.",
+  "steps": [
+    "Stand holding a barbell with an underhand grip, hands closer than shoulder-width apart.",
+    "Start with the bar at the thighs, arms extended, elbows tucked to the sides.",
+    "Curl the bar up to the shoulders by flexing the elbows.",
+    "Squeeze the biceps at the top, then lower under control.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "Keep the elbows pinned to the sides — do not let them drift forward.",
+    "If the narrow grip bothers your wrists, use an EZ-bar."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "pull_day",
+    "arm_day"
+  ],
+  "images": {
+    "start": "/images/exercises/close-grip-barbell-curl-start.webp",
+    "peak": "/images/exercises/close-grip-barbell-curl-peak.webp"
+  }
+}

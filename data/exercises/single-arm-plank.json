@@ -1,0 +1,49 @@
+{
+  "id": "single-arm-plank",
+  "name": "Single-Arm Plank",
+  "bodyPart": "core",
+  "target": "obliques",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "gluteus medius",
+    "serratus anterior"
+  ],
+  "equipment": "",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A harder plank in which one hand leaves the floor so you hold the position on a single arm. With one support gone, the trunk has to resist twisting, which works the obliques and deep abdominals far more than a standard plank.",
+  "steps": [
+    "Set up in a high plank with your hands under your shoulders and your feet a little wider than hip-width.",
+    "Brace your trunk and squeeze your glutes to keep your body in one straight line.",
+    "Shift your weight onto one arm and lift the other hand off the floor, resting it on your hip or behind your back.",
+    "Keep your hips and shoulders level and square to the floor.",
+    "Hold for the planned time, then replace the hand and rest.",
+    "Repeat on the other arm."
+  ],
+  "formCues": [
+    "Place your feet wider than usual to give yourself a more stable base.",
+    "Stop the hips from twisting toward the lifted arm; the body should stay as flat as in a normal plank.",
+    "Progress by shortening the lift time first, then lengthen it as the trunk gets stronger."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "calisthenics",
+    "lower_back_safe",
+    "knee_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "main": "/images/exercises/single-arm-plank-main.webp"
+  }
+}

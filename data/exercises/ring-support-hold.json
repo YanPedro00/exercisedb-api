@@ -1,0 +1,48 @@
+{
+  "id": "ring-support-hold",
+  "name": "Ring Support Hold",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "latissimus dorsi",
+    "serratus anterior"
+  ],
+  "equipment": "rings",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "The basic gymnastic rings position: you hold yourself above the rings with your arms locked and your body tall. The unstable rings force the shoulders, chest and triceps to keep the arms steady, and it is the foundation for ring dips and many other ring skills.",
+  "steps": [
+    "Hang the rings at about hip height and take one ring in each hand, with your thumbs wrapped around the ring.",
+    "Press up so that your arms are straight and your body is lifted off the floor above the rings.",
+    "Turn your palms slightly outward so the rings sit beside your hips, with your elbows locked.",
+    "Push down on the rings and keep your shoulders away from your ears, with your chest lifted.",
+    "Squeeze your glutes and keep your legs together, with your feet pointed.",
+    "Hold the position for the planned time, then lower down under control."
+  ],
+  "formCues": [
+    "Keep the rings close to your body and still; any wobble tells you which side needs more control.",
+    "Press the shoulders down and away from the ears instead of letting them shrug up.",
+    "Start with the rings low and your feet on the floor if you cannot hold the position with straight arms."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength"
+  ],
+  "tags": [
+    "calisthenics",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_stability"
+  ],
+  "images": {
+    "main": "/images/exercises/ring-support-hold-main.webp"
+  }
+}

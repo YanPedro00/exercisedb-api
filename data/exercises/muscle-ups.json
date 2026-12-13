@@ -1,0 +1,48 @@
+{
+  "id": "muscle-ups",
+  "name": "Muscle Ups",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "biceps brachii",
+    "pectoralis major"
+  ],
+  "equipment": "pull up bar",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An advanced bar movement combining an explosive pull-up with a dip transition to finish above the bar.",
+  "steps": [
+    "Hang from a pull-up bar with a false grip.",
+    "Pull yourself up explosively toward the bar.",
+    "As your chest reaches the bar, rotate your elbows over and transition into a dip.",
+    "Press your body up until your arms are fully extended above the bar.",
+    "Lower back down with control through the same path.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Use a false grip so your wrists are already over the bar for the transition.",
+    "Pull explosively toward your sternum, not just your chin.",
+    "Drill the transition on low rings or with bands before full reps."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/muscle-ups-start.webp",
+    "peak": "/images/exercises/muscle-ups-peak.webp"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "dragon-flag",
+  "name": "Dragon Flag",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "erector spinae",
+    "hip flexors",
+    "obliques",
+    "transverse abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A demanding core hold performed on a bench: gripping behind your head, you raise your entire body into a rigid straight line supported only by your upper back.",
+  "steps": [
+    "Lie on a bench and grip it firmly behind your head.",
+    "Raise your body up so only your upper back stays on the bench.",
+    "Keep your body rigid in a straight line.",
+    "Lower your body under control until nearly horizontal.",
+    "Raise back up and repeat."
+  ],
+  "formCues": [
+    "Keep your body rigid from shoulders to toes and move only at the shoulders.",
+    "Lower as slowly as you can — the eccentric is the exercise.",
+    "Start with tucked or single-leg progressions before the full flag."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/dragon-flag-start.webp",
+    "peak": "/images/exercises/dragon-flag-peak.webp"
+  }
+}

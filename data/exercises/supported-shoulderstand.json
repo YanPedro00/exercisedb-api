@@ -1,0 +1,44 @@
+{
+  "id": "supported-shoulderstand",
+  "name": "Supported Shoulderstand",
+  "bodyPart": "core",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "trapezius"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "An inversion resting on the shoulders and upper arms with the hands supporting the back, the body stacked vertically over the shoulders.",
+  "steps": [
+    "Lie on your back, ideally with a folded blanket under the shoulders and the head off it.",
+    "Lift the legs overhead and support the lower back with both hands, elbows shoulder-width apart.",
+    "Walk the hands up the back and stack the hips over the shoulders until the body is vertical.",
+    "Hold the position for the prescribed time, keeping the head and neck completely still.",
+    "Lower the legs overhead and roll down slowly with the hands supporting the back."
+  ],
+  "formCues": [
+    "Keep the weight on the shoulders and upper arms, never on the neck.",
+    "Do not turn the head while inverted.",
+    "Build up with legs-up-the-wall and plow pose before holding this one for long."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "calisthenics"
+  ],
+  "images": {
+    "main": "/images/exercises/supported-shoulderstand-main.webp"
+  }
+}

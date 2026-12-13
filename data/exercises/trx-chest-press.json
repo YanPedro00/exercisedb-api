@@ -1,0 +1,46 @@
+{
+  "id": "trx-chest-press",
+  "name": "TRX Chest Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "rectus abdominis",
+    "triceps brachii"
+  ],
+  "equipment": "suspension trainer",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A compound push exercise using a suspension trainer to build chest strength and stability.",
+  "steps": [
+    "Adjust the suspension trainer handles to mid-calf height.",
+    "Stand facing away from the anchor point, holding a handle in each hand, arms extended.",
+    "Lean forward into a plank position, keeping your body straight from head to heels.",
+    "Lower your chest towards your hands by bending your elbows, maintaining tension in the straps.",
+    "Press back up to the starting position, fully extending your arms and squeezing your chest."
+  ],
+  "formCues": [
+    "Keep your core engaged throughout the movement to maintain a rigid plank.",
+    "Control the eccentric (lowering) phase for better muscle activation.",
+    "Adjust your foot position to modify difficulty: closer to the anchor (more horizontal) is harder, further away (more upright) is easier.",
+    "Ensure your elbows track slightly out and back, not flaring wide."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "push_day",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/trx-chest-press-start.webp",
+    "peak": "/images/exercises/trx-chest-press-peak.webp"
+  }
+}

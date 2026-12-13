@@ -1,0 +1,44 @@
+{
+  "id": "half-kneeling-hip-flexor-rock",
+  "name": "Half-Kneeling Hip Flexor Rock",
+  "bodyPart": "upper legs",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "quadriceps"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "The dynamic version of the kneeling hip-flexor stretch: from a half-kneeling stance the hips rock forward into the stretch and back out of it, repeated instead of held.",
+  "steps": [
+    "Kneel on one knee with the other foot flat on the floor in front of you.",
+    "Tuck the tailbone slightly and brace the trunk so the lower back stays neutral.",
+    "Rock the hips forward until you feel the front of the back thigh lengthen.",
+    "Rock back out of the position under control and repeat rhythmically.",
+    "Switch sides and repeat for the same number of repetitions."
+  ],
+  "formCues": [
+    "Keep the movement in the hips; if the lower back arches, shorten the range.",
+    "Squeeze the glute of the kneeling leg during the forward rock.",
+    "Pad the down knee with a folded mat if the floor is hard."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "start": "/images/exercises/half-kneeling-hip-flexor-rock-start.webp",
+    "peak": "/images/exercises/half-kneeling-hip-flexor-rock-peak.webp"
+  }
+}

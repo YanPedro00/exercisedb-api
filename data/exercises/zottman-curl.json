@@ -1,0 +1,47 @@
+{
+  "id": "zottman-curl",
+  "name": "Zottman Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis",
+    "brachioradialis",
+    "forearm extensors"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing dumbbell curl that lifts with a supinated grip, rotates to palms-down at the top, and lowers in pronation to combine biceps work with a forearm-heavy eccentric.",
+  "steps": [
+    "Stand with your feet about hip-width apart, arms extended at your sides, and a dumbbell in each hand with the palms facing forward.",
+    "Keep your upper arms beside your ribs and curl both dumbbells toward your shoulders without swinging the torso.",
+    "At the top, keep the elbows bent and rotate the forearms until the palms face down.",
+    "Lower the dumbbells slowly with the pronated grip until the arms are straight.",
+    "Turn the palms forward again at the bottom and repeat for the desired number of repetitions."
+  ],
+  "formCues": [
+    "Use less weight than for a standard dumbbell curl; the palms-down lowering phase is usually the limiting part.",
+    "Rotate through the forearms while keeping the wrists straight rather than bending them around the handles.",
+    "Keep the elbows close to the ribs and avoid turning the curl into a shoulder swing."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/zottman-curl-start.webp",
+    "peak": "/images/exercises/zottman-curl-peak.webp"
+  }
+}

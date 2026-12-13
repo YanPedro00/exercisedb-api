@@ -1,0 +1,52 @@
+{
+  "id": "single-leg-hip-thrust",
+  "name": "Single-Leg Hip Thrust",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "hamstrings",
+    "quadriceps"
+  ],
+  "equipment": "flat bench",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A hip thrust done on one leg: with your upper back resting on a flat bench and one foot planted on the floor, you drive your hips up until your body is level, holding the other knee raised. Working one side at a time isolates the glute and shows up any difference between the legs.",
+  "steps": [
+    "Sit on the floor with your back to a flat bench and rest your upper back against its edge, just below your shoulder blades.",
+    "Plant both feet flat on the floor with your knees bent, then lift one knee toward your chest and keep it there.",
+    "Keep your chin tucked toward your chest and your arms resting along the bench.",
+    "Drive through the heel of the planted foot and push your hips up until your body is level from your shoulders to your knee.",
+    "Squeeze your glute at the top without arching your lower back, then lower your hips under control.",
+    "Complete the planned repetitions, then switch legs."
+  ],
+  "formCues": [
+    "Keep the planted shin close to vertical at the top so the glute, rather than the hamstring, does most of the work.",
+    "Do not let your hips twist toward the lifted leg; keep your pelvis level throughout.",
+    "Anchor the bench against a wall so it cannot slide, and start with the two-leg hip thrust until the movement is smooth."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "hypertrophy"
+  ],
+  "tags": [
+    "glute_focus",
+    "leg_day",
+    "lower_back_safe",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/single-leg-hip-thrust-start.webp",
+    "peak": "/images/exercises/single-leg-hip-thrust-peak.webp"
+  }
+}

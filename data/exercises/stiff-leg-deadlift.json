@@ -1,0 +1,46 @@
+{
+  "id": "stiff-leg-deadlift",
+  "name": "Stiff Leg Deadlift",
+  "bodyPart": "back",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "trapezius"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A hip hinge with nearly straight legs, lowering the bar along the thighs to stretch and load the hamstrings.",
+  "steps": [
+    "Stand with feet hip-width apart and hinge at the hips, legs nearly straight, holding a barbell low in front of your shins with a flat back.",
+    "Keep your legs nearly straight with only a slight knee bend throughout.",
+    "Drive the hips forward and stand upright, the bar travelling along your legs.",
+    "Hinge at the hips again and lower the bar along your legs.",
+    "Go as low as your hamstring flexibility allows with a flat back.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Push your hips back and keep the bar close to your legs.",
+    "Go only as deep as a flat back allows.",
+    "Feel the hamstrings load in the stretch, then drive the hips forward to stand."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/stiff-leg-deadlift-start.webp",
+    "peak": "/images/exercises/stiff-leg-deadlift-peak.webp"
+  }
+}

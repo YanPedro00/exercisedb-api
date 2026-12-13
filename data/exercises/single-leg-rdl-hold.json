@@ -1,0 +1,49 @@
+{
+  "id": "single-leg-rdl-hold",
+  "name": "Single Leg RDL Hold",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "adductors",
+    "erector spinae",
+    "gluteus medius",
+    "obliques"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A balance hold at the bottom of a single-leg Romanian deadlift: standing on one leg, the torso is hinged forward and the other leg extends back in line with the body. It trains the hamstrings, glutes and trunk while challenging balance.",
+  "steps": [
+    "Stand on one leg with a slight bend in the knee and the arms hanging in front of you.",
+    "Hinge at the hip, sending the free leg straight back as the torso tips forward.",
+    "Keep the back flat and the hips square to the floor.",
+    "Stop when the torso and the free leg are roughly parallel to the floor and hold the position.",
+    "Return to standing under control, then switch legs."
+  ],
+  "formCues": [
+    "Think of a seesaw: the torso and the free leg move together.",
+    "Keep the hips level; do not let the free hip rotate upward.",
+    "Fix your gaze on a point on the floor ahead to help your balance."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "mobility"
+  ],
+  "tags": [
+    "leg_day",
+    "core",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "main": "/images/exercises/single-leg-rdl-hold-main.webp"
+  }
+}

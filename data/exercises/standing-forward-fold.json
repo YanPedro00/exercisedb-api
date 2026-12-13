@@ -1,0 +1,41 @@
+{
+  "id": "standing-forward-fold",
+  "name": "Standing Forward Fold",
+  "bodyPart": "upper legs",
+  "target": "hamstrings",
+  "secondaryMuscles": [
+    "erector spinae",
+    "gastrocnemius"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A standing stretch that lengthens the hamstrings and lower back by folding the torso over straight legs.",
+  "steps": [
+    "Stand tall with your feet hip-width apart and legs straight.",
+    "Hinge at your hips and fold your torso down toward the floor.",
+    "Let your hands and head hang toward your feet.",
+    "Hold for 20 to 30 seconds, breathing steadily."
+  ],
+  "formCues": [
+    "Bend your knees slightly if your hamstrings feel tight.",
+    "Ease into the stretch slowly — never bounce."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/standing-forward-fold-main.webp"
+  }
+}

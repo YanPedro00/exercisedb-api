@@ -1,0 +1,46 @@
+{
+  "id": "dumbbell-calf-raise",
+  "name": "Dumbbell Calf Raise",
+  "bodyPart": "lower legs",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "forearm flexors"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A weighted calf raise holding dumbbells at the sides, done on the floor or on an elevated edge for a fuller stretch.",
+  "steps": [
+    "Stand holding a dumbbell in each hand at your sides.",
+    "Set your feet flat on the floor, or place the balls of your feet on a raised surface with heels hanging off for a deeper stretch.",
+    "Press through the balls of your feet to raise your heels as high as possible.",
+    "Squeeze your calves at the top of the movement.",
+    "Lower your heels back to the floor (or below the platform) to stretch the calves.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Avoid bouncing out of the bottom stretch position.",
+    "Keep your legs straight but not locked throughout.",
+    "Prevent your ankles from rolling outward as you rise."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/dumbbell-calf-raise-start.webp",
+    "peak": "/images/exercises/dumbbell-calf-raise-peak.webp"
+  }
+}

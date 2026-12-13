@@ -1,0 +1,47 @@
+{
+  "id": "leg-swing-front-to-back",
+  "name": "Front-to-Back Leg Swing",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "hamstrings",
+    "rectus abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "dynamic",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A dynamic hip-mobility drill that swings one straight or softly bent leg forwards and backwards while the standing side stabilises the pelvis.",
+  "steps": [
+    "Stand tall beside a stable support and shift the weight onto the inside leg.",
+    "Brace the trunk and lift the outside foot slightly from the floor.",
+    "Swing the free leg forwards through a comfortable range.",
+    "Let it travel back behind the body without arching the lower back.",
+    "Continue smoothly, then repeat with the other leg."
+  ],
+  "formCues": [
+    "Keep the torso tall and let the movement come from the hip.",
+    "Use a small range first and increase it as the hip warms up.",
+    "Keep the standing foot planted and the pelvis facing forward."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility",
+    "rehabilitation"
+  ],
+  "tags": [
+    "mobility",
+    "warm_up",
+    "leg_day",
+    "bodyweight"
+  ],
+  "images": {
+    "start": "/images/exercises/leg-swing-front-to-back-start.webp",
+    "peak": "/images/exercises/leg-swing-front-to-back-peak.webp"
+  }
+}

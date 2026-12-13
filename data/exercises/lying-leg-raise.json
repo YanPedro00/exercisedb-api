@@ -1,0 +1,44 @@
+{
+  "id": "lying-leg-raise",
+  "name": "Lying Leg Raise",
+  "bodyPart": "core",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "obliques",
+    "transverse abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A floor-based core exercise that targets the lower abs and hip flexors by raising straight legs from a supine position.",
+  "steps": [
+    "Lie flat on your back with legs straight and hands under your lower back or gripping a stable surface behind your head.",
+    "Keeping your legs together and core braced, raise them to vertical (or as high as flexibility allows).",
+    "Pause briefly at the top.",
+    "Lower your legs slowly toward the floor without letting them touch.",
+    "Repeat for the desired reps."
+  ],
+  "formCues": [
+    "Press your lower back into the floor throughout to protect the lumbar spine.",
+    "Avoid swinging — control the descent to maximize tension.",
+    "Bend the knees slightly if hamstring flexibility is a limiting factor."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "core_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/lying-leg-raise-start.webp",
+    "peak": "/images/exercises/lying-leg-raise-peak.webp"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "dips",
+  "name": "Chest Dips",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid"
+  ],
+  "equipment": "dip station",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A compound bodyweight exercise targeting the lower chest and triceps.",
+  "steps": [
+    "Grip parallel dip bars and lift yourself to the top position with arms locked.",
+    "Lean your torso forward slightly.",
+    "Lower your body by bending your elbows until shoulders are below elbows.",
+    "Press back up to the starting position.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your shoulders pulled down away from your ears.",
+    "Bend your knees and cross your ankles to minimize swinging.",
+    "Stop the descent if you feel pinching in your shoulders."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "push_day",
+    "calisthenics",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/dips-start.webp",
+    "peak": "/images/exercises/dips-peak.webp"
+  }
+}

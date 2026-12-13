@@ -1,0 +1,47 @@
+{
+  "id": "decline-bench-press-ez-bar",
+  "name": "Decline EZ-Bar Bench Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "ez bar",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A decline press using an EZ-bar for a wrist-friendly grip targeting the lower chest.",
+  "steps": [
+    "Set the bench to a decline. Secure your feet and grip the EZ-bar.",
+    "Lower the bar to your lower chest.",
+    "Press back up explosively.",
+    "Repeat."
+  ],
+  "formCues": [
+    "The angled grip reduces wrist strain.",
+    "Keep your core braced."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/decline-bench-press-ez-bar-start.webp",
+    "peak": "/images/exercises/decline-bench-press-ez-bar-peak.webp"
+  }
+}

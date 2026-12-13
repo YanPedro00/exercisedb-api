@@ -1,0 +1,42 @@
+{
+  "id": "trx-tricep-extension",
+  "name": "TRX Triceps Extension",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [],
+  "equipment": "suspension trainer",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "This exercise targets the triceps brachii using a suspension trainer, focusing on elbow extension for upper arm development and strength.",
+  "steps": [
+    "Stand facing away from the anchor point, holding the TRX handles with an overhand grip, palms facing down.",
+    "Lean forward, extending your arms straight out in front of you at shoulder height, creating tension in the straps.",
+    "Keeping your elbows high and fixed, bend them to lower your body by letting your hands move towards your temples.",
+    "Extend your elbows forcefully to push your body back to the starting position, squeezing your triceps.",
+    "Maintain a rigid plank position throughout the movement, engaging your core and glutes."
+  ],
+  "formCues": [
+    "Adjust your body angle to increase or decrease difficulty; the more horizontal, the harder the exercise.",
+    "Keep your elbows pointing forward and high to maximize triceps isolation and minimize shoulder involvement.",
+    "Control the eccentric (lowering) phase for better muscle engagement and growth."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "push_day",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/trx-tricep-extension-start.webp",
+    "peak": "/images/exercises/trx-tricep-extension-peak.webp"
+  }
+}

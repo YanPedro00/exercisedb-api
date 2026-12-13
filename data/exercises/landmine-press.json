@@ -1,0 +1,45 @@
+{
+  "id": "landmine-press",
+  "name": "Landmine Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "serratus anterior",
+    "triceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A two-handed shoulder press using one end of a barbell anchored in a landmine attachment, allowing a natural arc that is easier on the shoulder joint.",
+  "steps": [
+    "Load one end of a barbell into a landmine attachment and load the other end with a plate.",
+    "Stand in a staggered or square stance and cup the sleeve end of the barbell in both hands at chest height.",
+    "Brace your core and press the bar forward and upward along its natural arc.",
+    "Fully extend your arms without locking the elbows, then lower the bar back under control.",
+    "Keep both hands on the bar throughout and repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your torso upright and avoid leaning excessively into the press.",
+    "The angled path makes it more shoulder-friendly than a strict overhead press.",
+    "Use a push-press leg drive for heavier loads."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "shoulder_focus",
+    "push_day"
+  ],
+  "images": {
+    "start": "/images/exercises/landmine-press-start.webp",
+    "peak": "/images/exercises/landmine-press-peak.webp"
+  }
+}

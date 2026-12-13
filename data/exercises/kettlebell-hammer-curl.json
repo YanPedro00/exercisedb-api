@@ -1,0 +1,43 @@
+{
+  "id": "kettlebell-hammer-curl",
+  "name": "Kettlebell Hammer Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachioradialis"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A neutral-grip curl with a kettlebell in each hand, gripping the handles with the bells hanging below the hands. The offset mass and neutral grip bias the brachialis and brachioradialis.",
+  "steps": [
+    "Stand holding a kettlebell in each hand, gripping the handles in a neutral position (palms facing the body).",
+    "Let the bells hang below your hands.",
+    "Keep the elbows tucked to the sides and curl both bells up toward the shoulders.",
+    "Squeeze at the top, then lower under control.",
+    "Repeat for the planned number of reps."
+  ],
+  "formCues": [
+    "Control the offset mass — the bells want to rotate at the bottom of the ROM.",
+    "Elbows stay still; only the forearms move.",
+    "Light load — this biases brachialis, not peak bicep size."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "pull_day"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-hammer-curl-start.webp",
+    "peak": "/images/exercises/kettlebell-hammer-curl-peak.webp"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "clean",
+  "name": "Clean",
+  "bodyPart": "full body",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "erector spinae",
+    "hamstrings",
+    "trapezius"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "olympic",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "An Olympic lift pulling a barbell explosively from the floor to the front-rack position on the shoulders.",
+  "steps": [
+    "Stand over a loaded barbell with feet hip-width apart.",
+    "Grip the bar just outside your knees with an overhand grip.",
+    "Drive explosively through your legs and extend your hips.",
+    "Pull yourself under the bar and catch it on your front deltoids.",
+    "Stand fully upright to complete the lift."
+  ],
+  "formCues": [
+    "Keep the bar close to your body as it travels up.",
+    "Finish your leg drive fully before pulling under the bar.",
+    "Catch with your elbows high so the bar rests on your shoulders."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "strength"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/clean-start.webp",
+    "peak": "/images/exercises/clean-peak.webp"
+  }
+}

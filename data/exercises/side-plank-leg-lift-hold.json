@@ -1,0 +1,51 @@
+{
+  "id": "side-plank-leg-lift-hold",
+  "name": "Side Plank Leg Lift Hold",
+  "bodyPart": "core",
+  "target": "gluteus medius",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "rectus abdominis",
+    "transverse abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A side plank held with the top leg raised: the hips stay lifted and square while the top leg is abducted, adding a glute medius demand to the lateral trunk hold.",
+  "steps": [
+    "Set up in a side plank on the forearm with the elbow under the shoulder and the feet stacked.",
+    "Lift the hips until the body forms a straight line from the ankles to the head.",
+    "Raise the top leg to roughly hip height, keeping the toes pointing forward.",
+    "Hold the position for the prescribed time, keeping the hips high and the supporting shoulder stacked over the elbow.",
+    "Lower the leg and the hips under control and repeat on the other side."
+  ],
+  "formCues": [
+    "Push the supporting shoulder away from the ear so the chest does not collapse towards the floor.",
+    "Stop the set when the hips start to drop, not when the leg gets tired.",
+    "Bend the bottom knee to the floor for an easier version that keeps the leg lift intact."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength",
+    "hypertrophy"
+  ],
+  "tags": [
+    "core",
+    "calisthenics",
+    "glute_focus",
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "main": "/images/exercises/side-plank-leg-lift-hold-main.webp"
+  }
+}

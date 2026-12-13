@@ -1,0 +1,47 @@
+{
+  "id": "sled-row",
+  "name": "Sled Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "gluteus maximus",
+    "posterior deltoid",
+    "rhomboids",
+    "trapezius"
+  ],
+  "equipment": "sled",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A loaded carry-and-pull performed by holding a sled's strap handles and rowing it toward you as you walk backwards, training the back through a continuous drag rather than discrete reps.",
+  "steps": [
+    "Load a sled with two straps attached and take one strap handle in each hand.",
+    "Stand facing the sled with the arms extended and the torso leaned back slightly against the load.",
+    "Pull the sled toward you by driving the elbows back, and take a short step backwards as you do.",
+    "Extend the arms again, step back once more, and repeat the pull.",
+    "Continue for distance or time, keeping a steady pull-and-step rhythm."
+  ],
+  "formCues": [
+    "Keep the chest up and the back flat — let the legs carry you backwards rather than rounding over the sled.",
+    "Use a load you can move continuously; the point is a steady drag, not a maximal pull.",
+    "No straps? A rope looped around the sled works the same way."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [
+    "pull_day"
+  ],
+  "images": {
+    "start": "/images/exercises/sled-row-start.webp",
+    "peak": "/images/exercises/sled-row-peak.webp"
+  }
+}

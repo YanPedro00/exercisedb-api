@@ -1,0 +1,45 @@
+{
+  "id": "hanging-pike",
+  "name": "Hanging Pike",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "forearm flexors",
+    "hip flexors",
+    "latissimus dorsi"
+  ],
+  "equipment": "pull up bar",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 4.5,
+  "shortDescription": "A strict hanging leg raise taken to the bar — legs stay straight and the feet rise all the way to the hands.",
+  "steps": [
+    "Hang from a pull-up bar with a shoulder-width overhand grip.",
+    "Engage the lats and brace the core to create a hollow body.",
+    "Keeping the legs perfectly straight, lift them in a smooth arc up to the bar.",
+    "Aim to touch the toes to the bar between the hands.",
+    "Lower the legs slowly back to the hanging position and repeat."
+  ],
+  "formCues": [
+    "No swinging — every rep starts from a dead hang with a braced trunk.",
+    "If full range is too hard, raise only to horizontal and build up."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/hanging-pike-start.webp",
+    "peak": "/images/exercises/hanging-pike-peak.webp"
+  }
+}

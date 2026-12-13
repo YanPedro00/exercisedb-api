@@ -1,0 +1,44 @@
+{
+  "id": "one-arm-kettlebell-tricep-kickback",
+  "name": "One-Arm Kettlebell Tricep Kickback",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [
+    "posterior deltoid"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A unilateral tricep isolation done with a kettlebell instead of a dumbbell. Hinge over, pin the upper arm to the side parallel to the floor, and extend the elbow back. The offset bell mass adds rotational tension at the bottom of every rep.",
+  "steps": [
+    "Hinge forward at the hips with a flat back, knees softly bent.",
+    "Hold a kettlebell by the handle in one hand, palm facing the body.",
+    "Pin the upper arm to the side so it is parallel to the floor; the forearm hangs straight down.",
+    "Extend the elbow back to straighten the arm fully behind you, keeping the upper arm motionless.",
+    "Squeeze the tricep at lockout, then return under control to the starting position.",
+    "Complete all reps on one side, then switch hands."
+  ],
+  "formCues": [
+    "The upper arm does not move — only the forearm. Any shoulder swing is a cheat.",
+    "Lock the bell briefly at full extension; the bottom of the bell wants to dip the wrist.",
+    "Use a lighter bell than you would for a dumbbell kickback — the offset load is harder to stabilize."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "push_day"
+  ],
+  "images": {
+    "start": "/images/exercises/one-arm-kettlebell-tricep-kickback-start.webp",
+    "peak": "/images/exercises/one-arm-kettlebell-tricep-kickback-peak.webp"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "dumbbell-wrist-curl",
+  "name": "Dumbbell Wrist Curl",
+  "bodyPart": "lower arms",
+  "target": "forearm flexors",
+  "secondaryMuscles": [
+    "brachioradialis"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A dumbbell wrist curl that isolates the forearm flexors and trains both arms independently.",
+  "steps": [
+    "Sit on a bench with the forearm resting on the thigh, palm up.",
+    "Hold a dumbbell with the wrist hanging off the knee.",
+    "Let the dumbbell roll down to the fingertips.",
+    "Curl the dumbbell up by flexing the wrist.",
+    "Lower under control. Complete reps per side."
+  ],
+  "formCues": [
+    "Move only at the wrist — keep the forearm still.",
+    "Roll the dumbbell to the fingertips for full range.",
+    "Train both arms with the same load and reps."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "grip_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/dumbbell-wrist-curl-start.webp",
+    "peak": "/images/exercises/dumbbell-wrist-curl-peak.webp"
+  }
+}

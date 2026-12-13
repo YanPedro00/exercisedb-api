@@ -1,0 +1,46 @@
+{
+  "id": "hip-abduction",
+  "name": "Machine Hip Abduction",
+  "bodyPart": "upper legs",
+  "target": "gluteus medius",
+  "secondaryMuscles": [
+    "abductors"
+  ],
+  "equipment": "hip abduction machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A machine exercise targeting the outer hip muscles.",
+  "steps": [
+    "Sit in the hip abduction machine with pads against your outer thighs.",
+    "Push your legs apart against the resistance.",
+    "Hold briefly at the widest point.",
+    "Return to the starting position with control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Sit tall and keep your back against the pad.",
+    "Don't let the weight stack slam down between reps.",
+    "Choose a resistance that allows a full range of motion."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/hip-abduction-start.webp",
+    "peak": "/images/exercises/hip-abduction-peak.webp"
+  }
+}

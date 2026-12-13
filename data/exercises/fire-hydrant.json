@@ -1,0 +1,48 @@
+{
+  "id": "fire-hydrant",
+  "name": "Fire Hydrant",
+  "bodyPart": "upper legs",
+  "target": "abductors",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "transverse abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A bodyweight glute exercise performed on hands and knees: one knee is lifted out to the side, like a dog at a fire hydrant, while the hips and spine stay square to the floor. It targets the gluteus medius and the other hip abductors with no equipment.",
+  "steps": [
+    "Set up on hands and knees with the hands under the shoulders, the knees under the hips and the back flat.",
+    "Brace the trunk so the hips stay level and square to the floor.",
+    "Keeping the knee bent at about 90 degrees, lift one knee out to the side until the thigh is roughly parallel to the floor.",
+    "Pause briefly at the top without rotating the pelvis or leaning away from the working side.",
+    "Lower the knee back to the starting position under control.",
+    "Complete the repetitions on one side, then switch legs."
+  ],
+  "formCues": [
+    "Move only at the hip; if the lower back twists or the torso tips, the range is too big.",
+    "Keep the knee bent at the same angle for the whole set.",
+    "Press the supporting hand and knee into the floor so the standing side does not sag."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "endurance"
+  ],
+  "tags": [
+    "leg_day",
+    "glute_focus",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/fire-hydrant-start.webp",
+    "peak": "/images/exercises/fire-hydrant-peak.webp"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "balance-dome-stand",
+  "name": "Balance Dome Stand",
+  "bodyPart": "lower legs",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "tibialis anterior"
+  ],
+  "equipment": "bosu ball",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A balance hold on a balance dome, the half-sphere trainer with a flat base: you stand on its domed top with both feet and keep your body steady while the surface moves under you. The calves and the small muscles around the ankles work constantly to hold you upright.",
+  "steps": [
+    "Place the balance dome on a flat floor with the domed side up and stand next to it.",
+    "Step onto the middle of the dome with one foot, then bring the other foot up beside it, about hip-width apart.",
+    "Stand tall with your arms relaxed at your sides and your knees slightly bent.",
+    "Keep your weight even across both feet and look at a point straight ahead.",
+    "Hold the position for the planned time, letting your ankles and calves make small corrections.",
+    "Step off one foot at a time to finish."
+  ],
+  "formCues": [
+    "Stand next to a wall or a sturdy support the first few times so you can steady yourself.",
+    "Grip the dome with the whole foot and keep your toes relaxed; clenching them makes the balance harder.",
+    "Do not stare at your feet; a fixed point ahead of you helps your balance."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "rehabilitation",
+    "strength"
+  ],
+  "tags": [
+    "rehab",
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "main": "/images/exercises/balance-dome-stand-main.webp"
+  }
+}

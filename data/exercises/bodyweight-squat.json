@@ -1,0 +1,48 @@
+{
+  "id": "bodyweight-squat",
+  "name": "Bodyweight Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 6,
+  "shortDescription": "A foundational lower-body exercise squatting with body weight only, developing the quadriceps, glutes, and basic movement mechanics.",
+  "steps": [
+    "Stand with feet shoulder-width apart and arms extended forward.",
+    "Sit back and down by bending your hips and knees.",
+    "Lower until your thighs are parallel to the floor.",
+    "Drive through your heels to return to standing.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your weight spread across your whole foot.",
+    "Track your knees in line with your toes.",
+    "Keep your chest up to avoid rounding the upper back."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/bodyweight-squat-start.webp",
+    "peak": "/images/exercises/bodyweight-squat-peak.webp"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "single-arm-dumbbell-overhead-tricep-extension",
+  "name": "Single-Arm Dumbbell Overhead Tricep Extension",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [
+    "obliques"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A one-arm overhead tricep extension giving a long, unilateral stretch of the long head and training anti-side-bend core stability.",
+  "steps": [
+    "Stand or sit holding a dumbbell in one hand overhead, arm fully extended.",
+    "The palm faces forward; the other hand can hold your waist or an upright for stability.",
+    "Bend the elbow to lower the dumbbell behind the head in a controlled arc.",
+    "Keep the upper arm vertical and close to the head throughout.",
+    "Extend the elbow to return the dumbbell overhead.",
+    "Complete all reps on one side, then switch."
+  ],
+  "formCues": [
+    "Only the forearm moves — the upper arm stays glued in place.",
+    "Don't let the torso lean to the side; this is also a core exercise."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day"
+  ],
+  "images": {
+    "start": "/images/exercises/single-arm-dumbbell-overhead-tricep-extension-start.webp",
+    "peak": "/images/exercises/single-arm-dumbbell-overhead-tricep-extension-peak.webp"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "butterfly-stretch",
+  "name": "Butterfly Stretch",
+  "bodyPart": "upper legs",
+  "target": "adductors",
+  "secondaryMuscles": [
+    "hip flexors"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A seated stretch for the inner thighs, pressing the soles of the feet together with the knees dropped out.",
+  "steps": [
+    "Sit tall and press the soles of your feet together.",
+    "Let your knees drop out toward the floor.",
+    "Hold your feet and sit up tall.",
+    "Hold for 20 to 30 seconds, breathing steadily."
+  ],
+  "formCues": [
+    "Gently press the knees down with your elbows for more stretch.",
+    "Bring your heels closer to your body to increase intensity."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/butterfly-stretch-main.webp"
+  }
+}

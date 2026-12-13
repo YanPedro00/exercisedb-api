@@ -1,0 +1,44 @@
+{
+  "id": "hang-clean",
+  "name": "Hang Clean",
+  "bodyPart": "full body",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "erector spinae",
+    "hamstrings"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "olympic",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "A clean variation starting with the barbell at the thighs, training explosive triple extension and a fast catch.",
+  "steps": [
+    "Stand holding a barbell with a shoulder-width grip at your thighs.",
+    "Hinge at the hips to lower the bar just above your knees.",
+    "Explosively extend your hips, knees, and ankles.",
+    "Shrug your shoulders and pull the bar up.",
+    "Pull yourself under the bar and catch it on your front shoulders in a full squat.",
+    "Stand up tall, then return to the hang position."
+  ],
+  "formCues": [
+    "Hinge to just above the knees before exploding upward.",
+    "Shrug and pull the bar up close to your body.",
+    "Catch the bar on your shoulders as you sit into the squat."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "strength"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/hang-clean-start.webp",
+    "peak": "/images/exercises/hang-clean-peak.webp"
+  }
+}

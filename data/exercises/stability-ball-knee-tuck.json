@@ -1,0 +1,45 @@
+{
+  "id": "stability-ball-knee-tuck",
+  "name": "Stability Ball Knee Tuck",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "hip flexors",
+    "obliques",
+    "serratus anterior"
+  ],
+  "equipment": "stability ball",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A plank-position knee tuck with the feet on a stability ball, rolling the ball in under the hips to load the abs dynamically.",
+  "steps": [
+    "Start in a high plank with both shins or the tops of the feet on top of a stability ball.",
+    "Hands are under the shoulders, body in a straight line.",
+    "Brace the core and pull the ball toward the chest by tucking the knees in.",
+    "Roll it back out by extending the legs fully back to the plank position.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "Hips do not pike up; keep a level trunk throughout the roll-in.",
+    "Shoulders stay over the wrists — don't let them drift forward."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "core"
+  ],
+  "images": {
+    "start": "/images/exercises/stability-ball-knee-tuck-start.webp",
+    "peak": "/images/exercises/stability-ball-knee-tuck-peak.webp"
+  }
+}

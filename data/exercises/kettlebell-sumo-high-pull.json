@@ -1,0 +1,43 @@
+{
+  "id": "kettlebell-sumo-high-pull",
+  "name": "Kettlebell Sumo High Pull",
+  "bodyPart": "shoulders",
+  "target": "adductors",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "hamstrings",
+    "posterior deltoid"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A wide-stance kettlebell pull from the floor to chin height, combining a hinge with an upright row for explosive upper-trap development.",
+  "steps": [
+    "Stand with feet wider than shoulder-width, toes slightly turned out, a kettlebell on the floor between the feet.",
+    "Hinge down and grip the handle with both hands.",
+    "Drive through the feet and extend the hips explosively to pull the kettlebell up.",
+    "As it rises, pull the elbows up and out until the handle reaches chin height.",
+    "Lower the kettlebell back between the legs under control.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "Drive with the hips first; the arms finish the movement.",
+    "Keep the elbows higher than the hands at the top — think wide and high, not narrow."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "hypertrophy"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/kettlebell-sumo-high-pull-start.webp",
+    "peak": "/images/exercises/kettlebell-sumo-high-pull-peak.webp"
+  }
+}

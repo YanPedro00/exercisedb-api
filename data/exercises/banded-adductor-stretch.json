@@ -1,0 +1,41 @@
+{
+  "id": "banded-adductor-stretch",
+  "name": "Banded Adductor Stretch",
+  "bodyPart": "upper legs",
+  "target": "adductors",
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "equipment": "resistance band",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A lying stretch that uses a band to guide one straight leg out to the side and lengthen the inner thigh.",
+  "steps": [
+    "Lie on your back with a band looped around one foot.",
+    "Raise that leg and let it open out to the side.",
+    "Hold the band to control how far the leg lowers.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Keep your hips flat and both glutes on the floor.",
+    "Stretch to mild tension, never to pain."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/banded-adductor-stretch-main.webp"
+  }
+}

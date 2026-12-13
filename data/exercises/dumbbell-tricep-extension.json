@@ -1,0 +1,44 @@
+{
+  "id": "dumbbell-tricep-extension",
+  "name": "Dumbbell Tricep Extension",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An overhead triceps extension with a dumbbell in each hand, both arms working together.",
+  "steps": [
+    "Stand holding a dumbbell in each hand with your arms extended overhead.",
+    "Lower the dumbbells behind your head by bending your elbows.",
+    "Extend your arms back to the starting position.",
+    "Keep your elbows close to your head.",
+    "Repeat for the planned number of reps."
+  ],
+  "formCues": [
+    "Move only your forearms, keeping the upper arms still.",
+    "Brace your core to avoid arching your lower back.",
+    "Choose a weight light enough to reach a full stretch."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/dumbbell-tricep-extension-start.webp",
+    "peak": "/images/exercises/dumbbell-tricep-extension-peak.webp"
+  }
+}

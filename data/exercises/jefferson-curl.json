@@ -1,0 +1,41 @@
+{
+  "id": "jefferson-curl",
+  "name": "Jefferson Curl",
+  "bodyPart": "back",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "gluteus maximus"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A loaded spinal-flexion drill: standing tall with a light weight, you round the spine one vertebra at a time and restack it, building segmental control and hamstring/spinal-erector flexibility under load.",
+  "steps": [
+    "Stand tall holding a light dumbbell with straight arms, feet roughly hip-width.",
+    "Tuck your chin and begin rounding the spine from the top, one vertebra at a time.",
+    "Curl down slowly, letting the weight hang and keeping the legs mostly straight.",
+    "Reach the bottom with the back fully rounded and a stretch through the hamstrings.",
+    "Reverse it, restacking the spine from the bottom up back to standing."
+  ],
+  "formCues": [
+    "Use a very light weight -- this is a controlled mobility drill, not a heavy lift.",
+    "Round segment by segment; do not hinge at the hips like a stiff-leg deadlift.",
+    "Move slowly and never bounce at the bottom."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/jefferson-curl-start.webp",
+    "peak": "/images/exercises/jefferson-curl-peak.webp"
+  }
+}

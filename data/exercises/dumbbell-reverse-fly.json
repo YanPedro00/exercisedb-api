@@ -1,0 +1,47 @@
+{
+  "id": "dumbbell-reverse-fly",
+  "name": "Dumbbell Reverse Fly",
+  "bodyPart": "shoulders",
+  "target": "posterior deltoid",
+  "secondaryMuscles": [
+    "rhomboids",
+    "trapezius"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A hinged isolation exercise raising dumbbells out to the sides, targeting the rear deltoids and upper back.",
+  "steps": [
+    "Hinge forward at the hips holding dumbbells with arms hanging down.",
+    "Keep your back flat and knees slightly bent.",
+    "Raise the dumbbells out to the sides until level with your shoulders.",
+    "Squeeze your shoulder blades together at the top.",
+    "Lower the dumbbells back with control.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Use a light weight so the rear delts do the work, not momentum.",
+    "Squeeze your shoulder blades together at the top.",
+    "Keep a soft, fixed bend in your elbows throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/dumbbell-reverse-fly-start.webp",
+    "peak": "/images/exercises/dumbbell-reverse-fly-peak.webp"
+  }
+}

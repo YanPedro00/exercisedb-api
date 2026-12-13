@@ -1,0 +1,41 @@
+{
+  "id": "banded-triceps-stretch",
+  "name": "Banded Triceps Stretch",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [
+    "latissimus dorsi"
+  ],
+  "equipment": "resistance band",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing stretch that lengthens the triceps by reaching one hand behind the head against band tension.",
+  "steps": [
+    "Hold a band that runs down your back, top hand behind your head.",
+    "Anchor the lower hand at your lower back.",
+    "Reach the top hand down to feel the triceps lengthen.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Keep your head upright and ribs down.",
+    "Relax and keep breathing throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/banded-triceps-stretch-main.webp"
+  }
+}

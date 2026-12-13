@@ -1,0 +1,48 @@
+{
+  "id": "reverse-grip-bent-over-row",
+  "name": "Reverse Grip Bent Over Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "erector spinae",
+    "trapezius"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A barbell row performed with an underhand grip, shifting emphasis toward the lower lats and biceps.",
+  "steps": [
+    "Stand with feet shoulder-width apart and grip a barbell underhand.",
+    "Hinge forward at the hips with a slight knee bend.",
+    "Let the bar hang with your arms extended.",
+    "Pull the bar to your lower abdomen by driving your elbows back.",
+    "Squeeze your back at the top.",
+    "Lower the bar with control.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your back flat and your core braced throughout.",
+    "Maintain a fixed torso angle instead of heaving upright as you pull.",
+    "Keep the bar close to your legs throughout the movement."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/reverse-grip-bent-over-row-start.webp",
+    "peak": "/images/exercises/reverse-grip-bent-over-row-peak.webp"
+  }
+}

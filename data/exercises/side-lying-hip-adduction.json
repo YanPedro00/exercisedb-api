@@ -1,0 +1,44 @@
+{
+  "id": "side-lying-hip-adduction",
+  "name": "Side Lying Hip Adduction",
+  "bodyPart": "upper legs",
+  "target": "adductors",
+  "secondaryMuscles": [],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A side-lying exercise raising the bottom leg against gravity, training hip adduction with body weight alone.",
+  "steps": [
+    "Lie on your side with your bottom leg straight.",
+    "Bend your top leg and place its foot flat in front of the bottom thigh.",
+    "Support your head with your bottom arm.",
+    "Lift the bottom leg upward toward the ceiling.",
+    "Lower the leg back down under control.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Keep your hips stacked vertically to avoid rolling backward.",
+    "Keep the movement slow and deliberate through the short range of motion.",
+    "Pause briefly at the top of each lift."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/side-lying-hip-adduction-start.webp",
+    "peak": "/images/exercises/side-lying-hip-adduction-peak.webp"
+  }
+}

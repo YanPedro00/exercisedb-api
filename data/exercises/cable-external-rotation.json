@@ -1,0 +1,46 @@
+{
+  "id": "cable-external-rotation",
+  "name": "Cable External Rotation",
+  "bodyPart": "shoulders",
+  "target": "infraspinatus teres minor",
+  "secondaryMuscles": [
+    "posterior deltoid"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A cable exercise rotating the forearm outward with the elbow pinned at the side, strengthening the rotator cuff's external rotators with the rear delts assisting.",
+  "steps": [
+    "Set a cable pulley to elbow height and grip the handle.",
+    "Stand side-on to the machine with your working elbow bent at 90 degrees.",
+    "Keep your elbow glued to your side and rotate your forearm outward.",
+    "Pause at the end of the movement.",
+    "Return under control. Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Use a light weight to keep the rotation strict and controlled.",
+    "Keep your wrist straight and in line with your forearm.",
+    "Avoid shrugging your shoulder or twisting your torso during the movement."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/cable-external-rotation-start.webp",
+    "peak": "/images/exercises/cable-external-rotation-peak.webp"
+  }
+}

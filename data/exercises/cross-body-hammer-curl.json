@@ -1,0 +1,46 @@
+{
+  "id": "cross-body-hammer-curl",
+  "name": "Cross Body Hammer Curl",
+  "bodyPart": "upper arms",
+  "target": "brachialis",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "forearm flexors"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A neutral-grip curl bringing the dumbbell across the body toward the opposite shoulder, emphasizing the brachialis and forearms.",
+  "steps": [
+    "Stand tall holding a dumbbell in each hand with a neutral grip.",
+    "Curl one dumbbell up across your body toward the opposite shoulder.",
+    "Keep your elbow stationary at your side.",
+    "Lower under control and repeat on the other side.",
+    "Continue alternating for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your elbow pinned at your side throughout the curl.",
+    "Avoid swinging your torso to lift the weight.",
+    "Lower under control rather than letting the dumbbell drop."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/cross-body-hammer-curl-start.webp",
+    "peak": "/images/exercises/cross-body-hammer-curl-peak.webp"
+  }
+}

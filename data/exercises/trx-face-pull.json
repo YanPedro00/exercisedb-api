@@ -1,0 +1,45 @@
+{
+  "id": "trx-face-pull",
+  "name": "TRX Face Pull",
+  "bodyPart": "shoulders",
+  "target": "posterior deltoid",
+  "secondaryMuscles": [
+    "trapezius"
+  ],
+  "equipment": "suspension trainer",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "The TRX Face Pull is a compound pulling exercise targeting the posterior deltoids and rhomboids, using a suspension trainer to improve upper back strength and posture.",
+  "steps": [
+    "Grasp the TRX handles with an overhand grip, palms facing down.",
+    "Lean back until your arms are fully extended and your body forms a straight line.",
+    "Pull the handles towards your face, driving your elbows high and wide.",
+    "Squeeze your shoulder blades together at the peak contraction.",
+    "Slowly extend your arms back to the starting position with control."
+  ],
+  "formCues": [
+    "Maintain a rigid torso throughout the movement; avoid arching your lower back.",
+    "Focus on initiating the pull with your upper back muscles, not just your arms.",
+    "Adjust your body angle to modify difficulty: a more horizontal position is harder."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "mobility"
+  ],
+  "tags": [
+    "pull_day",
+    "calisthenics",
+    "shoulder_stability"
+  ],
+  "images": {
+    "start": "/images/exercises/trx-face-pull-start.webp",
+    "peak": "/images/exercises/trx-face-pull-peak.webp"
+  }
+}

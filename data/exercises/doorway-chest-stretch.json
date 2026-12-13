@@ -1,0 +1,40 @@
+{
+  "id": "doorway-chest-stretch",
+  "name": "Doorway Chest Stretch",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "An open-arm stretch that lengthens the chest and front shoulders by drawing the arms back.",
+  "steps": [
+    "Stand tall and raise your arms into a goalpost position.",
+    "Bend your elbows ninety degrees, forearms vertical.",
+    "Draw your elbows back and squeeze your shoulder blades.",
+    "Hold for 20 to 30 seconds, breathing steadily."
+  ],
+  "formCues": [
+    "Keep your ribs down and avoid arching your back.",
+    "Stretch to mild tension, never to pain."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/doorway-chest-stretch-main.webp"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "shrug",
+  "name": "Barbell Shrug",
+  "bodyPart": "shoulders",
+  "target": "trapezius",
+  "secondaryMuscles": [
+    "rhomboids"
+  ],
+  "equipment": "barbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An isolation movement for the upper trapezius.",
+  "steps": [
+    "Stand holding a barbell at arm's length with an overhand grip.",
+    "Shrug your shoulders straight up toward your ears.",
+    "Hold briefly at the top.",
+    "Lower your shoulders back down with control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Avoid rolling the shoulders forward or backward at the top.",
+    "Keep your arms relaxed and let the traps do the work.",
+    "Keep your neck neutral instead of jutting the chin forward."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/shrug-start.webp",
+    "peak": "/images/exercises/shrug-peak.webp"
+  }
+}

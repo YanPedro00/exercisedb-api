@@ -1,0 +1,47 @@
+{
+  "id": "dumbbell-shoulder-press",
+  "name": "Dumbbell Shoulder Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An overhead press with dumbbells performed seated or standing, building the front and side delts.",
+  "steps": [
+    "Sit or stand holding dumbbells at shoulder height, palms facing forward.",
+    "Press both dumbbells overhead until arms are fully extended.",
+    "Keep your core braced and avoid arching your lower back.",
+    "Lower the dumbbells under control back to shoulder height.",
+    "Do not let the dumbbells drift behind your head.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Stack your wrists directly over your elbows throughout the press.",
+    "Exhale as you press up and inhale as you lower.",
+    "Keep your elbows slightly in front of your shoulders rather than flared wide."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/dumbbell-shoulder-press-start.webp",
+    "peak": "/images/exercises/dumbbell-shoulder-press-peak.webp"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "dumbbell-snatch",
+  "name": "Dumbbell Snatch",
+  "bodyPart": "full body",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "erector spinae",
+    "hamstrings",
+    "quadriceps"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "olympic",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "An explosive single-arm lift driving a dumbbell from the floor to overhead in one fluid motion.",
+  "steps": [
+    "Stand with feet shoulder-width apart, dumbbell on the floor between your feet.",
+    "Hinge and grip the dumbbell with one hand.",
+    "Explosively extend hips, knees, and ankles to pull the dumbbell upward.",
+    "Punch the dumbbell overhead in one fluid motion.",
+    "Lock out your arm and stabilize at the top.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Extend your hips and knees fully before pulling with your arm.",
+    "Punch the dumbbell up to a stable overhead lockout.",
+    "Keep the dumbbell close to your body as it rises."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "strength"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/dumbbell-snatch-start.webp",
+    "peak": "/images/exercises/dumbbell-snatch-peak.webp"
+  }
+}

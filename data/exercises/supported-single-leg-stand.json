@@ -1,0 +1,49 @@
+{
+  "id": "supported-single-leg-stand",
+  "name": "Supported Single-Leg Stand",
+  "bodyPart": "lower legs",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "hip flexors",
+    "soleus",
+    "tibialis anterior"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A basic balance exercise in which you stand on one leg with a light hand on a chair or wall for support. The raised knee is held at hip height, and the standing leg keeps the ankle, knee and hip steady, which makes it a gentle starting point for balance work.",
+  "steps": [
+    "Stand tall beside a sturdy chair, wall or rail and rest one hand lightly on it.",
+    "Shift your weight onto the leg nearer the support and keep that knee soft.",
+    "Lift the other knee in front of you until your thigh is about hip height.",
+    "Keep your chest tall, your hips level and your eyes on a fixed point ahead.",
+    "Hold the position for the planned time, using the support only as much as needed.",
+    "Lower the foot, rest briefly and repeat on the other leg."
+  ],
+  "formCues": [
+    "Press the standing foot evenly into the floor and let the toes spread; the ankle makes constant small adjustments.",
+    "Use only your fingertips on the support, and let go for a moment once you feel steady.",
+    "Do not lean toward the support or lift the hip; keep the pelvis level the whole time."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "rehabilitation",
+    "strength"
+  ],
+  "tags": [
+    "rehab",
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "main": "/images/exercises/supported-single-leg-stand-main.webp"
+  }
+}

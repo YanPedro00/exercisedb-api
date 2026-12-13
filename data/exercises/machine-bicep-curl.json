@@ -1,0 +1,46 @@
+{
+  "id": "machine-bicep-curl",
+  "name": "Machine Bicep Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis"
+  ],
+  "equipment": "bicep curl machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A machine-based bicep curl for isolated arm training.",
+  "steps": [
+    "Sit in the machine and adjust the pad to your arm length.",
+    "Grip the handles with an underhand grip.",
+    "Curl the handles toward your shoulders.",
+    "Lower with control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your upper arms pressed into the pad throughout the set.",
+    "Avoid shrugging your shoulders as you curl.",
+    "Extend your arms fully at the bottom without bouncing."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/machine-bicep-curl-start.webp",
+    "peak": "/images/exercises/machine-bicep-curl-peak.webp"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "single-leg-press",
+  "name": "Single Leg Press",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "equipment": "leg press",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A lower-body exercise performed on a leg press machine, pressing the platform with one leg at a time.",
+  "steps": [
+    "Sit in a leg press machine with one foot placed on the platform.",
+    "Keep the other leg off the platform, resting to the side.",
+    "Release the safeties and lower the platform by bending your knee.",
+    "Stop when your knee is near a 90-degree angle.",
+    "Drive through the heel to press the platform back up.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Keep your foot flat and centered on the platform.",
+    "Avoid letting your knee cave inward.",
+    "Don't lock out the knee forcefully at the top."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/single-leg-press-start.webp",
+    "peak": "/images/exercises/single-leg-press-peak.webp"
+  }
+}

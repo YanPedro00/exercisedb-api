@@ -1,0 +1,48 @@
+{
+  "id": "smith-machine-incline-bench-press",
+  "name": "Smith Machine Incline Bench Press",
+  "bodyPart": "chest",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "triceps brachii"
+  ],
+  "equipment": "smith machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An incline press in the Smith machine, guiding the bar to target the upper chest and front delts.",
+  "steps": [
+    "Set an incline bench at 30-45 degrees inside a Smith machine.",
+    "Lie back and grip the bar slightly wider than shoulder-width.",
+    "Unrack and lower the bar to your upper chest.",
+    "Pause briefly at the bottom.",
+    "Press the bar back up until your arms are extended.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Position the bench so the bar lands on the upper chest, not the throat.",
+    "Stack your wrists directly above your elbows.",
+    "Avoid driving your head forward off the bench as you press."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/smith-machine-incline-bench-press-start.webp",
+    "peak": "/images/exercises/smith-machine-incline-bench-press-peak.webp"
+  }
+}

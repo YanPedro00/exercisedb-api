@@ -1,0 +1,47 @@
+{
+  "id": "incline-bench-ez-bar-press",
+  "name": "Incline EZ-Bar Bench Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "ez bar",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An incline press with an EZ-bar targeting the upper chest with a joint-friendly grip.",
+  "steps": [
+    "Set bench to 30–45 degrees. Grip the EZ-bar with hands on the angled sections.",
+    "Lower the bar to your upper chest.",
+    "Press back up to full extension.",
+    "Repeat."
+  ],
+  "formCues": [
+    "The incline shifts emphasis to the upper pectorals.",
+    "Control the descent to avoid shoulder strain."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/incline-bench-ez-bar-press-start.webp",
+    "peak": "/images/exercises/incline-bench-ez-bar-press-peak.webp"
+  }
+}

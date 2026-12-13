@@ -1,0 +1,41 @@
+{
+  "id": "banded-ankle-stretch",
+  "name": "Banded Ankle Stretch",
+  "bodyPart": "lower legs",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "soleus"
+  ],
+  "equipment": "resistance band",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A seated stretch that uses a band around the forefoot to flex the ankle and lengthen the calf.",
+  "steps": [
+    "Sit with one leg extended and a band around the forefoot.",
+    "Hold the band in both hands.",
+    "Pull so the toes draw back toward your shin.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Keep the leg straight and relaxed.",
+    "Stretch to mild tension, never to pain."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/banded-ankle-stretch-main.webp"
+  }
+}

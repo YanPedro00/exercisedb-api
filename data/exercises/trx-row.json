@@ -1,0 +1,47 @@
+{
+  "id": "trx-row",
+  "name": "TRX Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "posterior deltoid",
+    "trapezius"
+  ],
+  "equipment": "suspension trainer",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "This bodyweight pulling exercise uses a suspension trainer to target your entire back, building strength in the lats, rhomboids, and biceps.",
+  "steps": [
+    "Grasp the handles of a suspension trainer with a neutral grip, palms facing each other.",
+    "Lean back, extending your arms fully, keeping your body straight from head to heels.",
+    "Engage your core and pull your chest towards your hands, squeezing your shoulder blades together.",
+    "Pause briefly at the top, then slowly lower yourself back to the starting position with control.",
+    "Maintain a rigid body throughout the movement, avoiding any sagging in the hips."
+  ],
+  "formCues": [
+    "Adjust your foot position: the closer your feet are to the anchor point, the harder the exercise.",
+    "Keep your elbows close to your body to emphasize the lats, or flare them slightly for more upper back.",
+    "Focus on initiating the pull with your back muscles, not just your arms.",
+    "Control the eccentric (lowering) phase to maximize muscle engagement."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "pull_day",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/trx-row-start.webp",
+    "peak": "/images/exercises/trx-row-peak.webp"
+  }
+}

@@ -1,0 +1,3342 @@
+[
+  {
+    "id": "banded-triceps-stretch",
+    "name": "Banded Triceps Stretch",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [
+      "latissimus dorsi"
+    ],
+    "equipment": "resistance band",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A standing stretch that lengthens the triceps by reaching one hand behind the head against band tension.",
+    "steps": [
+      "Hold a band that runs down your back, top hand behind your head.",
+      "Anchor the lower hand at your lower back.",
+      "Reach the top hand down to feel the triceps lengthen.",
+      "Hold for 20 to 30 seconds, breathing steadily.",
+      "Switch sides and repeat."
+    ],
+    "formCues": [
+      "Keep your head upright and ribs down.",
+      "Relax and keep breathing throughout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/banded-triceps-stretch-main.webp"
+    }
+  },
+  {
+    "id": "barbell-curl",
+    "name": "Barbell Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis",
+      "forearm flexors"
+    ],
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A classic biceps isolation exercise using a barbell for maximal loading.",
+    "steps": [
+      "Stand holding a barbell with a shoulder-width underhand grip.",
+      "Curl the bar up toward your shoulders.",
+      "Squeeze at the top, then lower under control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Avoid swinging the torso.",
+      "Keep elbows pinned at your sides."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/barbell-curl-start.webp",
+      "peak": "/images/exercises/barbell-curl-peak.webp"
+    }
+  },
+  {
+    "id": "barbell-overhead-extension",
+    "name": "Barbell Overhead Extension",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "This isolation exercise effectively targets the triceps brachii by extending the elbows overhead, promoting muscle hypertrophy and strength.",
+    "steps": [
+      "Load a barbell with an appropriate weight and stand or sit with a neutral spine.",
+      "Grip the barbell with an overhand, shoulder-width grip, and press it overhead.",
+      "Slowly lower the barbell behind your head by flexing your elbows, keeping your upper arms stable.",
+      "Extend your elbows to press the barbell back to the starting overhead position, squeezing your triceps.",
+      "Maintain control throughout the movement, avoiding momentum."
+    ],
+    "formCues": [
+      "Keep your elbows tucked in and pointing forward to maximize triceps engagement and protect your shoulders.",
+      "Control the eccentric (lowering) phase to enhance muscle tension and growth.",
+      "Avoid arching your lower back excessively; brace your core to maintain stability."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "arm_day",
+      "push_day"
+    ],
+    "images": {
+      "start": "/images/exercises/barbell-overhead-extension-start.webp",
+      "peak": "/images/exercises/barbell-overhead-extension-peak.webp"
+    }
+  },
+  {
+    "id": "barbell-preacher-curl",
+    "name": "Barbell Preacher Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "This isolation exercise targets the biceps brachii and brachialis by fixing the upper arms on a preacher bench, minimizing momentum and maximizing tension.",
+    "steps": [
+      "Sit on a preacher bench with your chest against the pad, gripping a barbell with an underhand, shoulder-width grip.",
+      "Position your upper arms firmly against the pad, ensuring your elbows are slightly bent at the start.",
+      "Curl the barbell upwards by contracting your biceps, keeping your upper arms stationary on the pad.",
+      "Squeeze your biceps at the top of the movement, focusing on peak contraction.",
+      "Slowly lower the barbell back to the starting position, controlling the eccentric phase.",
+      "Lower until your arms are almost fully extended to get a full stretch in the biceps."
+    ],
+    "formCues": [
+      "Maintain constant tension on the biceps throughout the entire range of motion.",
+      "Avoid lifting your elbows off the pad; this indicates you're using too much weight or momentum.",
+      "Lower the bar slowly and under control; the stretched bottom position is where the elbows are most exposed.",
+      "Keep your wrists straight and aligned with your forearms to prevent strain."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "pull_day"
+    ],
+    "images": {
+      "start": "/images/exercises/barbell-preacher-curl-start.webp",
+      "peak": "/images/exercises/barbell-preacher-curl-peak.webp"
+    }
+  },
+  {
+    "id": "bench-dips",
+    "name": "Bench Dips",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "pectoralis major"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A bodyweight pressing movement with hands on a bench behind the body, emphasizing the triceps.",
+    "steps": [
+      "Sit on a bench and place your hands on the edge beside your hips.",
+      "Slide your hips off the bench with legs extended.",
+      "Lower your body by bending your elbows to 90 degrees.",
+      "Press through your palms to return to the start.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your hips close to the bench as you lower.",
+      "Avoid letting your shoulders roll forward at the bottom.",
+      "Bend your knees to make the movement easier."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/bench-dips-start.webp",
+      "peak": "/images/exercises/bench-dips-peak.webp"
+    }
+  },
+  {
+    "id": "cable-curl",
+    "name": "Cable Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis"
+    ],
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A bicep curl using cable resistance for constant tension.",
+    "steps": [
+      "Stand facing a low cable pulley with a straight bar or EZ-bar attachment.",
+      "Grip the bar with an underhand grip, elbows at your sides.",
+      "Curl the bar up toward your shoulders.",
+      "Lower with control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep your elbows from drifting forward as you curl.",
+      "Straighten your arms fully at the bottom of each rep.",
+      "Avoid leaning back to help lift the weight."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/cable-curl-start.webp",
+      "peak": "/images/exercises/cable-curl-peak.webp"
+    }
+  },
+  {
+    "id": "cable-hammer-curl",
+    "name": "Cable Hammer Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "forearm flexors"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A cable curl using a rope attachment with a neutral grip to target the brachialis and brachioradialis with constant tension.",
+    "steps": [
+      "Attach a rope to a low cable pulley and stand facing the machine.",
+      "Grip the rope with a neutral (hammer) grip, palms facing each other.",
+      "Curl the rope upward toward your shoulders, keeping elbows pinned at your sides.",
+      "Squeeze at the top, then lower slowly to full extension.",
+      "Repeat for the desired reps."
+    ],
+    "formCues": [
+      "Keep your elbows stationary throughout the movement.",
+      "Pull the rope ends apart slightly at the top to increase contraction.",
+      "Avoid swinging the torso."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "pull_day"
+    ],
+    "images": {
+      "start": "/images/exercises/cable-hammer-curl-start.webp",
+      "peak": "/images/exercises/cable-hammer-curl-peak.webp"
+    }
+  },
+  {
+    "id": "cable-overhead-tricep-extension",
+    "name": "Cable Overhead Tricep Extension",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [
+      "anterior deltoid"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A cable triceps exercise: facing away from the weight stack, you hold a rope behind your head and straighten your elbows to push it up and overhead. The overhead position stretches the long head of the triceps, and the cable keeps tension on the muscle through the whole movement.",
+    "steps": [
+      "Attach a rope to the low pulley and select a light weight.",
+      "Take the rope in both hands, turn away from the stack and step forward into a staggered stance so the cable pulls you back.",
+      "Raise the rope overhead with your elbows bent and your upper arms close to your ears, so your hands are behind your head.",
+      "Brace your trunk and keep your upper arms still, then straighten your elbows to push the rope up until your arms are fully extended overhead.",
+      "Pause briefly at the top, then bend your elbows to lower the rope back behind your head under control.",
+      "Repeat for the planned repetitions."
+    ],
+    "formCues": [
+      "Keep the elbows pointing forward and the upper arms still; letting them flare out or drift turns the extension into a press.",
+      "Step far enough forward that the cable holds you steady, and avoid arching your lower back as the arms go overhead.",
+      "Use a weight you can control through the full stretch; heavy loads pull the elbows apart."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/cable-overhead-tricep-extension-start.webp",
+      "peak": "/images/exercises/cable-overhead-tricep-extension-peak.webp"
+    }
+  },
+  {
+    "id": "cable-tricep-kickback",
+    "name": "Cable Tricep Kickback",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [
+      "posterior deltoid"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An isolation movement performed hinged forward, extending the elbow against cable resistance to work the triceps.",
+    "steps": [
+      "Attach a handle to a low cable and hinge forward at the hips.",
+      "Tuck your upper arm against your side with elbow bent 90 degrees.",
+      "Extend your elbow to push the handle back behind you.",
+      "Squeeze your triceps at the end of the movement.",
+      "Return under control. Complete reps on one side, then switch."
+    ],
+    "formCues": [
+      "Move only your forearm; keep the upper arm completely still.",
+      "Avoid rounding your back while holding the hinged position.",
+      "Use a light weight to reach full lockout without swinging."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/cable-tricep-kickback-start.webp",
+      "peak": "/images/exercises/cable-tricep-kickback-peak.webp"
+    }
+  },
+  {
+    "id": "tricep-pushdown",
+    "name": "Cable Tricep Pushdown",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [],
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An isolation exercise targeting the triceps using a cable machine.",
+    "steps": [
+      "Stand facing a cable machine with a straight bar attachment.",
+      "Grip the bar and pin your elbows to your sides.",
+      "Push the bar down until your arms are fully extended.",
+      "Slowly return to the starting position.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep your torso upright.",
+      "Only your forearms should move."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/tricep-pushdown-start.webp",
+      "peak": "/images/exercises/tricep-pushdown-peak.webp"
+    }
+  },
+  {
+    "id": "cheat-curl",
+    "name": "Cheat Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis",
+      "brachioradialis",
+      "erector spinae"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A momentum-assisted bicep curl using slight hip drive on the way up and a slow, controlled lowering phase.",
+    "steps": [
+      "Stand holding weight at thigh level with an underhand grip.",
+      "Use a slight hip drive to start the curl.",
+      "Curl the weight up toward your shoulders explosively.",
+      "Lower the weight slowly under control through the full range.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep the hip drive small so your biceps still do most of the work.",
+      "Avoid leaning back excessively to protect your lower back.",
+      "Keep your elbows close to your torso throughout the curl."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/cheat-curl-start.webp",
+      "peak": "/images/exercises/cheat-curl-peak.webp"
+    }
+  },
+  {
+    "id": "close-grip-barbell-curl",
+    "name": "Close-Grip Barbell Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis",
+      "brachioradialis"
+    ],
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A standing barbell curl with a narrow grip, biasing the long head of the biceps and the brachialis.",
+    "steps": [
+      "Stand holding a barbell with an underhand grip, hands closer than shoulder-width apart.",
+      "Start with the bar at the thighs, arms extended, elbows tucked to the sides.",
+      "Curl the bar up to the shoulders by flexing the elbows.",
+      "Squeeze the biceps at the top, then lower under control.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "Keep the elbows pinned to the sides — do not let them drift forward.",
+      "If the narrow grip bothers your wrists, use an EZ-bar."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day",
+      "arm_day"
+    ],
+    "images": {
+      "start": "/images/exercises/close-grip-barbell-curl-start.webp",
+      "peak": "/images/exercises/close-grip-barbell-curl-peak.webp"
+    }
+  },
+  {
+    "id": "close-grip-bench-press",
+    "name": "Close-Grip Bench Press",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "pectoralis major"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A bench press variation with a narrow grip that shifts the emphasis to the triceps.",
+    "steps": [
+      "Lie on a flat bench and grip the barbell with hands shoulder-width apart.",
+      "Lower the bar to your lower chest keeping elbows close to your sides.",
+      "Press back up to full extension.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep elbows tucked to maximize triceps activation.",
+      "Avoid too-narrow a grip to prevent wrist strain."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "arm_day",
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/close-grip-bench-press-start.webp",
+      "peak": "/images/exercises/close-grip-bench-press-peak.webp"
+    }
+  },
+  {
+    "id": "close-grip-db-bench-press",
+    "name": "Close-Grip Dumbbell Bench Press",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "pectoralis major"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A dumbbell bench press with dumbbells held together to increase triceps involvement.",
+    "steps": [
+      "Lie on a flat bench and hold two dumbbells together over your chest.",
+      "Lower them to your chest keeping elbows close.",
+      "Press back up.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Press the dumbbells together throughout the movement.",
+      "Keep elbows tucked."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "arm_day",
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/close-grip-db-bench-press-start.webp",
+      "peak": "/images/exercises/close-grip-db-bench-press-peak.webp"
+    }
+  },
+  {
+    "id": "close-grip-ez-bar-bench-press",
+    "name": "Close-Grip EZ-Bar Bench Press",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "pectoralis major"
+    ],
+    "equipment": "ez bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A triceps-focused press using an EZ-bar with a narrow grip for wrist comfort.",
+    "steps": [
+      "Lie on a flat bench and grip the inner curves of the EZ-bar.",
+      "Lower the bar to your chest with elbows tucked.",
+      "Press back up to full extension.",
+      "Repeat."
+    ],
+    "formCues": [
+      "The EZ-bar reduces wrist discomfort.",
+      "Keep the movement controlled."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "arm_day",
+      "push_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/close-grip-ez-bar-bench-press-start.webp",
+      "peak": "/images/exercises/close-grip-ez-bar-bench-press-peak.webp"
+    }
+  },
+  {
+    "id": "close-grip-ez-bar-curl",
+    "name": "Close-Grip EZ-Bar Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis"
+    ],
+    "equipment": "ez bar",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An EZ-bar biceps curl with hands close together, biasing the long head of the biceps.",
+    "steps": [
+      "Stand holding an EZ-bar with hands on the inner bends, palms up.",
+      "Keep the elbows tucked at the sides.",
+      "Curl the bar up to shoulder level, squeezing the biceps.",
+      "Lower under control to a full stretch.",
+      "Repeat for the prescribed reps."
+    ],
+    "formCues": [
+      "Keep the elbows pinned — do not let them flare forward.",
+      "Squeeze hard at the top.",
+      "Avoid swinging the torso for momentum."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "pull_day"
+    ],
+    "images": {
+      "start": "/images/exercises/close-grip-ez-bar-curl-start.webp",
+      "peak": "/images/exercises/close-grip-ez-bar-curl-peak.webp"
+    }
+  },
+  {
+    "id": "close-grip-incline-bench",
+    "name": "Close-Grip Incline Bench Press",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "pectoralis major"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An incline bench press with a close grip targeting the triceps and upper chest.",
+    "steps": [
+      "Set bench to an incline. Grip the barbell with hands shoulder-width or closer.",
+      "Lower the bar to your upper chest.",
+      "Press back up.",
+      "Repeat."
+    ],
+    "formCues": [
+      "The incline increases the stretch on the long head of the triceps.",
+      "Tuck elbows to keep the focus on triceps."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/close-grip-incline-bench-start.webp",
+      "peak": "/images/exercises/close-grip-incline-bench-peak.webp"
+    }
+  },
+  {
+    "id": "concentration-curl",
+    "name": "Concentration Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An isolation curl performed seated for peak bicep contraction.",
+    "steps": [
+      "Sit on a bench with legs spread, holding a dumbbell in one hand.",
+      "Brace your elbow against the inside of your thigh.",
+      "Curl the dumbbell up toward your shoulder.",
+      "Lower with control.",
+      "Repeat on both sides."
+    ],
+    "formCues": [
+      "Keep your upper arm vertical and let only the forearm move.",
+      "Avoid swinging your torso to help the weight up.",
+      "Match the reps on each arm to avoid muscle imbalances."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/concentration-curl-start.webp",
+      "peak": "/images/exercises/concentration-curl-peak.webp"
+    }
+  },
+  {
+    "id": "crab-dips",
+    "name": "Crab Dips",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "gluteus maximus",
+      "pectoralis major"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A floor triceps exercise from the reverse tabletop position: with the hands behind the hips and the trunk lifted, the elbows bend and straighten to move the body up and down.",
+    "steps": [
+      "Sit with the knees bent, the feet flat and the hands on the floor behind you, fingers pointing towards the heels.",
+      "Press into the hands and feet and lift the hips until the trunk is roughly level with the knees.",
+      "Bend the elbows straight back to lower the hips towards the floor without sitting down.",
+      "Push back up until the arms are straight, keeping the hips lifted.",
+      "Repeat for the desired number of repetitions and lower the hips to finish."
+    ],
+    "formCues": [
+      "Keep the elbows pointing back, not flaring out to the sides.",
+      "Hold the hips high the whole set; letting them drop turns it into a rest.",
+      "Walk the feet further away for a longer lever and more triceps work."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/crab-dips-start.webp",
+      "peak": "/images/exercises/crab-dips-peak.webp"
+    }
+  },
+  {
+    "id": "cross-body-hammer-curl",
+    "name": "Cross Body Hammer Curl",
+    "bodyPart": "upper arms",
+    "target": "brachialis",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "forearm flexors"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A neutral-grip curl bringing the dumbbell across the body toward the opposite shoulder, emphasizing the brachialis and forearms.",
+    "steps": [
+      "Stand tall holding a dumbbell in each hand with a neutral grip.",
+      "Curl one dumbbell up across your body toward the opposite shoulder.",
+      "Keep your elbow stationary at your side.",
+      "Lower under control and repeat on the other side.",
+      "Continue alternating for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your elbow pinned at your side throughout the curl.",
+      "Avoid swinging your torso to lift the weight.",
+      "Lower under control rather than letting the dumbbell drop."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/cross-body-hammer-curl-start.webp",
+      "peak": "/images/exercises/cross-body-hammer-curl-peak.webp"
+    }
+  },
+  {
+    "id": "crow-pose",
+    "name": "Crow Pose",
+    "bodyPart": "upper arms",
+    "target": "anterior deltoid",
+    "secondaryMuscles": [
+      "rectus abdominis",
+      "serratus anterior"
+    ],
+    "equipment": "",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "An arm balance with the knees resting on the backs of the upper arms and the feet lifted, held by the shoulders, arms and trunk.",
+    "steps": [
+      "Squat with the feet close together and place the palms shoulder-width apart on the floor in front of you.",
+      "Bend the elbows straight back and set the knees high onto the backs of the upper arms.",
+      "Shift the weight forward onto the hands until the feet float off the floor.",
+      "Hold the balance for the prescribed time, rounding the upper back and looking slightly forward.",
+      "Lower the feet under control."
+    ],
+    "formCues": [
+      "Look at the floor ahead of the hands, not back at the feet; the gaze drives the balance.",
+      "Place a cushion in front of you while you are learning to fall forward safely.",
+      "Grip the floor with the fingertips to stop the weight rolling into the wrists."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "calisthenics"
+    ],
+    "images": {
+      "main": "/images/exercises/crow-pose-main.webp"
+    }
+  },
+  {
+    "id": "double-kettlebell-bicep-curl",
+    "name": "Double Kettlebell Bicep Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis",
+      "forearm flexors"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A standing biceps curl with one kettlebell in each hand, held by the handle. The offset mass at the bottom of the bell adds a mild grip and stability challenge.",
+    "steps": [
+      "Stand holding a kettlebell in each hand by the handle, palms facing forward.",
+      "Keep the elbows tucked to the sides and the bells hanging at arm length.",
+      "Curl both kettlebells up toward the shoulders by flexing the elbows.",
+      "Squeeze the biceps at the top, then lower under control to the starting position.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "Do not let the bells swing — control the eccentric.",
+      "Elbows stay pinned to the sides; no shoulder flexion.",
+      "Grip hard throughout; the bell wants to pull the wrist into extension."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "pull_day"
+    ],
+    "images": {
+      "start": "/images/exercises/double-kettlebell-bicep-curl-start.webp",
+      "peak": "/images/exercises/double-kettlebell-bicep-curl-peak.webp"
+    }
+  },
+  {
+    "id": "drag-curl",
+    "name": "Drag Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A barbell curl where the elbows travel backward and the bar drags up the torso, eliminating front-delt assistance and emphasizing the long head of the biceps.",
+    "steps": [
+      "Stand holding a barbell with an underhand grip, hands shoulder-width apart.",
+      "Start with the bar at the thighs and elbows at the sides.",
+      "Curl the bar by sliding (dragging) it straight up along your body.",
+      "As the bar rises, let the elbows travel backward so the bar stays in contact with your torso.",
+      "Stop when the bar reaches mid-chest; the biceps will be fully shortened.",
+      "Lower under control along the same path and repeat."
+    ],
+    "formCues": [
+      "Use significantly less weight than a standard curl — the altered mechanics make it much harder.",
+      "The bar should never move away from the body."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "pull_day",
+      "arm_day"
+    ],
+    "images": {
+      "start": "/images/exercises/drag-curl-start.webp",
+      "peak": "/images/exercises/drag-curl-peak.webp"
+    }
+  },
+  {
+    "id": "bicep-curl",
+    "name": "Dumbbell Bicep Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis",
+      "forearm flexors"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An isolation exercise targeting the biceps.",
+    "steps": [
+      "Stand holding dumbbells at your sides, palms forward.",
+      "Curl the weights up toward your shoulders.",
+      "Squeeze at the top, then lower under control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep your elbows pinned to your sides.",
+      "Avoid swinging the weights."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/bicep-curl-start.webp",
+      "peak": "/images/exercises/bicep-curl-peak.webp"
+    }
+  },
+  {
+    "id": "hammer-curl",
+    "name": "Dumbbell Hammer Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "forearm flexors"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A bicep curl variation with a neutral grip targeting the brachioradialis.",
+    "steps": [
+      "Stand holding dumbbells at your sides with palms facing each other.",
+      "Curl the weights up while keeping your palms facing inward.",
+      "Squeeze at the top, then lower under control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep your elbows pinned to your sides throughout.",
+      "Keep your wrists straight and rigid throughout the curl.",
+      "Avoid leaning back or swinging the weights up."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/hammer-curl-start.webp",
+      "peak": "/images/exercises/hammer-curl-peak.webp"
+    }
+  },
+  {
+    "id": "db-preacher-curl",
+    "name": "Dumbbell Preacher Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis",
+      "brachioradialis"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A biceps isolation curl performed with a dumbbell in each hand and the upper arms supported on a preacher bench. The pad locks the elbows in place, so the biceps do the work with almost no swing.",
+    "steps": [
+      "Adjust the seat so the armpits rest against the top of the pad and the upper arms lie flat along it.",
+      "Hold a dumbbell in each hand with an underhand grip and let the arms hang down along the pad.",
+      "Curl both dumbbells up toward the shoulders without lifting the elbows off the pad.",
+      "Squeeze the biceps briefly at the top.",
+      "Lower the dumbbells slowly until the arms are almost fully extended, then repeat."
+    ],
+    "formCues": [
+      "Stop just short of full extension at the bottom to keep tension on the biceps and protect the elbows.",
+      "Keep the chest against the pad; leaning back lets the shoulders take over.",
+      "Lower the weights slowly; do not let them drop."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/db-preacher-curl-start.webp",
+      "peak": "/images/exercises/db-preacher-curl-peak.webp"
+    }
+  },
+  {
+    "id": "db-reverse-curl",
+    "name": "Dumbbell Reverse Curl",
+    "bodyPart": "upper arms",
+    "target": "brachialis",
+    "secondaryMuscles": [
+      "biceps brachii"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A curl variation with a pronated grip targeting the brachialis and forearm extensors.",
+    "steps": [
+      "Hold dumbbells with an overhand grip at your sides.",
+      "Curl them up to shoulder height.",
+      "Lower under control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep wrists neutral throughout.",
+      "Controlled movement is key."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/db-reverse-curl-start.webp",
+      "peak": "/images/exercises/db-reverse-curl-peak.webp"
+    }
+  },
+  {
+    "id": "db-skull-crusher",
+    "name": "Dumbbell Skull Crusher",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A lying triceps extension with dumbbells allowing independent arm movement.",
+    "steps": [
+      "Lie on a flat bench holding dumbbells over your chest.",
+      "Lower the dumbbells toward the sides of your head.",
+      "Extend your arms back up.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep elbows pointing toward the ceiling.",
+      "Use a controlled tempo."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/db-skull-crusher-start.webp",
+      "peak": "/images/exercises/db-skull-crusher-peak.webp"
+    }
+  },
+  {
+    "id": "dumbbell-tricep-extension",
+    "name": "Dumbbell Tricep Extension",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An overhead triceps extension with a dumbbell in each hand, both arms working together.",
+    "steps": [
+      "Stand holding a dumbbell in each hand with your arms extended overhead.",
+      "Lower the dumbbells behind your head by bending your elbows.",
+      "Extend your arms back to the starting position.",
+      "Keep your elbows close to your head.",
+      "Repeat for the planned number of reps."
+    ],
+    "formCues": [
+      "Move only your forearms, keeping the upper arms still.",
+      "Brace your core to avoid arching your lower back.",
+      "Choose a weight light enough to reach a full stretch."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/dumbbell-tricep-extension-start.webp",
+      "peak": "/images/exercises/dumbbell-tricep-extension-peak.webp"
+    }
+  },
+  {
+    "id": "tricep-kickback",
+    "name": "Dumbbell Tricep Kickback",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An isolation exercise for the triceps performed in a bent-over position with a dumbbell in each hand.",
+    "steps": [
+      "Hinge forward at the hips, holding a dumbbell in each hand with the elbows bent at 90 degrees.",
+      "Extend both arms straight back, squeezing the triceps.",
+      "Hold briefly at full extension.",
+      "Lower with control.",
+      "Repeat for the planned number of reps."
+    ],
+    "formCues": [
+      "Keep your elbows close to your sides and finish with your arms in line with your torso.",
+      "Use light dumbbells and avoid swinging them with momentum.",
+      "Keep your back flat and your knees slightly bent to hold the hinge."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/tricep-kickback-start.webp",
+      "peak": "/images/exercises/tricep-kickback-peak.webp"
+    }
+  },
+  {
+    "id": "ez-bar-spider-curl",
+    "name": "EZ Bar Spider Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis",
+      "brachioradialis"
+    ],
+    "equipment": "ez bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A chest-supported curl over an incline bench with an EZ bar, isolating the biceps with strict form.",
+    "steps": [
+      "Lie chest down on an incline bench holding an EZ bar with underhand grip.",
+      "Let your arms hang straight down from your shoulders.",
+      "Curl the bar up toward your shoulders.",
+      "Squeeze your biceps at the top of the movement.",
+      "Lower the bar back down with control.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Let your arms hang straight down and keep the upper arms fixed.",
+      "Curl with the biceps only — the bench removes any excuse to swing.",
+      "Lower to a full stretch before starting the next rep."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/ez-bar-spider-curl-start.webp",
+      "peak": "/images/exercises/ez-bar-spider-curl-peak.webp"
+    }
+  },
+  {
+    "id": "ez-bar-curl",
+    "name": "EZ-Bar Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis",
+      "brachioradialis"
+    ],
+    "equipment": "ez bar",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An isolation exercise targeting the biceps using an EZ-bar, which reduces wrist strain compared to a straight barbell.",
+    "steps": [
+      "Stand holding an EZ-bar with an underhand grip on the angled portions.",
+      "Curl the bar up toward your shoulders, keeping your elbows pinned.",
+      "Squeeze at the top, then lower under control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Use the inner or outer grip to vary emphasis.",
+      "Keep your wrists neutral on the angled grips."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/ez-bar-curl-start.webp",
+      "peak": "/images/exercises/ez-bar-curl-peak.webp"
+    }
+  },
+  {
+    "id": "ez-bar-lying-tricep-extension",
+    "name": "EZ-Bar Lying Triceps Extension",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [],
+    "equipment": "ez bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A lying triceps extension performed with an EZ bar to isolate the triceps through a full range of motion.",
+    "steps": [
+      "Lie on a flat bench holding an EZ bar over your chest with a narrow grip.",
+      "Lower the bar toward your forehead by bending at the elbows.",
+      "Extend your arms back to the start.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep your upper arms vertical throughout so the triceps do the work.",
+      "The EZ bar's angled grip is easier on the wrists than a straight bar.",
+      "Lower slowly to protect the elbows."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/ez-bar-lying-tricep-extension-start.webp",
+      "peak": "/images/exercises/ez-bar-lying-tricep-extension-peak.webp"
+    }
+  },
+  {
+    "id": "ez-bar-overhead-extension",
+    "name": "EZ-Bar Overhead Tricep Extension",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [],
+    "equipment": "ez bar",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "Overhead tricep extension with an EZ-bar — the angled grip is easier on the wrists than a straight bar while keeping the long head under a deep stretch.",
+    "steps": [
+      "Stand or sit holding an EZ-bar overhead with an overhand grip on the inner bends.",
+      "Arms fully extended, bar above the head.",
+      "Bend only the elbows to lower the bar behind the head in an arc.",
+      "Keep the upper arms vertical and close to the head; only the forearms move.",
+      "Extend the elbows to return the bar overhead.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "If the elbows flare out, drop the load — flared elbows mean shoulders are assisting.",
+      "The deeper the stretch at the bottom, the better the long-head hypertrophy stimulus.",
+      "A seated version is easier on the lower back."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "push_day"
+    ],
+    "images": {
+      "start": "/images/exercises/ez-bar-overhead-extension-start.webp",
+      "peak": "/images/exercises/ez-bar-overhead-extension-peak.webp"
+    }
+  },
+  {
+    "id": "ez-bar-reverse-curl",
+    "name": "EZ-Bar Reverse Curl",
+    "bodyPart": "upper arms",
+    "target": "brachialis",
+    "secondaryMuscles": [
+      "biceps brachii"
+    ],
+    "equipment": "ez bar",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A reverse curl with an EZ-bar targeting the brachialis and forearm extensors with a comfortable grip.",
+    "steps": [
+      "Hold an EZ-bar with an overhand grip.",
+      "Curl the bar up toward your shoulders.",
+      "Lower under control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep elbows close to your torso.",
+      "The EZ-bar reduces wrist strain."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/ez-bar-reverse-curl-start.webp",
+      "peak": "/images/exercises/ez-bar-reverse-curl-peak.webp"
+    }
+  },
+  {
+    "id": "incline-db-curl",
+    "name": "Incline Dumbbell Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A bicep curl on an incline bench for a deeper stretch of the long head.",
+    "steps": [
+      "Sit on an incline bench set to 45 degrees, holding dumbbells at your sides.",
+      "Let your arms hang straight down with palms forward.",
+      "Curl the dumbbells up toward your shoulders.",
+      "Lower with control to full extension.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep your head and shoulders against the bench throughout.",
+      "Don't let your elbows drift forward as you curl.",
+      "Avoid shrugging your shoulders forward as you lift the weight."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/incline-db-curl-start.webp",
+      "peak": "/images/exercises/incline-db-curl-peak.webp"
+    }
+  },
+  {
+    "id": "incline-hammer-curl",
+    "name": "Incline Hammer Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "forearm flexors"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A hammer curl performed on an incline bench for increased stretch and biceps long-head activation.",
+    "steps": [
+      "Sit on an incline bench holding dumbbells with a neutral grip.",
+      "Allow arms to hang straight.",
+      "Curl the dumbbells up in a hammer motion.",
+      "Lower slowly.",
+      "Repeat."
+    ],
+    "formCues": [
+      "The incline provides a greater stretch.",
+      "Avoid swinging."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/incline-hammer-curl-start.webp",
+      "peak": "/images/exercises/incline-hammer-curl-peak.webp"
+    }
+  },
+  {
+    "id": "kettlebell-close-grip-floor-press",
+    "name": "Kettlebell Close-Grip Floor Press",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "pectoralis major"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A floor press performed with a single kettlebell gripped close together with both hands. The narrow grip and the floor stop on the elbows shift emphasis off the chest and onto the triceps, with no shoulder hyperextension.",
+    "steps": [
+      "Lie on your back on the floor with the knees bent and feet flat.",
+      "Hold a single kettlebell by the handle with both hands, close together, the bell resting on the chest with elbows tucked tight to the ribs.",
+      "Brace the core and press the kettlebell straight up until the arms are fully extended.",
+      "Lower under control until the upper arms touch the floor and pause briefly.",
+      "Press back up to lockout.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "Keep the elbows tucked at roughly 30–45 degrees from the torso — wide elbows turn it into a chest press.",
+      "The brief pause when the elbows touch the floor kills the bounce and forces a clean concentric.",
+      "Pick a bell you can control with two hands; the narrow grip is unforgiving if it tips."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "push_day",
+      "arm_day"
+    ],
+    "images": {
+      "start": "/images/exercises/kettlebell-close-grip-floor-press-start.webp",
+      "peak": "/images/exercises/kettlebell-close-grip-floor-press-peak.webp"
+    }
+  },
+  {
+    "id": "kettlebell-concentration-curl",
+    "name": "Kettlebell Concentration Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A seated single-arm bicep isolation move: the elbow braces against the inner thigh while curling a kettlebell, keeping the upper arm still so the bicep does all the work.",
+    "steps": [
+      "Sit on a bench with your feet wide, holding a kettlebell in one hand.",
+      "Brace the back of your upper arm against the inside of your thigh, letting the kettlebell hang.",
+      "Curl the kettlebell up toward your shoulder, keeping the elbow pinned against your leg.",
+      "Squeeze the bicep at the top, then lower slowly under control.",
+      "Finish all reps on one side, then switch arms."
+    ],
+    "formCues": [
+      "Keep the upper arm braced and still -- only the forearm moves.",
+      "Rotate the wrist slightly as you curl for a stronger peak contraction.",
+      "Use a lighter weight than a standard curl -- strict form matters more here."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [],
+    "images": {
+      "start": "/images/exercises/kettlebell-concentration-curl-start.webp",
+      "peak": "/images/exercises/kettlebell-concentration-curl-peak.webp"
+    }
+  },
+  {
+    "id": "kettlebell-curl",
+    "name": "Kettlebell Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis",
+      "brachioradialis",
+      "forearm flexors"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A biceps curl with one kettlebell held by the handle in both hands. The kettlebell hangs in front of your thighs and you curl it up toward your chest, keeping the elbows close to your sides; sharing the load between two hands makes it an easy way to start training the biceps.",
+    "steps": [
+      "Stand with your feet about shoulder-width apart and hold the kettlebell by its handle with both hands, so it hangs in front of your thighs.",
+      "Keep your elbows close to your sides, your chest tall and your shoulders relaxed.",
+      "Bend your elbows and curl the kettlebell up toward your chest without letting your upper arms swing forward.",
+      "Squeeze your biceps at the top, with the kettlebell close to your chest.",
+      "Lower the kettlebell slowly until your arms are straight again, keeping control of the swing of the bell.",
+      "Repeat for the planned repetitions."
+    ],
+    "formCues": [
+      "Hold the handle firmly with both hands and keep your wrists straight, so the kettlebell does not roll or tilt.",
+      "Do not lean back or swing your hips to lift the kettlebell; if you have to, the weight is too heavy.",
+      "Take about twice as long to lower the kettlebell as to lift it, so the biceps work through the whole descent."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "pull_day",
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/kettlebell-curl-start.webp",
+      "peak": "/images/exercises/kettlebell-curl-peak.webp"
+    }
+  },
+  {
+    "id": "kettlebell-curl-iso-hold",
+    "name": "Kettlebell Curl Iso Hold",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachioradialis",
+      "forearm flexors"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An isometric version of the kettlebell curl: you curl a kettlebell held by the handle in both hands until your forearms are level with the floor and hold it there. The biceps and the brachialis stay under constant tension at the point where the lift is hardest.",
+    "steps": [
+      "Stand with your feet about shoulder-width apart and hold the kettlebell by its handle with both hands, so it hangs in front of your thighs.",
+      "Keep your elbows close to your sides and your shoulders relaxed.",
+      "Curl the kettlebell up until your forearms are level with the floor and the elbows are bent to about 90 degrees.",
+      "Stop there and hold the kettlebell steady, hanging in front of your body.",
+      "Keep your upper arms still, your chest tall and your breathing slow while you hold for the planned time.",
+      "Lower the kettlebell under control and rest."
+    ],
+    "formCues": [
+      "Keep the kettlebell steady; swaying or letting it drop toward your thighs takes the load off the biceps.",
+      "Do not lean back to hold the weight; your trunk stays upright and your elbows stay close to your sides.",
+      "Choose a lighter kettlebell than for the curl itself, since the hold is hard at the halfway point."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "arm_day",
+      "pull_day",
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "main": "/images/exercises/kettlebell-curl-iso-hold-main.webp"
+    }
+  },
+  {
+    "id": "kettlebell-hammer-curl",
+    "name": "Kettlebell Hammer Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachioradialis"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A neutral-grip curl with a kettlebell in each hand, gripping the handles with the bells hanging below the hands. The offset mass and neutral grip bias the brachialis and brachioradialis.",
+    "steps": [
+      "Stand holding a kettlebell in each hand, gripping the handles in a neutral position (palms facing the body).",
+      "Let the bells hang below your hands.",
+      "Keep the elbows tucked to the sides and curl both bells up toward the shoulders.",
+      "Squeeze at the top, then lower under control.",
+      "Repeat for the planned number of reps."
+    ],
+    "formCues": [
+      "Control the offset mass — the bells want to rotate at the bottom of the ROM.",
+      "Elbows stay still; only the forearms move.",
+      "Light load — this biases brachialis, not peak bicep size."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "pull_day"
+    ],
+    "images": {
+      "start": "/images/exercises/kettlebell-hammer-curl-start.webp",
+      "peak": "/images/exercises/kettlebell-hammer-curl-peak.webp"
+    }
+  },
+  {
+    "id": "kettlebell-overhead-tricep-extension",
+    "name": "Kettlebell Overhead Tricep Extension",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An overhead tricep extension holding a kettlebell by the horns with both hands. The offset load pulls the bell behind the head for a deep long-head stretch.",
+    "steps": [
+      "Stand or sit holding a kettlebell by the horns (upside down) with both hands overhead.",
+      "Arms fully extended, bell above the head.",
+      "Bend only the elbows to lower the bell behind the head in a controlled arc.",
+      "Keep the upper arms vertical and close to the head; only the forearms move.",
+      "Extend the elbows to return the bell overhead.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "Grip the horns firmly — the bell wants to rotate at the bottom.",
+      "Elbows stay narrow; if they flare, drop the load.",
+      "A seated version on a bench with a back rest is easier on the lumbar."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "push_day"
+    ],
+    "images": {
+      "start": "/images/exercises/kettlebell-overhead-tricep-extension-start.webp",
+      "peak": "/images/exercises/kettlebell-overhead-tricep-extension-peak.webp"
+    }
+  },
+  {
+    "id": "kettlebell-skull-crusher",
+    "name": "Kettlebell Skull Crusher",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A skull crusher lying on the floor, holding a kettlebell by the horns with both hands. The offset mass hangs below the wrists, adding a grip and control challenge.",
+    "steps": [
+      "Lie on your back on the floor with your knees bent and feet flat, holding a kettlebell by the horns with both hands, arms extended above the chest.",
+      "Bend the elbows to lower the bell in a controlled arc past your forehead to behind your head, until it nearly touches the floor.",
+      "Keep the upper arms still, angled slightly back toward your head; only the forearms move.",
+      "Extend the elbows to press the bell back up.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "Grip the horns firmly — the bell tries to rotate forward at the bottom.",
+      "Elbows stay narrow — if they flare, the load is too heavy.",
+      "Angle the upper arms slightly back toward the head to keep tension on the triceps at lockout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "push_day"
+    ],
+    "images": {
+      "start": "/images/exercises/kettlebell-skull-crusher-start.webp",
+      "peak": "/images/exercises/kettlebell-skull-crusher-peak.webp"
+    }
+  },
+  {
+    "id": "lying-tricep-extension",
+    "name": "Lying Tricep Extension",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [
+      "anterior deltoid"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A lying triceps isolation exercise: one dumbbell held in both hands is lowered behind the head by bending the elbows, then pressed back up.",
+    "steps": [
+      "Lie flat on a bench and hold one dumbbell in both hands straight above your chest.",
+      "Keep your upper arms close to vertical, elbows pointing up toward the ceiling.",
+      "Lower the dumbbell behind your head by bending your elbows.",
+      "Extend your arms back to the starting position.",
+      "Squeeze your triceps at the top.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your elbows pointing up and tucked in rather than flaring out to the sides.",
+      "Move only at the elbows, not the shoulders.",
+      "Lower the weight under control rather than dropping it."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/lying-tricep-extension-start.webp",
+      "peak": "/images/exercises/lying-tricep-extension-peak.webp"
+    }
+  },
+  {
+    "id": "assisted-dips",
+    "name": "Machine Assisted Dips",
+    "bodyPart": "upper arms",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "rhomboids"
+    ],
+    "equipment": "dip machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A beginner-friendly dip performed on an assisted machine that offsets body weight, training the chest and triceps.",
+    "steps": [
+      "Step onto the assisted dip machine with knees on the pad.",
+      "Grip the parallel bars and support your weight with straight arms.",
+      "Lower your body by bending your elbows until shoulders are below elbows.",
+      "Press back up to the start position.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your elbows tracking back rather than flaring out wide.",
+      "Stop the descent if you feel pinching in the shoulders.",
+      "Reduce the assistance gradually as pressing strength improves."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/assisted-dips-start.webp",
+      "peak": "/images/exercises/assisted-dips-peak.webp"
+    }
+  },
+  {
+    "id": "machine-bicep-curl",
+    "name": "Machine Bicep Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis"
+    ],
+    "equipment": "bicep curl machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A machine-based bicep curl for isolated arm training.",
+    "steps": [
+      "Sit in the machine and adjust the pad to your arm length.",
+      "Grip the handles with an underhand grip.",
+      "Curl the handles toward your shoulders.",
+      "Lower with control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep your upper arms pressed into the pad throughout the set.",
+      "Avoid shrugging your shoulders as you curl.",
+      "Extend your arms fully at the bottom without bouncing."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/machine-bicep-curl-start.webp",
+      "peak": "/images/exercises/machine-bicep-curl-peak.webp"
+    }
+  },
+  {
+    "id": "machine-preacher-curl",
+    "name": "Machine Preacher Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis"
+    ],
+    "equipment": "preacher curl machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A preacher curl performed on a plate-loaded or selectorized machine, locking the elbows on a pad and providing a fixed strength curve.",
+    "steps": [
+      "Sit at a preacher curl machine and adjust the seat so your armpits sit at the top of the pad.",
+      "Place the upper arms flat on the pad and grip the handles.",
+      "Start with the arms extended — but not locked — at the bottom.",
+      "Curl the handles up by flexing the elbows; squeeze hard at the top.",
+      "Lower slowly back to the starting position and repeat."
+    ],
+    "formCues": [
+      "Do not let the elbows lift off the pad at the top.",
+      "Stop just short of full extension at the bottom to protect the elbow tendons."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day"
+    ],
+    "images": {
+      "start": "/images/exercises/machine-preacher-curl-start.webp",
+      "peak": "/images/exercises/machine-preacher-curl-peak.webp"
+    }
+  },
+  {
+    "id": "machine-triceps-extension",
+    "name": "Machine Triceps Extension",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [],
+    "equipment": "tricep extension machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A seated machine isolation exercise in which the upper arms stay supported on a pad while the elbows extend against two handles, loading the triceps along a fixed path without help from the shoulders or torso.",
+    "steps": [
+      "Sit in the tricep extension machine with your back against the seat pad and your upper arms resting flat on the arm pad in front of your chest.",
+      "Take a handle in each hand with your elbows bent and your hands up near shoulder height.",
+      "Keeping your upper arms pressed into the pad, extend your elbows to drive the handles down and away until your arms are straight.",
+      "Squeeze your triceps at full extension, then bend your elbows to return to the start under control.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Set the seat height so your upper arms lie flat on the pad and your elbows line up with the machine's pivot — that alignment is what keeps the work on the triceps.",
+      "Keep your upper arms glued to the pad; letting them lift turns the movement into a press and takes the triceps out of it.",
+      "Straighten your arms fully without snapping the elbows, and resist on the way back instead of letting the weight stack drop."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "lower_back_safe",
+      "no_axial_load",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/machine-triceps-extension-start.webp",
+      "peak": "/images/exercises/machine-triceps-extension-peak.webp"
+    }
+  },
+  {
+    "id": "one-arm-dumbbell-preacher-curl",
+    "name": "One Arm Dumbbell Preacher Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis",
+      "brachioradialis"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A unilateral biceps curl performed seated at a preacher bench with the upper arm supported on the pad. Training one arm at a time keeps the elbow fixed and isolates the biceps.",
+    "steps": [
+      "Sit at a preacher bench and rest the back of one upper arm flat on the pad.",
+      "Hold a dumbbell in that hand with the palm facing up and the arm almost fully extended.",
+      "Curl the dumbbell toward the shoulder without lifting the elbow off the pad.",
+      "Squeeze the biceps at the top of the movement.",
+      "Lower the dumbbell slowly until the arm is almost straight.",
+      "Complete the repetitions, then switch arms."
+    ],
+    "formCues": [
+      "Stop just short of lockout at the bottom to keep tension on the biceps and spare the elbow.",
+      "Keep the shoulder relaxed and the chest against the pad.",
+      "Lower the weight more slowly than you lift it."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/one-arm-dumbbell-preacher-curl-start.webp",
+      "peak": "/images/exercises/one-arm-dumbbell-preacher-curl-peak.webp"
+    }
+  },
+  {
+    "id": "one-arm-kettlebell-bicep-curl",
+    "name": "One Arm Kettlebell Bicep Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis",
+      "forearm flexors"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A unilateral kettlebell exercise isolating the biceps, with the offset load adding forearm and grip demand.",
+    "steps": [
+      "Stand tall holding a kettlebell in one hand.",
+      "Keep your elbow pinned to your side.",
+      "Curl the kettlebell toward your shoulder by flexing your bicep.",
+      "Squeeze at the top of the movement.",
+      "Lower the kettlebell with control.",
+      "Complete reps on one side, then switch."
+    ],
+    "formCues": [
+      "Keep your wrist straight as the offset weight shifts through the curl.",
+      "Brace your core to resist leaning away from the working side.",
+      "Avoid swinging the kettlebell up with your hips."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/one-arm-kettlebell-bicep-curl-start.webp",
+      "peak": "/images/exercises/one-arm-kettlebell-bicep-curl-peak.webp"
+    }
+  },
+  {
+    "id": "one-arm-kettlebell-tricep-kickback",
+    "name": "One-Arm Kettlebell Tricep Kickback",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [
+      "posterior deltoid"
+    ],
+    "equipment": "kettlebell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A unilateral tricep isolation done with a kettlebell instead of a dumbbell. Hinge over, pin the upper arm to the side parallel to the floor, and extend the elbow back. The offset bell mass adds rotational tension at the bottom of every rep.",
+    "steps": [
+      "Hinge forward at the hips with a flat back, knees softly bent.",
+      "Hold a kettlebell by the handle in one hand, palm facing the body.",
+      "Pin the upper arm to the side so it is parallel to the floor; the forearm hangs straight down.",
+      "Extend the elbow back to straighten the arm fully behind you, keeping the upper arm motionless.",
+      "Squeeze the tricep at lockout, then return under control to the starting position.",
+      "Complete all reps on one side, then switch hands."
+    ],
+    "formCues": [
+      "The upper arm does not move — only the forearm. Any shoulder swing is a cheat.",
+      "Lock the bell briefly at full extension; the bottom of the bell wants to dip the wrist.",
+      "Use a lighter bell than you would for a dumbbell kickback — the offset load is harder to stabilize."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "push_day"
+    ],
+    "images": {
+      "start": "/images/exercises/one-arm-kettlebell-tricep-kickback-start.webp",
+      "peak": "/images/exercises/one-arm-kettlebell-tricep-kickback-peak.webp"
+    }
+  },
+  {
+    "id": "overhead-tricep-extension",
+    "name": "Overhead Tricep Extension",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "An isolation exercise for the triceps emphasizing the long head.",
+    "steps": [
+      "Stand or sit holding a dumbbell overhead with both hands.",
+      "Lower the dumbbell behind your head by bending your elbows.",
+      "Extend your arms back to the starting position.",
+      "Keep your elbows close to your head throughout.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep your ribs down and avoid arching your lower back.",
+      "Lower until you feel a deep stretch in your triceps.",
+      "Check your grip is secure before lowering the dumbbell behind your head."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/overhead-tricep-extension-start.webp",
+      "peak": "/images/exercises/overhead-tricep-extension-peak.webp"
+    }
+  },
+  {
+    "id": "overhead-triceps-stretch",
+    "name": "Overhead Triceps Stretch",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [
+      "latissimus dorsi"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A standing stretch that lengthens the triceps and lat by reaching the hand down the upper back.",
+    "steps": [
+      "Raise one arm overhead and bend the elbow.",
+      "Let your hand drop down behind your head.",
+      "Use the other hand to press the bent elbow back.",
+      "Hold for 20 to 30 seconds, breathing steadily.",
+      "Switch sides and repeat."
+    ],
+    "formCues": [
+      "Keep your head upright, do not push it forward.",
+      "Relax and keep breathing throughout."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/overhead-triceps-stretch-main.webp"
+    }
+  },
+  {
+    "id": "plate-loaded-seated-dip-machine",
+    "name": "Plate-Loaded Seated Dip Machine",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "pectoralis major"
+    ],
+    "equipment": "plate loaded dip machine",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A plate-loaded version of the seated dip machine: you sit with your back against the pad and press two lever arms down by your sides against weight plates loaded on a sleeve behind you. It trains the triceps along the same pressing path as the selectorized dip machine, with the resistance set by the plates you load.",
+    "steps": [
+      "Load the plates evenly on the sleeve and adjust the seat so the handles are at about shoulder height when you are seated.",
+      "Sit upright with your back against the pad and grip the handles at your sides with your elbows bent.",
+      "Keep your shoulders down and your chest up, then press the handles down by straightening your elbows.",
+      "Squeeze your triceps at the bottom, with your arms straight but not locked out hard.",
+      "Let the handles rise back up under control until your elbows are bent to about 90 degrees.",
+      "Repeat for the planned repetitions, then return the lever to its safety stop before you stand up."
+    ],
+    "formCues": [
+      "Start light and add plates gradually; if the handles stop short of full extension the load is too heavy.",
+      "Keep the elbows close to your sides and your back against the pad so the work stays on the triceps.",
+      "Do not let the shoulders roll forward or shrug as the handles rise; stop where the stretch in the chest and shoulders is comfortable."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/plate-loaded-seated-dip-machine-start.webp",
+      "peak": "/images/exercises/plate-loaded-seated-dip-machine-peak.webp"
+    }
+  },
+  {
+    "id": "preacher-curl",
+    "name": "Preacher Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis"
+    ],
+    "equipment": "ez bar",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A curl variation using a preacher bench to isolate the biceps.",
+    "steps": [
+      "Sit at a preacher bench with your upper arms resting on the pad.",
+      "Hold an EZ-bar with an underhand grip.",
+      "Curl the bar up toward your shoulders.",
+      "Lower with control until arms are nearly straight.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Avoid bouncing at the bottom to protect the biceps tendon.",
+      "Keep your wrists neutral rather than letting them bend back.",
+      "Don't shrug your shoulders as the bar rises."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/preacher-curl-start.webp",
+      "peak": "/images/exercises/preacher-curl-peak.webp"
+    }
+  },
+  {
+    "id": "preacher-hammer-curl",
+    "name": "Preacher Hammer Curl",
+    "bodyPart": "upper arms",
+    "target": "brachialis",
+    "secondaryMuscles": [
+      "biceps brachii"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A biceps curl performed on a preacher bench with a neutral, hammer grip to emphasize the brachialis and forearms.",
+    "steps": [
+      "Sit at a preacher bench with a dumbbell in each hand.",
+      "Rest your upper arms on the pad with palms facing each other.",
+      "Curl the dumbbells up while keeping your wrists neutral.",
+      "Squeeze your biceps at the top of the movement.",
+      "Lower the dumbbells with control.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your upper arms flat against the pad.",
+      "Avoid locking out the elbows completely at the bottom.",
+      "Control the lowering phase rather than dropping the weight."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/preacher-hammer-curl-start.webp",
+      "peak": "/images/exercises/preacher-hammer-curl-peak.webp"
+    }
+  },
+  {
+    "id": "reverse-curl",
+    "name": "Reverse Curl",
+    "bodyPart": "upper arms",
+    "target": "brachialis",
+    "secondaryMuscles": [
+      "biceps brachii"
+    ],
+    "equipment": "barbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A barbell curl with an overhand grip targeting the brachialis and forearm extensors.",
+    "steps": [
+      "Stand and hold a barbell with an overhand grip.",
+      "Curl the bar up toward your shoulders.",
+      "Lower under control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep wrists straight.",
+      "Move through a full range of motion."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/reverse-curl-start.webp",
+      "peak": "/images/exercises/reverse-curl-peak.webp"
+    }
+  },
+  {
+    "id": "reverse-plank-dips",
+    "name": "Reverse Plank Dips",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [
+      "erector spinae",
+      "gluteus maximus",
+      "posterior deltoid"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "Triceps dips from a straight-leg reverse plank: the legs stay extended and the hips high while the elbows bend and straighten.",
+    "steps": [
+      "Sit with the legs straight and the hands on the floor behind the hips, fingers pointing forward.",
+      "Press into the hands and heels and lift the hips into a straight-leg reverse plank.",
+      "Bend the elbows straight back and lower the hips a short way towards the floor.",
+      "Push back up until the arms lock out, keeping the hips high.",
+      "Repeat for the desired number of repetitions."
+    ],
+    "formCues": [
+      "Keep the hips lifted at the bottom; sitting down between reps removes the load.",
+      "Keep the elbows tracking straight back rather than flaring outwards.",
+      "Bend the knees if the straight-leg version is too demanding on the hamstrings."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/reverse-plank-dips-start.webp",
+      "peak": "/images/exercises/reverse-plank-dips-peak.webp"
+    }
+  },
+  {
+    "id": "seated-dip-machine",
+    "name": "Seated Dip Machine",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "pectoralis major"
+    ],
+    "equipment": "dip machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A selectorized machine version of the dip: seated upright with your back against the pad, you press two lever arms down by your sides until your arms are straight. The movement follows the path of a bodyweight dip, but the load is the weight you select on the stack, and the seat takes your body weight.",
+    "steps": [
+      "Select your weight on the stack and adjust the seat so the handles are at about shoulder height when you are seated.",
+      "Sit upright with your back against the pad and grip the handles at your sides with your elbows bent.",
+      "Keep your shoulders down and your chest up, then press the handles down by straightening your elbows.",
+      "Squeeze your triceps at the bottom, with your arms straight but not locked out hard.",
+      "Let the handles rise back up under control until your elbows are bent to about 90 degrees.",
+      "Repeat for the planned repetitions, keeping your back against the pad."
+    ],
+    "formCues": [
+      "Keep the elbows close to your sides so the work stays on the triceps.",
+      "Do not let the shoulders roll forward or shrug as the handles rise; stop where the stretch in the chest and shoulders is comfortable.",
+      "Keep your back against the pad; leaning forward shifts the work toward the chest."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/seated-dip-machine-start.webp",
+      "peak": "/images/exercises/seated-dip-machine-peak.webp"
+    }
+  },
+  {
+    "id": "seated-dumbbell-curl",
+    "name": "Seated Dumbbell Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis",
+      "brachioradialis"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A seated bicep curl with dumbbells, the upright seated position removing body momentum for stricter form.",
+    "steps": [
+      "Sit on a bench with a dumbbell in each hand.",
+      "Let your arms hang at your sides with palms facing forward.",
+      "Curl both dumbbells toward your shoulders by flexing your biceps.",
+      "Squeeze at the top of the movement.",
+      "Lower the dumbbells with control.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your elbows pinned at your sides throughout.",
+      "Avoid leaning back to help lift the weight.",
+      "Straighten your arms fully at the bottom of each rep."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/seated-dumbbell-curl-start.webp",
+      "peak": "/images/exercises/seated-dumbbell-curl-peak.webp"
+    }
+  },
+  {
+    "id": "seated-dumbbell-tricep-extension",
+    "name": "Seated Dumbbell Tricep Extension",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [
+      "anterior deltoid"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A seated overhead extension lowering a dumbbell behind the head, stretching and working the triceps.",
+    "steps": [
+      "Sit on a bench with a dumbbell held overhead in both hands.",
+      "Keep your upper arms vertical next to your ears.",
+      "Lower the dumbbell behind your head by bending your elbows.",
+      "Extend your arms to press the dumbbell back overhead.",
+      "Squeeze your triceps at the top.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your upper arms vertical next to your ears.",
+      "Move only your forearms, keeping the elbows still.",
+      "Brace your core to avoid arching your lower back."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "shoulder_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/seated-dumbbell-tricep-extension-start.webp",
+      "peak": "/images/exercises/seated-dumbbell-tricep-extension-peak.webp"
+    }
+  },
+  {
+    "id": "single-arm-tricep-pushdown",
+    "name": "Single Arm Tricep Pushdown",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [
+      "forearm extensors"
+    ],
+    "equipment": "cable",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "push",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A triceps isolation exercise performed one arm at a time on a cable machine with a single handle.",
+    "steps": [
+      "Attach a single handle to a high cable pulley.",
+      "Grasp the handle with one hand and keep your elbow pinned to your side.",
+      "Press the handle down until your arm is fully extended.",
+      "Squeeze the triceps at the bottom.",
+      "Slowly return to the start position.",
+      "Complete reps on one side, then switch."
+    ],
+    "formCues": [
+      "Keep your elbow pinned to your side throughout.",
+      "Avoid leaning forward to add momentum.",
+      "Fully extend your arm at the bottom for a complete contraction."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "strength"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/single-arm-tricep-pushdown-start.webp",
+      "peak": "/images/exercises/single-arm-tricep-pushdown-peak.webp"
+    }
+  },
+  {
+    "id": "single-arm-dumbbell-overhead-tricep-extension",
+    "name": "Single-Arm Dumbbell Overhead Tricep Extension",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [
+      "obliques"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A one-arm overhead tricep extension giving a long, unilateral stretch of the long head and training anti-side-bend core stability.",
+    "steps": [
+      "Stand or sit holding a dumbbell in one hand overhead, arm fully extended.",
+      "The palm faces forward; the other hand can hold your waist or an upright for stability.",
+      "Bend the elbow to lower the dumbbell behind the head in a controlled arc.",
+      "Keep the upper arm vertical and close to the head throughout.",
+      "Extend the elbow to return the dumbbell overhead.",
+      "Complete all reps on one side, then switch."
+    ],
+    "formCues": [
+      "Only the forearm moves — the upper arm stays glued in place.",
+      "Don't let the torso lean to the side; this is also a core exercise."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day"
+    ],
+    "images": {
+      "start": "/images/exercises/single-arm-dumbbell-overhead-tricep-extension-start.webp",
+      "peak": "/images/exercises/single-arm-dumbbell-overhead-tricep-extension-peak.webp"
+    }
+  },
+  {
+    "id": "single-arm-hammer-curl",
+    "name": "Single-Arm Hammer Curl",
+    "bodyPart": "upper arms",
+    "target": "brachialis",
+    "secondaryMuscles": [
+      "biceps brachii",
+      "forearm flexors"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A unilateral dumbbell curl with a neutral grip that keeps the working elbow close to the torso while the brachialis and brachioradialis flex the elbow.",
+    "steps": [
+      "Stand with your feet about hip-width apart and hold one dumbbell at your side with the palm facing inward.",
+      "Brace your trunk and keep the working upper arm beside your ribs as the arm hangs straight.",
+      "Curl the dumbbell toward your shoulder without rotating the palm or swinging the torso.",
+      "Squeeze the elbow flexors at the top, then lower the dumbbell under control until the arm is straight.",
+      "Complete the repetitions on one side, then switch arms and repeat."
+    ],
+    "formCues": [
+      "Let the weaker arm set the repetitions and weight so both sides receive the same work.",
+      "Keep the wrist neutral and the shoulder quiet; the movement should come from bending the elbow.",
+      "Use a controlled lowering phase instead of dropping the dumbbell from the top."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/single-arm-hammer-curl-start.webp",
+      "peak": "/images/exercises/single-arm-hammer-curl-peak.webp"
+    }
+  },
+  {
+    "id": "skull-crusher",
+    "name": "Skull Crusher",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A lying triceps extension using a barbell to isolate the triceps through a full range of motion.",
+    "steps": [
+      "Lie on a flat bench holding a barbell over your chest with a narrow grip.",
+      "Lower the bar toward your forehead by bending at the elbows.",
+      "Extend your arms back to the start.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Keep upper arms vertical throughout.",
+      "Lower slowly to protect the elbows."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/skull-crusher-start.webp",
+      "peak": "/images/exercises/skull-crusher-peak.webp"
+    }
+  },
+  {
+    "id": "spider-curl",
+    "name": "Spider Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A curl lying face-down on an incline bench with arms hanging vertical, isolating the biceps through a strict range.",
+    "steps": [
+      "Lie face down on an incline bench with arms hanging straight down.",
+      "Hold a dumbbell in each hand with an underhand grip.",
+      "Keep your upper arms vertical as you curl the weights up.",
+      "Squeeze the biceps hard at the top.",
+      "Lower the dumbbells under control to full extension.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Keep your chest glued to the pad for the whole set.",
+      "Squeeze at the top without letting the elbows drift backward.",
+      "Use the full range — the stretch at the bottom is half the value."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/spider-curl-start.webp",
+      "peak": "/images/exercises/spider-curl-peak.webp"
+    }
+  },
+  {
+    "id": "strict-curl",
+    "name": "Strict Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis",
+      "forearm flexors"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A standing curl performed without any body English — the torso stays still and the elbows stay pinned, so the biceps do all the work.",
+    "steps": [
+      "Stand tall with a dumbbell in each hand, arms at your sides and palms facing forward.",
+      "Pin your elbows against your sides and brace your core so your torso cannot swing.",
+      "Curl both dumbbells up by bending only at the elbows.",
+      "Lower them under control until your arms are straight.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Standing with your back against a wall or post is a useful self-check — if your shoulders or hips leave it, you are using momentum.",
+      "Keep the elbows from drifting forward; the upper arms should stay vertical throughout.",
+      "Lower slower than you lift — the strict version lives in the descent."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/strict-curl-start.webp",
+      "peak": "/images/exercises/strict-curl-peak.webp"
+    }
+  },
+  {
+    "id": "triceps-dip-hold-bench",
+    "name": "Triceps Dip Hold on Bench",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [
+      "anterior deltoid",
+      "pectoralis major"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "An isometric hold at the bottom of the bench dip: with your hands on the edge of a bench behind you and your legs out in front, you lower your body and stop with the elbows bent. The triceps work hard at the point where the dip is hardest, with less load on the shoulders than a deep dip on bars.",
+    "steps": [
+      "Sit on the edge of a bench, place your hands next to your hips with your fingers pointing forward and walk your feet out so that your legs are straight.",
+      "Slide your hips off the bench and straighten your arms to hold your weight.",
+      "Lower your body by bending your elbows until they reach about 90 degrees, keeping your back close to the bench.",
+      "Stop there and hold, with your elbows pointing straight back and your chest open.",
+      "Keep your shoulders down and away from your ears while you hold for the planned time.",
+      "Press up to straight arms and sit back down."
+    ],
+    "formCues": [
+      "Do not drop lower than 90 degrees at the elbow; going deeper puts a lot of stress on the front of the shoulders.",
+      "Keep your back close to the bench and your elbows pointing back, not out to the sides.",
+      "Bend your knees and bring your feet closer to make the hold easier."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "arm_day",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "main": "/images/exercises/triceps-dip-hold-bench-main.webp"
+    }
+  },
+  {
+    "id": "triceps-dip-hold-bars",
+    "name": "Triceps Dip Hold on Dip Bars",
+    "bodyPart": "upper arms",
+    "target": "pectoralis major",
+    "secondaryMuscles": [
+      "anterior deltoid"
+    ],
+    "equipment": "dip station",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "An isometric hold at the bottom of the parallel-bar dip: you lower yourself between the bars and stop with the elbows bent, leaning slightly forward. The triceps, the chest and the front of the shoulders stay under tension at the point where the dip is hardest.",
+    "steps": [
+      "Grip the parallel bars of a dip station, press up and straighten your arms with your shoulders pushed down away from your ears.",
+      "Lean slightly forward, keep your legs together and cross your feet behind you if you want.",
+      "Lower yourself slowly by bending your elbows until your upper arms are about parallel to the floor.",
+      "Stop there and hold, with your elbows pointing back and your chest open.",
+      "Keep your shoulders down and your body steady while you hold for the planned time.",
+      "Press back up to straight arms and step down."
+    ],
+    "formCues": [
+      "Do not sink so far that your shoulders roll forward; if they do, hold a little higher.",
+      "Keep the elbows close to your body to load the triceps; flaring them sends the work to the chest and the shoulders.",
+      "Use a bench or a pair of stable boxes under your feet if the hold is too hard at first."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "strength",
+      "endurance"
+    ],
+    "tags": [
+      "push_day",
+      "arm_day",
+      "calisthenics",
+      "knee_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "main": "/images/exercises/triceps-dip-hold-bars-main.webp"
+    }
+  },
+  {
+    "id": "trx-bicep-curl",
+    "name": "TRX Bicep Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis",
+      "brachioradialis"
+    ],
+    "equipment": "suspension trainer",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "This exercise uses a suspension trainer to isolate and strengthen the biceps brachii and brachialis muscles, building upper arm strength and hypertrophy.",
+    "steps": [
+      "Adjust the suspension trainer straps to a medium length.",
+      "Stand facing the anchor point, grasp the handles with an underhand grip, and lean back until your arms are fully extended.",
+      "Keep your body straight and core engaged, pull your chest towards your hands by bending your elbows.",
+      "Squeeze your biceps at the top of the movement.",
+      "Slowly extend your arms back to the starting position, controlling the descent.",
+      "Maintain tension throughout the set."
+    ],
+    "formCues": [
+      "Adjust your body angle to increase or decrease difficulty; leaning further back makes it harder.",
+      "Keep your elbows high and fixed to isolate the biceps effectively.",
+      "Avoid swinging your body or using momentum; focus on a controlled contraction.",
+      "Ensure a full range of motion, from full extension to a strong peak contraction."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "pull_day",
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/trx-bicep-curl-start.webp",
+      "peak": "/images/exercises/trx-bicep-curl-peak.webp"
+    }
+  },
+  {
+    "id": "trx-tricep-extension",
+    "name": "TRX Triceps Extension",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [],
+    "equipment": "suspension trainer",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "This exercise targets the triceps brachii using a suspension trainer, focusing on elbow extension for upper arm development and strength.",
+    "steps": [
+      "Stand facing away from the anchor point, holding the TRX handles with an overhand grip, palms facing down.",
+      "Lean forward, extending your arms straight out in front of you at shoulder height, creating tension in the straps.",
+      "Keeping your elbows high and fixed, bend them to lower your body by letting your hands move towards your temples.",
+      "Extend your elbows forcefully to push your body back to the starting position, squeezing your triceps.",
+      "Maintain a rigid plank position throughout the movement, engaging your core and glutes."
+    ],
+    "formCues": [
+      "Adjust your body angle to increase or decrease difficulty; the more horizontal, the harder the exercise.",
+      "Keep your elbows pointing forward and high to maximize triceps isolation and minimize shoulder involvement.",
+      "Control the eccentric (lowering) phase for better muscle engagement and growth."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day",
+      "push_day",
+      "calisthenics"
+    ],
+    "images": {
+      "start": "/images/exercises/trx-tricep-extension-start.webp",
+      "peak": "/images/exercises/trx-tricep-extension-peak.webp"
+    }
+  },
+  {
+    "id": "v-bar-tricep-pushdown",
+    "name": "V-Bar Tricep Pushdown",
+    "bodyPart": "upper arms",
+    "target": "triceps brachii",
+    "secondaryMuscles": [],
+    "equipment": "cable",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A cable tricep pushdown using a V-handle, which locks the wrists in a pronated, slightly-angled position and loads the lateral head.",
+    "steps": [
+      "Attach a V-bar handle to a high cable pulley.",
+      "Stand facing the stack and grip the V-bar with both hands, palms down.",
+      "Start with the elbows tucked to the sides, forearms parallel to the floor.",
+      "Press the handle down until the arms are fully extended.",
+      "Squeeze the triceps, then return under control to the starting position.",
+      "Repeat for the recommended number of repetitions."
+    ],
+    "formCues": [
+      "Keep the elbows pinned to the sides the entire set.",
+      "Don't lean into the bar; a small forward lean is fine, but let the triceps do the work."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "arm_day"
+    ],
+    "images": {
+      "start": "/images/exercises/v-bar-tricep-pushdown-start.webp",
+      "peak": "/images/exercises/v-bar-tricep-pushdown-peak.webp"
+    }
+  },
+  {
+    "id": "zottman-curl",
+    "name": "Zottman Curl",
+    "bodyPart": "upper arms",
+    "target": "biceps brachii",
+    "secondaryMuscles": [
+      "brachialis",
+      "brachioradialis",
+      "forearm extensors"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "pull",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A standing dumbbell curl that lifts with a supinated grip, rotates to palms-down at the top, and lowers in pronation to combine biceps work with a forearm-heavy eccentric.",
+    "steps": [
+      "Stand with your feet about hip-width apart, arms extended at your sides, and a dumbbell in each hand with the palms facing forward.",
+      "Keep your upper arms beside your ribs and curl both dumbbells toward your shoulders without swinging the torso.",
+      "At the top, keep the elbows bent and rotate the forearms until the palms face down.",
+      "Lower the dumbbells slowly with the pronated grip until the arms are straight.",
+      "Turn the palms forward again at the bottom and repeat for the desired number of repetitions."
+    ],
+    "formCues": [
+      "Use less weight than for a standard dumbbell curl; the palms-down lowering phase is usually the limiting part.",
+      "Rotate through the forearms while keeping the wrists straight rather than bending them around the handles.",
+      "Keep the elbows close to the ribs and avoid turning the curl into a shoulder swing."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/zottman-curl-start.webp",
+      "peak": "/images/exercises/zottman-curl-peak.webp"
+    }
+  }
+]

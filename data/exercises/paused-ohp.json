@@ -1,0 +1,48 @@
+{
+  "id": "paused-ohp",
+  "name": "Paused Overhead Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An overhead press variation that pauses the bar at the shoulders, removing momentum to build strict pressing strength and overhead stability.",
+  "steps": [
+    "Set up with a barbell racked at shoulder height, feet shoulder-width apart, and the core braced.",
+    "Press the bar straight overhead until the elbows are fully locked out.",
+    "Lower the bar under control back down to the front of the shoulders.",
+    "Hold a full one-second pause at the shoulders, keeping tension and eliminating any bounce.",
+    "Press back up from the dead stop without using leg drive."
+  ],
+  "formCues": [
+    "Keep the pause strict -- no rebounding the bar off the shoulders.",
+    "Brace hard and keep the bar path vertical over the mid-foot.",
+    "Use a weight you can control through the dead-stop start."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/paused-ohp-start.webp",
+    "peak": "/images/exercises/paused-ohp-peak.webp"
+  }
+}

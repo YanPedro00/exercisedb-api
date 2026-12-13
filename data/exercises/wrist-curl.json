@@ -1,0 +1,42 @@
+{
+  "id": "wrist-curl",
+  "name": "Bilateral Dumbbell Wrist Curl",
+  "bodyPart": "lower arms",
+  "target": "forearm flexors",
+  "secondaryMuscles": [
+    "brachioradialis"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A dumbbell wrist curl performed with both arms at once, isolating the forearm flexors for a time-efficient forearm session.",
+  "steps": [
+    "Sit on a bench holding a dumbbell in each hand, forearms resting on your thighs, palms up.",
+    "Let both dumbbells roll down to your fingertips.",
+    "Curl both dumbbells up by flexing your wrists.",
+    "Squeeze at the top, then lower under control.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your forearms pinned to your thighs throughout -- only the wrists move.",
+    "Use a lighter load per hand than you would single-arm, since both sides work simultaneously."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "grip_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/wrist-curl-start.webp",
+    "peak": "/images/exercises/wrist-curl-peak.webp"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "hip-thrust",
+  "name": "Barbell Hip Thrust",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A compound glute exercise using a barbell across the hips.",
+  "steps": [
+    "Sit on the floor with your upper back against a bench, barbell across your hips.",
+    "Drive your hips up until your thighs are parallel to the floor.",
+    "Squeeze your glutes at the top.",
+    "Lower your hips back down with control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Tuck your chin and keep your ribs down at the top.",
+    "Finish with your shins vertical, driving through your heels.",
+    "Reach full hip extension without arching your lower back."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "lower_back_safe",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/hip-thrust-start.webp",
+    "peak": "/images/exercises/hip-thrust-peak.webp"
+  }
+}

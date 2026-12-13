@@ -1,0 +1,43 @@
+{
+  "id": "double-kettlebell-split-jerk",
+  "name": "Double Kettlebell Split Jerk",
+  "bodyPart": "full body",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "olympic",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "An explosive overhead lift driving two kettlebells from the rack to lockout, caught in a split stance.",
+  "steps": [
+    "Clean two kettlebells to the rack position at your shoulders.",
+    "Dip slightly by bending your knees.",
+    "Drive the kettlebells overhead explosively.",
+    "Split your legs to catch them with locked arms.",
+    "Recover by stepping feet back together."
+  ],
+  "formCues": [
+    "Keep your heels down during the dip to maintain power.",
+    "Time the split so your arms lock as your feet land.",
+    "Drive with your legs; your arms mainly guide the bells."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "strength"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/double-kettlebell-split-jerk-start.webp",
+    "peak": "/images/exercises/double-kettlebell-split-jerk-peak.webp"
+  }
+}

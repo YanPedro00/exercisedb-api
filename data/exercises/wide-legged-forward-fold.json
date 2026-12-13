@@ -1,0 +1,43 @@
+{
+  "id": "wide-legged-forward-fold",
+  "name": "Wide-Legged Forward Fold",
+  "bodyPart": "upper legs",
+  "target": "adductors",
+  "secondaryMuscles": [
+    "erector spinae",
+    "gastrocnemius"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A standing fold from a wide stance with the hands on the floor, lengthening the hamstrings and the inner thighs while the spine hangs long.",
+  "steps": [
+    "Stand with the feet wide apart and the outer edges parallel.",
+    "Place the hands on the hips, lift the chest and hinge forward from the hip joints.",
+    "Bring the hands to the floor under the shoulders and let the head hang.",
+    "Hold the fold for the prescribed time, shifting the weight slightly into the balls of the feet.",
+    "Bring the hands back to the hips and come up with a flat back."
+  ],
+  "formCues": [
+    "Micro-bend the knees so the fold comes from the hips rather than the lower back.",
+    "Keep the feet parallel; turning them out takes the stretch out of the inner thighs.",
+    "Rest the hands on blocks when the floor is out of reach."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/wide-legged-forward-fold-main.webp"
+  }
+}

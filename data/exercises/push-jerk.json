@@ -1,0 +1,44 @@
+{
+  "id": "push-jerk",
+  "name": "Push Jerk",
+  "bodyPart": "full body",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "quadriceps",
+    "trapezius"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "olympic",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "An overhead lift using a leg dip and drive to launch the barbell overhead, caught in a quarter squat.",
+  "steps": [
+    "Hold a barbell in the front rack position at your shoulders.",
+    "Stand with feet hip-width apart.",
+    "Dip by bending your knees slightly.",
+    "Drive explosively through your legs and press the bar overhead.",
+    "Drop into a quarter-squat under the bar and lock out your arms.",
+    "Stand up fully and lower the bar to repeat."
+  ],
+  "formCues": [
+    "Keep your torso upright during the dip.",
+    "Drive with your legs before pressing with your arms.",
+    "Lock your arms out as you drop under the bar."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "strength"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/push-jerk-start.webp",
+    "peak": "/images/exercises/push-jerk-peak.webp"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "cable-reverse-fly",
+  "name": "Cable Reverse Fly",
+  "bodyPart": "shoulders",
+  "target": "posterior deltoid",
+  "secondaryMuscles": [
+    "rhomboids",
+    "trapezius"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing cable exercise for the rear deltoids: facing the space between two cable towers, you hold the opposite handles with the cables crossed in front of you and sweep your arms out and back until they are level with your shoulders. The cables keep tension on the back of the shoulders through the whole arc.",
+  "steps": [
+    "Set both pulleys at about shoulder height and stand centred between the two cable towers.",
+    "Take the left handle in your right hand and the right handle in your left hand, so the cables cross in front of you.",
+    "Stand tall with your arms reaching forward at shoulder height and a slight bend in the elbows.",
+    "Sweep your arms out and back in a wide arc, leading with the elbows, until they are in line with your shoulders.",
+    "Squeeze your shoulder blades together briefly without arching your lower back.",
+    "Bring the handles back to the crossed start position slowly and repeat for the planned repetitions."
+  ],
+  "formCues": [
+    "Keep the elbows soft and fixed; bending and straightening them turns the fly into a row.",
+    "Keep your shoulders down and your neck relaxed so the rear deltoids do the work, not the upper trapezius.",
+    "Use a light weight and a slow return; the cables pull hardest at the end of the arc, so control that position."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "pull_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/cable-reverse-fly-start.webp",
+    "peak": "/images/exercises/cable-reverse-fly-peak.webp"
+  }
+}

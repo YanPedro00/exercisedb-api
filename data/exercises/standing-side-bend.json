@@ -1,0 +1,42 @@
+{
+  "id": "standing-side-bend",
+  "name": "Standing Side Bend",
+  "bodyPart": "core",
+  "target": "obliques",
+  "secondaryMuscles": [
+    "latissimus dorsi",
+    "quadratus lumborum"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A standing stretch that lengthens the obliques and lats by reaching overhead and bending to one side.",
+  "steps": [
+    "Stand with feet hip-width and reach both arms overhead.",
+    "Clasp your hands and lengthen up tall.",
+    "Bend smoothly to one side in a long curve.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Keep both feet planted and hips steady.",
+    "Reach up and over rather than just leaning down."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/standing-side-bend-main.webp"
+  }
+}

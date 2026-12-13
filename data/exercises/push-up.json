@@ -1,0 +1,48 @@
+{
+  "id": "push-up",
+  "name": "Push-Up",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A fundamental bodyweight exercise for the chest, shoulders, and triceps.",
+  "steps": [
+    "Start in a high plank position with hands shoulder-width apart.",
+    "Lower your body until your chest nearly touches the floor.",
+    "Push back up to the starting position.",
+    "Keep your body in a straight line throughout.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Tuck your elbows toward your body rather than flaring them out wide.",
+    "Brace your core and squeeze your glutes to prevent sagging hips.",
+    "Keep your neck neutral by gazing slightly ahead of your hands."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "endurance"
+  ],
+  "tags": [
+    "push_day",
+    "calisthenics",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/push-up-start.webp",
+    "peak": "/images/exercises/push-up-peak.webp"
+  }
+}

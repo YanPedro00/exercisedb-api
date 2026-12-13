@@ -1,0 +1,45 @@
+{
+  "id": "pause-deadlift",
+  "name": "Pause Deadlift",
+  "bodyPart": "back",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "quadriceps",
+    "trapezius"
+  ],
+  "equipment": "barbell",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A deadlift variation with a deliberate pause just above the knees, building strength and position through the upper half of the pull.",
+  "steps": [
+    "Set up for a conventional deadlift.",
+    "Pull the bar off the floor and pause when it passes your knees.",
+    "Hold for 2–3 seconds, then complete the lift.",
+    "Lower under control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "The pause removes momentum and builds strength and control from the knees to lockout.",
+    "Keep your back flat during the pause."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "power"
+  ],
+  "tags": [
+    "powerlifting",
+    "shoulder_safe",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/pause-deadlift-start.webp",
+    "peak": "/images/exercises/pause-deadlift-peak.webp"
+  }
+}

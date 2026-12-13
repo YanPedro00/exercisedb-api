@@ -1,0 +1,48 @@
+{
+  "id": "wide-grip-seated-cable-row",
+  "name": "Wide Grip Seated Cable Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "posterior deltoid"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A seated rowing variation with a wide grip emphasizing the upper back.",
+  "steps": [
+    "Sit at a cable row station with feet on the platform.",
+    "Grip a wide bar with an overhand grip.",
+    "Pull the bar toward your upper abdomen, squeezing your shoulder blades.",
+    "Extend your arms back to the starting position with control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your torso upright and avoid rocking back and forth.",
+    "Drive your elbows high and wide to target the upper back.",
+    "Maintain a slight bend in your knees throughout the set."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "pull_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/wide-grip-seated-cable-row-start.webp",
+    "peak": "/images/exercises/wide-grip-seated-cable-row-peak.webp"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "dumbbell-romanian-deadlift",
+  "name": "Dumbbell Romanian Deadlift",
+  "bodyPart": "back",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "forearm flexors"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A hip-hinge movement with dumbbells and soft knees, loading the hamstrings and glutes through a controlled stretch.",
+  "steps": [
+    "Stand holding dumbbells in front of your thighs with a soft knee bend.",
+    "Hinge at the hips and push your glutes back.",
+    "Lower the dumbbells along your legs until you feel a hamstring stretch.",
+    "Keep your back flat and shoulders pulled back.",
+    "Drive your hips forward to return to standing.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your knee angle constant; the movement is a hinge, not a squat.",
+    "Tuck your chin slightly to keep your spine in one straight line.",
+    "Squeeze your glutes at the top without leaning backward."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/dumbbell-romanian-deadlift-start.webp",
+    "peak": "/images/exercises/dumbbell-romanian-deadlift-peak.webp"
+  }
+}

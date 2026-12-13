@@ -1,0 +1,46 @@
+{
+  "id": "single-leg-lying-leg-curl",
+  "name": "Single Leg Lying Leg Curl",
+  "bodyPart": "upper legs",
+  "target": "hamstrings",
+  "secondaryMuscles": [
+    "gastrocnemius"
+  ],
+  "equipment": "leg curl",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A unilateral hamstring isolation on the lying leg curl machine, addressing strength imbalances between legs.",
+  "steps": [
+    "Lie face down on a lying leg curl machine.",
+    "Position one ankle under the pad, keeping the other foot off the machine.",
+    "Curl the working leg by bringing your heel toward your glute.",
+    "Squeeze the hamstring at the top.",
+    "Lower the leg back down under control.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Keep your hips pressed into the bench throughout the curl.",
+    "Avoid jerking the pad up with momentum.",
+    "Start with the weaker leg and match its reps on the other side."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/single-leg-lying-leg-curl-start.webp",
+    "peak": "/images/exercises/single-leg-lying-leg-curl-peak.webp"
+  }
+}

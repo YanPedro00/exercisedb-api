@@ -1,0 +1,48 @@
+{
+  "id": "double-kettlebell-row",
+  "name": "Double Kettlebell Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "erector spinae",
+    "trapezius"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A bent-over rowing exercise pulling two kettlebells to the hips, strengthening the lats and upper back.",
+  "steps": [
+    "Hold a kettlebell in each hand and hinge forward at the hips.",
+    "Let your arms hang straight down from your shoulders.",
+    "Row both kettlebells to your hips by driving elbows back.",
+    "Squeeze your shoulder blades at the top.",
+    "Lower under control and repeat."
+  ],
+  "formCues": [
+    "Hold your hinge angle steady; avoid standing up as you pull.",
+    "Keep your neck neutral by gazing at the floor ahead.",
+    "Brace your core to protect your lower back throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/double-kettlebell-row-start.webp",
+    "peak": "/images/exercises/double-kettlebell-row-peak.webp"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "seated-forward-fold",
+  "name": "Seated Forward Fold",
+  "bodyPart": "upper legs",
+  "target": "hamstrings",
+  "secondaryMuscles": [
+    "erector spinae"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A seated stretch that targets the hamstrings and lower back by reaching the torso over straight legs.",
+  "steps": [
+    "Sit on the floor with both legs straight out in front.",
+    "Keep your back long and hinge forward from the hips.",
+    "Reach your hands toward your feet.",
+    "Hold for 20 to 30 seconds, breathing steadily."
+  ],
+  "formCues": [
+    "Lead with your chest, not your head, to keep the back long.",
+    "Stretch to mild tension, never to pain."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/seated-forward-fold-main.webp"
+  }
+}

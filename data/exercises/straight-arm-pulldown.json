@@ -1,0 +1,47 @@
+{
+  "id": "straight-arm-pulldown",
+  "name": "Straight-Arm Pulldown",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "posterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An isolation exercise for the lats using a cable with arms kept straight.",
+  "steps": [
+    "Stand facing a cable machine with a straight bar attached to the high pulley.",
+    "With arms nearly straight, push the bar down in an arc toward your thighs.",
+    "Squeeze your lats at the bottom.",
+    "Slowly return the bar to the starting position.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Maintain a slight elbow bend without turning the movement into a pressdown.",
+    "Hinge slightly at the hips and keep your back flat.",
+    "Avoid using body momentum to swing the bar down."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "pull_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/straight-arm-pulldown-start.webp",
+    "peak": "/images/exercises/straight-arm-pulldown-peak.webp"
+  }
+}

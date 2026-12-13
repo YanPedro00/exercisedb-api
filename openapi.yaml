@@ -1,0 +1,93 @@
+openapi: 3.1.0
+info:
+  title: Exercise API
+  version: 2.0.0
+  description: >
+    Self-hosted exercise API with 708 exercises, illustrated start/peak poses, form
+    cues and step-by-step instructions. Code is MIT licensed. Exercise data and
+    illustrations are by RepDB (repdb.co), used under their free-tier license —
+    attribution required, see THIRD_PARTY_LICENSES/REPDB_ATTRIBUTION.md.
+  license:
+    name: MIT (code only — see THIRD_PARTY_LICENSES/ for exercise data & images)
+    url: https://opensource.org/licenses/MIT
+servers:
+  - url: /api/v1
+paths:
+  /exercises:
+    get:
+      summary: List / filter exercises
+      parameters:
+        - { name: bodyPart, in: query, schema: { type: string } }
+        - { name: equipment, in: query, schema: { type: string } }
+        - { name: target, in: query, schema: { type: string } }
+        - { name: difficulty, in: query, schema: { type: string, enum: [beginner, intermediate, advanced] } }
+        - { name: search, in: query, schema: { type: string } }
+        - { name: limit, in: query, schema: { type: integer } }
+        - { name: offset, in: query, schema: { type: integer } }
+      responses:
+        '200': { description: List of exercises, content: { application/json: { schema: { $ref: '#/components/schemas/ExerciseList' } } } }
+        '429': { description: Demo rate limit reached }
+  /exercises/{id}:
+    get:
+      summary: Get one exercise by id
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: string } }
+      responses:
+        '200': { description: One exercise, content: { application/json: { schema: { $ref: '#/components/schemas/ExerciseEnvelope' } } } }
+        '404': { description: Not found }
+  /search:
+    get:
+      summary: Search by name, target, muscle or tag
+      parameters:
+        - { name: q, in: query, required: true, schema: { type: string, minLength: 2 } }
+      responses:
+        '200': { description: Matching exercises }
+  /bodyparts:
+    get: { summary: Body part facets with counts, responses: { '200': { description: OK } } }
+  /equipment:
+    get: { summary: Equipment facets with counts, responses: { '200': { description: OK } } }
+  /targets:
+    get: { summary: Target muscle facets with counts, responses: { '200': { description: OK } } }
+components:
+  schemas:
+    ExerciseImages:
+      type: object
+      properties:
+        start: { type: string, format: uri-reference }
+        peak: { type: string, format: uri-reference }
+        main: { type: string, format: uri-reference }
+    Exercise:
+      type: object
+      properties:
+        id: { type: string }
+        name: { type: string }
+        bodyPart: { type: string }
+        target: { type: string }
+        secondaryMuscles: { type: array, items: { type: string } }
+        equipment: { type: string }
+        difficulty: { type: string }
+        category: { type: string }
+        mechanic: { type: string }
+        forceType: { type: string }
+        compound: { type: boolean }
+        unilateral: { type: boolean }
+        bodyweight: { type: boolean }
+        met: { type: [number, 'null'] }
+        shortDescription: { type: string }
+        steps: { type: array, items: { type: string } }
+        formCues: { type: array, items: { type: string } }
+        commonMistakes: { type: array, items: { type: string } }
+        goals: { type: array, items: { type: string } }
+        tags: { type: array, items: { type: string } }
+        images: { $ref: '#/components/schemas/ExerciseImages' }
+    ExerciseList:
+      type: object
+      properties:
+        success: { type: boolean }
+        count: { type: integer }
+        data: { type: array, items: { $ref: '#/components/schemas/Exercise' } }
+    ExerciseEnvelope:
+      type: object
+      properties:
+        success: { type: boolean }
+        data: { $ref: '#/components/schemas/Exercise' }

@@ -1,0 +1,44 @@
+{
+  "id": "cocoons",
+  "name": "Cocoons",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "hip flexors",
+    "obliques"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A dynamic ab exercise combining a knee tuck and an upper-body crunch from a full-body extended position.",
+  "steps": [
+    "Lie face-up on the floor with arms extended overhead and legs extended, hovering slightly off the floor.",
+    "Simultaneously tuck the knees toward the chest and sweep the arms forward into a crunch.",
+    "Try to touch the hands to the shins at the top.",
+    "Reverse the motion smoothly, re-extending arms and legs back to the hover.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "Feet and hands never touch the floor between reps — that's the whole drill.",
+    "Exhale sharply at the top of the tuck."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "endurance"
+  ],
+  "tags": [
+    "core",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/cocoons-start.webp",
+    "peak": "/images/exercises/cocoons-peak.webp"
+  }
+}

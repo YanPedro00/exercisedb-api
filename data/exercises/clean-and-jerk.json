@@ -1,0 +1,43 @@
+{
+  "id": "clean-and-jerk",
+  "name": "Clean and Jerk",
+  "bodyPart": "full body",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "erector spinae",
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "olympic",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "A two-part Olympic lift cleaning a barbell to the shoulders, then driving it overhead.",
+  "steps": [
+    "Pull a loaded barbell from the floor to your shoulders as in a clean.",
+    "Stand fully with the bar racked on your front delts.",
+    "Dip slightly and drive the bar overhead explosively.",
+    "Drop into a partial squat under the bar as your arms lock out overhead, feet staying about hip-width apart.",
+    "Stand up fully and hold the bar steady overhead before lowering it."
+  ],
+  "formCues": [
+    "Stand fully and reset your position before starting the jerk.",
+    "Drive the bar up with your legs, not just your arms.",
+    "Lock your arms out as you drop under the bar, then stand and hold the finish briefly."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "strength"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/clean-and-jerk-start.webp",
+    "peak": "/images/exercises/clean-and-jerk-peak.webp"
+  }
+}

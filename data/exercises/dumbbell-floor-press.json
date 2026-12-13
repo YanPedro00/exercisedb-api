@@ -1,0 +1,46 @@
+{
+  "id": "dumbbell-floor-press",
+  "name": "Dumbbell Floor Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A dumbbell press performed lying on the floor, restricting the range of motion for joint-friendly pressing.",
+  "steps": [
+    "Lie on the floor with a dumbbell in each hand at chest level.",
+    "Press the dumbbells upward until arms are extended.",
+    "Lower under control until elbows touch the floor.",
+    "Repeat."
+  ],
+  "formCues": [
+    "The floor limits shoulder strain at the bottom.",
+    "Keep wrists stacked over elbows."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/dumbbell-floor-press-start.webp",
+    "peak": "/images/exercises/dumbbell-floor-press-peak.webp"
+  }
+}

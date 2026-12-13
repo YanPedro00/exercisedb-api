@@ -1,0 +1,49 @@
+{
+  "id": "wide-grip-push-ups",
+  "name": "Wide Grip Push Ups",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "serratus anterior",
+    "triceps brachii"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A push-up variation with a wider hand placement to emphasize the chest.",
+  "steps": [
+    "Start in a high plank with hands wider than shoulder-width.",
+    "Keep your body in a straight line from head to heels.",
+    "Lower your chest toward the floor by bending your elbows.",
+    "Keep your core braced and glutes engaged.",
+    "Press back up until your arms are extended.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your elbows at roughly 45 degrees from your torso.",
+    "Maintain a straight line from head to heels.",
+    "Lower until your chest is close to the floor."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/wide-grip-push-ups-start.webp",
+    "peak": "/images/exercises/wide-grip-push-ups-peak.webp"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "bench-childs-pose",
+  "name": "Bench Child's Pose",
+  "bodyPart": "back",
+  "target": "erector spinae",
+  "secondaryMuscles": [],
+  "equipment": "flat bench",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A kneeling stretch with the arms resting on a bench, sitting the hips back to lengthen the lats and lower back.",
+  "steps": [
+    "Kneel on the floor in front of a bench.",
+    "Extend both arms forward and rest them on the bench.",
+    "Sit your hips back toward your heels and let the chest sink.",
+    "Hold for 20 to 30 seconds, breathing steadily."
+  ],
+  "formCues": [
+    "Keep your arms straight and relax your neck.",
+    "Relax and keep breathing throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/bench-childs-pose-main.webp"
+  }
+}

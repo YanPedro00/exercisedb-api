@@ -1,0 +1,46 @@
+{
+  "id": "downward-dog-to-knee-drive",
+  "name": "Downward Dog to Knee Drive",
+  "bodyPart": "core",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "gluteus maximus",
+    "serratus anterior"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "From three-legged dog the lifted leg folds forward so the knee travels towards the elbow or the nose, then extends back up. The shoulders hold the position while the trunk does the folding, one side at a time.",
+  "steps": [
+    "Set up in downward dog and lift one leg behind you into three-legged dog.",
+    "Press both hands down and shift the weight slightly forward.",
+    "Round the upper back and drive that knee forward towards the elbow or the nose.",
+    "Extend the leg back up to three-legged dog under control.",
+    "Finish the repetitions on that side and repeat on the other."
+  ],
+  "formCues": [
+    "Let the upper back round as the knee comes in; a flat back stops the knee short.",
+    "Keep the shoulders over the wrists as you shift forward rather than collapsing past them.",
+    "Lift the leg only as high as the hips stay level on the way back out."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/downward-dog-to-knee-drive-start.webp",
+    "peak": "/images/exercises/downward-dog-to-knee-drive-peak.webp"
+  }
+}

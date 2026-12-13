@@ -1,0 +1,41 @@
+{
+  "id": "cobra-stretch",
+  "name": "Cobra Stretch",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "hip flexors",
+    "transverse abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A prone backbend that stretches the abdominals and front of the torso by lifting the chest.",
+  "steps": [
+    "Lie face down with your hands under your shoulders.",
+    "Press through your hands to lift your chest off the floor.",
+    "Keep your hips and legs on the floor, shoulders relaxed.",
+    "Hold for 20 to 30 seconds, breathing steadily."
+  ],
+  "formCues": [
+    "Keep your elbows slightly bent — do not force full extension.",
+    "Draw your shoulders down away from your ears."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/cobra-stretch-main.webp"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "kettlebell-pullover",
+  "name": "Kettlebell Pullover",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "serratus anterior",
+    "triceps brachii"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A pullover on a flat bench with a kettlebell held by the horns. The deep overhead stretch hits the lats, long-head triceps, and serratus.",
+  "steps": [
+    "Lie on a flat bench holding a kettlebell by the horns with both hands above the chest, arms nearly straight (slight elbow bend).",
+    "Keeping the elbow angle fixed, lower the bell overhead in an arc until the upper arms are in line with the torso.",
+    "Pull the bell back above the chest along the same arc.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "Keep the lower back pressed into the bench — do not arch to steal ROM.",
+    "Grip the horns hard; the bell will try to flip over at the bottom.",
+    "Go only as deep as your shoulder mobility allows without pain."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "pull_day",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-pullover-start.webp",
+    "peak": "/images/exercises/kettlebell-pullover-peak.webp"
+  }
+}

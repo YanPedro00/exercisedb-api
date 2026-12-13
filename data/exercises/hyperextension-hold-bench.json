@@ -1,0 +1,47 @@
+{
+  "id": "hyperextension-hold-bench",
+  "name": "Hyperextension Bench Hold",
+  "bodyPart": "back",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "An isometric hold on a hyperextension bench: you lift your torso until your body forms one straight line from the heels to the head and hold it there. The erector spinae and the glutes stay under tension without the swinging of the dynamic back extension.",
+  "steps": [
+    "Adjust the bench so that the pad sits just below your hip bones and your heels are hooked firmly behind the roller or pad.",
+    "Cross your arms over your chest and lower your torso toward the floor with a straight back.",
+    "Raise your torso until your body is in one straight line from your head to your heels.",
+    "Stop in that line and hold, with your glutes squeezed and your neck in line with your spine.",
+    "Keep your breathing slow and do not arch your lower back past the straight line while you hold for the planned time.",
+    "Lower your torso under control and rest."
+  ],
+  "formCues": [
+    "Stop at a straight line; leaning back past it hands the work to your lower back joints instead of the muscles.",
+    "Squeeze the glutes during the whole hold, so that the hips stay extended and the lower back is not doing the job alone.",
+    "Hold a weight plate against your chest only after you can hold bodyweight for a full minute."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "rehabilitation"
+  ],
+  "tags": [
+    "back_day",
+    "back_focus",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "main": "/images/exercises/hyperextension-hold-bench-main.webp"
+  }
+}

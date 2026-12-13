@@ -1,0 +1,47 @@
+{
+  "id": "flutter-kicks",
+  "name": "Flutter Kicks",
+  "bodyPart": "core",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "transverse abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A supine core drill alternating small up-and-down leg kicks while the lower back stays pressed to the floor.",
+  "steps": [
+    "Lie flat on your back with your legs extended.",
+    "Place your hands under your glutes for support.",
+    "Lift both legs a few inches off the floor.",
+    "Alternate kicking your legs up and down in a small range.",
+    "Keep your core braced and lower back pressed down.",
+    "Continue for the desired duration or reps."
+  ],
+  "formCues": [
+    "Press your lower back into the floor for the whole set.",
+    "Keep the kicks small and steady rather than big and wild.",
+    "Raise your legs higher if you feel your lower back arching."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/flutter-kicks-start.webp",
+    "peak": "/images/exercises/flutter-kicks-peak.webp"
+  }
+}

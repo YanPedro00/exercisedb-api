@@ -1,0 +1,47 @@
+{
+  "id": "single-arm-chest-supported-dumbbell-row",
+  "name": "Single-Arm Chest-Supported Dumbbell Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "posterior deltoid"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A unilateral row performed one arm at a time on a chest-supported incline bench, isolating each side of the back and reducing momentum.",
+  "steps": [
+    "Lie face-down on an incline bench holding a dumbbell in one hand, arm hanging straight down.",
+    "Row the dumbbell up to your side, driving your elbow past your torso.",
+    "Squeeze your shoulder blade at the top, then lower under control.",
+    "Complete all reps on one side before switching arms."
+  ],
+  "formCues": [
+    "Working one side at a time lets you focus on a full contraction without the other arm compensating.",
+    "Keep your chest pressed into the bench throughout to avoid using momentum.",
+    "Match the rep count on both sides to avoid imbalances."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "pull_day",
+    "lower_back_safe",
+    "knee_safe",
+    "no_axial_load",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/single-arm-chest-supported-dumbbell-row-start.webp",
+    "peak": "/images/exercises/single-arm-chest-supported-dumbbell-row-peak.webp"
+  }
+}

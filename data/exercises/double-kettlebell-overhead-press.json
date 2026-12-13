@@ -1,0 +1,47 @@
+{
+  "id": "double-kettlebell-overhead-press",
+  "name": "Double Kettlebell Overhead Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "rectus abdominis",
+    "serratus anterior",
+    "trapezius"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A strict overhead press with two kettlebells from the rack position, demanding shoulder strength and a braced core.",
+  "steps": [
+    "Clean two kettlebells to the rack position at your shoulders.",
+    "Stand tall with feet hip-width apart.",
+    "Press both kettlebells straight overhead.",
+    "Lock out your arms at the top.",
+    "Lower back to the rack position and repeat."
+  ],
+  "formCues": [
+    "Squeeze your glutes and brace your abs before each press.",
+    "Keep your forearms vertical as you drive the bells up.",
+    "Avoid flaring your ribs or arching your lower back at lockout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/double-kettlebell-overhead-press-start.webp",
+    "peak": "/images/exercises/double-kettlebell-overhead-press-peak.webp"
+  }
+}

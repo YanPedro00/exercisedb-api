@@ -1,0 +1,47 @@
+{
+  "id": "sandbag-carry",
+  "name": "Sandbag Carry",
+  "bodyPart": "full body",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "erector spinae",
+    "rectus abdominis"
+  ],
+  "equipment": "sandbag",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5.5,
+  "shortDescription": "A loaded carry in which you hold a sandbag against your chest in a bear hug and walk with it. The awkward, shifting load makes your legs, trunk and arms work together and challenges your grip and posture over the whole walk.",
+  "steps": [
+    "Stand over a sandbag, squat down and wrap both arms around it, with your hands or forearms locked together underneath it.",
+    "Lift the sandbag by standing up, and hold it tight against your chest.",
+    "Brace your trunk and keep your chest tall, with the bag high enough that it does not pull your shoulders forward.",
+    "Walk forward with short, controlled steps for the planned distance or time.",
+    "Keep squeezing the bag throughout the walk.",
+    "Lower the bag to the floor with a straight back by squatting down."
+  ],
+  "formCues": [
+    "Hold the bag high on your chest; if it slides down, your lower back takes the load.",
+    "Take short steps and keep your hips level rather than swaying with the bag.",
+    "Start with a lighter bag until you can walk the full distance with a tall posture."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [
+    "full_body",
+    "core",
+    "core_focus"
+  ],
+  "images": {
+    "main": "/images/exercises/sandbag-carry-main.webp"
+  }
+}

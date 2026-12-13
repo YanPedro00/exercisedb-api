@@ -1,0 +1,43 @@
+{
+  "id": "extended-side-angle",
+  "name": "Extended Side Angle Pose",
+  "bodyPart": "upper legs",
+  "target": "obliques",
+  "secondaryMuscles": [
+    "adductors",
+    "gluteus medius"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A wide-stance standing pose with the front knee bent and the torso extended over the front thigh, so one long line runs from the back heel to the top hand.",
+  "steps": [
+    "Stand wide with the front foot turned out and the back foot angled slightly in.",
+    "Bend the front knee until it stacks over the ankle and keep the back leg straight.",
+    "Rest the front forearm on the thigh, or the hand on the floor or a block, and reach the top arm over the ear.",
+    "Hold the position for the prescribed time, turning the chest towards the ceiling.",
+    "Straighten the front leg to come up and repeat on the other side."
+  ],
+  "formCues": [
+    "Press the outer edge of the back foot down; the pose loses its base as soon as that heel lifts.",
+    "Keep the front knee pointing at the middle toes rather than drifting inwards.",
+    "Take the forearm on the thigh instead of the hand on the floor to keep the chest open."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "calisthenics"
+  ],
+  "images": {
+    "main": "/images/exercises/extended-side-angle-main.webp"
+  }
+}

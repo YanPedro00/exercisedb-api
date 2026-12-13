@@ -1,0 +1,47 @@
+{
+  "id": "preacher-hammer-curl",
+  "name": "Preacher Hammer Curl",
+  "bodyPart": "upper arms",
+  "target": "brachialis",
+  "secondaryMuscles": [
+    "biceps brachii"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A biceps curl performed on a preacher bench with a neutral, hammer grip to emphasize the brachialis and forearms.",
+  "steps": [
+    "Sit at a preacher bench with a dumbbell in each hand.",
+    "Rest your upper arms on the pad with palms facing each other.",
+    "Curl the dumbbells up while keeping your wrists neutral.",
+    "Squeeze your biceps at the top of the movement.",
+    "Lower the dumbbells with control.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your upper arms flat against the pad.",
+    "Avoid locking out the elbows completely at the bottom.",
+    "Control the lowering phase rather than dropping the weight."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/preacher-hammer-curl-start.webp",
+    "peak": "/images/exercises/preacher-hammer-curl-peak.webp"
+  }
+}

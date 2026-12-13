@@ -1,0 +1,46 @@
+{
+  "id": "cable-fly",
+  "name": "Cable Fly",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An isolation movement for the chest using cable resistance for constant tension.",
+  "steps": [
+    "Stand between two cable columns with handles attached to high pulleys.",
+    "With a slight bend in your elbows, open your arms wide.",
+    "Bring your hands together in front of your chest in a hugging motion.",
+    "Slowly return to the starting position.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Maintain the same elbow bend throughout; do not press the weight.",
+    "Step one foot forward for a stable, balanced stance.",
+    "Control the stretch; do not let the cables yank your arms back."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/cable-fly-start.webp",
+    "peak": "/images/exercises/cable-fly-peak.webp"
+  }
+}

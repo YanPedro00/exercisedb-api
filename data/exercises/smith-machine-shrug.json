@@ -1,0 +1,46 @@
+{
+  "id": "smith-machine-shrug",
+  "name": "Smith Machine Shrug",
+  "bodyPart": "back",
+  "target": "trapezius",
+  "secondaryMuscles": [
+    "forearm flexors"
+  ],
+  "equipment": "smith machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A Smith machine isolation exercise elevating the shoulders to target the trapezius with a fixed bar path.",
+  "steps": [
+    "Stand upright inside a Smith machine with the bar at thigh height.",
+    "Grip the bar slightly wider than shoulder-width with an overhand grip.",
+    "Unrack the bar and let it hang in front of your thighs.",
+    "Shrug your shoulders straight up toward your ears.",
+    "Hold the top for a moment, then lower slowly.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your arms straight so the traps, not the biceps, do the work.",
+    "Lift straight up and down rather than rolling the shoulders.",
+    "Keep your neck neutral and avoid jutting the chin forward."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/smith-machine-shrug-start.webp",
+    "peak": "/images/exercises/smith-machine-shrug-peak.webp"
+  }
+}

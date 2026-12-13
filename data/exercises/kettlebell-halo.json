@@ -1,0 +1,44 @@
+{
+  "id": "kettlebell-halo",
+  "name": "Kettlebell Halo",
+  "bodyPart": "shoulders",
+  "target": "lateral deltoid",
+  "secondaryMuscles": [
+    "posterior deltoid",
+    "trapezius"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "dynamic",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A shoulder-mobility drill where a kettlebell is circled around the head. Warms up the rotator cuff, thoracic spine, and shoulder girdle with minimal load.",
+  "steps": [
+    "Stand tall, core braced, holding a light kettlebell by the horns (upside down) at chest height.",
+    "Raise the bell to one side of your head and pass it around the back in a smooth circle.",
+    "Bring it back to the starting position in front of your face.",
+    "Reverse direction every few reps.",
+    "Repeat for the recommended number of repetitions or time."
+  ],
+  "formCues": [
+    "Light weight only — this is mobility, not strength.",
+    "Keep the head stationary; the bell goes around, not the head.",
+    "If the bell drifts wide, shrink the circle — tight orbit, close to the skull."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "rehabilitation",
+    "endurance"
+  ],
+  "tags": [
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-halo-start.webp",
+    "peak": "/images/exercises/kettlebell-halo-peak.webp"
+  }
+}

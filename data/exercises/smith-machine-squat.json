@@ -1,0 +1,44 @@
+{
+  "id": "smith-machine-squat",
+  "name": "Smith Machine Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "smith machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A squat performed on the Smith machine, using the fixed bar path for added stability while training quads and glutes.",
+  "steps": [
+    "Set the Smith machine bar at shoulder height and step under it.",
+    "Position the bar across your upper traps and unrack it.",
+    "Stand with feet shoulder-width apart, slightly forward of the bar.",
+    "Descend until your thighs are parallel to the floor.",
+    "Drive through your heels to return to standing.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your knees tracking in line with your toes.",
+    "Brace your core and keep your chest up throughout the movement.",
+    "Set the safety stops just below your lowest squat depth."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/smith-machine-squat-start.webp",
+    "peak": "/images/exercises/smith-machine-squat-peak.webp"
+  }
+}

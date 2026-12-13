@@ -1,0 +1,46 @@
+{
+  "id": "kettlebell-close-grip-floor-press",
+  "name": "Kettlebell Close-Grip Floor Press",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "pectoralis major"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A floor press performed with a single kettlebell gripped close together with both hands. The narrow grip and the floor stop on the elbows shift emphasis off the chest and onto the triceps, with no shoulder hyperextension.",
+  "steps": [
+    "Lie on your back on the floor with the knees bent and feet flat.",
+    "Hold a single kettlebell by the handle with both hands, close together, the bell resting on the chest with elbows tucked tight to the ribs.",
+    "Brace the core and press the kettlebell straight up until the arms are fully extended.",
+    "Lower under control until the upper arms touch the floor and pause briefly.",
+    "Press back up to lockout.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "Keep the elbows tucked at roughly 30–45 degrees from the torso — wide elbows turn it into a chest press.",
+    "The brief pause when the elbows touch the floor kills the bounce and forces a clean concentric.",
+    "Pick a bell you can control with two hands; the narrow grip is unforgiving if it tips."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "push_day",
+    "arm_day"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-close-grip-floor-press-start.webp",
+    "peak": "/images/exercises/kettlebell-close-grip-floor-press-peak.webp"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "incline-push-ups",
+  "name": "Incline Push-Up",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A beginner-friendly push-up variation with hands elevated on a bench or step.",
+  "steps": [
+    "Place your hands on a bench or elevated surface, shoulder-width apart.",
+    "Extend your legs behind you into a plank position.",
+    "Lower your chest toward the bench by bending your elbows.",
+    "Push back up to the starting position.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Check that the elevated surface is stable before starting.",
+    "Keep your elbows tucked rather than flared out wide.",
+    "Progress to a lower surface as you get stronger."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "endurance"
+  ],
+  "tags": [
+    "calisthenics",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/incline-push-ups-start.webp",
+    "peak": "/images/exercises/incline-push-ups-peak.webp"
+  }
+}

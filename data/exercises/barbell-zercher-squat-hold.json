@@ -1,0 +1,45 @@
+{
+  "id": "barbell-zercher-squat-hold",
+  "name": "Barbell Zercher Squat Hold",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "erector spinae",
+    "hamstrings"
+  ],
+  "equipment": "barbell",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An isometric version of the Zercher squat: you squat down with the barbell in the crooks of your elbows and hold the bottom position. The quadriceps, glutes and the trunk stay under tension at the deepest point, while the arms and upper back keep the bar close to you.",
+  "steps": [
+    "Set a barbell on a rack at about the height of your lower ribs, place the crooks of your elbows under the bar and clasp your hands in front of your chest.",
+    "Lift the bar off the rack, step back and stand with your feet about shoulder-width apart.",
+    "Brace your abs and keep your chest tall, then sit down and back until your thighs are about parallel to the floor.",
+    "Stop at the bottom and hold, with your elbows resting inside your knees and your knees pushed out over your toes.",
+    "Keep the bar close to your abdomen and your back straight while you hold for the planned time.",
+    "Drive up through your feet to stand and return the bar to the rack."
+  ],
+  "formCues": [
+    "Wrap a towel or a barbell pad around the bar, since it presses into the elbows and the abdomen.",
+    "Use safety pins set just below your bottom position, since a long hold at depth is tiring.",
+    "Keep the chest tall; if the bar pulls you forward and your back rounds, the weight is too heavy."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [
+    "leg_day"
+  ],
+  "images": {
+    "main": "/images/exercises/barbell-zercher-squat-hold-main.webp"
+  }
+}

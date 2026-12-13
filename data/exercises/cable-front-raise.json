@@ -1,0 +1,46 @@
+{
+  "id": "cable-front-raise",
+  "name": "Cable Front Raise",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "lateral deltoid",
+    "pectoralis major"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An isolation exercise raising a cable handle to shoulder height, keeping constant tension on the front delt.",
+  "steps": [
+    "Stand facing away from a low cable pulley with a handle attachment.",
+    "Hold the handle with arm extended at your thigh.",
+    "Raise your arm forward to shoulder height keeping it straight.",
+    "Pause at the top.",
+    "Lower under control and repeat."
+  ],
+  "formCues": [
+    "Avoid swinging or using momentum to lift the handle.",
+    "Keep your torso upright; do not lean back as the arm rises.",
+    "Brace your core and keep your wrist neutral throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/cable-front-raise-start.webp",
+    "peak": "/images/exercises/cable-front-raise-peak.webp"
+  }
+}

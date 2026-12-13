@@ -1,0 +1,43 @@
+{
+  "id": "good-morning",
+  "name": "Good Morning",
+  "bodyPart": "upper legs",
+  "target": "erector spinae",
+  "secondaryMuscles": [],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A hip-hinge movement with a barbell on the back for posterior chain development.",
+  "steps": [
+    "Stand with a barbell across your upper back.",
+    "Hinge at the hips, pushing them back while keeping your back flat.",
+    "Lower your torso until it's nearly parallel to the floor.",
+    "Drive your hips forward to return to standing.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Start with a light bar and master the hinge first.",
+    "Keep a soft bend in your knees throughout.",
+    "Stop the descent if your lower back starts to round."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "shoulder_safe",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/good-morning-start.webp",
+    "peak": "/images/exercises/good-morning-peak.webp"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "thread-the-needle-flow",
+  "name": "Thread the Needle Flow",
+  "bodyPart": "back",
+  "target": "obliques",
+  "secondaryMuscles": [
+    "erector spinae",
+    "posterior deltoid"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "The moving version of thread the needle: from all fours the arm threads under the body and then opens back up towards the ceiling, rotating the thoracic spine through its full range.",
+  "steps": [
+    "Start on all fours with the hands under the shoulders and the knees under the hips.",
+    "Slide one arm under the body until the shoulder approaches the mat.",
+    "Reverse the motion and open that arm up towards the ceiling, following the hand with the eyes.",
+    "Return through the centre and repeat for the desired number of repetitions.",
+    "Change sides and repeat."
+  ],
+  "formCues": [
+    "Keep the hips over the knees so the rotation stays in the upper back.",
+    "Move at an even tempo instead of throwing the arm open.",
+    "Let the head follow the hand rather than leading the movement."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "start": "/images/exercises/thread-the-needle-flow-start.webp",
+    "peak": "/images/exercises/thread-the-needle-flow-peak.webp"
+  }
+}

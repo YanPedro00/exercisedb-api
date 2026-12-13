@@ -1,0 +1,47 @@
+{
+  "id": "cable-bent-over-row",
+  "name": "Cable Bent-Over Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "posterior deltoid"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A cable rowing variation providing constant tension throughout the movement.",
+  "steps": [
+    "Attach a straight or V-bar to a low cable pulley.",
+    "Hinge at the hips with knees slightly bent.",
+    "Pull the handle toward your lower chest.",
+    "Squeeze your shoulder blades at the top.",
+    "Lower with control and repeat."
+  ],
+  "formCues": [
+    "Hold the hinge position steady instead of standing up as you pull.",
+    "Keep your back flat from head to hips throughout.",
+    "Resist the cable's pull on the way back to full stretch."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "pull_day",
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/cable-bent-over-row-start.webp",
+    "peak": "/images/exercises/cable-bent-over-row-peak.webp"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "cable-lateral-raise",
+  "name": "Cable Lateral Raise",
+  "bodyPart": "shoulders",
+  "target": "lateral deltoid",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "trapezius"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A unilateral lateral raise on the cable, providing constant tension on the side delt.",
+  "steps": [
+    "Stand sideways to a low pulley and grip the handle with the hand farther from the machine.",
+    "Keep a soft bend in the elbow and let the cable run across the front of your body.",
+    "Raise the arm out to the side until parallel to the floor.",
+    "Lower under control. Complete reps per side, then switch.",
+    "Maintain tension — do not let the weight rest at the bottom."
+  ],
+  "formCues": [
+    "Lead with the elbow, not the hand.",
+    "Pause briefly at the top, do not swing.",
+    "Use a lighter load than for dumbbell — cable tension is constant."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "shoulder_focus",
+    "push_day"
+  ],
+  "images": {
+    "start": "/images/exercises/cable-lateral-raise-start.webp",
+    "peak": "/images/exercises/cable-lateral-raise-peak.webp"
+  }
+}

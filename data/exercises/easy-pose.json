@@ -1,0 +1,43 @@
+{
+  "id": "easy-pose",
+  "name": "Easy Pose",
+  "bodyPart": "upper legs",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "adductors",
+    "gluteus medius"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 1.5,
+  "shortDescription": "A simple cross-legged seat used for breathing and meditation: the pelvis stays upright, the spine is tall and the hips settle without strain.",
+  "steps": [
+    "Sit on the floor and cross the shins comfortably, each foot under the opposite knee.",
+    "Sit up on a folded blanket or cushion until the knees rest below the level of the hips.",
+    "Stack the ribs over the pelvis and let the hands rest on the thighs.",
+    "Hold the seat for the prescribed time, breathing slowly and evenly.",
+    "Switch which shin is in front on the next round so both sides get equal time."
+  ],
+  "formCues": [
+    "If the knees float high, raise the seat rather than forcing them down.",
+    "Let the chin stay level so the neck follows the line of the spine.",
+    "Support the knees on cushions when a long sit gets uncomfortable."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/easy-pose-main.webp"
+  }
+}

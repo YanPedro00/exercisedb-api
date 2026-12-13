@@ -1,0 +1,47 @@
+{
+  "id": "bulgarian-split-squat",
+  "name": "Bulgarian Split Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A single-leg squat variation with the rear foot elevated.",
+  "steps": [
+    "Stand in front of a bench, place one foot behind you on the bench.",
+    "Hold dumbbells at your sides.",
+    "Lower your body until your front thigh is parallel to the floor.",
+    "Push through your front heel to stand back up.",
+    "Repeat on both sides."
+  ],
+  "formCues": [
+    "Keep most of your weight on the front leg.",
+    "Track your front knee over your toes without letting it cave inward.",
+    "Square your hips forward and avoid rotating toward the bench."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/bulgarian-split-squat-start.webp",
+    "peak": "/images/exercises/bulgarian-split-squat-peak.webp"
+  }
+}

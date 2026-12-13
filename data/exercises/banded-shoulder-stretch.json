@@ -1,0 +1,40 @@
+{
+  "id": "banded-shoulder-stretch",
+  "name": "Banded Shoulder Stretch",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "pectoralis major"
+  ],
+  "equipment": "resistance band",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing stretch that opens the shoulders and chest by holding a band behind the back, one hand high and one low.",
+  "steps": [
+    "Hold a band behind your back, one hand high and one low.",
+    "Keep light tension in the band.",
+    "Open your chest and draw your shoulders gently back.",
+    "Hold for 20 to 30 seconds, breathing steadily."
+  ],
+  "formCues": [
+    "Keep your ribs down and avoid arching your back.",
+    "Move your hands farther apart to ease the stretch."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/banded-shoulder-stretch-main.webp"
+  }
+}

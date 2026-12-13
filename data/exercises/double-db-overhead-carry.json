@@ -1,0 +1,50 @@
+{
+  "id": "double-db-overhead-carry",
+  "name": "Double Dumbbell Overhead Carry",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "erector spinae",
+    "serratus anterior",
+    "transverse abdominis",
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5.5,
+  "shortDescription": "A loaded walk with a dumbbell locked out above each shoulder, doubling the overhead load and removing the free arm that would otherwise help you balance.",
+  "steps": [
+    "Clean or press a dumbbell to lockout above each shoulder.",
+    "Straighten both elbows fully and keep reaching up into the weights so the shoulders stay active, without letting the dumbbells sink down onto them.",
+    "Brace hard and keep your ribs down — with both arms overhead the temptation to arch is much stronger.",
+    "Walk forward with short, deliberate strides, keeping both dumbbells stacked over your shoulders.",
+    "Keep breathing shallowly and steadily instead of holding your breath for the whole carry.",
+    "Carry for the desired distance, then lower both weights under control."
+  ],
+  "formCues": [
+    "Start lighter than your single-arm carry weight per hand. Two arms overhead is not twice as easy, it is twice as much to stabilise.",
+    "Have a plan for bailing out before you start, and carry where you can drop the weights safely.",
+    "Short distances done well beat long ones done bent. Stop the set when your ribs start to flare, not when your shoulders give out."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [
+    "shoulder_focus",
+    "shoulder_stability",
+    "core",
+    "full_body"
+  ],
+  "images": {
+    "main": "/images/exercises/double-db-overhead-carry-main.webp"
+  }
+}

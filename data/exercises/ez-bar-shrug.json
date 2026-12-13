@@ -1,0 +1,43 @@
+{
+  "id": "ez-bar-shrug",
+  "name": "EZ-Bar Shrug",
+  "bodyPart": "shoulders",
+  "target": "trapezius",
+  "secondaryMuscles": [
+    "rhomboids"
+  ],
+  "equipment": "ez bar",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A shrug using an EZ-bar for a comfortable grip while loading the trapezius.",
+  "steps": [
+    "Stand holding an EZ-bar in front of you.",
+    "Shrug your shoulders straight up.",
+    "Hold at the top, then lower.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Avoid rolling the shoulders in circles.",
+    "Use a full range of motion."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/ez-bar-shrug-start.webp",
+    "peak": "/images/exercises/ez-bar-shrug-peak.webp"
+  }
+}

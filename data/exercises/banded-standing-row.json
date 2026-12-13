@@ -1,0 +1,49 @@
+{
+  "id": "banded-standing-row",
+  "name": "Banded Standing Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "posterior deltoid",
+    "trapezius"
+  ],
+  "equipment": "resistance band",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A standing row with a resistance band anchored in front of you at about chest height. You pull your elbows back toward your ribs and squeeze your shoulder blades together, then return slowly. It trains the muscles of the upper back and the rear of the shoulders without gym equipment.",
+  "steps": [
+    "Anchor a resistance band at about chest height, stand facing it with one end in each hand, and step back until the band is under light tension.",
+    "Stand tall with your feet hip-width apart and your knees slightly bent, with your arms stretched out in front of you.",
+    "Pull your elbows back along your sides and bring your hands toward your lower ribs.",
+    "Squeeze your shoulder blades together at the end of the pull without shrugging.",
+    "Slowly stretch your arms forward again, resisting the band.",
+    "Complete the planned repetitions."
+  ],
+  "formCues": [
+    "Lead with your elbows and keep your shoulders down, away from your ears.",
+    "Keep your trunk still; if you lean back to finish the pull, use a lighter band or step closer to the anchor.",
+    "Control the return; the slow release is half of the exercise."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "pull_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/banded-standing-row-start.webp",
+    "peak": "/images/exercises/banded-standing-row-peak.webp"
+  }
+}

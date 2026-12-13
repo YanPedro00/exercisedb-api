@@ -1,0 +1,41 @@
+{
+  "id": "bench-bulgarian-split-stretch",
+  "name": "Bench Bulgarian Split Stretch",
+  "bodyPart": "upper legs",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "gluteus maximus"
+  ],
+  "equipment": "flat bench",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A split-stance stretch with the rear foot on a bench, sinking the hips to open the hip flexors and quad.",
+  "steps": [
+    "Rest the top of your rear foot on a bench behind you.",
+    "Set the front foot flat and bend that knee.",
+    "Sink your hips straight down.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Hold a wall for balance if needed.",
+    "Keep your torso upright."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/bench-bulgarian-split-stretch-main.webp"
+  }
+}

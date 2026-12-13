@@ -1,0 +1,45 @@
+{
+  "id": "downward-dog-to-plank",
+  "name": "Downward Dog to Plank",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "hamstrings",
+    "serratus anterior",
+    "trapezius"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A moving transition between downward dog and a high plank: the hips travel from high to level and back, so the shoulders and trunk work through a full range instead of holding one position.",
+  "steps": [
+    "Set up in downward dog with the hips high and the hands shoulder-width apart.",
+    "Shift the weight forward and lower the hips until the body forms a straight line in a high plank.",
+    "Hold the plank for a moment with the ribs down and the glutes engaged.",
+    "Press the floor away and lift the hips back up into downward dog.",
+    "Continue alternating for the desired number of repetitions."
+  ],
+  "formCues": [
+    "Move the hips, not the hands; the palms stay in the same place the whole set.",
+    "Keep the shoulders pushing away from the ears in both positions.",
+    "Slow the transition down if the lower back sags on the way into the plank."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/downward-dog-to-plank-start.webp",
+    "peak": "/images/exercises/downward-dog-to-plank-peak.webp"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "bent-arm-barbell-pullover",
+  "name": "Bent Arm Barbell Pullover",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "serratus anterior",
+    "triceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A pullover variation performed with elbows bent, lowering a barbell behind the head to stretch the lats and chest.",
+  "steps": [
+    "Lie on a bench holding a barbell above your chest with bent elbows.",
+    "Keep your elbows bent throughout the movement.",
+    "Lower the barbell behind your head in an arc.",
+    "Pull the barbell back over your chest using your lats.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your ribs down and avoid arching your lower back.",
+    "Limit the stretch to a range your shoulders can control.",
+    "Breathe in deeply as the bar lowers behind your head."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/bent-arm-barbell-pullover-start.webp",
+    "peak": "/images/exercises/bent-arm-barbell-pullover-peak.webp"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "kettlebell-squat",
+  "name": "Kettlebell Squat",
+  "bodyPart": "upper legs",
+  "target": "quadriceps",
+  "secondaryMuscles": [
+    "gluteus maximus"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A squat variation holding a kettlebell with both hands hanging low between the legs, adding load to a standard bodyweight squat pattern.",
+  "steps": [
+    "Stand with feet shoulder-width apart, holding a kettlebell with both hands in front of you.",
+    "Let the kettlebell hang naturally between your legs as you brace your core.",
+    "Bend your hips and knees to squat down, keeping the kettlebell close to your body.",
+    "Drive through your feet to stand back up to the starting position.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your chest up and back flat throughout the movement.",
+    "Let the kettlebell act as a counterbalance to help you sit deeper into the squat.",
+    "Push your knees out in line with your toes as you descend."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "glute_focus",
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-squat-start.webp",
+    "peak": "/images/exercises/kettlebell-squat-peak.webp"
+  }
+}

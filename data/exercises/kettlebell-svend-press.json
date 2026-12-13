@@ -1,0 +1,44 @@
+{
+  "id": "kettlebell-svend-press",
+  "name": "Kettlebell Svend Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing chest exercise pressing one kettlebell forward from the chest, held by the handle with both hands; squeezing the hands together on the handle keeps the pecs under tension.",
+  "steps": [
+    "Stand holding one kettlebell by the handle with both hands at chest height, the bell hanging below your hands.",
+    "Squeeze your hands together on the handle to tense the chest.",
+    "Press the kettlebell forward until your arms are almost straight.",
+    "Pull it back to the chest under control.",
+    "Repeat for the prescribed reps."
+  ],
+  "formCues": [
+    "Keep pushing the hands toward each other on the handle throughout; without that squeeze it turns into a front-shoulder raise.",
+    "Use a light kettlebell — the long lever of straight arms dictates the load.",
+    "Keep the elbows slightly bent at the lockout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "push_day",
+    "chest_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-svend-press-start.webp",
+    "peak": "/images/exercises/kettlebell-svend-press-peak.webp"
+  }
+}

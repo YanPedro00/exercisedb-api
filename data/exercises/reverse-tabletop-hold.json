@@ -1,0 +1,45 @@
+{
+  "id": "reverse-tabletop-hold",
+  "name": "Reverse Tabletop Hold",
+  "bodyPart": "core",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "hamstrings",
+    "posterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A static reverse tabletop: knees bent, hands under the shoulders behind the body, hips lifted level with the knees and held, so the glutes and the whole back of the trunk work isometrically.",
+  "steps": [
+    "Sit with the knees bent, the feet flat and the hands on the floor behind you, fingers pointing towards the heels.",
+    "Press into the hands and feet and lift the hips until the trunk is level with the knees.",
+    "Open the chest, draw the shoulders away from the ears and look straight ahead.",
+    "Hold the position for the prescribed time with the hips high.",
+    "Lower the hips under control to finish."
+  ],
+  "formCues": [
+    "Push the floor away rather than hanging on the shoulders.",
+    "Keep the knees stacked over the ankles and pointing straight ahead.",
+    "Let the head follow the line of the spine instead of dropping it back."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "calisthenics"
+  ],
+  "images": {
+    "main": "/images/exercises/reverse-tabletop-hold-main.webp"
+  }
+}

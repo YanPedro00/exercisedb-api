@@ -1,0 +1,44 @@
+{
+  "id": "reverse-curl",
+  "name": "Reverse Curl",
+  "bodyPart": "upper arms",
+  "target": "brachialis",
+  "secondaryMuscles": [
+    "biceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A barbell curl with an overhand grip targeting the brachialis and forearm extensors.",
+  "steps": [
+    "Stand and hold a barbell with an overhand grip.",
+    "Curl the bar up toward your shoulders.",
+    "Lower under control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep wrists straight.",
+    "Move through a full range of motion."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/reverse-curl-start.webp",
+    "peak": "/images/exercises/reverse-curl-peak.webp"
+  }
+}

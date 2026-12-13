@@ -1,0 +1,46 @@
+{
+  "id": "barbell-ab-rollout",
+  "name": "Barbell Ab Rollout",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "latissimus dorsi",
+    "obliques",
+    "transverse abdominis"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A kneeling ab rollout using a loaded barbell with plates, giving smoother rolling and adjustable load compared to an ab wheel.",
+  "steps": [
+    "Load plates of equal size on both ends of a barbell and place it on the floor.",
+    "Kneel behind the bar and grip it shoulder-width, arms extended.",
+    "Brace the core hard, then roll the bar forward away from your body.",
+    "Go as far as you can keep a neutral spine — stop before the hips sag.",
+    "Pull the bar back to the starting position by contracting the abs and lats.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "Start with small plates for a limited range; graduate to 45s for full rollouts.",
+    "The moment the lower back arches or drops, stop — you've exceeded your range."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/barbell-ab-rollout-start.webp",
+    "peak": "/images/exercises/barbell-ab-rollout-peak.webp"
+  }
+}

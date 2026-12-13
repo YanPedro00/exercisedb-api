@@ -1,0 +1,45 @@
+{
+  "id": "barbell-curl",
+  "name": "Barbell Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis",
+    "forearm flexors"
+  ],
+  "equipment": "barbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A classic biceps isolation exercise using a barbell for maximal loading.",
+  "steps": [
+    "Stand holding a barbell with a shoulder-width underhand grip.",
+    "Curl the bar up toward your shoulders.",
+    "Squeeze at the top, then lower under control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Avoid swinging the torso.",
+    "Keep elbows pinned at your sides."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/barbell-curl-start.webp",
+    "peak": "/images/exercises/barbell-curl-peak.webp"
+  }
+}

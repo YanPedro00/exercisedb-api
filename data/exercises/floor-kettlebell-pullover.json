@@ -1,0 +1,43 @@
+{
+  "id": "floor-kettlebell-pullover",
+  "name": "Floor Kettlebell Pullover",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "serratus anterior",
+    "triceps brachii"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A pullover done lying on the floor with a kettlebell held by the handle or by the horns. The floor limits the range of motion compared to the bench version, which reduces shoulder strain and makes it a good home-gym or prehab option.",
+  "steps": [
+    "Lie face-up on the floor with knees bent and feet flat.",
+    "Hold a kettlebell by the handle with both hands above your chest, arms almost straight (slight elbow bend).",
+    "Keeping the elbow angle fixed, lower the bell overhead in an arc until the upper arms touch the floor.",
+    "Pull the bell back above the chest along the same arc.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "The floor caps the ROM; if it feels too short, use a bench version.",
+    "Grip the handle firmly and squeeze the lats at the top.",
+    "Keep the lower back flat against the floor throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "pull_day"
+  ],
+  "images": {
+    "start": "/images/exercises/floor-kettlebell-pullover-start.webp",
+    "peak": "/images/exercises/floor-kettlebell-pullover-peak.webp"
+  }
+}

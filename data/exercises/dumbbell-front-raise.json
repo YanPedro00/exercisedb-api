@@ -1,0 +1,44 @@
+{
+  "id": "dumbbell-front-raise",
+  "name": "Dumbbell Front Raise",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "lateral deltoid"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An isolation exercise targeting the anterior deltoid through a forward raise motion.",
+  "steps": [
+    "Stand with dumbbells at your sides, palms facing your thighs.",
+    "Raise one or both dumbbells forward to shoulder height.",
+    "Lower under control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Avoid using momentum.",
+    "Slight elbow bend reduces joint stress."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/dumbbell-front-raise-start.webp",
+    "peak": "/images/exercises/dumbbell-front-raise-peak.webp"
+  }
+}

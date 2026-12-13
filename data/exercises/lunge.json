@@ -1,0 +1,48 @@
+{
+  "id": "lunge",
+  "name": "Lunge",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A bodyweight forward lunge stepping into a long stride, training the quads, glutes, and balance one leg at a time.",
+  "steps": [
+    "Stand tall with your feet hip-width apart.",
+    "Step forward with one leg into a long stride.",
+    "Lower your back knee toward the floor until both knees form 90-degree angles.",
+    "Drive through your front heel to return to standing.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Take a stride long enough for both knees to reach about 90 degrees.",
+    "Keep your torso upright and eyes forward.",
+    "Push through the front heel to return in one strong motion."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/lunge-start.webp",
+    "peak": "/images/exercises/lunge-peak.webp"
+  }
+}

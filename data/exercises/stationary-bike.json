@@ -1,0 +1,48 @@
+{
+  "id": "stationary-bike",
+  "name": "Stationary Bike",
+  "bodyPart": "upper legs",
+  "target": "quadriceps",
+  "secondaryMuscles": [
+    "gastrocnemius",
+    "gluteus maximus",
+    "hamstrings",
+    "soleus"
+  ],
+  "equipment": "stationary bike",
+  "difficulty": "beginner",
+  "category": "cardio",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "A seated cardio machine movement that drives a flywheel through a continuous pedalling cycle, training the legs with no impact through the joints.",
+  "steps": [
+    "Set the saddle height so your knee stays slightly bent at the bottom of the pedal stroke, then sit down and place the balls of your feet on the pedals.",
+    "Take the handlebars with a relaxed grip and sit tall, with your back neutral and your shoulders down.",
+    "Push one pedal down and forward while the other rises, keeping the effort in your legs rather than pulling on the bars.",
+    "Keep pedalling in a smooth, even circle at a steady cadence, breathing in rhythm with the stroke.",
+    "Adjust the resistance to hold your target effort, and continue for the desired time or distance."
+  ],
+  "formCues": [
+    "Set the saddle before you start: too low grinds the knees, too high rocks your hips side to side at the bottom of every stroke.",
+    "Drive with the legs and keep the upper body quiet — gripping and hauling on the bars adds nothing but neck and shoulder tension.",
+    "Raise the resistance rather than spinning the pedals loose and fast; a light flywheel at high cadence feels hard on the lungs but does little for the legs."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance"
+  ],
+  "tags": [
+    "conditioning",
+    "leg_day",
+    "no_axial_load",
+    "knee_safe",
+    "lower_back_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/stationary-bike-main.webp"
+  }
+}

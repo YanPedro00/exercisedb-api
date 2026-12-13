@@ -1,0 +1,48 @@
+{
+  "id": "kettlebell-lunge-press",
+  "name": "Kettlebell Lunge Press",
+  "bodyPart": "full body",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "hamstrings",
+    "rectus abdominis",
+    "triceps brachii"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A combination exercise pressing a kettlebell overhead with one arm while lunging, training legs, shoulders, and core.",
+  "steps": [
+    "Hold a kettlebell at shoulder height with one arm.",
+    "Step forward into a lunge with the opposite leg.",
+    "As you lunge, press the kettlebell overhead.",
+    "Lock out the arm at the top of the press.",
+    "Step back to standing while lowering the kettlebell.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Brace your core to resist leaning toward the loaded side.",
+    "Keep your front knee tracking in line with your toes.",
+    "Avoid arching your back as you lock out overhead."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-lunge-press-start.webp",
+    "peak": "/images/exercises/kettlebell-lunge-press-peak.webp"
+  }
+}

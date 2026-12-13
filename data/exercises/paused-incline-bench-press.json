@@ -1,0 +1,48 @@
+{
+  "id": "paused-incline-bench-press",
+  "name": "Paused Incline Bench Press",
+  "bodyPart": "chest",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "triceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An incline bench press with a pause on the upper chest, emphasizing strict control and upper-pec strength.",
+  "steps": [
+    "Lie on an incline bench and grip the barbell slightly wider than shoulder-width.",
+    "Unrack the bar and lower it to your upper chest.",
+    "Pause on your chest for 1-2 seconds.",
+    "Press the bar back up until your arms are fully extended.",
+    "Keep your shoulder blades retracted throughout.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your wrists stacked over your elbows during the pause.",
+    "Maintain full-body tension while the bar rests on your chest.",
+    "Avoid bouncing the bar off your chest after the pause."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/paused-incline-bench-press-start.webp",
+    "peak": "/images/exercises/paused-incline-bench-press-peak.webp"
+  }
+}

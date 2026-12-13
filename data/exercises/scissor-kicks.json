@@ -1,0 +1,48 @@
+{
+  "id": "scissor-kicks",
+  "name": "Scissor Kicks",
+  "bodyPart": "core",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "obliques",
+    "transverse abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A core exercise performed lying on the back, alternating straight-leg crosses to target the lower abdominals and hip flexors.",
+  "steps": [
+    "Lie flat on your back with your hands under your glutes.",
+    "Lift both legs a few inches off the floor.",
+    "Alternate crossing one leg over the other in a scissor motion.",
+    "Keep your lower back pressed into the floor.",
+    "Maintain a steady rhythm throughout.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Press your lower back into the floor throughout.",
+    "Keep your legs straight and close to the ground.",
+    "Move with control rather than speed."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/scissor-kicks-start.webp",
+    "peak": "/images/exercises/scissor-kicks-peak.webp"
+  }
+}

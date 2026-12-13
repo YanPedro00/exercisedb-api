@@ -1,0 +1,45 @@
+{
+  "id": "decline-db-fly",
+  "name": "Decline Dumbbell Fly",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An isolation fly movement performed on a decline bench to emphasize the lower chest.",
+  "steps": [
+    "Lie on a decline bench holding dumbbells above your chest.",
+    "With a slight elbow bend, lower the dumbbells wide to each side.",
+    "Squeeze the chest to bring them back up.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Do not fully lock out the elbows.",
+    "Focus on the stretch at the bottom."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/decline-db-fly-start.webp",
+    "peak": "/images/exercises/decline-db-fly-peak.webp"
+  }
+}

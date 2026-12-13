@@ -1,0 +1,44 @@
+{
+  "id": "double-kettlebell-clean",
+  "name": "Double Kettlebell Clean",
+  "bodyPart": "shoulders",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "erector spinae",
+    "forearm flexors",
+    "trapezius"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "An explosive hip hinge that racks two kettlebells to the shoulders simultaneously, the foundation for double-KB pressing and jerking.",
+  "steps": [
+    "Stand with two kettlebells on the floor between your feet, handles angled slightly inward.",
+    "Hinge at the hips, grip the handles, and hike the kettlebells back between the legs.",
+    "Explosively extend the hips to drive the kettlebells up along the body.",
+    "As they reach chest height, spear your hands through the handles to catch them at the rack position on the shoulders.",
+    "Lower back to the hang by hinging at the hips and guiding the bells between the legs.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "Spear the hands through — don't let the kettlebells flip over and bang the wrists.",
+    "Drive with the hips; the arms only guide the path."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "strength"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/double-kettlebell-clean-start.webp",
+    "peak": "/images/exercises/double-kettlebell-clean-peak.webp"
+  }
+}

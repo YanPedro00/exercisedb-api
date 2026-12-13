@@ -1,0 +1,45 @@
+{
+  "id": "heel-elevated-squat",
+  "name": "Heel-Elevated Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "adductors",
+    "erector spinae",
+    "hamstrings"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A squat variation with heels raised on plates or a wedge to shift emphasis onto the quadriceps and improve depth.",
+  "steps": [
+    "Place weight plates or a wedge under your heels, feet shoulder-width apart.",
+    "Hold a barbell across your upper back or hold dumbbells at your sides.",
+    "Brace your core and descend into a squat, keeping your torso upright.",
+    "Squat until thighs are parallel to the floor or lower.",
+    "Drive through your feet to return to the starting position."
+  ],
+  "formCues": [
+    "The elevated heels allow a more upright torso and greater knee travel.",
+    "Keep your knees tracking over your toes throughout.",
+    "Start with a small heel elevation and increase as mobility improves."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day"
+  ],
+  "images": {
+    "start": "/images/exercises/heel-elevated-squat-start.webp",
+    "peak": "/images/exercises/heel-elevated-squat-peak.webp"
+  }
+}

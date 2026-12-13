@@ -1,0 +1,45 @@
+{
+  "id": "upright-row",
+  "name": "Barbell Upright Row",
+  "bodyPart": "shoulders",
+  "target": "lateral deltoid",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "biceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A compound pulling movement for the lateral deltoids and upper traps.",
+  "steps": [
+    "Stand holding a barbell with a shoulder-width overhand grip.",
+    "Pull the bar straight up along your body toward your chin.",
+    "Lead with your elbows, keeping them above your hands.",
+    "Lower the bar with control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Use a lighter weight if you feel pinching in your shoulders.",
+    "Avoid bending your wrists excessively as the bar rises.",
+    "Avoid swinging or using your legs to heave the weight up."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/upright-row-start.webp",
+    "peak": "/images/exercises/upright-row-peak.webp"
+  }
+}

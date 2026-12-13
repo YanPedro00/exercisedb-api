@@ -1,0 +1,48 @@
+{
+  "id": "side-plank",
+  "name": "Side Plank",
+  "bodyPart": "core",
+  "target": "obliques",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "rectus abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A lateral plank variation targeting the obliques and lateral core.",
+  "steps": [
+    "Lie on your side with your forearm on the floor, elbow under your shoulder.",
+    "Lift your hips off the floor, forming a straight line from head to feet.",
+    "Hold the position, keeping your core tight.",
+    "Breathe steadily.",
+    "Repeat on both sides."
+  ],
+  "formCues": [
+    "Don't let your top shoulder roll forward during the hold.",
+    "Push the floor away through the forearm rather than sinking into the shoulder.",
+    "Keep your head in line with your spine."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "calisthenics",
+    "lower_back_safe",
+    "knee_safe",
+    "no_axial_load",
+    "shoulder_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/side-plank-main.webp"
+  }
+}

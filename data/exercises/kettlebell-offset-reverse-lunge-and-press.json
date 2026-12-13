@@ -1,0 +1,48 @@
+{
+  "id": "kettlebell-offset-reverse-lunge-and-press",
+  "name": "Kettlebell Offset Reverse Lunge and Press",
+  "bodyPart": "full body",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "hamstrings",
+    "obliques",
+    "triceps brachii"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A reverse lunge with a single kettlebell pressed overhead, the offset load challenging balance and core stability.",
+  "steps": [
+    "Hold a kettlebell at shoulder height on one side.",
+    "Step backward into a reverse lunge with the opposite leg.",
+    "As you reach the bottom of the lunge, press the kettlebell overhead.",
+    "Drive through your front heel to return to standing.",
+    "Lower the kettlebell back to shoulder height.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Keep your hips square as you step back into the lunge.",
+    "Brace your trunk to resist bending toward the loaded side.",
+    "Lower your back knee with control instead of dropping into the bottom."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-offset-reverse-lunge-and-press-start.webp",
+    "peak": "/images/exercises/kettlebell-offset-reverse-lunge-and-press-peak.webp"
+  }
+}

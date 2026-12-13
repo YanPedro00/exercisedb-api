@@ -1,0 +1,43 @@
+{
+  "id": "cow-face-pose",
+  "name": "Cow Face Pose",
+  "bodyPart": "shoulders",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "posterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A seated pose with the knees stacked and the arms clasped behind the back, stretching the outer hips on one side and the shoulders in opposite directions.",
+  "steps": [
+    "Sit on the floor and cross one knee directly over the other so the knees stack in the midline.",
+    "Walk the feet out towards the hips and settle both sit bones evenly on the floor.",
+    "Reach the arm on the top-knee side up and bend it behind the head, then reach the other arm up the back to clasp.",
+    "Hold the position for the prescribed time, keeping the chest open and the spine tall.",
+    "Release and repeat with the other leg and arm on top."
+  ],
+  "formCues": [
+    "Sit on a folded blanket if one sit bone lifts off the floor.",
+    "Hold a strap between the hands when the fingers do not meet; forcing the clasp rounds the back.",
+    "Keep the top elbow pointing up rather than letting it drift out to the side."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/cow-face-pose-main.webp"
+  }
+}

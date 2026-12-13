@@ -1,0 +1,47 @@
+{
+  "id": "machine-reverse-fly",
+  "name": "Machine Reverse Fly",
+  "bodyPart": "shoulders",
+  "target": "posterior deltoid",
+  "secondaryMuscles": [
+    "rhomboids",
+    "trapezius"
+  ],
+  "equipment": "reverse fly machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A seated machine exercise for the rear deltoids, also known as the reverse pec deck: facing the pad, you sweep the two handles out and back in a wide arc against the weight stack. The pad keeps the torso still, so the work stays on the back of the shoulders and the muscles between the shoulder blades.",
+  "steps": [
+    "Adjust the seat so the handles are at shoulder height, then sit facing the machine with your chest against the pad.",
+    "Grip the handles with your arms reaching forward and a slight bend in the elbows.",
+    "Keep your shoulders down and away from your ears and brace your trunk.",
+    "Sweep the handles out and back in a wide arc, leading with the elbows, until your arms are roughly in line with your shoulders.",
+    "Squeeze your shoulder blades together briefly without leaning back off the pad.",
+    "Return the handles forward slowly and repeat for the planned repetitions."
+  ],
+  "formCues": [
+    "Lead with the elbows rather than pulling with the hands, so the rear deltoids do the work and not the biceps.",
+    "Keep the chest on the pad and the neck relaxed; leaning back or shrugging moves the load to the upper trapezius.",
+    "Choose a weight you can lower under control; a lighter load with a slow return works the rear deltoids better than a heavy swing."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/machine-reverse-fly-start.webp",
+    "peak": "/images/exercises/machine-reverse-fly-peak.webp"
+  }
+}

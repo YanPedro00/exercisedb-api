@@ -1,0 +1,47 @@
+{
+  "id": "seated-smith-machine-shoulder-press",
+  "name": "Seated Smith Machine Shoulder Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "smith machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A seated overhead press on the Smith machine, using the fixed bar path to keep the focus on the deltoids.",
+  "steps": [
+    "Position a bench inside a Smith machine.",
+    "Sit facing forward with the bar at shoulder height.",
+    "Grip the bar slightly wider than shoulder-width.",
+    "Unrack and press the bar straight up until your arms are extended.",
+    "Lower the bar back to shoulder height with control.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Align the bench so the bar tracks just in front of your nose.",
+    "Brace your core to keep the lower back from over-arching.",
+    "Plant your feet firmly on the floor for a stable base."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/seated-smith-machine-shoulder-press-start.webp",
+    "peak": "/images/exercises/seated-smith-machine-shoulder-press-peak.webp"
+  }
+}

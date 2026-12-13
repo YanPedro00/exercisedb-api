@@ -1,0 +1,48 @@
+{
+  "id": "front-lever",
+  "name": "Front Lever",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "biceps brachii",
+    "erector spinae",
+    "rectus abdominis"
+  ],
+  "equipment": "pull up bar",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An advanced static hold under the bar with the body horizontal and chest facing upward, requiring straight-arm pulling strength through the lats and core.",
+  "steps": [
+    "Grip the bar with an overhand grip and hang.",
+    "Tuck your knees to your chest and pull your straight arms down toward your hips, leaning back until your torso is horizontal and your chest faces up.",
+    "Extend your body horizontally with arms straight and chest facing the ceiling.",
+    "Keep your body rigid and parallel to the floor.",
+    "Hold for the desired duration, then tuck and lower under control."
+  ],
+  "formCues": [
+    "Progress through tuck and straddle holds before attempting the full extension.",
+    "Squeeze your core and glutes to prevent the hips from dropping.",
+    "Keep the shoulders actively depressed away from the ears throughout the hold."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/front-lever-main.webp"
+  }
+}

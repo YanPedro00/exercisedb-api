@@ -1,0 +1,43 @@
+{
+  "id": "low-lunge",
+  "name": "Low Lunge",
+  "bodyPart": "upper legs",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "erector spinae",
+    "gluteus maximus"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A kneeling split-stance stretch: the back knee rests on the floor while the hips sink forward, lengthening the hip flexor of the rear leg.",
+  "steps": [
+    "From kneeling, step one foot forward so the knee stacks over the ankle.",
+    "Lower the back knee to the floor and untuck that foot.",
+    "Tuck the tailbone slightly and press the hips forward until you feel the front of the back thigh lengthen.",
+    "Lift the chest, raise the arms if it feels good, and hold for the prescribed time.",
+    "Step back and repeat on the other side."
+  ],
+  "formCues": [
+    "Pad the back knee with a folded mat if the floor is hard.",
+    "Squeeze the back glute to deepen the stretch without arching the lower back.",
+    "Keep the front knee above the ankle rather than letting it slide forward."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/low-lunge-main.webp"
+  }
+}

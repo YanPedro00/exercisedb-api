@@ -1,0 +1,47 @@
+{
+  "id": "bird-dog-hold",
+  "name": "Bird Dog Hold",
+  "bodyPart": "core",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "obliques",
+    "posterior deltoid"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A static core hold balancing on all fours with one arm and the opposite leg extended, training spinal stability.",
+  "steps": [
+    "Start on all fours with hands under shoulders and knees under hips.",
+    "Extend one arm forward and the opposite leg back.",
+    "Keep your core tight and body level.",
+    "Hold the position without rotating your torso.",
+    "Hold for time. Complete on one side, then switch."
+  ],
+  "formCues": [
+    "Reach long through your fingertips and heel in opposite directions.",
+    "Push the floor away with your supporting hand to stay stable.",
+    "Breathe steadily instead of holding your breath."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "knee_safe",
+    "no_axial_load",
+    "shoulder_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/bird-dog-hold-main.webp"
+  }
+}

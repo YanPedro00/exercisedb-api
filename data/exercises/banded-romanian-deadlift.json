@@ -1,0 +1,43 @@
+{
+  "id": "banded-romanian-deadlift",
+  "name": "Banded Romanian Deadlift",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae"
+  ],
+  "equipment": "loop band",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A Romanian deadlift using a loop band, ideal for warm-ups and learning the hip-hinge pattern.",
+  "steps": [
+    "Stand on a loop band with both feet and grip the top of the band.",
+    "Set feet hip-width with a soft bend in the knees.",
+    "Hinge at the hips, sliding the hands down the legs.",
+    "Lower until you feel a stretch in the hamstrings.",
+    "Drive the hips forward to return to standing."
+  ],
+  "formCues": [
+    "Keep the band close to the legs throughout.",
+    "Stop at the bottom of your clean range — no rounded back.",
+    "The movement is a hinge, not a squat — knees barely bend."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "pull_day",
+    "leg_day"
+  ],
+  "images": {
+    "start": "/images/exercises/banded-romanian-deadlift-start.webp",
+    "peak": "/images/exercises/banded-romanian-deadlift-peak.webp"
+  }
+}

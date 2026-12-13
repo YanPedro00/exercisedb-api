@@ -1,0 +1,47 @@
+{
+  "id": "lateral-leg-swing",
+  "name": "Lateral Leg Swing",
+  "bodyPart": "upper legs",
+  "target": "abductors",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "hip flexors"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "dynamic",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A dynamic hip-mobility drill in which one leg swings across the body and out to the side while the standing leg and trunk remain controlled.",
+  "steps": [
+    "Stand tall and brace the trunk, using a stable support if needed.",
+    "Shift the weight onto one leg and lift the other foot slightly from the floor.",
+    "Swing the free leg across the front of the body.",
+    "Reverse the motion and swing it out to the side through a comfortable range.",
+    "Continue smoothly, then change legs."
+  ],
+  "formCues": [
+    "Keep the pelvis facing forward instead of rotating with the swinging leg.",
+    "Use a range you can control without leaning the torso.",
+    "Let the movement grow gradually rather than forcing the first repetition."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility",
+    "rehabilitation"
+  ],
+  "tags": [
+    "mobility",
+    "warm_up",
+    "leg_day",
+    "bodyweight"
+  ],
+  "images": {
+    "start": "/images/exercises/lateral-leg-swing-start.webp",
+    "peak": "/images/exercises/lateral-leg-swing-peak.webp"
+  }
+}

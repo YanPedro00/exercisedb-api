@@ -1,0 +1,48 @@
+{
+  "id": "l-sit",
+  "name": "L Sit",
+  "bodyPart": "full body",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "latissimus dorsi",
+    "quadriceps",
+    "triceps brachii"
+  ],
+  "equipment": "dip station",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An advanced static hold with legs extended parallel to the floor, demanding hip flexor and core strength.",
+  "steps": [
+    "Sit on the floor or press up on parallel bars with arms straight.",
+    "Lock your elbows and depress your shoulders.",
+    "Lift your legs straight out in front of you parallel to the floor.",
+    "Form an L shape with your body.",
+    "Hold the position for the prescribed duration.",
+    "Lower your legs with control to exit."
+  ],
+  "formCues": [
+    "Bend your knees into a tuck position if the full hold is too hard.",
+    "Point your toes and squeeze your quads to keep legs straight.",
+    "Breathe steadily during the hold rather than holding your breath."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/l-sit-main.webp"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "wall-push-ups",
+  "name": "Wall Push Ups",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A beginner-friendly push-up performed standing against a wall, reducing load on the chest and arms.",
+  "steps": [
+    "Stand facing a wall and place your palms on it at shoulder height.",
+    "Step your feet back until your arms are fully extended.",
+    "Bend your elbows to bring your chest toward the wall.",
+    "Keep your body in a straight line throughout.",
+    "Press back to the starting position.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Avoid flaring your elbows straight out to the sides.",
+    "Step your feet farther from the wall to increase the difficulty.",
+    "Keep your core engaged so your hips do not sag."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/wall-push-ups-start.webp",
+    "peak": "/images/exercises/wall-push-ups-peak.webp"
+  }
+}

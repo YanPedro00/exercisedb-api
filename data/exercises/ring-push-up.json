@@ -1,0 +1,45 @@
+{
+  "id": "ring-push-up",
+  "name": "Ring Push-Up",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "serratus anterior"
+  ],
+  "equipment": "rings",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A push-up performed on gymnastic rings, increasing the demand on stabilizers in the chest, shoulders, and core.",
+  "steps": [
+    "Set the rings just above floor height.",
+    "Grip the rings and assume a plank position with arms straight.",
+    "Lower the chest toward the rings, keeping the elbows close to the body.",
+    "Press back up to full arm extension.",
+    "Repeat for the prescribed reps."
+  ],
+  "formCues": [
+    "Keep the rings turned out at the top to engage the chest.",
+    "Brace the core — the rings will magnify any wobble.",
+    "Drop to knees to scale the difficulty."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "push_day",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/ring-push-up-start.webp",
+    "peak": "/images/exercises/ring-push-up-peak.webp"
+  }
+}

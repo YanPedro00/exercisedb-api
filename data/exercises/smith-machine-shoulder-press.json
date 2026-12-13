@@ -1,0 +1,47 @@
+{
+  "id": "smith-machine-shoulder-press",
+  "name": "Smith Machine Shoulder Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "smith machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A standing overhead press in the Smith machine, with the guided bar path providing stability for the shoulders.",
+  "steps": [
+    "Stand inside a Smith machine with your feet hip-width apart and the bar at shoulder level.",
+    "Grip the bar slightly wider than shoulder-width at shoulder level.",
+    "Unrack the bar and press it overhead until your arms are extended.",
+    "Lower the bar back to shoulder level under control.",
+    "Keep your core tight throughout.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Stand directly under the bar path before unracking.",
+    "Tilt your head back slightly as the bar passes your face.",
+    "Avoid flaring your ribs as the bar travels overhead."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/smith-machine-shoulder-press-start.webp",
+    "peak": "/images/exercises/smith-machine-shoulder-press-peak.webp"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "bow-pose",
+  "name": "Bow Pose",
+  "bodyPart": "back",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "hamstrings",
+    "pectoralis major"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A prone backbend in which the hands hold the ankles and the legs press away, lifting the chest and thighs off the floor and loading the whole back line.",
+  "steps": [
+    "Lie face down with the arms beside the body and the forehead resting on the mat.",
+    "Bend the knees and take hold of the outside of both ankles.",
+    "Press the shins back into the hands so the chest and thighs lift away from the floor.",
+    "Hold the lifted position for the prescribed time, keeping the neck long and the gaze forward.",
+    "Release the ankles and lower down under control."
+  ],
+  "formCues": [
+    "Drive the lift from the legs pressing into the hands, not from pulling with the arms.",
+    "Keep the knees roughly hip-width apart rather than letting them splay.",
+    "If the shoulders feel pinched, lift less and keep the chest open instead."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "calisthenics"
+  ],
+  "images": {
+    "main": "/images/exercises/bow-pose-main.webp"
+  }
+}

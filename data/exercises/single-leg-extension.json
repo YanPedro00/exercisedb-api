@@ -1,0 +1,44 @@
+{
+  "id": "single-leg-extension",
+  "name": "Single Leg Extension",
+  "bodyPart": "upper legs",
+  "target": "quadriceps",
+  "secondaryMuscles": [],
+  "equipment": "leg extension",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A quadriceps isolation exercise performed on a leg extension machine, working one leg at a time.",
+  "steps": [
+    "Sit on a leg extension machine and place one foot under the pad.",
+    "Rest the other foot on the floor or let it hang.",
+    "Extend the working leg until it is nearly straight.",
+    "Squeeze the quadriceps at the top.",
+    "Lower the leg back down under control.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Squeeze the quadriceps hard at the top of the movement.",
+    "Lower the weight under control rather than letting it drop.",
+    "Keep your back flat against the pad."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/single-leg-extension-start.webp",
+    "peak": "/images/exercises/single-leg-extension-peak.webp"
+  }
+}

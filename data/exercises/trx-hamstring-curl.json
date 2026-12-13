@@ -1,0 +1,44 @@
+{
+  "id": "trx-hamstring-curl",
+  "name": "TRX Hamstring Curl",
+  "bodyPart": "upper legs",
+  "target": "hamstrings",
+  "secondaryMuscles": [
+    "gastrocnemius",
+    "gluteus maximus"
+  ],
+  "equipment": "suspension trainer",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "This isolation exercise uses a suspension trainer to target the hamstrings, glutes, and calves by curling the heels towards the glutes.",
+  "steps": [
+    "Lie on your back with heels in the suspension trainer cradles, knees bent at 90 degrees.",
+    "Lift your hips off the floor, creating a straight line from knees to shoulders.",
+    "Extend your legs forward, maintaining hip elevation and core tension.",
+    "Pull your heels back towards your glutes, contracting your hamstrings forcefully.",
+    "Control the movement, avoiding any drop in hip height throughout the set."
+  ],
+  "formCues": [
+    "Keep your core braced to prevent your hips from sagging.",
+    "Focus on a strong hamstring contraction at the peak of the curl.",
+    "Control the eccentric phase by slowly extending your legs."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/trx-hamstring-curl-start.webp",
+    "peak": "/images/exercises/trx-hamstring-curl-peak.webp"
+  }
+}

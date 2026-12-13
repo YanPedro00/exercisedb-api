@@ -1,0 +1,46 @@
+{
+  "id": "jumping-jacks",
+  "name": "Jumping Jacks",
+  "bodyPart": "full body",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "abductors",
+    "quadriceps",
+    "soleus"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "cardio",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 8,
+  "shortDescription": "This classic full-body dynamic exercise elevates heart rate and targets the calves, shoulders, quads, and glutes, making it an excellent warm-up or conditioning movement.",
+  "steps": [
+    "Stand tall with feet together and arms at your sides.",
+    "Simultaneously jump your feet out wide and raise your arms overhead.",
+    "Ensure your arms meet or nearly meet above your head.",
+    "Jump your feet back together while lowering your arms to your sides.",
+    "Maintain a continuous, rhythmic motion."
+  ],
+  "formCues": [
+    "Land softly on the balls of your feet to absorb impact.",
+    "Keep your core engaged throughout the movement.",
+    "Control your breathing; inhale as you jump out, exhale as you jump in.",
+    "Increase speed for a greater cardiovascular challenge."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance"
+  ],
+  "tags": [
+    "full_body",
+    "warm_up"
+  ],
+  "images": {
+    "start": "/images/exercises/jumping-jacks-start.webp",
+    "peak": "/images/exercises/jumping-jacks-peak.webp"
+  }
+}

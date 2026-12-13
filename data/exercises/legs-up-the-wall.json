@@ -1,0 +1,42 @@
+{
+  "id": "legs-up-the-wall",
+  "name": "Legs-Up-the-Wall Pose",
+  "bodyPart": "upper legs",
+  "target": "hamstrings",
+  "secondaryMuscles": [
+    "erector spinae"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 1.5,
+  "shortDescription": "A restorative position with the hips close to a wall and the legs resting vertically against it, used for recovery rather than for effort.",
+  "steps": [
+    "Sit sideways next to a wall with one hip touching it.",
+    "Swing the legs up the wall as you lie back, so the hips end close to the base of the wall.",
+    "Let the legs rest against the wall with the feet relaxed and the arms open at the sides.",
+    "Stay for the prescribed time, breathing slowly.",
+    "Bend the knees and roll to one side to come out."
+  ],
+  "formCues": [
+    "Slide the hips a few centimetres away from the wall if the hamstrings feel pulled.",
+    "Place a folded blanket under the pelvis for a gentler, more supported version.",
+    "Keep the legs passive; this position is meant to cost no effort."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/legs-up-the-wall-main.webp"
+  }
+}

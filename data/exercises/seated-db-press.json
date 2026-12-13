@@ -1,0 +1,47 @@
+{
+  "id": "seated-db-press",
+  "name": "Seated Dumbbell Shoulder Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A seated pressing movement for the shoulders using dumbbells.",
+  "steps": [
+    "Sit on a bench with back support, holding dumbbells at shoulder height.",
+    "Press the dumbbells overhead until arms are fully extended.",
+    "Lower the dumbbells back to shoulder level.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your lower back against the pad instead of arching excessively.",
+    "Avoid clanging the dumbbells together at the top.",
+    "Keep your forearms vertical under the dumbbells throughout the press."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "lower_back_safe",
+    "no_axial_load",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/seated-db-press-start.webp",
+    "peak": "/images/exercises/seated-db-press-peak.webp"
+  }
+}

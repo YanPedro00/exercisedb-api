@@ -1,0 +1,45 @@
+{
+  "id": "box-squat",
+  "name": "Box Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 6,
+  "shortDescription": "A squat performed to a box or bench, which fixes the depth and teaches sitting back into the hips.",
+  "steps": [
+    "Stand in front of a box or bench, feet shoulder-width apart, with your arms extended forward for balance.",
+    "Push your hips back and bend your knees, sitting back toward the box rather than straight down.",
+    "Touch the box lightly with your glutes without collapsing onto it.",
+    "Drive through your feet to stand back up, squeezing your glutes at the top.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Use a box height that lets your thighs reach about parallel to the floor and lower it as mobility improves.",
+    "Keep your weight through the middle of your feet — do not rock onto your toes.",
+    "Touch and go: fully relaxing onto the box loses core tension and stresses the spine."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/box-squat-start.webp",
+    "peak": "/images/exercises/box-squat-peak.webp"
+  }
+}

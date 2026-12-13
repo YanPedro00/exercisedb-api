@@ -1,0 +1,48 @@
+{
+  "id": "deadlift",
+  "name": "Barbell Deadlift",
+  "bodyPart": "back",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "quadriceps",
+    "trapezius"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A full-body compound lift that primarily targets the posterior chain.",
+  "steps": [
+    "Stand with feet hip-width apart, bar over mid-foot.",
+    "Hinge at the hips and grip the bar.",
+    "Brace your core and lift by extending hips and knees.",
+    "Stand tall at the top, then lower under control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep the bar close to your body.",
+    "Do not round your lower back."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength",
+    "power"
+  ],
+  "tags": [
+    "powerlifting",
+    "pull_day",
+    "big_three",
+    "shoulder_safe",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/deadlift-start.webp",
+    "peak": "/images/exercises/deadlift-peak.webp"
+  }
+}

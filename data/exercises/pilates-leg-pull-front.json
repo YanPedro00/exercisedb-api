@@ -1,0 +1,46 @@
+{
+  "id": "pilates-leg-pull-front",
+  "name": "Pilates Leg Pull Front",
+  "bodyPart": "core",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "erector spinae",
+    "transverse abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A high plank with alternating leg lifts: the shoulders stay stacked over the wrists while one leg at a time lifts, adding an anti-rotation demand to the plank.",
+  "steps": [
+    "Set up in a high plank with the hands under the shoulders and the body in one line.",
+    "Brace the trunk and squeeze the glutes so the hips cannot rotate.",
+    "Lift one straight leg a few centimetres above hip height without letting the pelvis tilt.",
+    "Lower it under control and repeat with the other leg.",
+    "Keep alternating for the desired number of repetitions."
+  ],
+  "formCues": [
+    "Lift the leg from the glute rather than by arching the lower back.",
+    "Keep the weight even in both hands; the tendency is to lean away from the lifted side.",
+    "Reduce the lift height until the hips stay perfectly level."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/pilates-leg-pull-front-start.webp",
+    "peak": "/images/exercises/pilates-leg-pull-front-peak.webp"
+  }
+}

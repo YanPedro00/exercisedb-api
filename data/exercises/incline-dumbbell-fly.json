@@ -1,0 +1,48 @@
+{
+  "id": "incline-dumbbell-fly",
+  "name": "Incline Dumbbell Fly",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "biceps brachii"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "An incline isolation exercise opening dumbbells in a wide arc, stretching and targeting the upper chest.",
+  "steps": [
+    "Lie back on an incline bench holding dumbbells above your chest.",
+    "Press the dumbbells up with palms facing each other.",
+    "Maintain a slight bend in your elbows throughout.",
+    "Lower the dumbbells in a wide arc until you feel a chest stretch.",
+    "Squeeze your chest to bring the dumbbells back together.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep a fixed slight bend in your elbows throughout.",
+    "Lower only as far as a comfortable chest stretch allows.",
+    "Squeeze your chest to bring the dumbbells back together."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/incline-dumbbell-fly-start.webp",
+    "peak": "/images/exercises/incline-dumbbell-fly-peak.webp"
+  }
+}

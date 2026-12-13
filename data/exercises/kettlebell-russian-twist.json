@@ -1,0 +1,47 @@
+{
+  "id": "kettlebell-russian-twist",
+  "name": "Kettlebell Russian Twist",
+  "bodyPart": "core",
+  "target": "obliques",
+  "secondaryMuscles": [
+    "hip flexors",
+    "rectus abdominis"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A seated rotational core exercise twisting a kettlebell from side to side with the feet lifted.",
+  "steps": [
+    "Sit on the floor with your knees bent and feet lifted off the ground.",
+    "Hold a kettlebell with both hands in front of your chest.",
+    "Lean back slightly to engage your core.",
+    "Rotate your torso to one side, bringing the kettlebell next to your hip.",
+    "Rotate to the opposite side in a controlled motion.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Rotate your whole torso, not just your arms.",
+    "Keep your spine tall instead of slumping as you twist.",
+    "Keep your legs still as your torso moves side to side."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-russian-twist-start.webp",
+    "peak": "/images/exercises/kettlebell-russian-twist-peak.webp"
+  }
+}

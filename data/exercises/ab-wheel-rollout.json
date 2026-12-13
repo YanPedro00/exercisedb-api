@@ -1,0 +1,46 @@
+{
+  "id": "ab-wheel-rollout",
+  "name": "Ab Wheel Rollout",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "latissimus dorsi",
+    "obliques",
+    "serratus anterior"
+  ],
+  "equipment": "ab wheel",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A core exercise rolling a wheel forward and back, training anti-extension of the spine.",
+  "steps": [
+    "Kneel on the floor and grip the ab wheel handles shoulder-width.",
+    "Brace the core hard so the lower back stays neutral.",
+    "Roll the wheel slowly forward, extending the body as far as you can control.",
+    "Stop before the hips sag or the back arches.",
+    "Pull the wheel back to the knees by contracting the abs."
+  ],
+  "formCues": [
+    "Brace the core before each rep — do not let the lower back arch.",
+    "Build range gradually, stopping short of any hip sag.",
+    "Drop to a wall stop if you cannot control the bottom."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "core_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/ab-wheel-rollout-start.webp",
+    "peak": "/images/exercises/ab-wheel-rollout-peak.webp"
+  }
+}

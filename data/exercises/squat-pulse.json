@@ -1,0 +1,48 @@
+{
+  "id": "squat-pulse",
+  "name": "Squat Pulse",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "adductors",
+    "erector spinae",
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A bodyweight squat variation in which you drop into the squat and then make short, controlled up-and-down pulses in the lower half of the movement without standing up. The constant tension keeps the thighs and glutes working through the whole set.",
+  "steps": [
+    "Stand with the feet about shoulder-width apart and the toes turned slightly out, arms reaching forward for balance.",
+    "Squat down until the thighs are at least parallel to the floor, keeping the chest up and the heels down.",
+    "From the bottom, rise only a short way, a few inches, then sink back down.",
+    "Keep pulsing in the lower range without locking out or resting at the top.",
+    "Stand up fully when the set is finished."
+  ],
+  "formCues": [
+    "Keep the knees tracking over the toes; do not let them cave inward.",
+    "Stay in the bottom half of the squat; standing up between pulses removes the tension this move is for.",
+    "Keep the pulses small and quick but controlled; do not bounce off the bottom."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/squat-pulse-start.webp",
+    "peak": "/images/exercises/squat-pulse-peak.webp"
+  }
+}

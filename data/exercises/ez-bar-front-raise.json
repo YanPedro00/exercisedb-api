@@ -1,0 +1,42 @@
+{
+  "id": "ez-bar-front-raise",
+  "name": "EZ-Bar Front Raise",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "serratus anterior"
+  ],
+  "equipment": "ez bar",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A two-handed front raise with an EZ-bar. The angled grip is easier on the wrists than a straight bar while still letting both hands drive the same load.",
+  "steps": [
+    "Stand holding an EZ-bar with an overhand grip on the inner bends, arms hanging in front of the thighs.",
+    "Keep the elbows slightly bent and fixed throughout.",
+    "Raise the bar in a smooth arc up to shoulder height.",
+    "Pause briefly at the top, then lower under control.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "Raise and lower the bar along the same smooth arc, without swinging it away from the body.",
+    "Do not swing the torso; keep the core braced and the knees slightly soft.",
+    "Stop at shoulder height — going higher shifts tension off the front delts."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "push_day"
+  ],
+  "images": {
+    "start": "/images/exercises/ez-bar-front-raise-start.webp",
+    "peak": "/images/exercises/ez-bar-front-raise-peak.webp"
+  }
+}

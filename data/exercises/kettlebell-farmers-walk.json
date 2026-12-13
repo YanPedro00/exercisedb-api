@@ -1,0 +1,46 @@
+{
+  "id": "kettlebell-farmers-walk",
+  "name": "Kettlebell Farmer's Walk",
+  "bodyPart": "full body",
+  "target": "forearm flexors",
+  "secondaryMuscles": [
+    "erector spinae",
+    "gluteus maximus",
+    "quadriceps",
+    "rectus abdominis"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5.5,
+  "shortDescription": "A loaded carry with heavy kettlebells at the sides, building grip strength and full-body stability.",
+  "steps": [
+    "Stand between two heavy kettlebells.",
+    "Hinge and grip the handles firmly with a neutral grip.",
+    "Stand tall with shoulders back and core braced.",
+    "Walk forward with short, controlled steps.",
+    "Maintain an upright posture throughout the walk.",
+    "Set the weights down at the end of the distance."
+  ],
+  "formCues": [
+    "Keep your shoulders level and avoid leaning to either side.",
+    "Breathe steadily rather than holding your breath under load.",
+    "If your grip fails, set the weights down away from your feet."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "power"
+  ],
+  "tags": [
+    "knee_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/kettlebell-farmers-walk-main.webp"
+  }
+}

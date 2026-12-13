@@ -1,0 +1,45 @@
+{
+  "id": "barbell-row",
+  "name": "Bent-Over Barbell Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "posterior deltoid"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A compound pulling movement that targets the upper and middle back.",
+  "steps": [
+    "Hinge at the hips with a slight knee bend.",
+    "Grip the bar slightly wider than shoulder-width.",
+    "Pull the bar to your lower chest, squeezing your shoulder blades.",
+    "Lower the bar under control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your torso at roughly 45 degrees.",
+    "Do not use momentum to swing the weight."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "pull_day",
+    "knee_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/barbell-row-start.webp",
+    "peak": "/images/exercises/barbell-row-peak.webp"
+  }
+}

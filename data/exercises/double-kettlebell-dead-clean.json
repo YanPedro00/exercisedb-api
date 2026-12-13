@@ -1,0 +1,44 @@
+{
+  "id": "double-kettlebell-dead-clean",
+  "name": "Double Kettlebell Dead Clean",
+  "bodyPart": "full body",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "forearm flexors",
+    "quadriceps",
+    "trapezius"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "olympic",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "An explosive kettlebell movement cleaning two bells from the floor to the rack position, with each rep starting from a dead stop.",
+  "steps": [
+    "Set two kettlebells on the floor between your feet.",
+    "Hinge down and grip both handles.",
+    "Drive explosively through your legs and hips.",
+    "Pull the kettlebells up and rotate them to the rack position.",
+    "Lower them back to the floor and repeat."
+  ],
+  "formCues": [
+    "Guide the bells close to your body as they travel up.",
+    "Keep your wrists straight as the bells settle into the rack.",
+    "Reset a tight hinge position before every rep."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "strength"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/double-kettlebell-dead-clean-start.webp",
+    "peak": "/images/exercises/double-kettlebell-dead-clean-peak.webp"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "balance-dome-crunch",
+  "name": "Balance Dome Crunch",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "obliques",
+    "transverse abdominis"
+  ],
+  "equipment": "bosu ball",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A crunch done lying with your lower back on the domed side of a balance dome. The dome lets you start the curl from a slightly extended position, which lengthens the abdominals, and its instability makes the trunk work to keep you steady.",
+  "steps": [
+    "Place the balance dome on the floor with the domed side up and sit on it, then lie back so your lower back rests on the dome.",
+    "Bend your knees and place your feet flat on the floor, about hip-width apart.",
+    "Put your hands behind your head with your elbows wide, without pulling on your neck.",
+    "Curl your shoulders and upper back up toward your hips by shortening the distance between your ribs and your pelvis.",
+    "Pause briefly at the top and keep your lower back on the dome.",
+    "Lower back slowly to the start and repeat for the planned repetitions."
+  ],
+  "formCues": [
+    "Lead with the ribcage rather than the head; your hands only support your head.",
+    "Do not let the dome roll away; keep your feet planted and your hips still.",
+    "Start with a small range and extend further back over the dome as your control improves."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "core",
+    "hypertrophy"
+  ],
+  "tags": [
+    "core",
+    "core_focus",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/balance-dome-crunch-start.webp",
+    "peak": "/images/exercises/balance-dome-crunch-peak.webp"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "cycling",
+  "name": "Cycling",
+  "bodyPart": "upper legs",
+  "target": "quadriceps",
+  "secondaryMuscles": [
+    "gastrocnemius",
+    "gluteus maximus",
+    "hamstrings",
+    "soleus"
+  ],
+  "equipment": "bicycle",
+  "difficulty": "beginner",
+  "category": "cardio",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "Riding a road bicycle, used as steady endurance cardio. Seated on the saddle with your hands on the handlebars, you pedal in smooth circles; the thighs drive each pedal stroke, while the glutes, hamstrings and calves complete it.",
+  "steps": [
+    "Adjust the saddle so your knee is only slightly bent when the pedal is at the bottom of the stroke.",
+    "Sit on the saddle with your hands on the handlebars, elbows slightly bent and shoulders relaxed.",
+    "Place the balls of your feet over the pedal axles.",
+    "Push each pedal down and forward, then let it come up and over the top in a smooth circle.",
+    "Keep a steady cadence and choose a gear that lets you pedal without bouncing on the saddle.",
+    "Ride for the planned time or distance, easing the pace for the last few minutes to cool down."
+  ],
+  "formCues": [
+    "Keep your knees tracking in line with your feet; knees that fall in or out usually mean the saddle or cleats need adjusting.",
+    "A higher cadence in an easier gear is kinder to the knees than grinding a hard gear slowly.",
+    "Keep your upper body relaxed and your back long rather than rounded or rocking from side to side."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance"
+  ],
+  "tags": [
+    "conditioning",
+    "leg_day",
+    "no_axial_load",
+    "knee_safe",
+    "lower_back_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/cycling-main.webp"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "pistol-squat",
+  "name": "Pistol Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "hamstrings",
+    "hip flexors"
+  ],
+  "equipment": "",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 6,
+  "shortDescription": "A single-leg squat performed with the non-working leg extended forward, demanding strength and balance.",
+  "steps": [
+    "Stand on one leg with the other extended forward, arms out for balance.",
+    "Hinge at the hips and bend the standing knee, keeping the chest up.",
+    "Descend slowly until the back of the thigh touches the calf.",
+    "Drive through the standing heel to return to standing.",
+    "Complete reps per side, then switch legs."
+  ],
+  "formCues": [
+    "Hold a light counterweight at the chest if balance is hard.",
+    "Build the strength with box-assisted pistols first.",
+    "Keep the working heel flat on the floor."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/pistol-squat-start.webp",
+    "peak": "/images/exercises/pistol-squat-peak.webp"
+  }
+}

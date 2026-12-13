@@ -1,0 +1,42 @@
+{
+  "id": "banded-rear-delt-stretch",
+  "name": "Banded Rear Delt Stretch",
+  "bodyPart": "shoulders",
+  "target": "posterior deltoid",
+  "secondaryMuscles": [
+    "rhomboids",
+    "trapezius"
+  ],
+  "equipment": "resistance band",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing stretch that targets the rear shoulder by pulling one arm across the body against band tension.",
+  "steps": [
+    "Loop a band around one arm and hold the other end.",
+    "Draw that arm horizontally across your chest.",
+    "Use the band to deepen the pull gently.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Keep the working shoulder relaxed and down.",
+    "Relax and keep breathing throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/banded-rear-delt-stretch-main.webp"
+  }
+}

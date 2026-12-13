@@ -1,0 +1,48 @@
+{
+  "id": "kettlebell-sumo-deadlift",
+  "name": "Kettlebell Sumo Deadlift",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "adductors",
+    "erector spinae",
+    "hamstrings",
+    "trapezius"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A wide-stance deadlift with a single kettlebell between the feet. The wide stance and close-to-body load make this a quad-and-glute-dominant pattern that is easy to learn.",
+  "steps": [
+    "Stand in a wide stance with toes pointed slightly out, a kettlebell on the floor between the feet.",
+    "Hinge down with a flat back, knees tracking over the toes, and grip the handle with both hands.",
+    "Drive through the floor and extend the hips and knees together to stand up.",
+    "Squeeze the glutes at the top.",
+    "Lower the bell under control back to the floor by pushing the hips back.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "Knees track out over the toes — do not let them cave in.",
+    "Shoulders stay above the hips at the bottom; if the shoulders drop, narrow the stance.",
+    "Keep the bell close to the body throughout the lift."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "pull_day"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-sumo-deadlift-start.webp",
+    "peak": "/images/exercises/kettlebell-sumo-deadlift-peak.webp"
+  }
+}

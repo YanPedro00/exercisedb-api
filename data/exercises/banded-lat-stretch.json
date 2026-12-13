@@ -1,0 +1,40 @@
+{
+  "id": "banded-lat-stretch",
+  "name": "Banded Lat Stretch",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "posterior deltoid"
+  ],
+  "equipment": "resistance band",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing stretch that lengthens the lats by hinging forward while holding a band overhead under tension.",
+  "steps": [
+    "Hold a band overhead with both hands under light tension.",
+    "Hinge forward at the hips with your arms reaching ahead.",
+    "Let your chest sink to lengthen the sides of your back.",
+    "Hold for 20 to 30 seconds, breathing steadily."
+  ],
+  "formCues": [
+    "Keep your arms straight and shoulders relaxed.",
+    "Relax and keep breathing throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/banded-lat-stretch-main.webp"
+  }
+}

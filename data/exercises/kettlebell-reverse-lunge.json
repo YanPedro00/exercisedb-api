@@ -1,0 +1,46 @@
+{
+  "id": "kettlebell-reverse-lunge",
+  "name": "Kettlebell Reverse Lunge",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "hamstrings",
+    "obliques"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "This compound unilateral exercise builds lower body strength and stability, primarily targeting the glutes and quads while engaging hamstrings, glute medius, and obliques.",
+  "steps": [
+    "Stand tall holding a kettlebell by the horns at your chest, elbows tucked in (goblet hold).",
+    "Step one leg straight back, lowering your hips until both knees are bent at approximately 90 degrees.",
+    "Keep your front shin vertical and your chest upright, ensuring your back knee hovers just above the floor.",
+    "Drive through your front heel to return to the starting position.",
+    "Complete all reps per side before switching to the other side."
+  ],
+  "formCues": [
+    "Maintain a stable core throughout the movement to protect your spine.",
+    "Focus on a controlled descent and a powerful ascent.",
+    "Keep your front foot flat and distribute weight evenly through the heel and midfoot.",
+    "Avoid letting your front knee collapse inward; keep it tracking over your toes."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-reverse-lunge-start.webp",
+    "peak": "/images/exercises/kettlebell-reverse-lunge-peak.webp"
+  }
+}

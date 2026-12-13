@@ -1,0 +1,43 @@
+{
+  "id": "db-shrug",
+  "name": "Dumbbell Shrug",
+  "bodyPart": "shoulders",
+  "target": "trapezius",
+  "secondaryMuscles": [
+    "rhomboids"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A dumbbell shrug targeting the upper trapezius for neck and upper back thickness.",
+  "steps": [
+    "Stand holding dumbbells at your sides.",
+    "Shrug your shoulders straight up as high as possible.",
+    "Hold briefly, then lower.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Do not roll your shoulders.",
+    "Focus on squeezing the traps at the top."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/db-shrug-start.webp",
+    "peak": "/images/exercises/db-shrug-peak.webp"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "one-arm-kettlebell-floor-press",
+  "name": "One Arm Kettlebell Floor Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A unilateral kettlebell press performed lying on the floor, where the limited range reduces shoulder strain.",
+  "steps": [
+    "Lie flat on the floor with knees bent.",
+    "Hold a kettlebell at your shoulder with one hand.",
+    "Press the kettlebell straight up until your arm is fully extended.",
+    "Lower the kettlebell until your upper arm touches the floor.",
+    "Keep your core braced throughout.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Keep your forearm vertical throughout the press.",
+    "Tuck your elbow to roughly 45 degrees from your torso.",
+    "Let your upper arm touch down gently rather than bouncing off the floor."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/one-arm-kettlebell-floor-press-start.webp",
+    "peak": "/images/exercises/one-arm-kettlebell-floor-press-peak.webp"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "kettlebell-goblet-lunge",
+  "name": "Kettlebell Goblet Lunge",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "This unilateral compound exercise strengthens the quadriceps, glutes, and hamstrings by performing a lunge while holding a kettlebell in the goblet position, improving lower body strength and stability.",
+  "steps": [
+    "Stand tall holding a kettlebell by its horns at chest height, elbows tucked, in the goblet position.",
+    "Take a controlled step forward with one leg, lowering your hips until both knees are bent at approximately 90 degrees.",
+    "Ensure your front knee is stacked over your ankle and your rear knee hovers just above the floor.",
+    "Drive through your front heel to return to the starting position, maintaining balance and core tension.",
+    "Complete all repetitions on one side before switching, or alternate legs per set."
+  ],
+  "formCues": [
+    "Keep your chest upright and core braced throughout the movement to protect your spine and maintain stability.",
+    "Focus on a controlled descent and a powerful drive up, engaging your glutes and quads.",
+    "Avoid letting your front knee collapse inward; keep it aligned with your toes."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-goblet-lunge-start.webp",
+    "peak": "/images/exercises/kettlebell-goblet-lunge-peak.webp"
+  }
+}

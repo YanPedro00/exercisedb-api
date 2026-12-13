@@ -1,0 +1,45 @@
+{
+  "id": "chest-supported-kettlebell-row",
+  "name": "Chest-Supported Kettlebell Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "posterior deltoid",
+    "trapezius"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "This exercise targets your back muscles, primarily the latissimus dorsi and rhomboids, by rowing a kettlebell in each hand towards your hips while your torso is supported on an incline bench.",
+  "steps": [
+    "Lie face down on an incline bench, allowing your arms to hang freely with a kettlebell in each hand.",
+    "Brace your core and retract your shoulder blades.",
+    "Pull the kettlebells towards your hips, squeezing your shoulder blades together.",
+    "Pause briefly at the top, feeling the contraction in your back.",
+    "Slowly lower the kettlebells back to the starting position with control."
+  ],
+  "formCues": [
+    "Maintain a stable torso throughout the movement; avoid rocking.",
+    "Focus on initiating the pull with your back muscles, not just your arms.",
+    "Keep your elbows close to your body to emphasize the lats."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "pull_day",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/chest-supported-kettlebell-row-start.webp",
+    "peak": "/images/exercises/chest-supported-kettlebell-row-peak.webp"
+  }
+}

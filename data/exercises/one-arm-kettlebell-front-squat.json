@@ -1,0 +1,49 @@
+{
+  "id": "one-arm-kettlebell-front-squat",
+  "name": "One Arm Kettlebell Front Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "hamstrings",
+    "obliques"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A unilateral front squat with one kettlebell racked at the shoulder, challenging the legs and core against the offset load.",
+  "steps": [
+    "Hold a kettlebell in the racked position at one shoulder.",
+    "Stand with feet shoulder-width apart.",
+    "Squat down by bending your knees and hips.",
+    "Keep your chest up and torso upright throughout.",
+    "Drive through your heels to stand back up.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Keep the rack position tight against your chest and forearm.",
+    "Resist twisting or leaning toward the loaded side.",
+    "Spread the floor with your feet to keep your knees tracking outward."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/one-arm-kettlebell-front-squat-start.webp",
+    "peak": "/images/exercises/one-arm-kettlebell-front-squat-peak.webp"
+  }
+}

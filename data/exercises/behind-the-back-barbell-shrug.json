@@ -1,0 +1,46 @@
+{
+  "id": "behind-the-back-barbell-shrug",
+  "name": "Behind the Back Barbell Shrug",
+  "bodyPart": "back",
+  "target": "trapezius",
+  "secondaryMuscles": [
+    "forearm flexors",
+    "rhomboids"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A shrug variation with the barbell held behind the body, targeting the trapezius.",
+  "steps": [
+    "Stand holding a barbell behind your back with an overhand grip.",
+    "Keep your arms straight and chest up.",
+    "Shrug your shoulders straight up toward your ears.",
+    "Pause and squeeze at the top.",
+    "Lower under control and repeat."
+  ],
+  "formCues": [
+    "Lift straight up and down without rolling the shoulders.",
+    "Avoid bending your elbows to heave the weight higher.",
+    "Stand tall with a neutral neck and look straight ahead."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/behind-the-back-barbell-shrug-start.webp",
+    "peak": "/images/exercises/behind-the-back-barbell-shrug-peak.webp"
+  }
+}

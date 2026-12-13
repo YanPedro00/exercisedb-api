@@ -1,0 +1,44 @@
+{
+  "id": "machine-calf-raise",
+  "name": "Machine Calf Raise",
+  "bodyPart": "lower legs",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [],
+  "equipment": "standing calf raise machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing machine exercise isolating the calves through a full stretch and rise onto the toes.",
+  "steps": [
+    "Stand in the calf raise machine with the balls of your feet on the platform.",
+    "Position the shoulder pads firmly.",
+    "Lower your heels below the platform for a full stretch.",
+    "Push through the balls of your feet to rise onto your toes.",
+    "Squeeze your calves at the top.",
+    "Lower with control and repeat."
+  ],
+  "formCues": [
+    "Keep your knees straight but not locked throughout the movement.",
+    "Pause briefly in the stretched position instead of bouncing.",
+    "Avoid cutting the range of motion short as fatigue sets in."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/machine-calf-raise-start.webp",
+    "peak": "/images/exercises/machine-calf-raise-peak.webp"
+  }
+}

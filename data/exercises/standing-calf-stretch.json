@@ -1,0 +1,41 @@
+{
+  "id": "standing-calf-stretch",
+  "name": "Standing Calf Stretch",
+  "bodyPart": "lower legs",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "soleus"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A staggered-stance stretch that lengthens the calf by pressing the rear heel down with the back leg straight.",
+  "steps": [
+    "Step one foot back into a staggered stance.",
+    "Keep the back leg straight and the heel pressed down.",
+    "Bend the front knee and lean your weight forward.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Keep the rear heel flat and toes pointing forward.",
+    "Bend the rear knee slightly to target the lower calf."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/standing-calf-stretch-main.webp"
+  }
+}

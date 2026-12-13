@@ -1,0 +1,48 @@
+{
+  "id": "dumbbell-push-press",
+  "name": "Dumbbell Push Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "lateral deltoid",
+    "quadriceps",
+    "trapezius"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A compound overhead press that uses a leg drive to initiate momentum and develop shoulder and triceps power.",
+  "steps": [
+    "Stand holding dumbbells at shoulder height with palms facing forward.",
+    "Slightly bend your knees into a quarter squat.",
+    "Drive through your legs to generate momentum, then press the dumbbells overhead.",
+    "Lock out your arms at the top.",
+    "Lower the dumbbells back to shoulder height with control."
+  ],
+  "formCues": [
+    "Use a shallow dip — this is not a full squat.",
+    "Drive the heels into the floor to initiate the press.",
+    "Keep your core braced to protect the lower back."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength",
+    "power"
+  ],
+  "tags": [
+    "shoulder_focus",
+    "push_day"
+  ],
+  "images": {
+    "start": "/images/exercises/dumbbell-push-press-start.webp",
+    "peak": "/images/exercises/dumbbell-push-press-peak.webp"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "seated-cable-row",
+  "name": "Seated Cable Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "erector spinae",
+    "posterior deltoid"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A back exercise performed on a cable row machine, pulling a handle toward the torso while seated.",
+  "steps": [
+    "Sit at the cable row station and place your feet on the footrests.",
+    "Grip the handle and sit upright with a slight forward lean.",
+    "Drive your elbows back and pull the handle toward your lower abdomen.",
+    "Squeeze your shoulder blades together at the end of the pull.",
+    "Extend your arms under control back to the starting position.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your torso upright with minimal rocking.",
+    "Drive your elbows straight back, not out to the sides.",
+    "Squeeze your shoulder blades together at the end of the pull."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/seated-cable-row-start.webp",
+    "peak": "/images/exercises/seated-cable-row-peak.webp"
+  }
+}

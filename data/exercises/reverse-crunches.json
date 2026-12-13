@@ -1,0 +1,48 @@
+{
+  "id": "reverse-crunches",
+  "name": "Reverse Crunches",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "hip flexors",
+    "obliques",
+    "transverse abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "An abdominal exercise curling the hips off the floor to emphasize the lower portion of the abs.",
+  "steps": [
+    "Lie on your back with your arms at your sides.",
+    "Raise your legs with knees bent to 90 degrees.",
+    "Curl your hips off the floor by contracting your lower abs.",
+    "Bring your knees toward your chest.",
+    "Lower your hips with control.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Curl your pelvis rather than swinging your legs for momentum.",
+    "Exhale as your hips lift to deepen the abdominal contraction.",
+    "Press your arms into the floor for added stability."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/reverse-crunches-start.webp",
+    "peak": "/images/exercises/reverse-crunches-peak.webp"
+  }
+}

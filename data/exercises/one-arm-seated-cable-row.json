@@ -1,0 +1,51 @@
+{
+  "id": "one-arm-seated-cable-row",
+  "name": "One-Arm Seated Cable Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "posterior deltoid",
+    "trapezius"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A unilateral seated cable row that trains the lats and upper back while the torso stays square and the working shoulder blade moves through a controlled reach and pull.",
+  "steps": [
+    "Sit at the cable row station and hold one handle with the working arm extended.",
+    "Plant the feet, sit tall and brace the trunk without leaning back.",
+    "Pull the handle towards the lower ribs while drawing the shoulder blade back.",
+    "Pause briefly without rotating the torso or shrugging the shoulder.",
+    "Extend the arm under control, finish the set and repeat on the other side."
+  ],
+  "formCues": [
+    "Keep both shoulders facing forward throughout the repetition.",
+    "Drive the elbow back close to the body rather than curling the handle.",
+    "Let the shoulder blade reach forward at the start without rounding the lower back."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "pull_day",
+    "back_day",
+    "back_focus",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/one-arm-seated-cable-row-start.webp",
+    "peak": "/images/exercises/one-arm-seated-cable-row-peak.webp"
+  }
+}

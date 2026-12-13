@@ -1,0 +1,48 @@
+{
+  "id": "six-inch-hold",
+  "name": "Six Inch Hold",
+  "bodyPart": "core",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "obliques",
+    "quadriceps",
+    "transverse abdominis"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A static core hold lying on the back with the head, shoulders and straight legs lifted about six inches off the floor. It trains the lower abdominals and hip flexors.",
+  "steps": [
+    "Lie on your back with the legs straight and the arms resting along your sides.",
+    "Press the lower back into the floor and brace the abdominals.",
+    "Lift the head, shoulders and straight legs about six inches off the floor.",
+    "Hold the position while breathing steadily.",
+    "Lower slowly to rest."
+  ],
+  "formCues": [
+    "Keep the lower back flat; if it arches, raise the legs a little higher or bend the knees.",
+    "Keep the neck relaxed and the chin slightly tucked.",
+    "Build up with short holds and rest in between."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [
+    "core_focus",
+    "calisthenics",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "main": "/images/exercises/six-inch-hold-main.webp"
+  }
+}

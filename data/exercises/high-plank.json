@@ -1,0 +1,47 @@
+{
+  "id": "high-plank",
+  "name": "High Plank",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "erector spinae",
+    "obliques"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A plank variation with arms fully extended in a push-up position.",
+  "steps": [
+    "Start in a push-up position with arms fully extended.",
+    "Keep your body in a straight line from head to heels.",
+    "Brace your core and hold the position.",
+    "Breathe steadily throughout."
+  ],
+  "formCues": [
+    "Stack your shoulders directly above your wrists.",
+    "Squeeze your glutes to keep your hips from sagging.",
+    "Push the floor away to avoid sinking between your shoulder blades."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "calisthenics",
+    "lower_back_safe",
+    "knee_safe",
+    "no_axial_load",
+    "shoulder_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/high-plank-main.webp"
+  }
+}

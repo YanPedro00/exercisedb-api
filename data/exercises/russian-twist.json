@@ -1,0 +1,46 @@
+{
+  "id": "russian-twist",
+  "name": "Russian Twist",
+  "bodyPart": "core",
+  "target": "obliques",
+  "secondaryMuscles": [
+    "hip flexors"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A rotational core exercise targeting the obliques.",
+  "steps": [
+    "Sit on the floor with knees bent, lean back slightly.",
+    "Hold your hands together or hold a weight at chest level.",
+    "Rotate your torso to one side, then the other.",
+    "Keep your core braced throughout.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Rotate from the torso rather than just swinging the arms.",
+    "Keep your chest lifted and your spine long as you twist.",
+    "Move at a controlled tempo instead of racing through reps."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "core",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/russian-twist-start.webp",
+    "peak": "/images/exercises/russian-twist-peak.webp"
+  }
+}

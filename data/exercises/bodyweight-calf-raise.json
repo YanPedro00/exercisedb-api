@@ -1,0 +1,45 @@
+{
+  "id": "bodyweight-calf-raise",
+  "name": "Bodyweight Calf Raise",
+  "bodyPart": "lower legs",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "soleus"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A beginner-friendly calf raise using body weight only on flat ground, strengthening the gastrocnemius and soleus.",
+  "steps": [
+    "Stand with feet hip-width apart on a flat surface.",
+    "Push up onto the balls of your feet as high as possible.",
+    "Squeeze your calves at the top.",
+    "Lower your heels back to the floor under control.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Use light fingertip support for balance if needed.",
+    "Control the lowering phase instead of dropping your heels quickly.",
+    "Keep your ankles from rolling outward as you rise."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/bodyweight-calf-raise-start.webp",
+    "peak": "/images/exercises/bodyweight-calf-raise-peak.webp"
+  }
+}

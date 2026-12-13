@@ -1,0 +1,43 @@
+{
+  "id": "dancer-pose",
+  "name": "Dancer Pose",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae",
+    "hip flexors"
+  ],
+  "equipment": "",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A standing balance on one leg where the free foot is held behind the body and pressed away, combining a backbend with a single-leg hold.",
+  "steps": [
+    "Stand tall and shift the weight onto one foot, keeping that knee soft.",
+    "Bend the other knee and take hold of the inside of that ankle behind you.",
+    "Press the lifted foot back into the hand and reach the opposite arm forward as the chest lifts.",
+    "Hold the shape for the prescribed time with the standing hip level and the gaze steady.",
+    "Release the foot and repeat on the other side."
+  ],
+  "formCues": [
+    "Fix the eyes on one point ahead; a moving gaze is what usually breaks the balance.",
+    "Keep the lifted knee in line with the hip rather than letting it swing out sideways.",
+    "Use a strap around the lifted foot if the shoulder does not allow the direct grip."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "calisthenics"
+  ],
+  "images": {
+    "main": "/images/exercises/dancer-pose-main.webp"
+  }
+}

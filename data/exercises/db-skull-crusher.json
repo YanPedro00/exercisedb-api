@@ -1,0 +1,43 @@
+{
+  "id": "db-skull-crusher",
+  "name": "Dumbbell Skull Crusher",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A lying triceps extension with dumbbells allowing independent arm movement.",
+  "steps": [
+    "Lie on a flat bench holding dumbbells over your chest.",
+    "Lower the dumbbells toward the sides of your head.",
+    "Extend your arms back up.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep elbows pointing toward the ceiling.",
+    "Use a controlled tempo."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/db-skull-crusher-start.webp",
+    "peak": "/images/exercises/db-skull-crusher-peak.webp"
+  }
+}

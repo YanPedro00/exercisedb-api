@@ -1,0 +1,41 @@
+{
+  "id": "machine-preacher-curl",
+  "name": "Machine Preacher Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis"
+  ],
+  "equipment": "preacher curl machine",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A preacher curl performed on a plate-loaded or selectorized machine, locking the elbows on a pad and providing a fixed strength curve.",
+  "steps": [
+    "Sit at a preacher curl machine and adjust the seat so your armpits sit at the top of the pad.",
+    "Place the upper arms flat on the pad and grip the handles.",
+    "Start with the arms extended — but not locked — at the bottom.",
+    "Curl the handles up by flexing the elbows; squeeze hard at the top.",
+    "Lower slowly back to the starting position and repeat."
+  ],
+  "formCues": [
+    "Do not let the elbows lift off the pad at the top.",
+    "Stop just short of full extension at the bottom to protect the elbow tendons."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day"
+  ],
+  "images": {
+    "start": "/images/exercises/machine-preacher-curl-start.webp",
+    "peak": "/images/exercises/machine-preacher-curl-peak.webp"
+  }
+}

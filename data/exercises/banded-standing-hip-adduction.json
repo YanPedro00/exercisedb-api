@@ -1,0 +1,40 @@
+{
+  "id": "banded-standing-hip-adduction",
+  "name": "Banded Standing Hip Adduction",
+  "bodyPart": "upper legs",
+  "target": "adductors",
+  "secondaryMuscles": [],
+  "equipment": "loop band",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing hip adduction with a loop band, isolating the inner thigh adductors.",
+  "steps": [
+    "Anchor a loop band to a sturdy upright at ankle height.",
+    "Step into the loop with the working leg facing the anchor side.",
+    "Stand a few feet away so the band has tension.",
+    "Sweep the working leg across the body toward the standing leg.",
+    "Return slowly to the start. Complete reps per side, then switch."
+  ],
+  "formCues": [
+    "Keep the standing leg slightly bent for stability.",
+    "Move only the working leg — torso stays still.",
+    "Control the eccentric for full adductor stretch."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day"
+  ],
+  "images": {
+    "start": "/images/exercises/banded-standing-hip-adduction-start.webp",
+    "peak": "/images/exercises/banded-standing-hip-adduction-peak.webp"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "lizard-stretch",
+  "name": "Lizard Stretch",
+  "bodyPart": "upper legs",
+  "target": "adductors",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A deep lunge stretch that opens the hip flexors, groin and glutes with the forearms lowered toward the floor.",
+  "steps": [
+    "Step one foot forward into a deep lunge, foot placed wide.",
+    "Lower both forearms toward the floor inside the front foot.",
+    "Extend the back leg straight and let the hips sink.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Rest on your hands instead of forearms for an easier version.",
+    "Stretch to mild tension, never to pain."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/lizard-stretch-main.webp"
+  }
+}

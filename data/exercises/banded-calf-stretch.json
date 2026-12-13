@@ -1,0 +1,41 @@
+{
+  "id": "banded-calf-stretch",
+  "name": "Banded Calf Stretch",
+  "bodyPart": "lower legs",
+  "target": "gastrocnemius",
+  "secondaryMuscles": [
+    "soleus"
+  ],
+  "equipment": "resistance band",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A lying stretch that uses a band around the ball of the foot to flex the ankle and lengthen the calf.",
+  "steps": [
+    "Lie on your back and loop a band around the ball of one foot.",
+    "Raise the leg and keep it fairly straight.",
+    "Pull the band so your toes draw back toward your shin.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Keep the pull steady, not jerky.",
+    "Keep the knee softly straight."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/banded-calf-stretch-main.webp"
+  }
+}

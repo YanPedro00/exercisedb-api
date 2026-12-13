@@ -1,0 +1,41 @@
+{
+  "id": "kettlebell-reverse-wrist-curl",
+  "name": "Kettlebell Reverse Wrist Curl",
+  "bodyPart": "lower arms",
+  "target": "forearm extensors",
+  "secondaryMuscles": [],
+  "equipment": "kettlebell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A reverse wrist curl holding one kettlebell by the handle with both hands, training the forearm extensors.",
+  "steps": [
+    "Sit on a bench with your forearms on your thighs, palms down.",
+    "Hold one kettlebell by the handle with both hands, with the wrists hanging off the knees.",
+    "Let the wrists drop, lowering the kettlebell.",
+    "Lift the backs of the hands by extending the wrists.",
+    "Lower under control and repeat for the planned reps."
+  ],
+  "formCues": [
+    "Use a very light kettlebell — extensors fatigue quickly.",
+    "Move only at the wrists.",
+    "Hold the handle, not the bell."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "grip_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-reverse-wrist-curl-start.webp",
+    "peak": "/images/exercises/kettlebell-reverse-wrist-curl-peak.webp"
+  }
+}

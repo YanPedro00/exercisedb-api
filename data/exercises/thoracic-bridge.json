@@ -1,0 +1,46 @@
+{
+  "id": "thoracic-bridge",
+  "name": "Thoracic Bridge",
+  "bodyPart": "core",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "posterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A mobility hold that lifts the hips from a seated, hands-behind position into a reverse tabletop and opens the chest, extending the thoracic spine while the glutes and shoulders hold the bridge.",
+  "steps": [
+    "Sit on the floor with knees bent and hands behind you, fingers pointing back.",
+    "Press through your hands and feet to lift your hips off the floor.",
+    "Continue pressing until your chest opens and your arms are extended.",
+    "Drop your head back and hold the position.",
+    "Breathe steadily while maintaining the bridge.",
+    "Lower back down under control."
+  ],
+  "formCues": [
+    "Drive the hips high and squeeze the glutes to protect the lower back.",
+    "Keep the feet flat and the weight even between hands and feet."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/thoracic-bridge-main.webp"
+  }
+}

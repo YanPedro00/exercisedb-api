@@ -1,0 +1,48 @@
+{
+  "id": "squat-hold",
+  "name": "Squat Hold",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "adductors",
+    "erector spinae",
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A static squat held with the thighs about parallel to the floor and the arms reaching forward for balance. It builds endurance in the quadriceps and glutes without equipment.",
+  "steps": [
+    "Stand with the feet shoulder-width apart and the toes turned slightly out.",
+    "Reach the arms straight forward to counterbalance.",
+    "Squat down until the thighs are parallel to the floor, keeping the chest up and the heels down.",
+    "Hold the position, keeping the knees in line with the toes.",
+    "Stand up to finish."
+  ],
+  "formCues": [
+    "Keep the weight through the middle of the feet and the heels on the floor.",
+    "Do not let the knees cave in or the back round.",
+    "Build the hold time gradually and rest when the thighs begin to shake."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "main": "/images/exercises/squat-hold-main.webp"
+  }
+}

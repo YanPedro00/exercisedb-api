@@ -1,0 +1,46 @@
+{
+  "id": "floor-press",
+  "name": "Floor Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A barbell pressing movement performed on the floor, limiting range of motion and taking the lower body out of the equation.",
+  "steps": [
+    "Lie on the floor and position yourself under a barbell in a rack.",
+    "Unrack the bar and lower it to your chest until your upper arms touch the floor.",
+    "Press back up to lockout.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Elbows touching the floor provides a natural stopping point.",
+    "Useful for addressing lockout weakness."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/floor-press-start.webp",
+    "peak": "/images/exercises/floor-press-peak.webp"
+  }
+}

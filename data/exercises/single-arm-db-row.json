@@ -1,0 +1,49 @@
+{
+  "id": "single-arm-db-row",
+  "name": "Single-Arm Dumbbell Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "posterior deltoid"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A unilateral back exercise using a dumbbell for balanced development.",
+  "steps": [
+    "Place one knee and hand on a bench for support.",
+    "Hold a dumbbell in the other hand with arm extended.",
+    "Pull the dumbbell up toward your hip, squeezing your shoulder blade.",
+    "Lower the dumbbell with control.",
+    "Repeat on both sides."
+  ],
+  "formCues": [
+    "Avoid rotating the torso to hoist the weight higher.",
+    "Let your arm extend fully at the bottom for a complete stretch.",
+    "Keep your back flat from head to hips throughout the set."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "pull_day",
+    "knee_safe",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/single-arm-db-row-start.webp",
+    "peak": "/images/exercises/single-arm-db-row-peak.webp"
+  }
+}

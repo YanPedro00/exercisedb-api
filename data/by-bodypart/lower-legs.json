@@ -1,0 +1,1080 @@
+[
+  {
+    "id": "balance-dome-single-leg-stand",
+    "name": "Balance Dome Single-Leg Stand",
+    "bodyPart": "lower legs",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "gluteus medius",
+      "hip flexors",
+      "tibialis anterior"
+    ],
+    "equipment": "bosu ball",
+    "difficulty": "advanced",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A balance hold on one leg on a balance dome, with the other knee lifted in front of you. The ankle, calf and hip muscles of the standing leg constantly adjust to the tilting surface, which makes it a demanding balance and rehabilitation exercise.",
+    "steps": [
+      "Place the balance dome on a flat floor with the domed side up, next to a wall or a sturdy support.",
+      "Step onto the middle of the dome with one foot and stand tall with your knee slightly bent.",
+      "Shift your weight onto that leg and lift the other knee in front of you until the thigh is about hip height.",
+      "Keep your hips level, your chest tall and your eyes on a fixed point ahead.",
+      "Hold for the planned time, letting your ankle and calf make small corrections.",
+      "Lower the foot, rest and repeat on the other leg."
+    ],
+    "formCues": [
+      "Learn the two-foot balance dome stand first and keep a wall within reach.",
+      "Press the whole foot into the dome and let your toes spread; do not grip the surface with them.",
+      "Do not look down at your feet; a fixed point ahead helps your balance."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "rehabilitation",
+      "strength"
+    ],
+    "tags": [
+      "rehab",
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "main": "/images/exercises/balance-dome-single-leg-stand-main.webp"
+    }
+  },
+  {
+    "id": "balance-dome-stand",
+    "name": "Balance Dome Stand",
+    "bodyPart": "lower legs",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "gluteus medius",
+      "tibialis anterior"
+    ],
+    "equipment": "bosu ball",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 6,
+    "shortDescription": "A balance hold on a balance dome, the half-sphere trainer with a flat base: you stand on its domed top with both feet and keep your body steady while the surface moves under you. The calves and the small muscles around the ankles work constantly to hold you upright.",
+    "steps": [
+      "Place the balance dome on a flat floor with the domed side up and stand next to it.",
+      "Step onto the middle of the dome with one foot, then bring the other foot up beside it, about hip-width apart.",
+      "Stand tall with your arms relaxed at your sides and your knees slightly bent.",
+      "Keep your weight even across both feet and look at a point straight ahead.",
+      "Hold the position for the planned time, letting your ankles and calves make small corrections.",
+      "Step off one foot at a time to finish."
+    ],
+    "formCues": [
+      "Stand next to a wall or a sturdy support the first few times so you can steady yourself.",
+      "Grip the dome with the whole foot and keep your toes relaxed; clenching them makes the balance harder.",
+      "Do not stare at your feet; a fixed point ahead of you helps your balance."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "rehabilitation",
+      "strength"
+    ],
+    "tags": [
+      "rehab",
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "main": "/images/exercises/balance-dome-stand-main.webp"
+    }
+  },
+  {
+    "id": "banded-ankle-stretch",
+    "name": "Banded Ankle Stretch",
+    "bodyPart": "lower legs",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "soleus"
+    ],
+    "equipment": "resistance band",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A seated stretch that uses a band around the forefoot to flex the ankle and lengthen the calf.",
+    "steps": [
+      "Sit with one leg extended and a band around the forefoot.",
+      "Hold the band in both hands.",
+      "Pull so the toes draw back toward your shin.",
+      "Hold for 20 to 30 seconds, breathing steadily.",
+      "Switch sides and repeat."
+    ],
+    "formCues": [
+      "Keep the leg straight and relaxed.",
+      "Stretch to mild tension, never to pain."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/banded-ankle-stretch-main.webp"
+    }
+  },
+  {
+    "id": "banded-calf-stretch",
+    "name": "Banded Calf Stretch",
+    "bodyPart": "lower legs",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "soleus"
+    ],
+    "equipment": "resistance band",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A lying stretch that uses a band around the ball of the foot to flex the ankle and lengthen the calf.",
+    "steps": [
+      "Lie on your back and loop a band around the ball of one foot.",
+      "Raise the leg and keep it fairly straight.",
+      "Pull the band so your toes draw back toward your shin.",
+      "Hold for 20 to 30 seconds, breathing steadily.",
+      "Switch sides and repeat."
+    ],
+    "formCues": [
+      "Keep the pull steady, not jerky.",
+      "Keep the knee softly straight."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/banded-calf-stretch-main.webp"
+    }
+  },
+  {
+    "id": "barbell-calf-raise",
+    "name": "Barbell Calf Raise",
+    "bodyPart": "lower legs",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "soleus"
+    ],
+    "equipment": "barbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A standing calf raise loaded with a barbell across the upper back, using a raised platform for a deeper heel stretch.",
+    "steps": [
+      "Place a barbell across your upper back as in a squat.",
+      "Stand with the balls of your feet on a raised platform.",
+      "Push up onto your toes as high as possible.",
+      "Pause and squeeze your calves at the top.",
+      "Lower your heels below the platform and repeat."
+    ],
+    "formCues": [
+      "Avoid bouncing out of the bottom stretch position.",
+      "Keep your knees straight but not locked throughout the set.",
+      "Move slowly to stay balanced under the bar."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/barbell-calf-raise-start.webp",
+      "peak": "/images/exercises/barbell-calf-raise-peak.webp"
+    }
+  },
+  {
+    "id": "bench-ankle-stretch",
+    "name": "Bench Ankle Stretch",
+    "bodyPart": "lower legs",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "soleus"
+    ],
+    "equipment": "flat bench",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A standing stretch with the foot flat on a bench, driving the knee forward over the toes to flex the ankle.",
+    "steps": [
+      "Place one whole foot flat on top of a bench.",
+      "Keep your torso upright.",
+      "Drive that knee forward over your toes.",
+      "Hold for 20 to 30 seconds, breathing steadily.",
+      "Switch sides and repeat."
+    ],
+    "formCues": [
+      "Keep your heel down on the bench.",
+      "Move slowly and keep the foot flat."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/bench-ankle-stretch-main.webp"
+    }
+  },
+  {
+    "id": "bench-calf-stretch",
+    "name": "Bench Calf Stretch",
+    "bodyPart": "lower legs",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "soleus"
+    ],
+    "equipment": "flat bench",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A standing stretch with the ball of the foot on a bench edge, dropping the heel to lengthen the calf.",
+    "steps": [
+      "Place the ball of one foot on the edge of a bench.",
+      "Keep that knee straight.",
+      "Let your heel drop down below the toes.",
+      "Hold for 20 to 30 seconds, breathing steadily.",
+      "Switch sides and repeat."
+    ],
+    "formCues": [
+      "Hold the bench or a wall for balance.",
+      "Keep the movement slow and controlled."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/bench-calf-stretch-main.webp"
+    }
+  },
+  {
+    "id": "bodyweight-calf-raise",
+    "name": "Bodyweight Calf Raise",
+    "bodyPart": "lower legs",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "soleus"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 3.5,
+    "shortDescription": "A beginner-friendly calf raise using body weight only on flat ground, strengthening the gastrocnemius and soleus.",
+    "steps": [
+      "Stand with feet hip-width apart on a flat surface.",
+      "Push up onto the balls of your feet as high as possible.",
+      "Squeeze your calves at the top.",
+      "Lower your heels back to the floor under control.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Use light fingertip support for balance if needed.",
+      "Control the lowering phase instead of dropping your heels quickly.",
+      "Keep your ankles from rolling outward as you rise."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/bodyweight-calf-raise-start.webp",
+      "peak": "/images/exercises/bodyweight-calf-raise-peak.webp"
+    }
+  },
+  {
+    "id": "calf-raise-hold",
+    "name": "Calf Raise Hold",
+    "bodyPart": "lower legs",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "soleus"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 3.5,
+    "shortDescription": "An isometric calf exercise: you rise onto the balls of your feet with the knees straight and hold the top position. The gastrocnemius and the soleus stay under constant tension at the point where a calf raise is hardest, with no movement to hide behind.",
+    "steps": [
+      "Stand tall with your feet about hip-width apart and your arms relaxed at your sides.",
+      "Push through the balls of your feet and rise onto your toes as high as you can.",
+      "Keep your knees straight and your weight over the middle of your feet, not rolling out to the little toes.",
+      "Stop at the top and hold the position, heels as high as possible.",
+      "Keep your hips level, your chest tall and your breathing slow while you hold for the planned time.",
+      "Lower your heels slowly to the floor and rest."
+    ],
+    "formCues": [
+      "Hold on to a wall or a rack with one hand if you wobble; the aim is the calf contraction, not the balance.",
+      "Do not let the heels sink during the hold; if they drop, end the set instead of bouncing back up.",
+      "Add a pair of dumbbells or a loaded backpack once you can hold bodyweight for a full minute."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "endurance",
+      "strength"
+    ],
+    "tags": [
+      "leg_day",
+      "calf_focus",
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "main": "/images/exercises/calf-raise-hold-main.webp"
+    }
+  },
+  {
+    "id": "donkey-calf-raise",
+    "name": "Donkey Calf Raise",
+    "bodyPart": "lower legs",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "soleus"
+    ],
+    "equipment": "",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 3.5,
+    "shortDescription": "A bent-over calf raise that maximizes calf stretch by hinging at the hips.",
+    "steps": [
+      "Bend at the hips and place your hands on the floor in front of you, hips high and legs nearly straight.",
+      "Set your feet hip-width apart with your weight on the balls of the feet.",
+      "Lower your heels as far as they go (below the edge if you stand on a raised platform) for a full stretch.",
+      "Drive up onto the toes as high as possible, squeezing the calves.",
+      "Lower under control to a deep stretch."
+    ],
+    "formCues": [
+      "Pause briefly at the top to maximize the contraction.",
+      "Use a slow eccentric for full stretch.",
+      "Add a partner or weight on the lower back for resistance."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "leg_day",
+      "calf_focus"
+    ],
+    "images": {
+      "start": "/images/exercises/donkey-calf-raise-start.webp",
+      "peak": "/images/exercises/donkey-calf-raise-peak.webp"
+    }
+  },
+  {
+    "id": "downward-dog-pedal",
+    "name": "Downward Dog Pedal",
+    "bodyPart": "lower legs",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "hamstrings"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A warm-up performed in downward dog: the knees bend one at a time so each heel presses towards the floor in turn, taking the calf and the back of the ankle through a moving stretch instead of a static hold.",
+    "steps": [
+      "Set up in downward dog with the hands shoulder-width apart and the hips high.",
+      "Bend one knee and let that heel lift while the opposite heel presses down towards the floor.",
+      "Switch sides smoothly, as if pedalling, keeping the hips high throughout.",
+      "Keep the hands pressing evenly so the shoulders stay stable.",
+      "Continue alternating for the desired number of repetitions or time."
+    ],
+    "formCues": [
+      "Keep the hips high; the point is the calves, not a deeper fold.",
+      "Press the whole hand into the floor so the wrists do not take all the load.",
+      "Move slowly enough to feel each side lengthen rather than bouncing."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "start": "/images/exercises/downward-dog-pedal-start.webp",
+      "peak": "/images/exercises/downward-dog-pedal-peak.webp"
+    }
+  },
+  {
+    "id": "dumbbell-calf-raise",
+    "name": "Dumbbell Calf Raise",
+    "bodyPart": "lower legs",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "forearm flexors"
+    ],
+    "equipment": "dumbbell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A weighted calf raise holding dumbbells at the sides, done on the floor or on an elevated edge for a fuller stretch.",
+    "steps": [
+      "Stand holding a dumbbell in each hand at your sides.",
+      "Set your feet flat on the floor, or place the balls of your feet on a raised surface with heels hanging off for a deeper stretch.",
+      "Press through the balls of your feet to raise your heels as high as possible.",
+      "Squeeze your calves at the top of the movement.",
+      "Lower your heels back to the floor (or below the platform) to stretch the calves.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Avoid bouncing out of the bottom stretch position.",
+      "Keep your legs straight but not locked throughout.",
+      "Prevent your ankles from rolling outward as you rise."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/dumbbell-calf-raise-start.webp",
+      "peak": "/images/exercises/dumbbell-calf-raise-peak.webp"
+    }
+  },
+  {
+    "id": "hack-squat-calf-raise",
+    "name": "Hack Squat Calf Raise",
+    "bodyPart": "lower legs",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [],
+    "equipment": "hack squat",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A calf raise performed in the hack squat machine, loading the calves heavily without balancing a bar.",
+    "steps": [
+      "Load yourself into a hack squat machine with shoulders under the pads.",
+      "Place the balls of your feet on the platform with heels hanging off.",
+      "Keep your legs straight with a slight knee bend.",
+      "Press through the balls of your feet to raise your heels.",
+      "Lower your heels back below the platform for a stretch.",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Rise as high onto the balls of your feet as possible.",
+      "Pause in the bottom stretch instead of bouncing out of it.",
+      "Keep your knees straight but not locked to keep tension on the calves."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/hack-squat-calf-raise-start.webp",
+      "peak": "/images/exercises/hack-squat-calf-raise-peak.webp"
+    }
+  },
+  {
+    "id": "heel-to-toe-walk",
+    "name": "Heel-to-Toe Walk",
+    "bodyPart": "lower legs",
+    "target": "gluteus medius",
+    "secondaryMuscles": [
+      "gastrocnemius",
+      "quadriceps",
+      "transverse abdominis"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "dynamic",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 2.5,
+    "shortDescription": "A balance and coordination drill walked along an imaginary line, placing the heel of each step directly against the toes of the other foot so the base of support narrows to almost nothing.",
+    "steps": [
+      "Pick a straight line on the floor and stand on it with your arms out to your sides at shoulder height.",
+      "Step forward and place your heel directly in front of — and touching — the toes of the standing foot.",
+      "Shift your weight onto the front foot under control, pausing for a moment before the next step.",
+      "Bring the back foot through and place it heel to toe again, staying on the line rather than stepping around it.",
+      "Look ahead at a fixed point instead of down at your feet, and use your arms to correct any wobble.",
+      "Walk the desired number of steps, then turn around and walk back."
+    ],
+    "formCues": [
+      "Go slowly. Rushing turns it into ordinary walking on a narrow line and removes the balance demand entirely.",
+      "If you cannot hold the line, walk beside a wall and touch it only when you need it — that is a regression, not a failure.",
+      "Make it harder by folding your arms across your chest, and harder again by doing it with your eyes closed near a wall."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "rehabilitation",
+      "mobility"
+    ],
+    "tags": [
+      "warm_up",
+      "rehab",
+      "bodyweight",
+      "knee_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "main": "/images/exercises/heel-to-toe-walk-main.webp"
+    }
+  },
+  {
+    "id": "kettlebell-tibialis-raise",
+    "name": "Kettlebell Tibialis Raise",
+    "bodyPart": "lower legs",
+    "target": "tibialis anterior",
+    "secondaryMuscles": [],
+    "equipment": "kettlebell",
+    "difficulty": "intermediate",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A shin exercise performed seated on a bench with a kettlebell hanging from the front of one foot. Lifting the toes toward the shin against the weight strengthens the muscles at the front of the lower leg.",
+    "steps": [
+      "Sit at the end of a flat bench with one leg extended and the heel resting on the floor.",
+      "Hang a kettlebell by its handle from the front of the foot, over the toes.",
+      "Pull the toes up toward the shin as far as is comfortable while the heel stays on the floor.",
+      "Hold briefly at the top.",
+      "Lower the foot slowly until the toes point toward the floor.",
+      "Complete the repetitions, then switch legs."
+    ],
+    "formCues": [
+      "Keep the movement at the ankle; the knee and thigh stay still.",
+      "Start with a light kettlebell and increase gradually; the shin muscles tire quickly.",
+      "Lower slowly rather than letting the weight drop."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy",
+      "rehabilitation"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe",
+      "requires_bench"
+    ],
+    "images": {
+      "start": "/images/exercises/kettlebell-tibialis-raise-start.webp",
+      "peak": "/images/exercises/kettlebell-tibialis-raise-peak.webp"
+    }
+  },
+  {
+    "id": "machine-calf-raise",
+    "name": "Machine Calf Raise",
+    "bodyPart": "lower legs",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [],
+    "equipment": "standing calf raise machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A standing machine exercise isolating the calves through a full stretch and rise onto the toes.",
+    "steps": [
+      "Stand in the calf raise machine with the balls of your feet on the platform.",
+      "Position the shoulder pads firmly.",
+      "Lower your heels below the platform for a full stretch.",
+      "Push through the balls of your feet to rise onto your toes.",
+      "Squeeze your calves at the top.",
+      "Lower with control and repeat."
+    ],
+    "formCues": [
+      "Keep your knees straight but not locked throughout the movement.",
+      "Pause briefly in the stretched position instead of bouncing.",
+      "Avoid cutting the range of motion short as fatigue sets in."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/machine-calf-raise-start.webp",
+      "peak": "/images/exercises/machine-calf-raise-peak.webp"
+    }
+  },
+  {
+    "id": "plate-loaded-donkey-calf-raise",
+    "name": "Plate-Loaded Donkey Calf Raise",
+    "bodyPart": "lower legs",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "soleus"
+    ],
+    "equipment": "donkey calf raise machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A donkey calf raise on a plate-loaded machine, with a pad across the hips and the torso hinged forward so the calves are stretched at the bottom of every repetition.",
+    "steps": [
+      "Load the plate horns and step onto the platform with the balls of your feet on the edge and your heels hanging free.",
+      "Bend forward at the hips and settle the pad across your hips, then rest your forearms on the support in front of you.",
+      "Keep your knees straight and your back flat, with your torso close to parallel to the floor.",
+      "Push through the balls of your feet and raise your heels as high as you can, pausing briefly at the top.",
+      "Lower your heels below the platform until you feel a strong calf stretch, and repeat for the desired number of repetitions."
+    ],
+    "formCues": [
+      "The forward hinge is the exercise. Standing up straight turns this into an ordinary standing calf raise and gives away the extra stretch you came for.",
+      "Keep the knees straight throughout. Bending them shifts the work from the gastrocnemius to the soleus, which is the seated calf raise, not this one.",
+      "Let the heels drop all the way below the platform edge. The bottom of the range is where this machine earns its place, and cutting it short wastes the setup."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "leg_day",
+      "calf_focus",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/plate-loaded-donkey-calf-raise-start.webp",
+      "peak": "/images/exercises/plate-loaded-donkey-calf-raise-peak.webp"
+    }
+  },
+  {
+    "id": "seated-calf-raise",
+    "name": "Seated Calf Raise",
+    "bodyPart": "lower legs",
+    "target": "soleus",
+    "secondaryMuscles": [
+      "gastrocnemius"
+    ],
+    "equipment": "seated calf raise machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A machine calf raise performed seated to specifically target the soleus muscle.",
+    "steps": [
+      "Sit at a calf raise machine with the pads resting on your thighs.",
+      "Lower your heels as far as possible.",
+      "Raise up onto your toes.",
+      "Lower under control.",
+      "Repeat."
+    ],
+    "formCues": [
+      "The bent knee slackens the gastrocnemius, so the soleus does more of the work.",
+      "Use a full range of motion."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "leg_day",
+      "knee_safe",
+      "shoulder_safe",
+      "no_axial_load",
+      "lower_back_safe"
+    ],
+    "images": {
+      "start": "/images/exercises/seated-calf-raise-start.webp",
+      "peak": "/images/exercises/seated-calf-raise-peak.webp"
+    }
+  },
+  {
+    "id": "single-leg-calf-raise",
+    "name": "Single Leg Calf Raise",
+    "bodyPart": "lower legs",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "soleus"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 3.5,
+    "shortDescription": "A unilateral calf raise that loads one calf at a time, exposing strength imbalances side to side.",
+    "steps": [
+      "Stand on one foot on the floor and lift the other foot off the ground, knee bent.",
+      "Keep the arms relaxed at your sides and brace your core to hold your balance.",
+      "Drive up onto the ball of the foot as high as possible.",
+      "Lower the heel back to the floor under control.",
+      "Complete all reps on one side, then switch."
+    ],
+    "formCues": [
+      "Pause at the top to maximize the contraction.",
+      "Lower slowly instead of dropping onto the heel.",
+      "Hold a dumbbell on the working side once bodyweight is too easy."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "leg_day",
+      "calf_focus"
+    ],
+    "images": {
+      "start": "/images/exercises/single-leg-calf-raise-start.webp",
+      "peak": "/images/exercises/single-leg-calf-raise-peak.webp"
+    }
+  },
+  {
+    "id": "smith-machine-calf-raise",
+    "name": "Smith Machine Calf Raise",
+    "bodyPart": "lower legs",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "soleus"
+    ],
+    "equipment": "smith machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A standing calf raise in the Smith machine with the bar held behind the thighs at arm's length, the guided bar keeping the movement steady.",
+    "steps": [
+      "Stand in the Smith machine with your back to the bar, set just below hip height.",
+      "Reach back and grip the bar behind your thighs with both hands, arms straight.",
+      "Unrack the bar and raise up onto the balls of your feet.",
+      "Squeeze your calves hard at the top.",
+      "Lower your heels to the floor under control (below the edge if you stand on a low platform).",
+      "Repeat for the desired number of reps."
+    ],
+    "formCues": [
+      "Avoid bouncing out of the bottom stretch position.",
+      "Keep your knees straight but not forcefully locked.",
+      "Use a slow tempo through the full range rather than pumping short reps."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/smith-machine-calf-raise-start.webp",
+      "peak": "/images/exercises/smith-machine-calf-raise-peak.webp"
+    }
+  },
+  {
+    "id": "standing-calf-raise",
+    "name": "Standing Calf Raise",
+    "bodyPart": "lower legs",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "soleus"
+    ],
+    "equipment": "standing calf raise machine",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "isolation",
+    "forceType": "push",
+    "compound": false,
+    "unilateral": false,
+    "bodyweight": false,
+    "met": 5,
+    "shortDescription": "A calf raise performed standing to develop the gastrocnemius through a full range of motion.",
+    "steps": [
+      "Stand on the edge of a platform or calf raise machine.",
+      "Lower heels below the platform.",
+      "Push up onto your toes.",
+      "Lower slowly.",
+      "Repeat."
+    ],
+    "formCues": [
+      "Pause at the top to maximize contraction.",
+      "Full heel drop increases range of motion."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "hypertrophy"
+    ],
+    "tags": [
+      "leg_day",
+      "knee_safe",
+      "shoulder_safe",
+      "lower_back_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "start": "/images/exercises/standing-calf-raise-start.webp",
+      "peak": "/images/exercises/standing-calf-raise-peak.webp"
+    }
+  },
+  {
+    "id": "standing-calf-stretch",
+    "name": "Standing Calf Stretch",
+    "bodyPart": "lower legs",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "soleus"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "stretching",
+    "mechanic": "isolation",
+    "forceType": "static",
+    "compound": false,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A staggered-stance stretch that lengthens the calf by pressing the rear heel down with the back leg straight.",
+    "steps": [
+      "Step one foot back into a staggered stance.",
+      "Keep the back leg straight and the heel pressed down.",
+      "Bend the front knee and lean your weight forward.",
+      "Hold for 20 to 30 seconds, breathing steadily.",
+      "Switch sides and repeat."
+    ],
+    "formCues": [
+      "Keep the rear heel flat and toes pointing forward.",
+      "Bend the rear knee slightly to target the lower calf."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "mobility"
+    ],
+    "tags": [
+      "mobility",
+      "stretching"
+    ],
+    "images": {
+      "main": "/images/exercises/standing-calf-stretch-main.webp"
+    }
+  },
+  {
+    "id": "supported-single-leg-stand",
+    "name": "Supported Single-Leg Stand",
+    "bodyPart": "lower legs",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "hip flexors",
+      "soleus",
+      "tibialis anterior"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": true,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A basic balance exercise in which you stand on one leg with a light hand on a chair or wall for support. The raised knee is held at hip height, and the standing leg keeps the ankle, knee and hip steady, which makes it a gentle starting point for balance work.",
+    "steps": [
+      "Stand tall beside a sturdy chair, wall or rail and rest one hand lightly on it.",
+      "Shift your weight onto the leg nearer the support and keep that knee soft.",
+      "Lift the other knee in front of you until your thigh is about hip height.",
+      "Keep your chest tall, your hips level and your eyes on a fixed point ahead.",
+      "Hold the position for the planned time, using the support only as much as needed.",
+      "Lower the foot, rest briefly and repeat on the other leg."
+    ],
+    "formCues": [
+      "Press the standing foot evenly into the floor and let the toes spread; the ankle makes constant small adjustments.",
+      "Use only your fingertips on the support, and let go for a moment once you feel steady.",
+      "Do not lean toward the support or lift the hip; keep the pelvis level the whole time."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "rehabilitation",
+      "strength"
+    ],
+    "tags": [
+      "rehab",
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "main": "/images/exercises/supported-single-leg-stand-main.webp"
+    }
+  },
+  {
+    "id": "tandem-stance",
+    "name": "Tandem Stance",
+    "bodyPart": "lower legs",
+    "target": "gastrocnemius",
+    "secondaryMuscles": [
+      "gluteus medius",
+      "tibialis anterior"
+    ],
+    "equipment": "",
+    "difficulty": "beginner",
+    "category": "strength",
+    "mechanic": "compound",
+    "forceType": "static",
+    "compound": true,
+    "unilateral": false,
+    "bodyweight": true,
+    "met": 5,
+    "shortDescription": "A balance hold in which one foot is placed directly in front of the other, heel touching toes, so your base of support is as narrow as a line. Holding the position with your arms out trains the ankles and hips to keep the body steady.",
+    "steps": [
+      "Stand tall with your feet together and your arms out to the sides at shoulder height.",
+      "Step one foot forward and place it directly in front of the other, heel against toes.",
+      "Spread your weight evenly over both feet and keep your knees soft.",
+      "Look at a fixed point ahead of you and keep your hips and shoulders level.",
+      "Hold the position for the planned time, using your arms to correct small sways.",
+      "Swap the front foot and repeat."
+    ],
+    "formCues": [
+      "Do this beside a counter or wall at first so you can reach out if you lose your balance.",
+      "Keep your gaze on a fixed point; looking down makes it harder.",
+      "Make it harder by closing your eyes or standing on a folded towel once you can hold it for 30 seconds."
+    ],
+    "commonMistakes": [],
+    "goals": [
+      "rehabilitation",
+      "strength"
+    ],
+    "tags": [
+      "rehab",
+      "knee_safe",
+      "lower_back_safe",
+      "shoulder_safe",
+      "no_axial_load"
+    ],
+    "images": {
+      "main": "/images/exercises/tandem-stance-main.webp"
+    }
+  }
+]

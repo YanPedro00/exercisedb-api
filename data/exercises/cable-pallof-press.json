@@ -1,0 +1,52 @@
+{
+  "id": "cable-pallof-press",
+  "name": "Cable Pallof Press",
+  "bodyPart": "core",
+  "target": "obliques",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "erector spinae",
+    "gluteus medius",
+    "rectus abdominis"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 3.5,
+  "shortDescription": "An anti-rotation core exercise in which a cable pulls you sideways while you press a handle straight out from your chest and refuse to let your torso turn.",
+  "steps": [
+    "Set a cable at chest height and take the handle in both hands, standing side-on to the machine.",
+    "Step away until there is real tension on the cable, with your feet about shoulder-width apart and knees softly bent.",
+    "Bring the handle to the centre of your chest and brace your trunk and glutes.",
+    "Press the handle straight out in front of you until your arms are extended, resisting the pull that wants to rotate you toward the machine.",
+    "Hold the extended position for a moment, then bring the handle back to your chest under control.",
+    "Complete the desired reps, then turn around and repeat facing the other way."
+  ],
+  "formCues": [
+    "Nothing should rotate. If your shoulders turn toward the cable as you press, reduce the weight — the point is the rotation that does not happen.",
+    "The further you step from the machine, the longer the lever and the harder it gets, so you can change difficulty without touching the weight stack.",
+    "Keep your arms level with your chest and your shoulders down; letting the handle drift up turns it into a front raise."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "core",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "core_focus",
+    "lower_back_safe",
+    "knee_safe",
+    "no_axial_load",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/cable-pallof-press-start.webp",
+    "peak": "/images/exercises/cable-pallof-press-peak.webp"
+  }
+}

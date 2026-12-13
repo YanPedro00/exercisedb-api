@@ -1,0 +1,45 @@
+{
+  "id": "clap-push-ups",
+  "name": "Clap Push-Ups",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "triceps brachii"
+  ],
+  "equipment": "",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 7,
+  "shortDescription": "An explosive plyometric push-up developing chest power and fast-twitch muscle fibers.",
+  "steps": [
+    "Begin in a standard push-up position.",
+    "Lower your chest to the floor.",
+    "Explosively push up so hands leave the ground.",
+    "Clap your hands together and land softly, returning to start.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Land with soft elbows to absorb impact.",
+    "Ensure you have enough upper body strength before attempting."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "endurance"
+  ],
+  "tags": [
+    "calisthenics",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/clap-push-ups-start.webp",
+    "peak": "/images/exercises/clap-push-ups-peak.webp"
+  }
+}

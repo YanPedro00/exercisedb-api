@@ -1,0 +1,47 @@
+{
+  "id": "t-bar-row",
+  "name": "T-Bar Row",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "erector spinae",
+    "trapezius"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A compound row performed straddling a loaded T-bar, building thickness in the lats and rhomboids.",
+  "steps": [
+    "Straddle the loaded T-bar with feet shoulder-width apart.",
+    "Hinge at the hips until your torso is around 45 degrees.",
+    "Grip the handles and keep your back flat.",
+    "Pull the bar up toward your chest by driving your elbows back.",
+    "Squeeze your shoulder blades at the top.",
+    "Lower the bar under control and repeat."
+  ],
+  "formCues": [
+    "Keep your hips fixed and avoid heaving the torso upright.",
+    "Maintain a soft bend in your knees to protect the lower back.",
+    "Let the weight stretch your lats fully at the bottom."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/t-bar-row-start.webp",
+    "peak": "/images/exercises/t-bar-row-peak.webp"
+  }
+}

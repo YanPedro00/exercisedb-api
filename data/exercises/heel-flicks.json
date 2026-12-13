@@ -1,0 +1,47 @@
+{
+  "id": "heel-flicks",
+  "name": "Heel Flicks",
+  "bodyPart": "full body",
+  "target": "hamstrings",
+  "secondaryMuscles": [
+    "gastrocnemius",
+    "gluteus maximus",
+    "hip flexors"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "cardio",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 8,
+  "shortDescription": "A running warm-up drill that alternates the heels towards the glutes, raising the cadence while dynamically flexing the knees and preparing the hamstrings.",
+  "steps": [
+    "Stand tall with the feet under the hips and the arms bent as for running.",
+    "Begin jogging lightly in place.",
+    "Flick one heel up towards the same-side glute without driving the knee forward.",
+    "Switch feet quickly and continue alternating at an even rhythm.",
+    "Stay light on the forefeet and keep the torso upright for the full interval."
+  ],
+  "formCues": [
+    "Aim for quick relaxed contacts rather than forcing the heel into the glute.",
+    "Keep the knees pointing down instead of lifting them like high knees.",
+    "Start slowly and increase cadence only after the rhythm feels smooth."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance"
+  ],
+  "tags": [
+    "cardio",
+    "conditioning",
+    "full_body",
+    "warm_up",
+    "bodyweight"
+  ],
+  "images": {
+    "main": "/images/exercises/heel-flicks-main.webp"
+  }
+}

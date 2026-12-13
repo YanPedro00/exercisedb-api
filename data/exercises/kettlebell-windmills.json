@@ -1,0 +1,49 @@
+{
+  "id": "kettlebell-windmills",
+  "name": "Kettlebell Windmills",
+  "bodyPart": "full body",
+  "target": "adductors",
+  "secondaryMuscles": [
+    "erector spinae",
+    "gluteus maximus",
+    "hamstrings"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A kettlebell exercise hinging sideways under a locked-out overhead weight, training oblique strength and shoulder stability.",
+  "steps": [
+    "Stand holding a kettlebell locked out overhead in one hand.",
+    "Turn your feet about 45 degrees away from the working arm.",
+    "Keeping the kettlebell up, hinge at the hips sideways.",
+    "Reach your opposite hand down toward your foot.",
+    "Drive your hips back to stand up tall.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Keep your eyes on the kettlebell throughout the movement.",
+    "Push your hips out to the side instead of rounding your spine.",
+    "Start light until the hinge pattern feels stable and controlled."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-windmills-start.webp",
+    "peak": "/images/exercises/kettlebell-windmills-peak.webp"
+  }
+}

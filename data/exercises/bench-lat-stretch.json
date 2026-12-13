@@ -1,0 +1,40 @@
+{
+  "id": "bench-lat-stretch",
+  "name": "Bench Lat Stretch",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "posterior deltoid"
+  ],
+  "equipment": "flat bench",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A kneeling stretch with the hands on a bench, sinking the chest toward the floor to lengthen the lats.",
+  "steps": [
+    "Kneel on the floor in front of a bench.",
+    "Place both hands on top of the bench.",
+    "Sit your hips back and let your chest sink down.",
+    "Hold for 20 to 30 seconds, breathing steadily."
+  ],
+  "formCues": [
+    "Keep your arms straight and head between your arms.",
+    "Relax and keep breathing throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/bench-lat-stretch-main.webp"
+  }
+}

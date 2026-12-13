@@ -1,0 +1,48 @@
+{
+  "id": "one-arm-kettlebell-shoulder-press",
+  "name": "One Arm Kettlebell Shoulder Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "obliques",
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A strict single-arm overhead press from the rack position, training the shoulders while the core resists side-bending.",
+  "steps": [
+    "Hold a kettlebell in the racked position at one shoulder.",
+    "Stand tall with feet hip-width apart.",
+    "Press the kettlebell straight overhead until your arm is locked out.",
+    "Keep your core tight throughout.",
+    "Lower the kettlebell back to the rack position with control.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Avoid leaning away from the kettlebell as it travels overhead.",
+    "Finish with your biceps close to your ear at lockout.",
+    "Squeeze your glutes to keep your ribs from flaring."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/one-arm-kettlebell-shoulder-press-start.webp",
+    "peak": "/images/exercises/one-arm-kettlebell-shoulder-press-peak.webp"
+  }
+}

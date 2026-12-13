@@ -1,0 +1,48 @@
+{
+  "id": "landmine-single-arm-overhead-hold",
+  "name": "Landmine Single-Arm Overhead Hold",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "obliques",
+    "pectoralis major",
+    "serratus anterior",
+    "triceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A one-arm isometric hold at the top of the landmine press: you press the end of the barbell overhead and stay locked out. The shoulder, the chest and the serratus keep the bar steady while the trunk resists the sideways pull of the angled bar.",
+  "steps": [
+    "Set one end of a barbell in a landmine post or in a corner and stand facing the free end in a staggered stance, feet about shoulder-width apart.",
+    "Hold the end of the bar with one hand at the shoulder and keep your other hand on your hip.",
+    "Press the bar up and forward until your arm is straight and your hand is above and slightly in front of your shoulder.",
+    "Lock out your elbow and push your shoulder blade around your ribs without shrugging.",
+    "Hold the bar steady for the planned time, with your trunk braced so that you do not lean to the side.",
+    "Lower the bar to your shoulder under control and switch arms."
+  ],
+  "formCues": [
+    "Keep the ribs down and the glutes squeezed so that you do not arch your lower back as you hold.",
+    "Push the shoulder away from your ear at the top; do not let it shrug up toward your neck.",
+    "Use a lighter load than for the press; holding for time is harder than a single repetition."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [
+    "shoulder_focus",
+    "shoulder_stability",
+    "push_day"
+  ],
+  "images": {
+    "main": "/images/exercises/landmine-single-arm-overhead-hold-main.webp"
+  }
+}

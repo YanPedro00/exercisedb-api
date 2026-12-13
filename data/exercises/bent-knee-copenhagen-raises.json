@@ -1,0 +1,51 @@
+{
+  "id": "bent-knee-copenhagen-raises",
+  "name": "Bent-Knee Copenhagen Raises",
+  "bodyPart": "core",
+  "target": "adductors",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "quadratus lumborum",
+    "transverse abdominis"
+  ],
+  "equipment": "flat bench",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A shorter-lever version of the Copenhagen plank raise. In a side plank with your top leg on a flat bench, you bend the knee of your lower leg and lift it up toward the bench, then lower it again. The inner thigh muscles and the obliques work as in the straight-leg version, with less load on the lower leg.",
+  "steps": [
+    "Lie on your side next to a flat bench and place the inside of your top leg or foot on it, with the top knee slightly bent or straight.",
+    "Prop yourself up on the elbow of your lower arm, directly under your shoulder.",
+    "Lift your hips so that your body forms a straight line from your head to your top leg, and bend the knee of your lower leg under you.",
+    "Raise the bent lower knee up toward the bench, keeping your hips high.",
+    "Lower the knee slowly without letting your hips drop, and repeat for the planned repetitions.",
+    "Rest, then switch sides."
+  ],
+  "formCues": [
+    "Use this version to build up to the straight-leg Copenhagen raise; the bent knee shortens the lever and lowers the load.",
+    "Keep your hips high and your body in one line; dropping the hips takes the load off the inner thighs.",
+    "Move slowly and stop if you feel a sharp pull in the groin; the adductors need a gentle build-up."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "core",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "core_focus",
+    "calisthenics",
+    "lower_back_safe",
+    "no_axial_load",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/bent-knee-copenhagen-raises-start.webp",
+    "peak": "/images/exercises/bent-knee-copenhagen-raises-peak.webp"
+  }
+}

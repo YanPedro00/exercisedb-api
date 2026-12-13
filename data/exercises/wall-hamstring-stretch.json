@@ -1,0 +1,43 @@
+{
+  "id": "wall-hamstring-stretch",
+  "name": "Wall Hamstring Stretch",
+  "bodyPart": "upper legs",
+  "target": "hamstrings",
+  "secondaryMuscles": [
+    "gastrocnemius"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A restful stretch for the back of the thigh: lying on your back with one leg raised and its heel resting on a wall, you let the hamstring lengthen under gravity. The wall holds the leg in place so you can relax and control the amount of stretch by how close you lie to it.",
+  "steps": [
+    "Lie on your back on the floor next to a wall or an open doorway, with your hips close to the wall.",
+    "Raise one leg and rest the heel on the wall with the knee as straight as you can comfortably get it.",
+    "Keep the other leg flat on the floor and your lower back relaxed.",
+    "Shuffle your hips closer to the wall to increase the stretch, or move away to ease it.",
+    "Breathe slowly and hold for the planned time while the hamstring relaxes.",
+    "Lower the leg and repeat on the other side."
+  ],
+  "formCues": [
+    "Keep your tailbone on the floor; lifting it off the floor takes the stretch out of the hamstring.",
+    "A slight bend in the knee is fine; straighten it only as far as feels comfortable.",
+    "Do not strain; the stretch should feel like a long pull, not sharp pain or tingling."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/wall-hamstring-stretch-main.webp"
+  }
+}

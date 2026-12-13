@@ -1,0 +1,47 @@
+{
+  "id": "single-arm-tricep-pushdown",
+  "name": "Single Arm Tricep Pushdown",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [
+    "forearm extensors"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A triceps isolation exercise performed one arm at a time on a cable machine with a single handle.",
+  "steps": [
+    "Attach a single handle to a high cable pulley.",
+    "Grasp the handle with one hand and keep your elbow pinned to your side.",
+    "Press the handle down until your arm is fully extended.",
+    "Squeeze the triceps at the bottom.",
+    "Slowly return to the start position.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Keep your elbow pinned to your side throughout.",
+    "Avoid leaning forward to add momentum.",
+    "Fully extend your arm at the bottom for a complete contraction."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/single-arm-tricep-pushdown-start.webp",
+    "peak": "/images/exercises/single-arm-tricep-pushdown-peak.webp"
+  }
+}

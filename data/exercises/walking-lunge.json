@@ -1,0 +1,48 @@
+{
+  "id": "walking-lunge",
+  "name": "Walking Lunge",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A traveling lunge stepping forward leg over leg, training the quads and glutes with an added balance challenge.",
+  "steps": [
+    "Stand tall with feet hip-width apart and hands on hips.",
+    "Step one foot forward into a long lunge.",
+    "Lower until both knees are around 90 degrees.",
+    "Drive through the front heel and step the back foot forward.",
+    "Continue alternating legs as you walk forward.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Lower until both knees reach about 90 degrees.",
+    "Keep your torso upright as you step.",
+    "Drive through your front heel to step forward smoothly."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/walking-lunge-start.webp",
+    "peak": "/images/exercises/walking-lunge-peak.webp"
+  }
+}

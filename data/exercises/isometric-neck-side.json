@@ -1,0 +1,39 @@
+{
+  "id": "isometric-neck-side",
+  "name": "Isometric Neck Lateral Flexion",
+  "bodyPart": "shoulders",
+  "target": "trapezius",
+  "secondaryMuscles": [],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A static side-neck drill using the hand as resistance against the head, training the sternocleidomastoid and scalene without hardware.",
+  "steps": [
+    "Sit or stand tall. Place the palm of one hand against the side of the head, above the ear.",
+    "Press the head into the hand while resisting equally with the hand — the head does not move.",
+    "Hold the isometric contraction for 5 to 10 seconds.",
+    "Release slowly, then repeat on the same side for the set.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Match the pressure; this is 50% effort, not a wrestling match.",
+    "Keep the jaw relaxed and the shoulders down."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "rehabilitation",
+    "strength"
+  ],
+  "tags": [
+    "shoulder_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/isometric-neck-side-main.webp"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "ez-bar-lying-tricep-extension",
+  "name": "EZ-Bar Lying Triceps Extension",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [],
+  "equipment": "ez bar",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A lying triceps extension performed with an EZ bar to isolate the triceps through a full range of motion.",
+  "steps": [
+    "Lie on a flat bench holding an EZ bar over your chest with a narrow grip.",
+    "Lower the bar toward your forehead by bending at the elbows.",
+    "Extend your arms back to the start.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep your upper arms vertical throughout so the triceps do the work.",
+    "The EZ bar's angled grip is easier on the wrists than a straight bar.",
+    "Lower slowly to protect the elbows."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/ez-bar-lying-tricep-extension-start.webp",
+    "peak": "/images/exercises/ez-bar-lying-tricep-extension-peak.webp"
+  }
+}

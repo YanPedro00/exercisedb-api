@@ -1,0 +1,41 @@
+{
+  "id": "bench-figure-4-glute-stretch",
+  "name": "Bench Figure-4 Glute Stretch",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gluteus medius"
+  ],
+  "equipment": "flat bench",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A seated stretch on a bench with one ankle crossed over the knee, hinging forward to target the glute.",
+  "steps": [
+    "Sit on the end of a bench.",
+    "Cross one ankle over the opposite knee.",
+    "Keep your back flat and hinge forward over the crossed leg.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Let the crossed knee fall open.",
+    "Hinge from the hips, keeping the chest open."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/bench-figure-4-glute-stretch-main.webp"
+  }
+}

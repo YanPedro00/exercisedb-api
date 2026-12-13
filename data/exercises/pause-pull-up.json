@@ -1,0 +1,51 @@
+{
+  "id": "pause-pull-up",
+  "name": "Pause Pull-Up",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "biceps brachii",
+    "posterior deltoid",
+    "rhomboids",
+    "trapezius"
+  ],
+  "equipment": "pull up bar",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A pull-up variation that adds a brief isometric hold at the top of the movement, with the chin over the bar, before lowering back down.",
+  "steps": [
+    "Hang from a pull-up bar with an overhand grip, arms fully extended.",
+    "Pull yourself up until your chin clears the bar.",
+    "Pause and hold that top position for a moment.",
+    "Lower yourself back down under control to a full hang.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "The pause removes momentum, so the pull is harder than a regular pull-up -- expect fewer reps.",
+    "Keep your shoulders engaged during the hold instead of relaxing into the bar.",
+    "Lower slowly instead of dropping straight into the next rep."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "calisthenics",
+    "pull_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/pause-pull-up-start.webp",
+    "peak": "/images/exercises/pause-pull-up-peak.webp"
+  }
+}

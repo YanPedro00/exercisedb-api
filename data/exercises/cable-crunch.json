@@ -1,0 +1,46 @@
+{
+  "id": "cable-crunch",
+  "name": "Cable Crunch",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "obliques",
+    "transverse abdominis"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A kneeling abdominal exercise flexing the spine against cable resistance, allowing progressive loading of the rectus abdominis.",
+  "steps": [
+    "Kneel in front of a cable machine with a rope attachment at the top.",
+    "Hold the rope near your forehead with elbows bent.",
+    "Crunch down by flexing your spine and bringing your elbows to your thighs.",
+    "Squeeze your abs hard at the bottom.",
+    "Return to the start position and repeat."
+  ],
+  "formCues": [
+    "Avoid pulling the rope down with your arms.",
+    "Keep your hips fixed so movement comes from the spine.",
+    "Exhale fully as you crunch down."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "lower_back_safe",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/cable-crunch-start.webp",
+    "peak": "/images/exercises/cable-crunch-peak.webp"
+  }
+}

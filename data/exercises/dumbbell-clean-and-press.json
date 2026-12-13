@@ -1,0 +1,44 @@
+{
+  "id": "dumbbell-clean-and-press",
+  "name": "Dumbbell Clean and Press",
+  "bodyPart": "full body",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "erector spinae",
+    "trapezius",
+    "triceps brachii"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "olympic",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "A full-body power exercise in which two dumbbells are cleaned to the shoulders and then pressed overhead in one flowing sequence. It builds explosive hip power and strong shoulders and triceps.",
+  "steps": [
+    "Stand with the feet hip-width apart and a dumbbell in each hand, hanging at your sides.",
+    "Hinge at the hips and bend the knees slightly to lower the dumbbells to just below the knees.",
+    "Explosively extend the hips and knees and shrug to pull the dumbbells up to the shoulders, catching them with the elbows forward.",
+    "Dip slightly at the knees and drive the dumbbells straight overhead until the arms are locked out.",
+    "Lower the dumbbells back to the shoulders, then to your sides, under control.",
+    "Repeat for the desired number of repetitions."
+  ],
+  "formCues": [
+    "Let the legs and hips produce the power; the arms only guide the dumbbells.",
+    "Keep the dumbbells close to the body on the way up.",
+    "Finish each press with the ribs down and the glutes tight."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "strength"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/dumbbell-clean-and-press-start.webp",
+    "peak": "/images/exercises/dumbbell-clean-and-press-peak.webp"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "90-90-switch",
+  "name": "90/90 Switch",
+  "bodyPart": "upper legs",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "adductors",
+    "gluteus maximus",
+    "gluteus medius"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A hip-mobility drill in which you sit with both knees bent at right angles and rotate your legs from one side to the other, keeping the 90/90 position on each side. It trains the internal and external rotation of both hips as you switch.",
+  "steps": [
+    "Sit on the floor with the front knee bent at 90 degrees and the back knee bent at 90 degrees, and place your hands behind you for support.",
+    "Sit tall and keep your trunk upright.",
+    "Lift both knees slightly and rotate your legs to the other side in a controlled movement, so that the front leg becomes the back leg.",
+    "Settle into the 90/90 position on the new side, using your hands for balance.",
+    "Switch back to the first side, and repeat for the planned repetitions.",
+    "Keep the movement slow and smooth, without forcing the hips."
+  ],
+  "formCues": [
+    "Keep your trunk tall; leaning back too far takes the work out of the hips.",
+    "Do the 90/90 hold first if you cannot reach the position on both sides.",
+    "Move slowly and stop if you feel pinching in the hip or pain in the knee."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching",
+    "warm_up"
+  ],
+  "images": {
+    "start": "/images/exercises/90-90-switch-start.webp",
+    "peak": "/images/exercises/90-90-switch-peak.webp"
+  }
+}

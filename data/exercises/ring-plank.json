@@ -1,0 +1,49 @@
+{
+  "id": "ring-plank",
+  "name": "Ring Plank",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "obliques",
+    "pectoralis major",
+    "serratus anterior"
+  ],
+  "equipment": "rings",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A plank held with the hands in gymnastic rings and the feet on the floor. The rings move freely, so the shoulders and trunk have to work harder to keep the body in a straight line.",
+  "steps": [
+    "Set the rings at about knee height and take hold of them with the arms straight under the shoulders.",
+    "Step the feet back into a plank, with the body in a straight line from head to heels.",
+    "Brace the abdominals and glutes and press the rings down and slightly out to keep them steady.",
+    "Hold the position without letting the hips sag or the rings drift apart.",
+    "Step the feet in and stand up to finish."
+  ],
+  "formCues": [
+    "Keep the rings directly under the shoulders; if they swing, place the feet wider.",
+    "Push the floor away through the rings so the shoulder blades stay wide.",
+    "Raise the rings to make the hold easier and lower them to make it harder."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "endurance"
+  ],
+  "tags": [
+    "core",
+    "calisthenics",
+    "lower_back_safe",
+    "knee_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "main": "/images/exercises/ring-plank-main.webp"
+  }
+}

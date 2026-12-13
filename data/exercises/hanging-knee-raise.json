@@ -1,0 +1,44 @@
+{
+  "id": "hanging-knee-raise",
+  "name": "Hanging Knee Raise",
+  "bodyPart": "core",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "forearm flexors",
+    "obliques"
+  ],
+  "equipment": "pull up bar",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A hanging core exercise on a pull-up bar that targets the lower abs and hip flexors with bent knees.",
+  "steps": [
+    "Hang from a pull-up bar with an overhand grip, arms fully extended.",
+    "Engage your core and raise your knees toward your chest.",
+    "Hold briefly at the top.",
+    "Lower your legs slowly back to the starting position.",
+    "Repeat for the desired reps."
+  ],
+  "formCues": [
+    "Avoid swinging — initiate the movement from your core.",
+    "Exhale as you raise your knees.",
+    "Progress to straight-leg raises when this feels easy."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "core_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/hanging-knee-raise-start.webp",
+    "peak": "/images/exercises/hanging-knee-raise-peak.webp"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "cossack-squat",
+  "name": "Cossack Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "adductors",
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 6,
+  "shortDescription": "A wide-stance lateral squat that sinks the body deep over one bent leg while the other stays straight, training single-leg strength, hip mobility, and adductor flexibility.",
+  "steps": [
+    "Stand in a wide stance with toes turned slightly out.",
+    "Shift your weight to one side, bending that knee and sinking into a deep squat.",
+    "Keep the trailing leg straight with the heel down and toes up.",
+    "Sink as low as your mobility allows, keeping the chest tall.",
+    "Drive through the bent leg back to center, then repeat to the other side."
+  ],
+  "formCues": [
+    "Keep the working heel planted -- do not roll onto the toes.",
+    "Point the straight leg's toes up to keep tension in the adductors.",
+    "Hold a light weight at your chest for a counterbalance if needed."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [],
+  "images": {
+    "start": "/images/exercises/cossack-squat-start.webp",
+    "peak": "/images/exercises/cossack-squat-peak.webp"
+  }
+}

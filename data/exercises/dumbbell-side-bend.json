@@ -1,0 +1,44 @@
+{
+  "id": "dumbbell-side-bend",
+  "name": "Dumbbell Side Bend",
+  "bodyPart": "core",
+  "target": "obliques",
+  "secondaryMuscles": [
+    "erector spinae",
+    "quadratus lumborum",
+    "transverse abdominis"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A standing oblique isolation exercise using a dumbbell to develop lateral core strength and stability.",
+  "steps": [
+    "Stand upright holding a dumbbell in one hand at your side.",
+    "Keep the opposite hand on your hip or behind your head.",
+    "Bend laterally toward the dumbbell side, lowering it along your thigh.",
+    "Return to upright, then bend to the opposite side using only your obliques.",
+    "Complete all reps per side."
+  ],
+  "formCues": [
+    "Avoid leaning forward or backward — move strictly sideways.",
+    "Use a controlled tempo in both directions.",
+    "Keep the weight close to your leg throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "core_focus"
+  ],
+  "images": {
+    "start": "/images/exercises/dumbbell-side-bend-start.webp",
+    "peak": "/images/exercises/dumbbell-side-bend-peak.webp"
+  }
+}

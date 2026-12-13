@@ -1,0 +1,48 @@
+{
+  "id": "cable-pull-through",
+  "name": "Cable Pull-Through",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "erector spinae"
+  ],
+  "equipment": "cable",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A cable-resisted hip hinge performed facing away from a low pulley, loading the glutes and hamstrings without placing a bar across the spine.",
+  "steps": [
+    "Attach a rope to the low pulley and stand facing away from the machine with the rope between the legs.",
+    "Step forward until the cable is taut, then brace the trunk and soften the knees.",
+    "Push the hips back while keeping the spine neutral and the arms long.",
+    "Drive the hips forward and squeeze the glutes to stand tall.",
+    "Reverse into the next hinge without letting the weight stack slam down."
+  ],
+  "formCues": [
+    "Think hips back and hips through; the arms only hold the rope.",
+    "Keep the shins nearly vertical so the movement stays a hinge rather than a squat.",
+    "Finish tall without leaning backwards at lockout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "glute_focus",
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/cable-pull-through-start.webp",
+    "peak": "/images/exercises/cable-pull-through-peak.webp"
+  }
+}

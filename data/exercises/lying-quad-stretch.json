@@ -1,0 +1,43 @@
+{
+  "id": "lying-quad-stretch",
+  "name": "Lying Quad Stretch",
+  "bodyPart": "upper legs",
+  "target": "quadriceps",
+  "secondaryMuscles": [
+    "hip flexors"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A floor stretch for the front of the thigh: lying on your side, you bend the top knee and pull the heel toward your glute with your hand. Lying down takes balance out of the stretch, so you can relax and let the quadriceps lengthen.",
+  "steps": [
+    "Lie on your side with your legs straight and your head resting on your lower arm.",
+    "Bend your top knee and take hold of that foot or ankle with your top hand.",
+    "Gently pull your heel toward your glute, keeping your knees close together.",
+    "Tuck your pelvis slightly so your lower back does not arch.",
+    "Hold the stretch for the planned time while breathing slowly.",
+    "Release the foot, roll to the other side and repeat."
+  ],
+  "formCues": [
+    "Keep the knees side by side; letting the top knee drift forward turns it into a hip stretch.",
+    "Do not pull the heel hard; ease into a stretch you feel in the front of the thigh, not in the knee.",
+    "If you cannot reach the foot, loop a towel or strap around the ankle and pull on that."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/lying-quad-stretch-main.webp"
+  }
+}

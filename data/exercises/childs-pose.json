@@ -1,0 +1,40 @@
+{
+  "id": "childs-pose",
+  "name": "Child's Pose",
+  "bodyPart": "back",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "trapezius"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A kneeling rest stretch that lengthens the lats, lower back and shoulders with the arms reaching forward.",
+  "steps": [
+    "Kneel and sit your hips back toward your heels.",
+    "Fold your torso forward over your thighs.",
+    "Reach both arms out long on the floor in front.",
+    "Hold for 20 to 30 seconds, breathing steadily."
+  ],
+  "formCues": [
+    "Spread your knees wider to rest your chest lower.",
+    "Relax and keep breathing throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/childs-pose-main.webp"
+  }
+}

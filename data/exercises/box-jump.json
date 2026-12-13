@@ -1,0 +1,45 @@
+{
+  "id": "box-jump",
+  "name": "Box Jump",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gastrocnemius",
+    "hamstrings",
+    "soleus"
+  ],
+  "equipment": "plyo box",
+  "difficulty": "intermediate",
+  "category": "plyometrics",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 7,
+  "shortDescription": "A plyometric jump from a quarter-squat onto a stable box, training lower-body power.",
+  "steps": [
+    "Stand a foot in front of a sturdy box with feet shoulder-width.",
+    "Drop into a quarter-squat and swing the arms back.",
+    "Drive the arms up and explode off the floor onto the box.",
+    "Land softly with both feet flat and knees bent.",
+    "Step down — do not jump down — and reset."
+  ],
+  "formCues": [
+    "Always step down — repeated drop-landings stress the Achilles.",
+    "Land softly with the whole foot, knees tracking over the toes.",
+    "Pick a box height you can clear cleanly without piking the hips."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power"
+  ],
+  "tags": [
+    "leg_day",
+    "conditioning"
+  ],
+  "images": {
+    "start": "/images/exercises/box-jump-start.webp",
+    "peak": "/images/exercises/box-jump-peak.webp"
+  }
+}

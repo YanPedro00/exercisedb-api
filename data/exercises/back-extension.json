@@ -1,0 +1,46 @@
+{
+  "id": "back-extension",
+  "name": "Back Extension",
+  "bodyPart": "back",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "hamstrings"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "An isolation movement targeting the lower back erector spinae on a hyperextension bench.",
+  "steps": [
+    "Lie face down on a hyperextension bench with hips at the pad edge.",
+    "Lower your upper body toward the floor.",
+    "Raise your torso back up until your body is straight.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep movements controlled.",
+    "Do not hyperextend beyond neutral spine."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "rehabilitation"
+  ],
+  "tags": [
+    "leg_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/back-extension-start.webp",
+    "peak": "/images/exercises/back-extension-peak.webp"
+  }
+}

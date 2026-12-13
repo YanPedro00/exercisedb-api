@@ -1,0 +1,48 @@
+{
+  "id": "close-grip-bench-press",
+  "name": "Close-Grip Bench Press",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "pectoralis major"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A bench press variation with a narrow grip that shifts the emphasis to the triceps.",
+  "steps": [
+    "Lie on a flat bench and grip the barbell with hands shoulder-width apart.",
+    "Lower the bar to your lower chest keeping elbows close to your sides.",
+    "Press back up to full extension.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Keep elbows tucked to maximize triceps activation.",
+    "Avoid too-narrow a grip to prevent wrist strain."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "arm_day",
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/close-grip-bench-press-start.webp",
+    "peak": "/images/exercises/close-grip-bench-press-peak.webp"
+  }
+}

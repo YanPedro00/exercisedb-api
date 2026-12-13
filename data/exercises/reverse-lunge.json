@@ -1,0 +1,46 @@
+{
+  "id": "reverse-lunge",
+  "name": "Reverse Lunge",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A lunge variation stepping backward for better knee stability.",
+  "steps": [
+    "Stand holding dumbbells at your sides.",
+    "Step one leg back and lower your knee toward the floor.",
+    "Lower until your front thigh is parallel to the floor.",
+    "Push through your front heel to return to standing.",
+    "Repeat on both sides."
+  ],
+  "formCues": [
+    "Keep the front knee tracking in line with your toes.",
+    "Stay upright through the torso rather than leaning forward.",
+    "Lower the back knee softly instead of dropping it to the floor."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load",
+    "knee_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/reverse-lunge-start.webp",
+    "peak": "/images/exercises/reverse-lunge-peak.webp"
+  }
+}

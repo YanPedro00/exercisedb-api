@@ -1,0 +1,47 @@
+{
+  "id": "trx-lunge",
+  "name": "TRX Lunge",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "suspension trainer",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A beginner-friendly unilateral lower body exercise using a suspension trainer to target the quadriceps and glutes, while also engaging the hamstrings and gluteus medius for stability.",
+  "steps": [
+    "Stand facing away from the anchor point with the suspension trainer straps behind you, hands on your hips or free for balance.",
+    "Place the top of one foot in the foot cradles and extend that leg behind you.",
+    "Brace your core and lower your body by bending the front knee, keeping your torso upright.",
+    "Descend until your front thigh is parallel to the floor or just below, maintaining tension on the suspension trainer.",
+    "Drive through your front heel to return to the starting position, extending the front leg.",
+    "Complete all reps on one side, then switch legs and repeat per side."
+  ],
+  "formCues": [
+    "Keep your front knee tracking over your toes, avoiding inward collapse.",
+    "Maintain a neutral spine throughout the movement, preventing excessive arching or rounding.",
+    "Control the eccentric (lowering) phase to maximize muscle engagement.",
+    "Adjust your distance from the anchor point to modify difficulty."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "endurance"
+  ],
+  "tags": [
+    "leg_day",
+    "calisthenics"
+  ],
+  "images": {
+    "start": "/images/exercises/trx-lunge-start.webp",
+    "peak": "/images/exercises/trx-lunge-peak.webp"
+  }
+}

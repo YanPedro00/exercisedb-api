@@ -1,0 +1,47 @@
+{
+  "id": "one-arm-kettlebell-bicep-curl",
+  "name": "One Arm Kettlebell Bicep Curl",
+  "bodyPart": "upper arms",
+  "target": "biceps brachii",
+  "secondaryMuscles": [
+    "brachialis",
+    "forearm flexors"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "pull",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A unilateral kettlebell exercise isolating the biceps, with the offset load adding forearm and grip demand.",
+  "steps": [
+    "Stand tall holding a kettlebell in one hand.",
+    "Keep your elbow pinned to your side.",
+    "Curl the kettlebell toward your shoulder by flexing your bicep.",
+    "Squeeze at the top of the movement.",
+    "Lower the kettlebell with control.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Keep your wrist straight as the offset weight shifts through the curl.",
+    "Brace your core to resist leaning away from the working side.",
+    "Avoid swinging the kettlebell up with your hips."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load"
+  ],
+  "images": {
+    "start": "/images/exercises/one-arm-kettlebell-bicep-curl-start.webp",
+    "peak": "/images/exercises/one-arm-kettlebell-bicep-curl-peak.webp"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "dumbbell-pistol-squat",
+  "name": "Dumbbell Pistol Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gluteus medius",
+    "hamstrings"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "advanced",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "The Dumbbell Pistol Squat is an advanced single-leg squat variation that builds significant lower body strength, balance, and mobility, primarily targeting the quadriceps and glutes.",
+  "steps": [
+    "Stand tall, holding a dumbbell in each hand with your arms hanging at your sides.",
+    "Lift one leg straight out in front of you, keeping it extended throughout the movement.",
+    "Lower your body by bending the knee of your standing leg, keeping your chest up and back straight.",
+    "Descend until your glutes are close to your heel or your thigh is parallel to the floor, maintaining balance.",
+    "Push through your heel to return to the starting position, extending your standing leg fully.",
+    "Complete all reps on one side, then switch legs and repeat for the other side per set."
+  ],
+  "formCues": [
+    "Start with bodyweight pistol squats to master the movement pattern before adding dumbbells.",
+    "Let the dumbbells hang straight down at your sides and keep your chest up to stay balanced over the working foot.",
+    "Focus on controlling the eccentric (lowering) phase to improve stability and strength.",
+    "Elevate your heel slightly on a small plate if ankle mobility is a limiting factor."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "hypertrophy"
+  ],
+  "tags": [
+    "leg_day"
+  ],
+  "images": {
+    "start": "/images/exercises/dumbbell-pistol-squat-start.webp",
+    "peak": "/images/exercises/dumbbell-pistol-squat-peak.webp"
+  }
+}

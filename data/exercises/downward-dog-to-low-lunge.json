@@ -1,0 +1,44 @@
+{
+  "id": "downward-dog-to-low-lunge",
+  "name": "Downward Dog to Low Lunge",
+  "bodyPart": "upper legs",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "quadriceps"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "The standard step-through: from downward dog one foot travels forward between the hands into a low lunge, then returns. It opens the hip flexor of the trailing leg and rehearses the transition used throughout flow practice.",
+  "steps": [
+    "Start in downward dog with the hands shoulder-width apart.",
+    "Shift the weight forward and step one foot up between the hands.",
+    "Lower the back knee to the floor and sink the hips into a low lunge.",
+    "Press back through the hands, lift the back knee and step the front foot back to downward dog.",
+    "Repeat on the other side and keep alternating."
+  ],
+  "formCues": [
+    "Step the foot all the way to the hands rather than landing short and shuffling.",
+    "Pad the back knee with a folded mat if the floor is hard.",
+    "Keep the front knee above the ankle when the hips sink."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "start": "/images/exercises/downward-dog-to-low-lunge-start.webp",
+    "peak": "/images/exercises/downward-dog-to-low-lunge-peak.webp"
+  }
+}

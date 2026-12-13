@@ -1,0 +1,44 @@
+{
+  "id": "side-lying-hip-abduction",
+  "name": "Side-Lying Hip Abduction",
+  "bodyPart": "upper legs",
+  "target": "abductors",
+  "secondaryMuscles": [],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 3.5,
+  "shortDescription": "A bodyweight isolation exercise targeting the gluteus medius and hip abductors.",
+  "steps": [
+    "Lie on your side with legs stacked.",
+    "Keep the bottom leg slightly bent.",
+    "Raise the top leg toward the ceiling.",
+    "Lower under control.",
+    "Repeat on both sides."
+  ],
+  "formCues": [
+    "Keep hips stacked throughout.",
+    "Avoid tilting the pelvis."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "rehabilitation"
+  ],
+  "tags": [
+    "leg_day",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/side-lying-hip-abduction-start.webp",
+    "peak": "/images/exercises/side-lying-hip-abduction-peak.webp"
+  }
+}

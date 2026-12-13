@@ -1,0 +1,45 @@
+{
+  "id": "plate-pullover",
+  "name": "Plate Pullover",
+  "bodyPart": "back",
+  "target": "latissimus dorsi",
+  "secondaryMuscles": [
+    "serratus anterior",
+    "triceps brachii"
+  ],
+  "equipment": "plates",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A pullover holding a weight plate, working the lats, chest, and serratus.",
+  "steps": [
+    "Lie flat on a bench holding a plate with both hands.",
+    "Press the plate over the chest with arms nearly straight.",
+    "Lower the plate back in an arc behind the head until you feel a stretch.",
+    "Pull the plate back over the chest along the same arc.",
+    "Repeat for the prescribed reps."
+  ],
+  "formCues": [
+    "Keep the elbows soft but locked at the same angle.",
+    "Stop at the bottom of your clean range — no excessive shoulder stretch.",
+    "Plant the feet firmly for stability."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "pull_day",
+    "push_day",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/plate-pullover-start.webp",
+    "peak": "/images/exercises/plate-pullover-peak.webp"
+  }
+}

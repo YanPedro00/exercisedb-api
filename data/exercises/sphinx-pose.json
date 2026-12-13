@@ -1,0 +1,43 @@
+{
+  "id": "sphinx-pose",
+  "name": "Sphinx Pose",
+  "bodyPart": "core",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "hip flexors",
+    "pectoralis major"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "isolation",
+  "forceType": "static",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A gentle prone backbend on the forearms: the elbows stay under the shoulders and the chest lifts, so the lower back extends without any strain from the arms.",
+  "steps": [
+    "Lie face down and place the forearms on the floor with the elbows directly under the shoulders.",
+    "Press the forearms and the tops of the feet down and lift the chest.",
+    "Draw the shoulders away from the ears and lengthen the back of the neck.",
+    "Hold the position for the prescribed time, breathing into the front of the chest.",
+    "Lower the chest to the floor and rest."
+  ],
+  "formCues": [
+    "Slide the elbows slightly forward for a gentler bend, back for a deeper one.",
+    "Keep the glutes soft so the lower back does not clench.",
+    "Stop where the position feels like a stretch, not like a pinch."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/sphinx-pose-main.webp"
+  }
+}

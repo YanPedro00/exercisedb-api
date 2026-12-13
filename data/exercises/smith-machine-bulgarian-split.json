@@ -1,0 +1,47 @@
+{
+  "id": "smith-machine-bulgarian-split",
+  "name": "Smith Machine Bulgarian Split Squat",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "hamstrings"
+  ],
+  "equipment": "smith machine",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A Bulgarian split squat performed in a Smith machine for added stability and load control.",
+  "steps": [
+    "Set up a bench behind the Smith machine. Rest the bar on your traps.",
+    "Place the rear foot on the bench and front foot forward.",
+    "Lower your back knee toward the floor.",
+    "Push through the front heel to return.",
+    "Repeat on both sides."
+  ],
+  "formCues": [
+    "The Smith machine guides the bar path.",
+    "Focus on keeping front knee tracking over toes."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "lower_back_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "knee_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/smith-machine-bulgarian-split-start.webp",
+    "peak": "/images/exercises/smith-machine-bulgarian-split-peak.webp"
+  }
+}

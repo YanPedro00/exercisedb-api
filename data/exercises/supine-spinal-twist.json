@@ -1,0 +1,41 @@
+{
+  "id": "supine-spinal-twist",
+  "name": "Supine Spinal Twist",
+  "bodyPart": "back",
+  "target": "erector spinae",
+  "secondaryMuscles": [
+    "gluteus maximus"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "stretching",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A lying twist that stretches the lower back, glutes and obliques by dropping a bent knee across the body.",
+  "steps": [
+    "Lie on your back and bend one knee toward your chest.",
+    "Guide that knee across your body toward the floor.",
+    "Stretch your arms out wide and turn your head away.",
+    "Hold for 20 to 30 seconds, breathing steadily.",
+    "Switch sides and repeat."
+  ],
+  "formCues": [
+    "Keep both shoulders on the floor.",
+    "Relax and keep breathing throughout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "mobility"
+  ],
+  "tags": [
+    "mobility",
+    "stretching"
+  ],
+  "images": {
+    "main": "/images/exercises/supine-spinal-twist-main.webp"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "kb-step-up-to-balance",
+  "name": "Kettlebell Step-Up to Balance",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "forearm flexors",
+    "gastrocnemius",
+    "gluteus medius",
+    "hip flexors"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A loaded version of the step-up to balance: holding a kettlebell in each hand, you step onto a low platform, drive the free knee up in front of you and stand tall on the working leg before stepping back down. The quadriceps and glutes lift the body and the weights while the hips and ankle keep you steady.",
+  "steps": [
+    "Stand facing a low, stable step or bench with a kettlebell in each hand, arms hanging at your sides.",
+    "Place one foot flat on top of the step.",
+    "Press through the whole of the front foot and straighten that leg to lift your body onto the step.",
+    "As you rise, drive the other knee up in front of you until the thigh is about hip height.",
+    "Stand tall on the working leg and hold the knee-up position for a moment without leaning back.",
+    "Lower the free foot back to the floor under control, then step the working leg down as well and repeat; switch legs after the planned repetitions."
+  ],
+  "formCues": [
+    "Keep the weights hanging at your sides and still; swinging them or pulling them up with your arms takes the work away from the legs.",
+    "Keep your trunk upright and your hips level during the balance hold rather than tilting toward the lifted knee.",
+    "Start with light weights and a low step; add load only when you can hold the balance position without wobbling."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "hypertrophy"
+  ],
+  "tags": [
+    "shoulder_safe",
+    "lower_back_safe",
+    "no_axial_load",
+    "knee_safe",
+    "requires_bench",
+    "core"
+  ],
+  "images": {
+    "start": "/images/exercises/kb-step-up-to-balance-start.webp",
+    "peak": "/images/exercises/kb-step-up-to-balance-peak.webp"
+  }
+}

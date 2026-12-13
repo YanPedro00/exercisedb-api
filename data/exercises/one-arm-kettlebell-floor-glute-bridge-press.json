@@ -1,0 +1,49 @@
+{
+  "id": "one-arm-kettlebell-floor-glute-bridge-press",
+  "name": "One Arm Kettlebell Floor Glute Bridge Press",
+  "bodyPart": "chest",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "hamstrings",
+    "triceps brachii"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A combined glute bridge and single-arm floor press, training the glutes and chest in one movement.",
+  "steps": [
+    "Lie on your back with knees bent and feet flat on the floor.",
+    "Hold a kettlebell in one hand at your shoulder.",
+    "Drive your hips up into a glute bridge.",
+    "Press the kettlebell straight up toward the ceiling.",
+    "Lower the kettlebell and your hips with control.",
+    "Complete reps on one side, then switch."
+  ],
+  "formCues": [
+    "Hold the bridge steady at the top while pressing.",
+    "Keep your wrist straight and stacked under the kettlebell.",
+    "Extend your free arm along the floor for extra stability."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/one-arm-kettlebell-floor-glute-bridge-press-start.webp",
+    "peak": "/images/exercises/one-arm-kettlebell-floor-glute-bridge-press-peak.webp"
+  }
+}

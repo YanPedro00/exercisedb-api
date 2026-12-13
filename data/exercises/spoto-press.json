@@ -1,0 +1,49 @@
+{
+  "id": "spoto-press",
+  "name": "Spoto Press",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "triceps brachii"
+  ],
+  "equipment": "barbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A bench press variation pausing the bar just above the chest to build control and pressing power.",
+  "steps": [
+    "Lie on a flat bench and grip the barbell slightly wider than shoulders.",
+    "Unrack the bar and hold it over your chest with arms extended.",
+    "Lower the bar until it is one inch above your chest.",
+    "Pause there for a full second without touching the chest.",
+    "Press the bar back up until your arms are extended.",
+    "Repeat for the desired number of reps."
+  ],
+  "formCues": [
+    "Keep your shoulder blades retracted and pinned to the bench.",
+    "Hold the bar motionless during the pause instead of letting it drift.",
+    "Use a lighter load than your standard bench press."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/spoto-press-start.webp",
+    "peak": "/images/exercises/spoto-press-peak.webp"
+  }
+}

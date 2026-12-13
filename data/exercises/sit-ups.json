@@ -1,0 +1,47 @@
+{
+  "id": "sit-ups",
+  "name": "Sit-Ups",
+  "bodyPart": "core",
+  "target": "hip flexors",
+  "secondaryMuscles": [
+    "obliques"
+  ],
+  "equipment": "",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "pull",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": true,
+  "met": 5,
+  "shortDescription": "A classic abdominal exercise with a full range of motion.",
+  "steps": [
+    "Lie on your back with knees bent and feet anchored.",
+    "Cross your arms over your chest or place hands behind your head.",
+    "Sit all the way up until your torso is upright.",
+    "Lower back down with control.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Avoid pulling on your neck when your hands are behind your head.",
+    "Roll up through the spine rather than jerking with momentum.",
+    "Exhale on the way up to reinforce the abdominal contraction."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "endurance"
+  ],
+  "tags": [
+    "core",
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "start": "/images/exercises/sit-ups-start.webp",
+    "peak": "/images/exercises/sit-ups-peak.webp"
+  }
+}

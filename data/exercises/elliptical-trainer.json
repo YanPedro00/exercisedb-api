@@ -1,0 +1,50 @@
+{
+  "id": "elliptical-trainer",
+  "name": "Elliptical Trainer",
+  "bodyPart": "full body",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "gastrocnemius",
+    "hamstrings",
+    "latissimus dorsi",
+    "pectoralis major",
+    "soleus",
+    "triceps brachii"
+  ],
+  "equipment": "elliptical",
+  "difficulty": "beginner",
+  "category": "cardio",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 8,
+  "shortDescription": "A low-impact cardio machine movement in which the feet trace a continuous oval on the foot plates while the moving handles push and pull, working the legs and upper body together.",
+  "steps": [
+    "Step onto the foot plates one at a time, holding the fixed centre post until you are steady, then take a moving handle in each hand.",
+    "Start the pedals turning forward, keeping your whole foot down on the plate rather than lifting your heel.",
+    "Push one handle away as the opposite foot travels forward, and pull the other back, so the arms and legs work in opposition.",
+    "Stand tall with your hips over the pedals and your core braced instead of hanging back on the handles.",
+    "Set the resistance and ramp so you can hold a smooth stride, and continue for the desired time or distance."
+  ],
+  "formCues": [
+    "Drive the handles rather than letting the legs push them for you — the arm work is most of what makes the elliptical a full-body machine.",
+    "Keep your heels down on the plates. Riding on the toes cramps the calves and cuts the glutes out of the stride.",
+    "Pedalling backwards for part of the session shifts the emphasis toward the hamstrings and glutes and breaks up a long steady effort."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance"
+  ],
+  "tags": [
+    "full_body",
+    "conditioning",
+    "no_axial_load",
+    "knee_safe",
+    "lower_back_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/elliptical-trainer-main.webp"
+  }
+}

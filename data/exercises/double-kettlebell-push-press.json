@@ -1,0 +1,49 @@
+{
+  "id": "double-kettlebell-push-press",
+  "name": "Double Kettlebell Push Press",
+  "bodyPart": "shoulders",
+  "target": "anterior deltoid",
+  "secondaryMuscles": [
+    "gluteus maximus",
+    "lateral deltoid",
+    "quadriceps",
+    "triceps brachii"
+  ],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A push press with two kettlebells in the rack. The leg drive (single dip) lets you launch heavier loads overhead than a strict press — the middle tier between strict OHP and full jerk.",
+  "steps": [
+    "Stand with two kettlebells racked at the shoulders, elbows down and tucked.",
+    "Feet shoulder-width, core braced.",
+    "Dip the knees slightly while keeping the torso vertical.",
+    "Explosively extend the legs and press both bells overhead in one motion.",
+    "Lock out with the bells over the mid-foot.",
+    "Lower back to the rack under control.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "Only ONE dip — if you re-bend the knees under the bell, that is a jerk.",
+    "Drive from the legs, the arms finish.",
+    "The torso stays vertical throughout; no lean."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "strength",
+    "hypertrophy"
+  ],
+  "tags": [
+    "push_day"
+  ],
+  "images": {
+    "start": "/images/exercises/double-kettlebell-push-press-start.webp",
+    "peak": "/images/exercises/double-kettlebell-push-press-peak.webp"
+  }
+}

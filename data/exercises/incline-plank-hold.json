@@ -1,0 +1,51 @@
+{
+  "id": "incline-plank-hold",
+  "name": "Incline Plank Hold",
+  "bodyPart": "core",
+  "target": "rectus abdominis",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "obliques",
+    "serratus anterior"
+  ],
+  "equipment": "flat bench",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "An easier version of the plank: with your forearms resting on a flat bench and your feet on the floor, you hold your body in a straight line from head to heels. The raised hands reduce the load on the shoulders and make it a good starting point for the full plank.",
+  "steps": [
+    "Place your forearms on a flat bench, with your elbows directly under your shoulders.",
+    "Step your feet back until your body forms a straight line from head to heels.",
+    "Squeeze your glutes and pull your belly button toward your spine to keep your hips level.",
+    "Keep your neck long and look at a point on the bench slightly ahead of your hands.",
+    "Hold the position for the planned time while breathing steadily.",
+    "Step your feet in to finish."
+  ],
+  "formCues": [
+    "Do not let your hips sag toward the bench or pike up; your body should stay in one straight line.",
+    "Press your forearms into the bench and push the bench away to keep your shoulder blades wide.",
+    "Step your feet further back to make it harder, or closer to make it easier; make sure the bench cannot slide."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "endurance",
+    "strength"
+  ],
+  "tags": [
+    "core",
+    "calisthenics",
+    "lower_back_safe",
+    "knee_safe",
+    "no_axial_load",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "main": "/images/exercises/incline-plank-hold-main.webp"
+  }
+}

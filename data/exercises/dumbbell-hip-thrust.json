@@ -1,0 +1,47 @@
+{
+  "id": "dumbbell-hip-thrust",
+  "name": "Dumbbell Hip Thrust",
+  "bodyPart": "upper legs",
+  "target": "gluteus maximus",
+  "secondaryMuscles": [
+    "hamstrings",
+    "quadriceps"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "The Dumbbell Hip Thrust is a highly effective compound exercise for building strong glutes and hamstrings, performed by thrusting the hips upwards with a dumbbell across the pelvis.",
+  "steps": [
+    "Sit on the floor with your upper back against a bench, knees bent, feet flat, and a dumbbell across your hips.",
+    "Brace your core and drive through your heels, lifting your hips off the floor until your body forms a straight line from shoulders to knees.",
+    "Squeeze your glutes powerfully at the top of the movement, ensuring full hip extension.",
+    "Slowly lower your hips back down to the starting position with control, maintaining tension.",
+    "Repeat for the desired number of repetitions."
+  ],
+  "formCues": [
+    "Keep your chin tucked towards your chest to maintain a neutral spine throughout the movement.",
+    "Focus on driving through your heels to maximize glute activation.",
+    "Control the eccentric (lowering) phase to enhance muscle growth.",
+    "Use a pad or towel under the dumbbell for comfort."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "leg_day",
+    "glute_focus",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/dumbbell-hip-thrust-start.webp",
+    "peak": "/images/exercises/dumbbell-hip-thrust-peak.webp"
+  }
+}

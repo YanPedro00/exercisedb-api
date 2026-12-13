@@ -1,0 +1,47 @@
+{
+  "id": "ring-dead-hang",
+  "name": "Ring Dead Hang",
+  "bodyPart": "back",
+  "target": "forearm flexors",
+  "secondaryMuscles": [
+    "latissimus dorsi",
+    "rectus abdominis",
+    "trapezius"
+  ],
+  "equipment": "rings",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "static",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 4.5,
+  "shortDescription": "A passive hang from gymnastic rings. The free-rotating grip recruits more stabilisers in the hands, forearms, and shoulder girdle than a fixed bar.",
+  "steps": [
+    "Grip a pair of gymnastic rings with a neutral grip, palms facing each other.",
+    "Hang with your arms fully extended and feet off the ground.",
+    "Let the rings rotate naturally; do not fight the grip.",
+    "Keep your shoulders engaged (no shrug to the ears) and core lightly braced.",
+    "Hold for the desired duration."
+  ],
+  "formCues": [
+    "Breathe steadily rather than holding your breath.",
+    "Build hold duration gradually as your grip strengthens.",
+    "Step down under control before your grip fails completely."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "knee_safe",
+    "shoulder_safe",
+    "no_axial_load",
+    "lower_back_safe"
+  ],
+  "images": {
+    "main": "/images/exercises/ring-dead-hang-main.webp"
+  }
+}

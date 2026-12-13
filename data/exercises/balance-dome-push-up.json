@@ -1,0 +1,50 @@
+{
+  "id": "balance-dome-push-up",
+  "name": "Balance Dome Push-Up",
+  "bodyPart": "chest",
+  "target": "pectoralis major",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "rectus abdominis",
+    "serratus anterior"
+  ],
+  "equipment": "bosu ball",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A push-up with the hands on a balance dome turned flat side up. The dome tilts under your hands, so the chest, shoulders and triceps press you up while the shoulder stabilisers and the trunk keep you steady.",
+  "steps": [
+    "Turn the balance dome over so that its flat platform faces up, and place your hands on the platform at about shoulder-width.",
+    "Step your feet back into a high plank with your body in a straight line from head to heels.",
+    "Brace your trunk and lower your chest toward the platform by bending your elbows.",
+    "Lower until your chest is just above the platform, keeping your elbows about 45 degrees from your body.",
+    "Press the platform away to straighten your arms, keeping the dome as level as you can.",
+    "Repeat for the planned repetitions."
+  ],
+  "formCues": [
+    "Do plain push-ups first; the dome adds instability to a movement you should already control.",
+    "Keep your hips level and do not let the dome tilt to one side; look slightly ahead of your hands.",
+    "Place the dome on a non-slip floor and make sure the platform is flat before you put your weight on it."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "strength",
+    "hypertrophy"
+  ],
+  "tags": [
+    "push_day",
+    "calisthenics",
+    "lower_back_safe",
+    "no_axial_load",
+    "shoulder_stability"
+  ],
+  "images": {
+    "start": "/images/exercises/balance-dome-push-up-start.webp",
+    "peak": "/images/exercises/balance-dome-push-up-peak.webp"
+  }
+}

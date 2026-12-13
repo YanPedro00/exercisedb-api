@@ -1,0 +1,49 @@
+{
+  "id": "medicine-ball-side-throw",
+  "name": "Medicine Ball Side Throw",
+  "bodyPart": "core",
+  "target": "obliques",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "gluteus maximus",
+    "pectoralis major",
+    "rectus abdominis"
+  ],
+  "equipment": "medicine ball",
+  "difficulty": "beginner",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "dynamic",
+  "compound": true,
+  "unilateral": true,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A rotational power exercise: standing side-on with a medicine ball held at your hip, you turn your hips and torso and throw the ball out to the side with both hands. The obliques and the rest of the trunk turn the body, and the hips start the rotation.",
+  "steps": [
+    "Stand with your feet a little wider than shoulder-width, holding a medicine ball with both hands in front of your torso.",
+    "Turn your torso and the ball toward your back hip, bending your knees slightly and keeping your chest up.",
+    "Start the throw by turning your back hip forward and pivoting on the ball of your back foot.",
+    "Let your torso and arms follow, throwing the ball out to the side with both hands.",
+    "Finish facing the direction of the throw with your arms extended.",
+    "Retrieve the ball, reset, and repeat for the planned repetitions, then switch sides."
+  ],
+  "formCues": [
+    "Start the throw from the hips, not the arms; the trunk and arms should follow the hip turn.",
+    "Throw explosively, but keep your back neutral as you rotate rather than bending sideways.",
+    "Use a ball light enough to throw fast; a heavy ball slows the rotation and turns it into a push."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "power",
+    "core"
+  ],
+  "tags": [
+    "core",
+    "core_focus",
+    "ballistic"
+  ],
+  "images": {
+    "start": "/images/exercises/medicine-ball-side-throw-start.webp",
+    "peak": "/images/exercises/medicine-ball-side-throw-peak.webp"
+  }
+}

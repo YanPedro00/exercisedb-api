@@ -1,0 +1,41 @@
+{
+  "id": "kettlebell-skull-crusher",
+  "name": "Kettlebell Skull Crusher",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [],
+  "equipment": "kettlebell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "isolation",
+  "forceType": "push",
+  "compound": false,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 5,
+  "shortDescription": "A skull crusher lying on the floor, holding a kettlebell by the horns with both hands. The offset mass hangs below the wrists, adding a grip and control challenge.",
+  "steps": [
+    "Lie on your back on the floor with your knees bent and feet flat, holding a kettlebell by the horns with both hands, arms extended above the chest.",
+    "Bend the elbows to lower the bell in a controlled arc past your forehead to behind your head, until it nearly touches the floor.",
+    "Keep the upper arms still, angled slightly back toward your head; only the forearms move.",
+    "Extend the elbows to press the bell back up.",
+    "Repeat for the recommended number of repetitions."
+  ],
+  "formCues": [
+    "Grip the horns firmly — the bell tries to rotate forward at the bottom.",
+    "Elbows stay narrow — if they flare, the load is too heavy.",
+    "Angle the upper arms slightly back toward the head to keep tension on the triceps at lockout."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy"
+  ],
+  "tags": [
+    "arm_day",
+    "push_day"
+  ],
+  "images": {
+    "start": "/images/exercises/kettlebell-skull-crusher-start.webp",
+    "peak": "/images/exercises/kettlebell-skull-crusher-peak.webp"
+  }
+}

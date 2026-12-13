@@ -1,0 +1,48 @@
+{
+  "id": "close-grip-db-bench-press",
+  "name": "Close-Grip Dumbbell Bench Press",
+  "bodyPart": "upper arms",
+  "target": "triceps brachii",
+  "secondaryMuscles": [
+    "anterior deltoid",
+    "pectoralis major"
+  ],
+  "equipment": "dumbbell",
+  "difficulty": "intermediate",
+  "category": "strength",
+  "mechanic": "compound",
+  "forceType": "push",
+  "compound": true,
+  "unilateral": false,
+  "bodyweight": false,
+  "met": 6,
+  "shortDescription": "A dumbbell bench press with dumbbells held together to increase triceps involvement.",
+  "steps": [
+    "Lie on a flat bench and hold two dumbbells together over your chest.",
+    "Lower them to your chest keeping elbows close.",
+    "Press back up.",
+    "Repeat."
+  ],
+  "formCues": [
+    "Press the dumbbells together throughout the movement.",
+    "Keep elbows tucked."
+  ],
+  "commonMistakes": [],
+  "goals": [
+    "hypertrophy",
+    "strength"
+  ],
+  "tags": [
+    "arm_day",
+    "push_day",
+    "knee_safe",
+    "no_axial_load",
+    "lower_back_safe",
+    "shoulder_safe",
+    "requires_bench"
+  ],
+  "images": {
+    "start": "/images/exercises/close-grip-db-bench-press-start.webp",
+    "peak": "/images/exercises/close-grip-db-bench-press-peak.webp"
+  }
+}
